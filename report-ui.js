@@ -88,7 +88,7 @@ document.querySelectorAll('details.portfolio-sensitivity').forEach(function(sens
   });
 });
 
-const reportVersion='53d75ac61372';
+const reportVersion='1d30e06b7a24';
 const palette = ['#1b1b1b','#e41a1c','#377eb8','#4daf4a','#984ea3','#ff7f00','#a65628','#f781bf','#008080','#6a3d9a','#b2182b','#2166ac','#1b9e77','#d95f02'];
 const linePatterns = [[],[10,5],[2,4],[10,4,2,4],[14,5],[6,3],[2,3,8,3],[12,3,3,3]];
 function isExplorerVisible(box) {
@@ -98,12 +98,13 @@ function isExplorerVisible(box) {
   }
   return true;
 }
+function comparisonDataUrl(url){const map={'interactive/dominance/Portfolio.json':'interactive/equal-weight-archived/Portfolio.json','interactive/frontiers.json':'interactive/equal-weight-archived/frontiers.json','interactive/cumulative_drawdown.json':'interactive/equal-weight-archived/cumulative_drawdown.json'};return map[url]||url;}
 const dominanceJsonPromises=new Map();
 function initialiseDominanceExplorer(box) {
   if (!isExplorerVisible(box) || box.dataset.loaded) return;
   box.dataset.loaded = 'loading';
   const profile = box.dataset.asset, target = box.dataset.target || profile;
-  const loadJson=url=>{if(!dominanceJsonPromises.has(url))dominanceJsonPromises.set(url,fetch(url+(url.includes('?')?'&':'?')+'v='+reportVersion).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json();}).catch(error=>{dominanceJsonPromises.delete(url);throw error;}));return dominanceJsonPromises.get(url);};
+  const loadJson=input=>{const url=comparisonDataUrl(input);if(!dominanceJsonPromises.has(url))dominanceJsonPromises.set(url,fetch(url+(url.includes('?')?'&':'?')+'v='+reportVersion).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json();}).catch(error=>{dominanceJsonPromises.delete(url);throw error;}));return dominanceJsonPromises.get(url);};
   Promise.all([loadJson(box.dataset.source||`interactive/dominance/${profile}.json`),profile==='Portfolio'?Promise.resolve(null):loadJson(box.dataset.universe||'interactive/dominance/Portfolio.json')]).then(([data,universe]) => {
     // Individual files stay compact.  Other-share curves are interpolated from
     // the one shared universe file only when a stock profile is opened.
@@ -219,7 +220,7 @@ document.querySelectorAll('details.dominance-components').forEach(function(d) { 
 function initialiseFrontierExplorer(box) {
   if (!isExplorerVisible(box) || box.dataset.loaded) return;
   box.dataset.loaded='loading';
-  fetch((box.dataset.source||'interactive/frontiers.json')+'?v='+reportVersion).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
+  fetch(comparisonDataUrl(box.dataset.source||'interactive/frontiers.json')+'?v='+reportVersion).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
     const models=Object.keys(data.models), first=data.models[models[0]], names=first.portfolios.map(p=>p.name);
     const portfolioNames=first.portfolios.filter(p=>p.type==='portfolio'&&p.name!=='Current').map(p=>p.name), sharePoints=first.portfolios.filter(p=>['share','fund'].includes(p.type)), shareNames=sharePoints.map(p=>p.name), fundNames=sharePoints.filter(p=>p.type==='fund').map(p=>p.name), heldShares=new Set(sharePoints.filter(p=>p.held).map(p=>p.name));
     const preferred=['update3_funds_sell','update3_funds_no_sell','update3_stochastic_recourse_sell','update3_stochastic_no_sell','update3_stochastic_sell','Baltic_NetSD','curent_update_baltic','update2_penalty_sell','update2_penalty_no_sell','NetSD_full','NetSD_training'];
@@ -276,7 +277,7 @@ document.querySelectorAll('details.frontier-components').forEach(function(d){d.a
 function initialiseCumulativeExplorer(box) {
   if (!isExplorerVisible(box) || box.dataset.loaded) return;
   box.dataset.loaded='loading';
-  fetch('interactive/cumulative_drawdown.json?v='+reportVersion).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
+  fetch(comparisonDataUrl('interactive/cumulative_drawdown.json')+'?v='+reportVersion).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
     const names=Object.keys(data.series), types=data.series_types||{};
     const portfolios=names.filter(x=>types[x]==='portfolio'), shares=names.filter(x=>types[x]==='share'),funds=names.filter(x=>types[x]==='fund');
     const preferred=['Current','Baltic_NetSD','curent_update_baltic','update2_penalty_sell','update2_penalty_no_sell','SP500'];

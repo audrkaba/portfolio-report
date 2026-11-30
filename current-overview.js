@@ -91,7 +91,7 @@ function comparisonStyle(p){
  const index=portfolioStyleKeys.indexOf(key);
  let hash=0;for(const char of key)hash=(hash*31+char.charCodeAt(0))>>>0;
  const hue=index>=0?Math.round(index*330/portfolioStyleKeys.length):hash%360;
- return {color:'hsl('+hue+', 78%, 38%)',dash:policy==='NO_SALE'?'solid':policy==='NO_INITIAL_SALES'?'dot':'dash'};
+ return {color:'hsl('+hue+', 78%, 38%)',dash:(policy==='NO_SALE'||policy==='BENCHMARK')?'solid':policy==='NO_INITIAL_SALES'?'dot':'dash'};
 }
 function setupPortfolioPicker(){
  const select=$('co-portfolios');select.replaceChildren();

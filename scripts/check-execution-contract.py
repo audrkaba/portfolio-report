@@ -43,9 +43,15 @@ def check(site):
  for regime,cases in regimes['portfolios'].items():
   for policy,basket in cases.items():one('NETSD/'+regime,policy,basket)
  assert len(rows)==32,('Missing active model variants',len(rows));minimum=min(r['minimum_US_trade_EUR'] for r in rows if r['minimum_US_trade_EUR'] is not None)
- overview=read('current-overview.json');assert overview['model_input_hash']==meta['input_hash'];assert sum(p['status']=='available' for p in overview['portfolio_comparison']['portfolios'])==32
+ overview=read('current-overview.json');assert overview['model_input_hash']==meta['input_hash'];assert sum(p['status']=='available' and not p.get('analytical_benchmark') for p in overview['portfolio_comparison']['portfolios'])==32
  for p in overview['portfolio_comparison']['portfolios']:
   if p['status']!='available':continue
+  if p.get('analytical_benchmark'):
+   assert p['id'] in {'BASELINE:EW:ALL','BASELINE:EW:SELECTED'} and p['policy']=='BENCHMARK'
+   assert p['model']=='EW_'+p['id'].split(':')[-1]
+   q=np.array([p['units'].get(a,0.) for a in assets]);assert np.isfinite(q).all() and (q>=0).all() and not (q[reference]>0).any()
+   values=q*p0;positive=values[values>0];assert len(positive)>0 and np.allclose(positive,15000/len(positive),rtol=1e-9,atol=1e-6),'Analytical benchmark must be actual equal EUR weights'
+   continue
   q=np.array([p['units'].get(a,0.) for a in assets]);latest=p0.copy()
   for i,a in enumerate(assets):
    if a in overview['quotes']:latest[i]=overview['quotes'][a]['price_EUR']

@@ -6,7 +6,11 @@ read=lambda name:json.loads((s/name).read_text(encoding='utf8'))
 d=read('current-overview.json');n=read('chapter3-current-performance.json');m=read('dominance-matrices.json')
 assert n['source_sha256']==hashlib.sha256((s/'current-overview.json').read_bytes()).hexdigest(),'Stale native Current metrics'
 entities={'CURRENT','SP500_EUR','OMXBBGI','BERKSHIRE_EUR'}
-assert set(n['entities'])==entities
+assert entities<=set(n['entities'])
+for baseline in ['BASELINE:EW:ALL','BASELINE:EW:SELECTED']:
+ if any(x['id']==baseline for x in d['portfolio_comparison']['portfolios']):
+  assert baseline in n['entities']
+  for period in d['periods']:assert len([r for r in n['rows'] if r['entity']==baseline and r['period']==period])==72
 for period,window in d['periods'].items():
  assert entities<=set(window['metrics']),'Benchmark missing from Current overview '+period
  rows=[r for r in n['rows'] if r['period']==period]
