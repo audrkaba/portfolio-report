@@ -130,8 +130,7 @@
   "SE0026821472": "https://finance.yahoo.com/quote/0P0001Y5C8.F/chart/",
   "SE0027397514": "https://finance.yahoo.com/quote/0P0002FEFH.F/chart/",
   "SE0029504588": "https://finance.yahoo.com/quote/0P00037H3T.F/chart/"
-}
-;
+};
  function linkName(asset){const m=summary.scopes[scope].assets[asset],box=el('span'),a=el('a',m.ticker||asset);a.href=yahooLinks[asset]||'https://finance.yahoo.com/lookup/?s='+encodeURIComponent(m.ticker||asset);a.target='_blank';a.rel='noopener noreferrer';a.dataset.referenceAsset=asset;a.title='Open Yahoo Finance: '+m.name;box.append(a,el('span',m.name,'reference-name'));return box;}
  function renderPortfolios(){if(!context?.available)return;const policy=get('reference-policy').value,family=get('reference-portfolio-measures').value;
   const p=Object.entries(context.portfolios).filter(([key,r])=>key==='Current'||policy==='ALL'||r.policy===policy).sort((a,b)=>a[0]==='Current'?-1:b[0]==='Current'?1:b[1].netSD.netSD-a[1].netSD.netSD);
@@ -174,7 +173,7 @@
   fillPair();renderPortfolios();renderAssets();renderMatrix();fitTables();get('reference-snapshot').textContent=`Completed closes through ${summary.asof} · ${summary.US_candidates} candidates + PFE =47 US companies. Long-history reference set116 assets; GEV short-history set117. No new US trade quantities are proposed.`;document.documentElement.dataset.referenceReady='true';window.reportTableFit?.();
  }
  async function load(){const token=++serial;scope=get('reference-scope').value;regime=get('reference-context').value;const meta=summary.scopes[scope].contexts[regime];if(!meta.available){context=meta;render();return;}const key=scope+'-'+regime;if(!cache.has(key)){const response=await fetch('extended-reference/'+key+'.json?v='+summary.version);if(!response.ok)throw Error('Context data HTTP '+response.status);cache.set(key,await response.json());}if(token!==serial)return;context=cache.get(key);render();}
- async function init(){try{const response=await fetch('extended-reference/summary.json?v=bcbcb7f2a521');if(!response.ok)throw Error('Manifest HTTP '+response.status);summary=await response.json();const params=new URLSearchParams(location.search);if(['long','short'].includes(params.get('scope')))get('reference-scope').value=params.get('scope');if(['FULL','R1','R2','R3','R4'].includes(params.get('context')))get('reference-context').value=params.get('context');
+ async function init(){try{const response=await fetch('extended-reference/summary.json?v=e093c5768877');if(!response.ok)throw Error('Manifest HTTP '+response.status);summary=await response.json();const params=new URLSearchParams(location.search);if(['long','short'].includes(params.get('scope')))get('reference-scope').value=params.get('scope');if(['FULL','R1','R2','R3','R4'].includes(params.get('context')))get('reference-context').value=params.get('context');
   for(const id of ['reference-scope','reference-context'])get(id).addEventListener('change',()=>load().catch(error=>{get('reference-window').textContent=error.message;}));
   for(const id of ['reference-policy','reference-portfolio-measures'])get(id).addEventListener('change',renderPortfolios);
   for(const id of ['reference-asset-group','reference-asset-measures'])get(id).addEventListener('change',renderAssets);

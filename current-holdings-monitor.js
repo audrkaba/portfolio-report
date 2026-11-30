@@ -9,7 +9,7 @@
   monitored.add(profile);
   original?.(profile,'ALL',policy);
   const raw=profile.dataset.currentAsset||profile.id.replace(/^(share-|fund-)/,'').toUpperCase();
-  const asset=raw.startsWith('US_')?raw.replace('US_','US:'):raw,units=holdings.units[raw]??holdings.units[asset]??0;
+  const asset=raw==='US_PFE'&&holdings.units['US:PFE']?'US:PFE':raw,units=holdings.units[asset]||0;
   profile.dataset.portfolioScopes=units>0?'CURRENT':'';
   profile.dataset.saleMembership=JSON.stringify({CURRENT:units>0?['SALE','NO_SALE']:[]});
   profile.dataset.signal='HOLD';profile.dataset.hasUpdate='false';profile.dataset.netsdEffect='UNCHANGED';
@@ -20,9 +20,7 @@
   set('current units',units);set('target units',units);set('change',0);
   const baskets=JSON.parse(document.getElementById('current-portfolio-baskets').textContent);
   const info=Object.values(baskets).flatMap(c=>Object.values(c)).flatMap(b=>b.rows).find(z=>z.asset===asset||z.asset===raw);
-  const quote=holdings.valuation_quotes?.[raw]||holdings.valuation_quotes?.[asset];
-  const price=quote?.price_EUR??info?.price,value=price==null?null:units*price;
-  if(price!=null)set('last price',price.toFixed(4));
+  const value=info?units*info.price:null;
   set('target value eur',value==null?'—':value.toFixed(2));set('weight %',value==null?'—':(value/15000*100).toFixed(2)+'%');
   const summary=profile.querySelector(':scope > summary');
   const name=info?.name||summary.textContent.split('|')[0].trim();
@@ -34,21 +32,12 @@
  };
  function decorate(){
   const active=isCurrent();
-  const pending=Object.entries(holdings.pending_quantity_updates||{}),section=document.getElementById('analytics-1-1');
-  let notice=document.getElementById('model-quantity-refresh-note');
-  if(pending.length&&section){
-   if(!notice){notice=document.createElement('p');notice.id='model-quantity-refresh-note';notice.style.fontSize='.85rem';notice.style.fontWeight='400';section.querySelector(':scope > summary')?.after(notice);}
-   notice.textContent='Confirmed Current: '+pending.map(([asset,item])=>asset+' '+item.actual_units+' units (model input '+item.model_units+')').join('; ')+'. Model plans await recalculation.';
-   notice.hidden=active;
-  }else if(notice)notice.remove();
   const conditions=document.querySelector('#selected-model-conditions');if(conditions)conditions.hidden=active;
   if(!active)return;
-  const baseline=document.querySelector('.regime-portfolio-comparison tbody tr:first-child td:first-child');
-  if(baseline)baseline.textContent='Model Current (input snapshot)';
   const host=document.querySelector('.current-portfolio-composition');if(host){
    host.replaceChildren();const details=document.createElement('details'),summary=document.createElement('summary'),p=document.createElement('p');
    summary.textContent='Current — confirmed holdings';
-   p.textContent='Monitoring view: quantities are the user-confirmed public holdings; values use the report’s latest available prices and weights use EUR 15,000 account wealth. No optimisation trades are proposed. '+(document.querySelector('details.stock-profile[data-current-pending="true"]')?'PFE is included as a confirmed holding; its integrated profile is pending. ':'')+Object.entries(holdings.pending_quantity_updates||{}).map(([asset,item])=>asset+': Current '+item.actual_units+' units; model input '+item.model_units+' units.').join(' ');
+   p.textContent='Monitoring view: quantities are the user-confirmed holdings; values use the report’s latest available prices and weights use EUR 15,000 account wealth. No optimisation trades are proposed. '+(holdings.pending_model_updates?.length?'PFE is included as a confirmed holding; its model analytics and valuation are pending.':'');
    details.append(summary,p);host.append(details);
   }
  }
@@ -60,5 +49,4 @@
   if(e.target.name==='profile-history-regime'&&isCurrent())queueMicrotask(()=>{const input=document.querySelector(selector+'[value="CURRENT"]');input.checked=true;input.dispatchEvent(new Event('change',{bubbles:true}));});
   queueMicrotask(decorate);
  },true);
- queueMicrotask(decorate);
 })();
