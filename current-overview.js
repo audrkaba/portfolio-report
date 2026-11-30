@@ -96,7 +96,7 @@ function comparisonStyle(p){
 function setupPortfolioPicker(){
  const select=$('co-portfolios');select.replaceChildren();
  const groups=new Map();
- for(const [index,p] of data.portfolio_comparison.portfolios.entries()){
+ for(const [index,p] of [...data.portfolio_comparison.portfolios].sort((a,b)=>Number(!!b.analytical_benchmark)-Number(!!a.analytical_benchmark)).entries()){
   if(!groups.has(p.group)){const g=document.createElement('optgroup');g.label=p.group;groups.set(p.group,g);select.append(g)}
   const option=document.createElement('option');option.value=p.id;option.textContent=p.label;option.style.color=comparisonStyle(p).color;
   if(p.status!=='available'){option.disabled=true;option.textContent+=' / unavailable'}
