@@ -23,4 +23,15 @@ for period,window in d['periods'].items():
 assert m['source_sha256']==n['source_sha256']
 assert {'SP500_EUR','OMXBBGI','BERKSHIRE_EUR'}<={r.get('benchmark_id') for r in m['entities']}
 js=(s/'chapter3-current-diagnostics.js').read_text(encoding='utf8');assert js.count('Berkshire EUR')==2 and js.count("'BERKSHIRE_EUR'")>=2
+c=read('chapter3-correlations.json');p=read('profile-portfolio-analysis.json')
+benchmark_series={'B:SP500_EUR','B:OMXBBGI','B:BERKSHIRE_EUR'}
+assert benchmark_series<=set(c['scopes']['PORTFOLIOS']['assets'])
+assert {'CURRENT'}|benchmark_series==set(c['scopes']['BENCHMARKS']['assets'])
+assert c['source_sha256']==p['source_current_sha256']==n['source_sha256']
+for key in benchmark_series:
+ assert key in p['series'] and any(x.get('series')==key and x.get('external_benchmark') and x.get('analytical_benchmark') for x in p['portfolios'])
+ assert len(p['series'][key]['returns'])==len(p['dates'])
+ for scope in c['samples'].values():
+  block=scope['BENCHMARKS']
+  assert all(len(row)==4 for row in block['methods']['pearson']['matrix'])
 print(json.dumps(dict(passed=True,periods=len(d['periods']),native_Berkshire_values=72*len(d['periods']),native_total_values=len(n['rows']),dominance_benchmarks=3)))
