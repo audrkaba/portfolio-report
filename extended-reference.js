@@ -122,7 +122,14 @@
   "US_WELL": "https://finance.yahoo.com/quote/WELL/",
   "US_WMT": "https://finance.yahoo.com/quote/WMT/",
   "US_XOM": "https://finance.yahoo.com/quote/XOM/",
-  "US_GEV": "https://finance.yahoo.com/quote/GEV/"
+  "US_GEV": "https://finance.yahoo.com/quote/GEV/",
+  "SE0017072416": "https://finance.yahoo.com/quote/0P0001NSQX.F/chart/",
+  "SE0019354200": "https://finance.yahoo.com/quote/0P0001QVRY.F/chart/",
+  "SE0025667199": "https://finance.yahoo.com/quote/0P0001XPKL.F/chart/",
+  "SE0025667215": "https://finance.yahoo.com/quote/0P0001XLRC.F/chart/",
+  "SE0026821472": "https://finance.yahoo.com/quote/0P0001Y5C8.F/chart/",
+  "SE0027397514": "https://finance.yahoo.com/quote/0P0002FEFH.F/chart/",
+  "SE0029504588": "https://finance.yahoo.com/quote/0P00037H3T.F/chart/"
 }
 ;
  function linkName(asset){const m=summary.scopes[scope].assets[asset],box=el('span'),a=el('a',m.ticker||asset);a.href=yahooLinks[asset]||'https://finance.yahoo.com/lookup/?s='+encodeURIComponent(m.ticker||asset);a.target='_blank';a.rel='noopener noreferrer';a.dataset.referenceAsset=asset;a.title='Open Yahoo Finance: '+m.name;box.append(a,el('span',m.name,'reference-name'));return box;}
