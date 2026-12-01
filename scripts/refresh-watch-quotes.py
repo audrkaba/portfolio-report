@@ -89,7 +89,7 @@ def refresh(site,check=False):
             ticker=r.get('ticker') or asset[3:].replace('_','-')
             url='https://query1.finance.yahoo.com/v8/finance/chart/'+urllib.parse.quote(ticker,safe='')+'?range=5d&interval=1m&includePrePost=true'
             raw=get(url);j=json.loads(raw)['chart']['result'][0];m=j['meta'];assert m['currency']=='USD' and m['symbol']==ticker and m['instrumentType']=='EQUITY'
-            price,stamp,session=select_us_quote(j,now)
+            price,stamp,session=select_us_quote(j,datetime.now(timezone.utc))
             day=stamp.astimezone(ZoneInfo(m.get('exchangeTimezoneName','America/New_York'))).date().isoformat()
             dates=[d for d in fx if d<=day]
             if not dates:raise ValueError('No dated ECB USD conversion')
@@ -108,11 +108,11 @@ def refresh(site,check=False):
             history=[];history_raw=b'';history_url=None
             if not intraday:
                 history_url=base+urllib.parse.urlencode(dict(start=str(today-timedelta(days=45)),end=str(today),historical=1));history_raw=get(history_url);data=json.loads(history_raw);assert data.get('status')=='OK';history=data['data']['data']
-            quote.update(select_baltic_quote(intraday,history,today,now))
+            quote.update(select_baltic_quote(intraday,history,today,datetime.now(timezone.utc)))
             if history_url:
                 quote.update(intraday_source_url=url,intraday_raw_sha256=hashlib.sha256(raw).hexdigest());url=history_url;raw=history_raw
         assert math.isfinite(quote['price_EUR']) and quote['price_EUR']>0
-        quote.update(source_url=url,raw_sha256=hashlib.sha256(raw).hexdigest(),checked_at_UTC=now.isoformat(),refresh_ok=True)
+        quote.update(source_url=url,raw_sha256=hashlib.sha256(raw).hexdigest(),checked_at_UTC=datetime.now(timezone.utc).isoformat(),refresh_ok=True)
         return asset,quote
     prices={};errors={}
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -127,13 +127,14 @@ def refresh(site,check=False):
                 asset=r['asset'];errors[asset]=str(e)
                 prior=old.get('prices',{}).get(asset)
                 if prior:prices[asset]={**prior,'refresh_ok':False,'refresh_error':str(e)}
-    payload=dict(checked_at_UTC=now.isoformat(),scope='Latest provider quotes/NAV; separate from historical signal close and frozen model inputs',prices=prices,errors=errors)
+    completed=datetime.now(timezone.utc).isoformat()
+    payload=dict(checked_at_UTC=completed,check_started_at_UTC=now.isoformat(),scope='Latest provider quotes/NAV; separate from historical signal close and frozen model inputs',prices=prices,errors=errors)
     def semantic(d):
         return {a:{k:v for k,v in q.items() if k not in ['checked_at_UTC','raw_sha256']} for a,q in d.get('prices',{}).items()}
     changed=semantic(old)!=semantic(payload) or old.get('errors',{})!=errors
     # Every explicit refresh publishes its actual provider-check timestamp, even with unchanged prices.
     target.write_text(json.dumps(payload,ensure_ascii=False,allow_nan=False,separators=(',',':')),encoding='utf8')
-    receipt=dict(site=str(site.resolve()),quote_sha256=hashlib.sha256(target.read_bytes()).hexdigest(),watch_sha256=hashlib.sha256((site/'daily-market-watch.json').read_bytes()).hexdigest(),candidate_sha256=candidate_hash,checked_at_UTC=now.isoformat(),verified=len(prices)-sum(not q.get('refresh_ok',False) for q in prices.values()),requested=len(instruments),failures=len(errors),quote_content_changed=changed)
+    receipt=dict(site=str(site.resolve()),quote_sha256=hashlib.sha256(target.read_bytes()).hexdigest(),watch_sha256=hashlib.sha256((site/'daily-market-watch.json').read_bytes()).hexdigest(),candidate_sha256=candidate_hash,checked_at_UTC=completed,verified=len(prices)-sum(not q.get('refresh_ok',False) for q in prices.values()),requested=len(instruments),failures=len(errors),quote_content_changed=changed)
     receipt_path=Path('D:/codex_temp/portfolio/local-compute/watch-quote-check.json')
     if receipt_path.parent.exists():receipt_path.write_text(json.dumps(receipt,indent=2),encoding='utf8')
     print(json.dumps(receipt),flush=True)
