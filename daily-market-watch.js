@@ -17,8 +17,8 @@
   const isHeld=r=>actualHoldings?Number(actualHoldings[r.asset.replace(/^US_/,'US:')]??actualHoldings[r.asset]??0)>0:Number(r.held_units||0)>0;
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const stamp=new Date(data.checked_at_UTC).toLocaleString('en-GB',{timeZone:'Europe/Vilnius',dateStyle:'medium',timeStyle:'short'});
-  root.querySelector('#watch-dates').textContent=`Checked ${stamp} (Europe/Vilnius) · completed sessions through ${data.completed_session_cutoff}; each asset's actual quote date is shown. Model targets retain their published snapshot.`;
-  root.querySelector('#watch-coverage').textContent=`${data.rows.length} permitted instruments with verified indicators; ${data.unavailable.length} unavailable. Sources: official Nasdaq Baltic closes, official Swedbank Robur NAV, Yahoo completed PFE closes converted with dated ECB reference rates.`;
+  root.querySelector('#watch-dates').textContent='Checking latest quote snapshot; signal calculations use their separately dated historical inputs.';
+  root.querySelector('#watch-coverage').textContent=`${data.rows.length} instruments with calculated signals; ${data.unavailable.length} unavailable. Latest provider prices are separate from signal-input closes and dated model allocations.`;
   const un=root.querySelector('#watch-unavailable');if(!data.unavailable.length)un.textContent='No unavailable instruments.';else data.unavailable.forEach(r=>un.append(el('p',`${r.asset} — ${r.name}: ${r.error}`)));
   function reveal(asset){
    const id=asset.startsWith('SE')?'fund-'+asset:'share-'+asset.toLowerCase();const profile=document.getElementById(id);if(!profile)return;
@@ -37,10 +37,12 @@
    const name=el('div');const link=el('a',r.ticker||(r.asset==='US_PFE'?'PFE':r.asset),'watch-asset');const profileId=r.asset.startsWith('SE')?'fund-'+r.asset:'share-'+r.asset.toLowerCase();link.href=document.getElementById(profileId)?'#'+profileId:r.analysis_only?'extended-reference.html?scope='+(r.short_history?'short':'long')+'&asset='+encodeURIComponent(r.asset)+'#extended-reference-assets':r.quote_url||(r.type==='Share'&&r.isin?'https://nasdaqbaltic.com/statistics/en/instrument/'+r.isin+'/trading':r.source_url);
    link.addEventListener('click',e=>{if(document.getElementById(link.hash.slice(1))){e.preventDefault();reveal(r.asset);}});name.append(link,el('span',r.name,'watch-name'));
    const fresh=latestQuotes.prices?.[r.asset];
-   const quote=el('a',fresh?`${fresh.kind==='NAV'?'Latest NAV':'Latest quote'} €${number(fresh.price_EUR,4)} · ${fresh.date}${fresh.timestamp_UTC?' '+new Date(fresh.timestamp_UTC).toLocaleTimeString('en-GB',{timeZone:'Europe/Vilnius',hour:'2-digit',minute:'2-digit'}):''}${fresh.refresh_ok===false?' · retained; latest check failed':''}`:'Latest quote — unavailable','watch-quote watch-latest-quote');
+   const observed=fresh?.timestamp_UTC?new Date(fresh.timestamp_UTC).toLocaleString('sv-SE',{timeZone:'Europe/Vilnius',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'})+' Vilnius':fresh?.date;
+   const quoteKind=fresh?.kind==='NAV'?'Latest NAV':fresh?.kind==='last_traded_close'?'Last traded close':fresh?.kind==='carried_price'?'Carried price':'Latest quote';
+   const quote=el('a',fresh?`${quoteKind} \u20ac${number(fresh.price_EUR,4)}${fresh.native_currency==='USD'?' (USD '+number(fresh.native_price,4)+')':''} ? ${observed}${fresh.session?' ? '+fresh.session:''}${fresh.refresh_ok===false?' ? retained; latest check failed':''}`:'Latest quote ? unavailable','watch-quote watch-latest-quote');quote.style.fontWeight='600';
    if(fresh){quote.href=fresh.source_url;quote.target='_blank';quote.rel='noopener';quote.title='Source checked '+fresh.checked_at_UTC+(fresh.native_currency==='USD'?'; USD '+number(fresh.native_price,4)+' converted with ECB rate dated '+fresh.FX_date:'');}
    name.append(quote);
-   const source=el('a',`Signal close €${number(v.price,4)} · ${r.date}`,'watch-quote');source.href=r.source_url;source.target='_blank';source.rel='noopener';source.title='Verified market-data source';name.append(source);
+   const source=el('a',`Signal close €${number(v.price,4)} · ${r.date}`,'watch-quote');source.href=r.source_url;source.target='_blank';source.rel='noopener';source.title='Historical close used to calculate indicators; separate from the latest quote';source.style.fontSize='.85em';source.style.opacity='.75';name.append(source);
    if(!r.model_eligible)name.append(el('span',r.model_status_text||'Short history — observation only','watch-name'));
    const signal=el('div');signal.append(el('span',`${t.active?'● ACTIVE':'◇ NEAR'} ${side.toUpperCase()} · ${r[side+'_votes']}/4`,'watch-signal'));
    signal.append(el('span',t.active?'Threshold already reached':`Trigger €${number(t.price,4)} (${t.move_pct>=0?'+':''}${number(t.move_pct,2)}%)`,'watch-quote'));
@@ -82,7 +84,7 @@
    root.querySelector('#watch-status').textContent=`${counts.buy} BUY · ${counts.sell} SELL · within ${near}%`;
   }
   root.querySelector('#watch-near-pct').addEventListener('change',render);render();root.dataset.ready='true';
-  fetch('watch-latest-quotes.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Quote snapshot unavailable');return r.json()}).then(q=>{latestQuotes=q;render();root.dataset.latestQuotes='ready';const stamp=new Date(q.checked_at_UTC).toLocaleString('en-GB',{timeZone:'Europe/Vilnius',dateStyle:'medium',timeStyle:'short'});root.querySelector('#watch-dates').textContent+=' Latest quote snapshot checked '+stamp+' (Europe/Vilnius). Signals retain the separately shown Signal close.';}).catch(()=>{root.dataset.latestQuotes='unavailable';});
+  fetch('watch-latest-quotes.json?checked='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Quote snapshot unavailable');return r.json()}).then(q=>{latestQuotes=q;render();root.dataset.latestQuotes='ready';const checked=new Date(q.checked_at_UTC).toLocaleString('en-GB',{timeZone:'Europe/Vilnius',dateStyle:'medium',timeStyle:'short'}),failures=Object.keys(q.errors||{}).length;root.querySelector('#watch-dates').textContent='Latest prices checked '+checked+' (Europe/Vilnius). Provider observations may be delayed; each quote shows its own date/time. Signal calculations use closes through '+data.completed_session_cutoff+'; individual Signal close dates are shown separately.'+(failures?' '+failures+' latest checks failed; retained quotes are marked.':'');}).catch(()=>{root.dataset.latestQuotes='unavailable';root.querySelector('#watch-dates').textContent='Latest quote snapshot unavailable. Signal dates below do not represent a fresh quote check.';});
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
