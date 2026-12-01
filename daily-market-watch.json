@@ -1,18 +1,18 @@
 {
-  "checked_at_UTC": "2026-12-01T07:22:44.359418+00:00",
-  "completed_session_cutoff": "2026-11-30",
+  "checked_at_UTC": "2026-12-01T14:30:26.631032+00:00",
+  "completed_session_cutoff": "2026-12-01",
   "default_near_pct": 2,
   "rows": [
     {
       "values": {
-        "price": 1.7,
-        "lower": 1.594207303798033,
-        "upper": 1.916292696201973,
-        "rsi": 37.28337919806251,
-        "k": 0.5925604703440827,
-        "d": 0.373921407326489,
-        "macd": -0.03965025666619382,
-        "macd_signal": -0.03407428296931311
+        "price": 1.68,
+        "lower": 1.590596044201255,
+        "upper": 1.900903955798752,
+        "rsi": 33.85683315807712,
+        "k": 0.735623397432715,
+        "d": 0.5451257224335367,
+        "macd": -0.03901641037778014,
+        "macd_signal": -0.03506270845100652
       },
       "buy": {
         "BB": false,
@@ -29,17 +29,17 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "AKO1L",
-      "date": "2026-11-30",
-      "observations": 4248,
+      "date": "2026-12-01",
+      "observations": 4249,
       "previous": {
-        "price": 1.695,
-        "lower": 1.597008982277492,
-        "upper": 1.930991017722514,
-        "rsi": 35.77443387075257,
-        "k": 0.3071932995237988,
-        "d": 0.2072002117471942,
-        "macd": -0.04191890765007855,
-        "macd_signal": -0.03268028954509293
+        "price": 1.7,
+        "lower": 1.594207303798033,
+        "upper": 1.916292696201973,
+        "rsi": 37.28337919806251,
+        "k": 0.5925604703440827,
+        "d": 0.373921407326489,
+        "macd": -0.03965025666619382,
+        "macd_signal": -0.03407428296931311
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -51,46 +51,22 @@
       "model_eligible": true,
       "initial_models": [
         {
-          "model": "UPDATE2 / NO_SALE",
-          "units": 4.0
-        },
-        {
           "model": "UPDATE3 / NO_SALE",
-          "units": 60.0
+          "units": 178.0
         },
         {
-          "model": "NETSD / NO_SALE",
-          "units": 60.0
+          "model": "UPDATE3 / SALE",
+          "units": 59.0
         }
       ],
       "future_models": [
         {
-          "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 154.0
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 112.0
-        },
-        {
-          "model": "STOCHASTIC2 / SALE",
-          "maximum_gross_units": 17.0
-        },
-        {
           "model": "stochA / SALE",
-          "maximum_gross_units": 298.0
-        },
-        {
-          "model": "stochA / NO_SALE",
-          "maximum_gross_units": 237.0
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 115.0
+          "maximum_gross_units": 1883.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 6.0
+          "maximum_gross_units": 1638.0
         }
       ],
       "held_units": 150.0,
@@ -99,14 +75,14 @@
     },
     {
       "values": {
-        "price": 3.87,
-        "lower": 3.823578220600966,
-        "upper": 3.887421779399015,
-        "rsi": 58.12365937771953,
-        "k": 0.2996838547356261,
-        "d": 0.3327680584712976,
-        "macd": 0.009022377852724528,
-        "macd_signal": 0.006980866273856906
+        "price": 3.88,
+        "lower": 3.82471280737848,
+        "upper": 3.8902871926215,
+        "rsi": 61.624915717610826,
+        "k": 0.5345057390035595,
+        "d": 0.3621848900590232,
+        "macd": 0.009838167518911867,
+        "macd_signal": 0.007552326522867899
       },
       "buy": {
         "BB": false,
@@ -123,30 +99,19 @@
       "buy_votes": 1,
       "sell_votes": 0,
       "asset": "APG1L",
-      "date": "2026-11-30",
-      "observations": 6659,
+      "date": "2026-12-01",
+      "observations": 6660,
       "previous": {
         "price": 3.87,
-        "lower": 3.812706234591213,
-        "upper": 3.891293765408768,
+        "lower": 3.823578220600966,
+        "upper": 3.887421779399015,
         "rsi": 58.12365937771953,
-        "k": 0.2523650764378656,
-        "d": 0.4858037915259967,
-        "macd": 0.00886808081911461,
-        "macd_signal": 0.006470488379140001
+        "k": 0.2996838547356261,
+        "d": 0.3327680584712976,
+        "macd": 0.009022377852724528,
+        "macd_signal": 0.006980866273856906
       },
-      "buy_trigger": {
-        "price": 3.759347261258148,
-        "move_pct": -2.859243895138286,
-        "votes": 3,
-        "components": {
-          "BB": true,
-          "RSI": true,
-          "StochRSI": true,
-          "MACD": false
-        },
-        "active": false
-      },
+      "buy_trigger": null,
       "sell_trigger": null,
       "name": "Apranga",
       "type": "Share",
@@ -156,26 +121,34 @@
       "model_eligible": true,
       "initial_models": [
         {
-          "model": "MARKOWITZ / SALE",
-          "units": 30.0
+          "model": "stochA / SALE",
+          "units": 644.0
+        },
+        {
+          "model": "stoch2A / SALE",
+          "units": 193.0
         }
       ],
       "future_models": [
         {
-          "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 193.0
-        },
-        {
           "model": "STOCHASTIC2 / SALE",
-          "maximum_gross_units": 286.0
+          "maximum_gross_units": 4.0
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 817.0
+          "maximum_gross_units": 158.0
+        },
+        {
+          "model": "stoch2A / NO_SALE",
+          "maximum_gross_units": 5.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 571.0
+          "maximum_gross_units": 294.0
+        },
+        {
+          "model": "stoch2A / NO_INITIAL_SALES",
+          "maximum_gross_units": 5.0
         }
       ],
       "held_units": 200.0,
@@ -184,14 +157,14 @@
     },
     {
       "values": {
-        "price": 0.934,
-        "lower": 0.8986005121976613,
-        "upper": 1.001099487802299,
-        "rsi": 31.53961759580261,
+        "price": 0.936,
+        "lower": 0.9015785765509193,
+        "upper": 0.9912214234490405,
+        "rsi": 32.93727367304589,
         "k": 0.830991286847771,
-        "d": 0.7722762379472398,
-        "macd": -0.02661143705627866,
-        "macd_signal": -0.03024366227977558
+        "d": 0.7875866257532946,
+        "macd": -0.02501632238448748,
+        "macd_signal": -0.02919819430071796
       },
       "buy": {
         "BB": false,
@@ -208,21 +181,21 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "ARC1T",
-      "date": "2026-11-30",
-      "observations": 4917,
+      "date": "2026-12-01",
+      "observations": 4918,
       "previous": {
-        "price": 0.926,
-        "lower": 0.8967104706728068,
-        "upper": 1.010589529327153,
-        "rsi": 25.79548077636065,
-        "k": 0.7007773035643435,
-        "d": 0.7287238857121964,
-        "macd": -0.02805667160745529,
-        "macd_signal": -0.0311517185856498
+        "price": 0.934,
+        "lower": 0.8986005121976613,
+        "upper": 1.001099487802299,
+        "rsi": 31.53961759580261,
+        "k": 0.830991286847771,
+        "d": 0.7722762379472398,
+        "macd": -0.02661143705627866,
+        "macd_signal": -0.03024366227977558
       },
       "buy_trigger": {
-        "price": 0.8905833750250597,
-        "move_pct": -4.648460918087838,
+        "price": 0.8941492264943731,
+        "move_pct": -4.471236485643903,
         "votes": 3,
         "components": {
           "BB": true,
@@ -233,8 +206,8 @@
         "active": false
       },
       "sell_trigger": {
-        "price": 1.066491574043625,
-        "move_pct": 14.185393366555154,
+        "price": 1.057027896853361,
+        "move_pct": 12.93033086040185,
         "votes": 3,
         "components": {
           "BB": true,
@@ -252,8 +225,8 @@
       "model_eligible": true,
       "initial_models": [
         {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 1.0
+          "model": "MINIMAX / NO_SALE",
+          "units": 654.0
         }
       ],
       "future_models": [],
@@ -263,14 +236,14 @@
     },
     {
       "values": {
-        "price": 0.43,
-        "lower": 0.2063065551437901,
-        "upper": 1.343193444856219,
-        "rsi": 26.108342293694356,
-        "k": 0.3947728482741406,
-        "d": 0.2502039264524539,
-        "macd": -0.171924191102674,
-        "macd_signal": -0.1308970472016468
+        "price": 0.405,
+        "lower": 0.1664870339706185,
+        "upper": 1.31951296602939,
+        "rsi": 25.175450642841074,
+        "k": 0.501047345305356,
+        "d": 0.3866466574412625,
+        "macd": -0.1725386194257916,
+        "macd_signal": -0.1392253616464758
       },
       "buy": {
         "BB": false,
@@ -287,17 +260,17 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "BERCM",
-      "date": "2026-11-30",
-      "observations": 1372,
+      "date": "2026-12-01",
+      "observations": 1373,
       "previous": {
-        "price": 0.5,
-        "lower": 0.2487358941590114,
-        "upper": 1.361764105840997,
-        "rsi": 28.891922518763717,
-        "k": 0.2641197787442875,
-        "d": 0.1256837096551443,
-        "macd": -0.1711846961724013,
-        "macd_signal": -0.12064026122639
+        "price": 0.43,
+        "lower": 0.2063065551437901,
+        "upper": 1.343193444856219,
+        "rsi": 26.108342293694356,
+        "k": 0.3947728482741406,
+        "d": 0.2502039264524539,
+        "macd": -0.171924191102674,
+        "macd_signal": -0.1308970472016468
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -311,19 +284,23 @@
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 1.0
+          "maximum_gross_units": 220.0
         },
         {
           "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 3.0
+          "maximum_gross_units": 220.0
         },
         {
           "model": "stochA / NO_SALE",
-          "maximum_gross_units": 1.0
+          "maximum_gross_units": 220.0
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 1.0
+          "maximum_gross_units": 220.0
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 220.0
         }
       ],
       "held_units": 0,
@@ -332,14 +309,14 @@
     },
     {
       "values": {
-        "price": 2.365,
-        "lower": 2.344083430007871,
-        "upper": 2.415916569992143,
-        "rsi": 47.66987024567155,
-        "k": 0.3360422241287885,
-        "d": 0.2607034295210481,
-        "macd": -0.0004452388074627223,
-        "macd_signal": 0.003236245995300104
+        "price": 2.38,
+        "lower": 2.343906590563961,
+        "upper": 2.415593409436052,
+        "rsi": 52.47920442092288,
+        "k": 0.3905634455266827,
+        "d": 0.3351403210592934,
+        "macd": 0.0002488881093429818,
+        "macd_signal": 0.00263877441810868
       },
       "buy": {
         "BB": false,
@@ -356,17 +333,17 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "CPA1T",
-      "date": "2026-11-30",
-      "observations": 1764,
+      "date": "2026-12-01",
+      "observations": 1765,
       "previous": {
-        "price": 2.375,
-        "lower": 2.345701274810561,
-        "upper": 2.416298725189452,
-        "rsi": 50.85603169607399,
-        "k": 0.2788152935224024,
-        "d": 0.1670294650602513,
-        "macd": 0.0002025517650143804,
-        "macd_signal": 0.004156617195990811
+        "price": 2.365,
+        "lower": 2.344083430007871,
+        "upper": 2.415916569992143,
+        "rsi": 47.66987024567155,
+        "k": 0.3360422241287885,
+        "d": 0.2607034295210481,
+        "macd": -0.0004452388074627223,
+        "macd_signal": 0.003236245995300104
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -376,12 +353,7 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/EE3100007857/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:48.876021+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 1.0
-        }
-      ],
+      "initial_models": [],
       "future_models": [],
       "held_units": 0,
       "analysis_only": false,
@@ -394,9 +366,9 @@
         "upper": 1.299999999999988,
         "rsi": 85.04855380516231,
         "k": 0.4999999999999971,
-        "d": 0.4444444444444424,
-        "macd": 0.00394923622136556,
-        "macd_signal": 0.005568397171721385
+        "d": 0.499999999999998,
+        "macd": 0.003666935797356885,
+        "macd_signal": 0.005188104896848486
       },
       "buy": {
         "BB": false,
@@ -413,8 +385,8 @@
       "buy_votes": 0,
       "sell_votes": 3,
       "asset": "CTS1L",
-      "date": "2026-11-30",
-      "observations": 3500,
+      "date": "2026-12-01",
+      "observations": 3501,
       "previous": {
         "price": 1.3,
         "lower": 1.299999999999985,
@@ -422,8 +394,8 @@
         "rsi": 85.04855380516231,
         "k": 0.4999999999999971,
         "d": 0.4444444444444424,
-        "macd": 0.004252110781153062,
-        "macd_signal": 0.005973187409310341
+        "macd": 0.00394923622136556,
+        "macd_signal": 0.005568397171721385
       },
       "buy_trigger": null,
       "sell_trigger": {
@@ -452,14 +424,14 @@
     },
     {
       "values": {
-        "price": 1.895,
-        "lower": 1.715670258205266,
-        "upper": 1.97282974179473,
-        "rsi": 78.40933006750988,
-        "k": 0.713687442830908,
-        "d": 0.7462199877431135,
-        "macd": 0.04563514577351246,
-        "macd_signal": 0.04872470431932734
+        "price": 1.89,
+        "lower": 1.734877723198365,
+        "upper": 1.970122276801631,
+        "rsi": 75.44093657348004,
+        "k": 0.4447647954401567,
+        "d": 0.6281258249570131,
+        "macd": 0.04372413288054733,
+        "macd_signal": 0.04772459003157134
       },
       "buy": {
         "BB": false,
@@ -476,31 +448,20 @@
       "buy_votes": 0,
       "sell_votes": 2,
       "asset": "DGR1R",
-      "date": "2026-11-30",
-      "observations": 1296,
+      "date": "2026-12-01",
+      "observations": 1297,
       "previous": {
-        "price": 1.89,
-        "lower": 1.704395324365991,
-        "upper": 1.969604675634004,
-        "rsi": 77.59056242095672,
-        "k": 0.7259252365999774,
-        "d": 0.7783665449511621,
-        "macd": 0.04690141829110095,
-        "macd_signal": 0.04949709395578106
+        "price": 1.895,
+        "lower": 1.715670258205266,
+        "upper": 1.97282974179473,
+        "rsi": 78.40933006750988,
+        "k": 0.713687442830908,
+        "d": 0.7462199877431135,
+        "macd": 0.04563514577351246,
+        "macd_signal": 0.04872470431932734
       },
       "buy_trigger": null,
-      "sell_trigger": {
-        "price": 1.902775232976448,
-        "move_pct": 0.4103025317386821,
-        "votes": 3,
-        "components": {
-          "BB": false,
-          "RSI": true,
-          "StochRSI": true,
-          "MACD": true
-        },
-        "active": false
-      },
+      "sell_trigger": null,
       "name": "DelfinGroup",
       "type": "Share",
       "isin": "LV0000101806",
@@ -510,25 +471,25 @@
       "initial_models": [
         {
           "model": "STOCHASTIC / NO_SALE",
-          "units": 2.0
+          "units": 60.0
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "units": 60.0
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "units": 2.0
+          "units": 60.0
         }
       ],
       "future_models": [
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 1.0
+          "maximum_gross_units": 1358.0
         },
         {
-          "model": "stochA / NO_SALE",
-          "maximum_gross_units": 434.0
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 305.0
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 1710.0
         }
       ],
       "held_units": 0,
@@ -538,16 +499,16 @@
     {
       "values": {
         "price": 19.3,
-        "lower": 19.300956491102472,
-        "upper": 19.594043508897524,
-        "rsi": 36.76731408614532,
-        "k": 0.07423690001959377,
-        "d": 0.1202062808533558,
-        "macd": -0.04196765282058834,
-        "macd_signal": -0.0262025328195661
+        "lower": 19.279781897044124,
+        "upper": 19.595218102955876,
+        "rsi": 36.76731408614531,
+        "k": 0.04161095936300034,
+        "d": 0.07423690001959514,
+        "macd": -0.04613865600954625,
+        "macd_signal": -0.03018975745756213
       },
       "buy": {
-        "BB": true,
+        "BB": false,
         "RSI": false,
         "StochRSI": true,
         "MACD": false
@@ -558,24 +519,24 @@
         "StochRSI": false,
         "MACD": true
       },
-      "buy_votes": 2,
+      "buy_votes": 1,
       "sell_votes": 1,
       "asset": "EFT1T",
-      "date": "2026-11-30",
-      "observations": 2274,
+      "date": "2026-12-01",
+      "observations": 2275,
       "previous": {
-        "price": 19.35,
-        "lower": 19.32606560571905,
-        "upper": 19.588934394280948,
-        "rsi": 40.44490760699035,
-        "k": 0.1068628406761872,
-        "d": 0.1444250345827208,
-        "macd": -0.03603349743656636,
-        "macd_signal": -0.02226125281931053
+        "price": 19.3,
+        "lower": 19.300956491102472,
+        "upper": 19.594043508897524,
+        "rsi": 36.76731408614532,
+        "k": 0.07423690001959377,
+        "d": 0.1202062808533558,
+        "macd": -0.04196765282058834,
+        "macd_signal": -0.0262025328195661
       },
       "buy_trigger": {
-        "price": 19.175957097717486,
-        "move_pct": -0.6427093382513682,
+        "price": 19.184817167166244,
+        "move_pct": -0.5968022426619535,
         "votes": 3,
         "components": {
           "BB": true,
@@ -594,8 +555,20 @@
       "model_eligible": true,
       "initial_models": [
         {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 3.0
+          "model": "STOCHASTIC2 / NO_SALE",
+          "units": 2.0
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 20.0
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 21.0
+        },
+        {
+          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
+          "units": 2.0
         }
       ],
       "future_models": [],
@@ -606,13 +579,13 @@
     {
       "values": {
         "price": 7.05,
-        "lower": 6.999999999999998,
-        "upper": 7.399999999999999,
+        "lower": 6.994683600290069,
+        "upper": 7.370316399709929,
         "rsi": 47.70956960860688,
-        "k": 0.1199744231988119,
-        "d": 0.1332044984463305,
-        "macd": 0.04476860066896116,
-        "macd_signal": 0.09480695865940726
+        "k": 0.05998721159940612,
+        "d": 0.1165915922226696,
+        "macd": 0.03522561184604367,
+        "macd_signal": 0.08289068929673454
       },
       "buy": {
         "BB": false,
@@ -629,21 +602,21 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "EGG",
-      "date": "2026-11-30",
-      "observations": 770,
+      "date": "2026-12-01",
+      "observations": 771,
       "previous": {
-        "price": 7.1,
-        "lower": 7.004593407714617,
-        "upper": 7.435406592285378,
-        "rsi": 52.096311375466954,
-        "k": 0.1698131418697946,
-        "d": 0.1098259302703875,
-        "macd": 0.05629774493866346,
-        "macd_signal": 0.1073165481570188
+        "price": 7.05,
+        "lower": 6.999999999999998,
+        "upper": 7.399999999999999,
+        "rsi": 47.70956960860688,
+        "k": 0.1199744231988119,
+        "d": 0.1332044984463305,
+        "macd": 0.04476860066896116,
+        "macd_signal": 0.09480695865940726
       },
       "buy_trigger": {
-        "price": 6.699472180409459,
-        "move_pct": -4.9720258097949,
+        "price": 6.724509831451499,
+        "move_pct": -4.61688182338299,
         "votes": 3,
         "components": {
           "BB": true,
@@ -654,8 +627,8 @@
         "active": false
       },
       "sell_trigger": {
-        "price": 7.430363795445212,
-        "move_pct": 5.395231141066836,
+        "price": 7.459683257526959,
+        "move_pct": 5.811110035843381,
         "votes": 3,
         "components": {
           "BB": true,
@@ -679,14 +652,14 @@
     },
     {
       "values": {
-        "price": 1.675,
-        "lower": 1.651557189580688,
-        "upper": 1.721442810419312,
-        "rsi": 45.507074069836804,
-        "k": 0.1297250437626775,
-        "d": 0.1500536729068075,
-        "macd": -0.00168636661826671,
-        "macd_signal": 0.0009688609661709859
+        "price": 1.67,
+        "lower": 1.650419106250686,
+        "upper": 1.721580893749314,
+        "rsi": 43.19183052358532,
+        "k": 0.09910364912663512,
+        "d": 0.1239003836202776,
+        "macd": -0.002493790914509297,
+        "macd_signal": 0.0002763305900349292
       },
       "buy": {
         "BB": false,
@@ -703,21 +676,21 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "ELEVR",
-      "date": "2026-11-30",
-      "observations": 534,
+      "date": "2026-12-01",
+      "observations": 535,
       "previous": {
-        "price": 1.67,
+        "price": 1.675,
         "lower": 1.651557189580688,
         "upper": 1.721442810419312,
-        "rsi": 42.65261370190205,
-        "k": 0.1428724579715189,
-        "d": 0.1462705509828539,
-        "macd": -0.001140361547523838,
-        "macd_signal": 0.00163266786228041
+        "rsi": 45.507074069836804,
+        "k": 0.1297250437626775,
+        "d": 0.1500536729068075,
+        "macd": -0.00168636661826671,
+        "macd_signal": 0.0009688609661709859
       },
       "buy_trigger": {
-        "price": 1.629742493990045,
-        "move_pct": -2.701940657310742,
+        "price": 1.626784685455145,
+        "move_pct": -2.587743385919461,
         "votes": 3,
         "components": {
           "BB": true,
@@ -743,13 +716,13 @@
     {
       "values": {
         "price": 10.8,
-        "lower": 10.432185611406728,
-        "upper": 11.207814388593343,
-        "rsi": 47.552709539030985,
-        "k": 0.3305422438152247,
-        "d": 0.1997129383152862,
-        "macd": -0.1374241480714247,
-        "macd_signal": -0.1389448192509946
+        "lower": 10.439076510729397,
+        "upper": 11.170923489270677,
+        "rsi": 47.55270953903097,
+        "k": 0.5792814573500974,
+        "d": 0.3362932793940113,
+        "macd": -0.1230157634025382,
+        "macd_signal": -0.1357590080813033
       },
       "buy": {
         "BB": false,
@@ -766,30 +739,19 @@
       "buy_votes": 1,
       "sell_votes": 0,
       "asset": "EWA1L",
-      "date": "2026-11-30",
-      "observations": 2412,
+      "date": "2026-12-01",
+      "observations": 2413,
       "previous": {
-        "price": 10.5,
-        "lower": 10.435769990879463,
-        "upper": 11.214230009120607,
-        "rsi": 38.80946090832423,
-        "k": 0.099056137016711,
-        "d": 0.1413423941811024,
-        "macd": -0.1538155896223099,
-        "macd_signal": -0.1393249870458871
+        "price": 10.8,
+        "lower": 10.432185611406728,
+        "upper": 11.207814388593343,
+        "rsi": 47.552709539030985,
+        "k": 0.3305422438152247,
+        "d": 0.1997129383152862,
+        "macd": -0.1374241480714247,
+        "macd_signal": -0.1389448192509946
       },
-      "buy_trigger": {
-        "price": 9.971554285571642,
-        "move_pct": -7.670793652114427,
-        "votes": 3,
-        "components": {
-          "BB": true,
-          "RSI": true,
-          "StochRSI": true,
-          "MACD": false
-        },
-        "active": false
-      },
+      "buy_trigger": null,
       "sell_trigger": null,
       "name": "East West Agro",
       "type": "Share",
@@ -800,48 +762,37 @@
       "initial_models": [
         {
           "model": "STOCHASTIC2 / NO_SALE",
-          "units": 25.0
-        },
-        {
-          "model": "MARKOWITZ / NO_SALE",
-          "units": 25.0
+          "units": 5.0
         },
         {
           "model": "ROBUST / NO_SALE",
           "units": 5.0
         },
         {
-          "model": "UPDATE3 / NO_SALE",
-          "units": 19.0
-        },
-        {
-          "model": "NETSD / NO_SALE",
-          "units": 19.0
-        },
-        {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 9.0
-        },
-        {
           "model": "STOCHASTIC2 / NO_INITIAL_SALES",
-          "units": 25.0
+          "units": 5.0
         }
       ],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 5.0
+        }
+      ],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
     },
     {
       "values": {
-        "price": 0.043,
-        "lower": 0.02893743260257473,
-        "upper": 0.06371256739742491,
-        "rsi": 48.507830343683914,
+        "price": 0.036,
+        "lower": 0.02950303782705116,
+        "upper": 0.06344696217294847,
+        "rsi": 43.67126550736204,
         "k": 0.009138295683907708,
-        "d": 0.02577085205000891,
-        "macd": 0.002047740654160211,
-        "macd_signal": 0.003253648518231896
+        "d": 0.01658473741855041,
+        "macd": 0.00101269160283976,
+        "macd_signal": 0.002805457135153469
       },
       "buy": {
         "BB": false,
@@ -858,21 +809,21 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "GRB2G",
-      "date": "2026-11-30",
-      "observations": 877,
+      "date": "2026-12-01",
+      "observations": 878,
       "previous": {
-        "price": 0.042,
-        "lower": 0.02753217353714832,
-        "upper": 0.06411782646285132,
-        "rsi": 47.74006701977135,
-        "k": 0.03147762088783481,
-        "d": 0.07041304802596343,
-        "macd": 0.002626327033785084,
-        "macd_signal": 0.003555125484249817
+        "price": 0.043,
+        "lower": 0.02893743260257473,
+        "upper": 0.06371256739742491,
+        "rsi": 48.507830343683914,
+        "k": 0.009138295683907708,
+        "d": 0.02577085205000891,
+        "macd": 0.002047740654160211,
+        "macd_signal": 0.003253648518231896
       },
       "buy_trigger": {
-        "price": 0.002340445306673992,
-        "move_pct": -94.55710393796745,
+        "price": 0.004006603791910956,
+        "move_pct": -88.87054502246956,
         "votes": 3,
         "components": {
           "BB": true,
@@ -897,14 +848,14 @@
     },
     {
       "values": {
-        "price": 0.948,
-        "lower": 0.8814987844528168,
-        "upper": 1.004901215547184,
-        "rsi": 46.5975706240481,
-        "k": 0.979713793772221,
-        "d": 0.9574877722524988,
-        "macd": -0.01310807897860178,
-        "macd_signal": -0.01801304516613993
+        "price": 0.946,
+        "lower": 0.8845160737354019,
+        "upper": 0.9964839262645988,
+        "rsi": 45.64907630198089,
+        "k": 0.949139516596964,
+        "d": 0.9643677171214248,
+        "macd": -0.01169492205964084,
+        "macd_signal": -0.01674942054484011
       },
       "buy": {
         "BB": false,
@@ -921,22 +872,33 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "GRG1L",
-      "date": "2026-11-30",
-      "observations": 6802,
+      "date": "2026-12-01",
+      "observations": 6803,
       "previous": {
-        "price": 0.952,
-        "lower": 0.8780618874821412,
-        "upper": 1.014538112517859,
-        "rsi": 48.467829054570544,
-        "k": 0.9642498409950931,
-        "d": 0.8880929081458141,
-        "macd": -0.01492475447911412,
-        "macd_signal": -0.01923928671302447
+        "price": 0.948,
+        "lower": 0.8814987844528168,
+        "upper": 1.004901215547184,
+        "rsi": 46.5975706240481,
+        "k": 0.979713793772221,
+        "d": 0.9574877722524988,
+        "macd": -0.01310807897860178,
+        "macd_signal": -0.01801304516613993
       },
-      "buy_trigger": null,
+      "buy_trigger": {
+        "price": 0.8739538237172982,
+        "move_pct": -7.615874871321537,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": false,
+          "MACD": true
+        },
+        "active": false
+      },
       "sell_trigger": {
-        "price": 1.023530099843843,
-        "move_pct": 7.967310110110026,
+        "price": 1.023087480931187,
+        "move_pct": 8.148782339449001,
         "votes": 3,
         "components": {
           "BB": true,
@@ -952,34 +914,8 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/LT0000102030/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:49.265503+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "units": 316.0
-        }
-      ],
-      "future_models": [
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 544.0
-        },
-        {
-          "model": "stochA / SALE",
-          "maximum_gross_units": 2635.0
-        },
-        {
-          "model": "stochA / NO_SALE",
-          "maximum_gross_units": 331.0
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 627.0
-        },
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 2005.0
-        }
-      ],
+      "initial_models": [],
+      "future_models": [],
       "held_units": 543.0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
@@ -987,13 +923,13 @@
     {
       "values": {
         "price": 5.06,
-        "lower": 4.983950829580865,
-        "upper": 5.228049170419142,
+        "lower": 4.98002066292131,
+        "upper": 5.221979337078697,
         "rsi": 43.483011755736285,
-        "k": 0.6691155605988351,
-        "d": 0.5069329719338423,
-        "macd": -0.04985580513581134,
-        "macd_signal": -0.04489828373168681
+        "k": 0.6819469629175373,
+        "d": 0.6253747832379488,
+        "macd": -0.04715195635299718,
+        "macd_signal": -0.04534901825594888
       },
       "buy": {
         "BB": false,
@@ -1010,17 +946,17 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "HAE1T",
-      "date": "2026-11-30",
-      "observations": 6883,
+      "date": "2026-12-01",
+      "observations": 6884,
       "previous": {
-        "price": 5.04,
-        "lower": 4.984323479380424,
-        "upper": 5.243676520619581,
-        "rsi": 41.290466960676014,
-        "k": 0.5250618261974744,
-        "d": 0.316460984554657,
-        "macd": -0.05258172405299089,
-        "macd_signal": -0.04365890338065567
+        "price": 5.06,
+        "lower": 4.983950829580865,
+        "upper": 5.228049170419142,
+        "rsi": 43.483011755736285,
+        "k": 0.6691155605988351,
+        "d": 0.5069329719338423,
+        "macd": -0.04985580513581134,
+        "macd_signal": -0.04489828373168681
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -1030,12 +966,7 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/EE3100004250/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:49.309249+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 2.0
-        }
-      ],
+      "initial_models": [],
       "future_models": [],
       "held_units": 100.0,
       "analysis_only": false,
@@ -1043,14 +974,14 @@
     },
     {
       "values": {
-        "price": 4.35,
-        "lower": 4.169860078312274,
-        "upper": 4.420139921687644,
-        "rsi": 49.76255139762406,
-        "k": 0.6303302319356344,
-        "d": 0.6992449213061832,
-        "macd": -0.02110292292050797,
-        "macd_signal": -0.03930783954724833
+        "price": 4.33,
+        "lower": 4.183470342709938,
+        "upper": 4.41952965728998,
+        "rsi": 48.34181584166599,
+        "k": 0.7421345322226808,
+        "d": 0.7020556767165912,
+        "macd": -0.01944466232425146,
+        "macd_signal": -0.03533520410264896
       },
       "buy": {
         "BB": false,
@@ -1067,44 +998,46 @@
       "buy_votes": 1,
       "sell_votes": 0,
       "asset": "HPR1T",
-      "date": "2026-11-30",
-      "observations": 1269,
+      "date": "2026-12-01",
+      "observations": 1270,
       "previous": {
-        "price": 4.39,
-        "lower": 4.167215563336699,
-        "upper": 4.426784436663221,
-        "rsi": 52.63540552985208,
-        "k": 0.7337022659914568,
-        "d": 0.8224681773276389,
-        "macd": -0.02494887847543037,
-        "macd_signal": -0.04385906870393341
+        "price": 4.35,
+        "lower": 4.169860078312274,
+        "upper": 4.420139921687644,
+        "rsi": 49.76255139762406,
+        "k": 0.6303302319356344,
+        "d": 0.6992449213061832,
+        "macd": -0.02110292292050797,
+        "macd_signal": -0.03930783954724833
       },
       "buy_trigger": null,
-      "sell_trigger": null,
+      "sell_trigger": {
+        "price": 4.809065509740102,
+        "move_pct": 11.063868585221748,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
+      },
       "name": "Hepsor",
       "type": "Share",
       "isin": "EE3100082306",
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/EE3100082306/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:49.418784+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "units": 165.0
-        }
-      ],
+      "initial_models": [],
       "future_models": [
         {
-          "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 165.0
-        },
-        {
           "model": "stochA / SALE",
-          "maximum_gross_units": 165.0
+          "maximum_gross_units": 206.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 165.0
+          "maximum_gross_units": 206.0
         }
       ],
       "held_units": 0,
@@ -1113,14 +1046,14 @@
     },
     {
       "values": {
-        "price": 2.65,
-        "lower": 2.585980771816244,
-        "upper": 2.729019228183754,
-        "rsi": 57.23460478743163,
-        "k": 0.4338568440208349,
-        "d": 0.2373190582165848,
-        "macd": 0.01612605494239983,
-        "macd_signal": 0.02721073760607878
+        "price": 2.64,
+        "lower": 2.585369688269182,
+        "upper": 2.723630311730817,
+        "rsi": 54.87754703478179,
+        "k": 0.5410990355348874,
+        "d": 0.4040916459241012,
+        "macd": 0.01536106911620028,
+        "macd_signal": 0.02484080390810308
       },
       "buy": {
         "BB": false,
@@ -1137,22 +1070,22 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "IDX1R",
-      "date": "2026-11-30",
-      "observations": 1109,
+      "date": "2026-12-01",
+      "observations": 1110,
       "previous": {
         "price": 2.65,
         "lower": 2.585980771816244,
         "upper": 2.729019228183754,
         "rsi": 57.23460478743163,
-        "k": 0.2373190582165865,
-        "d": 0.09270011020964032,
-        "macd": 0.0158497124159509,
-        "macd_signal": 0.02998190827199852
+        "k": 0.4338568440208349,
+        "d": 0.2373190582165848,
+        "macd": 0.01612605494239983,
+        "macd_signal": 0.02721073760607878
       },
       "buy_trigger": null,
       "sell_trigger": {
-        "price": 2.756689893762522,
-        "move_pct": 4.026033726887635,
+        "price": 2.749069205993698,
+        "move_pct": 4.131409317943113,
         "votes": 3,
         "components": {
           "BB": true,
@@ -1167,15 +1100,68 @@
       "isin": "LV0000113751",
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/LV0000113751/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:49.371518+00:00",
-      "model_eligible": false,
-      "initial_models": [],
-      "future_models": [],
+      "model_eligible": true,
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "units": 2.0
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "units": 2.0
+        },
+        {
+          "model": "NETSD R3 / SALE",
+          "units": 37.0
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "units": 2.0
+        }
+      ],
+      "future_models": [
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 622.0
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 1141.0
+        }
+      ],
       "held_units": 0,
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort"
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset"
     },
     {
       "values": {
+        "price": 21.85,
+        "lower": 21.434578850973583,
+        "upper": 22.325421149026386,
+        "rsi": 49.46885357724904,
+        "k": 0.1975240522677633,
+        "d": 0.3362072288798826,
+        "macd": 0.03273119461449525,
+        "macd_signal": 0.0481859807795489
+      },
+      "buy": {
+        "BB": false,
+        "RSI": false,
+        "StochRSI": true,
+        "MACD": false
+      },
+      "sell": {
+        "BB": false,
+        "RSI": false,
+        "StochRSI": false,
+        "MACD": true
+      },
+      "buy_votes": 1,
+      "sell_votes": 1,
+      "asset": "IGN1L",
+      "date": "2026-12-01",
+      "observations": 1559,
+      "previous": {
         "price": 21.8,
         "lower": 21.376678161056198,
         "upper": 22.343321838943766,
@@ -1185,34 +1171,18 @@
         "macd": 0.03987797646471591,
         "macd_signal": 0.05204967732081231
       },
-      "buy": {
-        "BB": false,
-        "RSI": false,
-        "StochRSI": false,
-        "MACD": false
+      "buy_trigger": {
+        "price": 21.223135685289048,
+        "move_pct": -2.868944232086745,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
       },
-      "sell": {
-        "BB": false,
-        "RSI": false,
-        "StochRSI": false,
-        "MACD": true
-      },
-      "buy_votes": 0,
-      "sell_votes": 1,
-      "asset": "IGN1L",
-      "date": "2026-11-30",
-      "observations": 1558,
-      "previous": {
-        "price": 21.9,
-        "lower": 21.346027169230457,
-        "upper": 22.348972830769508,
-        "rsi": 51.70145296511756,
-        "k": 0.4706054332586415,
-        "d": 0.4748423734152485,
-        "macd": 0.05351073473224588,
-        "macd_signal": 0.0550926025348364
-      },
-      "buy_trigger": null,
       "sell_trigger": null,
       "name": "Ignitis grup\u0117",
       "type": "Share",
@@ -1222,25 +1192,38 @@
       "model_eligible": true,
       "initial_models": [
         {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 1.0
+          "model": "stoch2A / NO_SALE",
+          "units": 72.0
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "units": 72.0
+        },
+        {
+          "model": "stoch2A / NO_INITIAL_SALES",
+          "units": 72.0
         }
       ],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 98.0
+        }
+      ],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
     },
     {
       "values": {
-        "price": 1.555,
+        "price": 1.55,
         "lower": 1.525066279835685,
         "upper": 1.567433720164315,
-        "rsi": 54.99688370298778,
-        "k": 0.6937750669099798,
-        "d": 0.5368948089177158,
-        "macd": 0.002651949394643749,
-        "macd_signal": 0.002926247839393143
+        "rsi": 52.660941931596774,
+        "k": 0.6860130947138735,
+        "d": 0.626304488267966,
+        "macd": 0.002729549282473265,
+        "macd_signal": 0.002886908128009167
       },
       "buy": {
         "BB": false,
@@ -1257,20 +1240,31 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "IGR1R",
-      "date": "2026-11-30",
-      "observations": 107,
+      "date": "2026-12-01",
+      "observations": 108,
       "previous": {
-        "price": 1.55,
-        "lower": 1.525119386982179,
-        "upper": 1.566880613017822,
-        "rsi": 53.06358656900932,
-        "k": 0.4991253031800434,
-        "d": 0.3719526967829713,
-        "macd": 0.002005239001164671,
-        "macd_signal": 0.002994822450580492
+        "price": 1.555,
+        "lower": 1.525066279835685,
+        "upper": 1.567433720164315,
+        "rsi": 54.99688370298778,
+        "k": 0.6937750669099798,
+        "d": 0.5368948089177158,
+        "macd": 0.002651949394643749,
+        "macd_signal": 0.002926247839393143
       },
       "buy_trigger": null,
-      "sell_trigger": null,
+      "sell_trigger": {
+        "price": 1.611371303445094,
+        "move_pct": 3.959438931941572,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
+      },
       "name": "LAU Infra Grupa",
       "type": "Share",
       "isin": "LV0000110906",
@@ -1286,18 +1280,18 @@
     {
       "values": {
         "price": 67,
-        "lower": 66.05412469182447,
-        "upper": 67.62587530817554,
+        "lower": 66.20326861146444,
+        "upper": 67.57673138853559,
         "rsi": 57.71280712994072,
-        "k": 0.1446890798541642,
-        "d": 0.09593941167233057,
-        "macd": 0.4073879511620504,
-        "macd_signal": 0.575368245114143
+        "k": 0.2893781597083289,
+        "d": 0.1446890798541656,
+        "macd": 0.3832053513474989,
+        "macd_signal": 0.5369356663608142
       },
       "buy": {
         "BB": false,
         "RSI": false,
-        "StochRSI": true,
+        "StochRSI": false,
         "MACD": false
       },
       "sell": {
@@ -1306,24 +1300,24 @@
         "StochRSI": false,
         "MACD": true
       },
-      "buy_votes": 1,
+      "buy_votes": 0,
       "sell_votes": 1,
       "asset": "INF1T",
-      "date": "2026-11-30",
-      "observations": 745,
+      "date": "2026-12-01",
+      "observations": 746,
       "previous": {
-        "price": 66.8,
-        "lower": 65.9276775545076,
-        "upper": 67.65232244549242,
-        "rsi": 55.31569726125977,
-        "k": -5.736152293896642e-16,
-        "d": 0.1569062486218021,
-        "macd": 0.4323280992720839,
-        "macd_signal": 0.6173633186021661
+        "price": 67,
+        "lower": 66.05412469182447,
+        "upper": 67.62587530817554,
+        "rsi": 57.71280712994072,
+        "k": 0.1446890798541642,
+        "d": 0.09593941167233057,
+        "macd": 0.4073879511620504,
+        "macd_signal": 0.575368245114143
       },
       "buy_trigger": {
-        "price": 63.822714501418716,
-        "move_pct": -4.742217162061612,
+        "price": 63.80204396412736,
+        "move_pct": -4.773068710257677,
         "votes": 3,
         "components": {
           "BB": true,
@@ -1334,8 +1328,8 @@
         "active": false
       },
       "sell_trigger": {
-        "price": 68.52696967070968,
-        "move_pct": 2.279059210014434,
+        "price": 68.41790088707164,
+        "move_pct": 2.116269980703933,
         "votes": 3,
         "components": {
           "BB": true,
@@ -1359,18 +1353,18 @@
     },
     {
       "values": {
-        "price": 10.5,
-        "lower": 10.032390454831539,
-        "upper": 12.257609545168489,
-        "rsi": 33.66260106231004,
-        "k": 0.5004919239299327,
-        "d": 0.3023004462054107,
-        "macd": -0.4030506898836475,
-        "macd_signal": -0.3485083137943661
+        "price": 10.2,
+        "lower": 9.907651928819787,
+        "upper": 12.252348071180242,
+        "rsi": 29.539640718428164,
+        "k": 0.549225545620654,
+        "d": 0.4553470648035415,
+        "macd": -0.4192031380495287,
+        "macd_signal": -0.3626472786453986
       },
       "buy": {
         "BB": false,
-        "RSI": false,
+        "RSI": true,
         "StochRSI": false,
         "MACD": false
       },
@@ -1380,20 +1374,20 @@
         "StochRSI": false,
         "MACD": true
       },
-      "buy_votes": 0,
+      "buy_votes": 1,
       "sell_votes": 1,
       "asset": "KALVE",
-      "date": "2026-11-30",
-      "observations": 497,
+      "date": "2026-12-01",
+      "observations": 498,
       "previous": {
-        "price": 10.7,
-        "lower": 10.089336477991809,
-        "upper": 12.35066352200822,
-        "rsi": 36.84621893916126,
-        "k": 0.3163237248600398,
-        "d": 0.1354698048954326,
-        "macd": -0.407117191462703,
-        "macd_signal": -0.3348727197720457
+        "price": 10.5,
+        "lower": 10.032390454831539,
+        "upper": 12.257609545168489,
+        "rsi": 33.66260106231004,
+        "k": 0.5004919239299327,
+        "d": 0.3023004462054107,
+        "macd": -0.4030506898836475,
+        "macd_signal": -0.3485083137943661
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -1411,14 +1405,14 @@
     },
     {
       "values": {
-        "price": 0.458,
-        "lower": 0.4439032469243925,
-        "upper": 0.5054967530756094,
-        "rsi": 34.58369677670157,
-        "k": 0.3646417073352421,
-        "d": 0.2393507824198463,
-        "macd": -0.007650482132714187,
-        "macd_signal": -0.005238843653415787
+        "price": 0.457,
+        "lower": 0.4419818663853005,
+        "upper": 0.5054181336147016,
+        "rsi": 33.8408642944094,
+        "k": 0.3692620784445237,
+        "d": 0.3244181893998699,
+        "macd": -0.007645973818958873,
+        "macd_signal": -0.005720269686524404
       },
       "buy": {
         "BB": false,
@@ -1435,17 +1429,17 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "KNE1L",
-      "date": "2026-11-30",
-      "observations": 6373,
+      "date": "2026-12-01",
+      "observations": 6374,
       "previous": {
         "price": 0.458,
-        "lower": 0.4458152886724215,
-        "upper": 0.5054847113275804,
+        "lower": 0.4439032469243925,
+        "upper": 0.5054967530756094,
         "rsi": 34.58369677670157,
-        "k": 0.2393507824198474,
-        "d": 0.1178035466414325,
-        "macd": -0.007646774822158753,
-        "macd_signal": -0.004635934033591187
+        "k": 0.3646417073352421,
+        "d": 0.2393507824198463,
+        "macd": -0.007650482132714187,
+        "macd_signal": -0.005238843653415787
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -1457,42 +1451,34 @@
       "model_eligible": true,
       "initial_models": [
         {
-          "model": "STOCHASTIC / NO_SALE",
-          "units": 122.0
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "units": 122.0
+          "model": "NETSD R3 / SALE",
+          "units": 331.0
         }
       ],
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 592.0
+          "maximum_gross_units": 1641.0
         },
         {
           "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 1385.0
-        },
-        {
-          "model": "STOCHASTIC2 / SALE",
-          "maximum_gross_units": 8.0
+          "maximum_gross_units": 1641.0
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 5224.0
+          "maximum_gross_units": 1600.0
         },
         {
           "model": "stochA / NO_SALE",
-          "maximum_gross_units": 3581.0
+          "maximum_gross_units": 1641.0
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 1316.0
+          "maximum_gross_units": 1641.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 7567.0
+          "maximum_gross_units": 5216.0
         }
       ],
       "held_units": 1000.0,
@@ -1501,18 +1487,18 @@
     },
     {
       "values": {
-        "price": 3.14,
-        "lower": 3.147645761623299,
-        "upper": 3.286854238376692,
-        "rsi": 23.77809354680239,
-        "k": 3.231695474817189e-15,
-        "d": 3.232914864419575e-15,
-        "macd": -0.02758036959136012,
-        "macd_signal": -0.02007969010408866
+        "price": 3.16,
+        "lower": 3.140224319585501,
+        "upper": 3.286275680414491,
+        "rsi": 32.64305295511531,
+        "k": 0.1354497871745063,
+        "d": 0.04514992905817095,
+        "macd": -0.0279835380334359,
+        "macd_signal": -0.02166045968995811
       },
       "buy": {
-        "BB": true,
-        "RSI": true,
+        "BB": false,
+        "RSI": false,
         "StochRSI": true,
         "MACD": false
       },
@@ -1522,24 +1508,24 @@
         "StochRSI": false,
         "MACD": true
       },
-      "buy_votes": 3,
+      "buy_votes": 1,
       "sell_votes": 1,
       "asset": "LHV1T",
-      "date": "2026-11-30",
-      "observations": 2667,
+      "date": "2026-12-01",
+      "observations": 2668,
       "previous": {
-        "price": 3.165,
-        "lower": 3.161713488338279,
-        "upper": 3.283286511661712,
-        "rsi": 28.065474516239142,
+        "price": 3.14,
+        "lower": 3.147645761623299,
+        "upper": 3.286854238376692,
+        "rsi": 23.77809354680239,
         "k": 3.231695474817189e-15,
-        "d": 3.210394912874411e-15,
-        "macd": -0.02462824740396297,
-        "macd_signal": -0.01820452023227079
+        "d": 3.232914864419575e-15,
+        "macd": -0.02758036959136012,
+        "macd_signal": -0.02007969010408866
       },
       "buy_trigger": {
-        "price": 3.14,
-        "move_pct": 0,
+        "price": 3.134524886740852,
+        "move_pct": -0.8061744702262064,
         "votes": 3,
         "components": {
           "BB": true,
@@ -1547,7 +1533,7 @@
           "StochRSI": true,
           "MACD": false
         },
-        "active": true
+        "active": false
       },
       "sell_trigger": null,
       "name": "LHV Group",
@@ -1556,20 +1542,31 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/EE3100102203/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:49.763804+00:00",
       "model_eligible": true,
-      "initial_models": [
+      "initial_models": [],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 241.0
+        },
         {
           "model": "STOCHASTIC / NO_SALE",
-          "units": 1.0
+          "maximum_gross_units": 241.0
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 771.0
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 241.0
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "units": 1.0
-        }
-      ],
-      "future_models": [
+          "maximum_gross_units": 241.0
+        },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 933.0
+          "maximum_gross_units": 552.0
         }
       ],
       "held_units": 0,
@@ -1579,13 +1576,13 @@
     {
       "values": {
         "price": 4,
-        "lower": 3.881115431204047,
-        "upper": 4.166884568795915,
+        "lower": 3.880161964865513,
+        "upper": 4.15783803513445,
         "rsi": 44.77759691872311,
-        "k": 0.9473076861967183,
-        "d": 0.9531623877304151,
-        "macd": -0.03835353391132834,
-        "macd_signal": -0.04801772772431016
+        "k": 0.9473076861967181,
+        "d": 0.9473076861967171,
+        "macd": -0.0360381754326724,
+        "macd_signal": -0.04562181726598262
       },
       "buy": {
         "BB": false,
@@ -1602,22 +1599,22 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "LINDA",
-      "date": "2026-11-30",
-      "observations": 2914,
+      "date": "2026-12-01",
+      "observations": 2915,
       "previous": {
         "price": 4,
-        "lower": 3.882863077902928,
-        "upper": 4.175136922097033,
-        "rsi": 44.777596918723106,
-        "k": 0.9473076861967181,
-        "d": 0.9648717907978107,
-        "macd": -0.0407509036944651,
-        "macd_signal": -0.05043377617755562
+        "lower": 3.881115431204047,
+        "upper": 4.166884568795915,
+        "rsi": 44.77759691872311,
+        "k": 0.9473076861967183,
+        "d": 0.9531623877304151,
+        "macd": -0.03835353391132834,
+        "macd_signal": -0.04801772772431016
       },
       "buy_trigger": null,
       "sell_trigger": {
-        "price": 4.42365511233359,
-        "move_pct": 10.591377808339741,
+        "price": 4.393394061454378,
+        "move_pct": 9.834851536359457,
         "votes": 3,
         "components": {
           "BB": true,
@@ -1641,14 +1638,14 @@
     },
     {
       "values": {
-        "price": 3.09,
-        "lower": 2.944402884090001,
-        "upper": 3.29459711591,
-        "rsi": 40.72134948519559,
-        "k": 0.7054931027192821,
-        "d": 0.383223744201163,
-        "macd": -0.07506096759576764,
-        "macd_signal": -0.08084789708331194
+        "price": 3.05,
+        "lower": 2.941595724519833,
+        "upper": 3.278404275480168,
+        "rsi": 36.521110849980964,
+        "k": 0.9044035099443967,
+        "d": 0.6662174480908166,
+        "macd": -0.07145012854737187,
+        "macd_signal": -0.07896834337612393
       },
       "buy": {
         "BB": false,
@@ -1659,26 +1656,37 @@
       "sell": {
         "BB": false,
         "RSI": false,
-        "StochRSI": false,
+        "StochRSI": true,
         "MACD": false
       },
       "buy_votes": 1,
-      "sell_votes": 0,
+      "sell_votes": 1,
       "asset": "LVN1T",
-      "date": "2026-11-30",
-      "observations": 141,
+      "date": "2026-12-01",
+      "observations": 142,
       "previous": {
-        "price": 3.1,
-        "lower": 2.945582891909029,
-        "upper": 3.307417108090971,
-        "rsi": 41.83836714304664,
-        "k": 0.3887557316087691,
-        "d": 0.148059376628069,
-        "macd": -0.08265064263432675,
-        "macd_signal": -0.08229462945519801
+        "price": 3.09,
+        "lower": 2.944402884090001,
+        "upper": 3.29459711591,
+        "rsi": 40.72134948519559,
+        "k": 0.7054931027192821,
+        "d": 0.383223744201163,
+        "macd": -0.07506096759576764,
+        "macd_signal": -0.08084789708331194
       },
       "buy_trigger": null,
-      "sell_trigger": null,
+      "sell_trigger": {
+        "price": 3.429437831732434,
+        "move_pct": 12.44058464696507,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
+      },
       "name": "Liven",
       "type": "Share",
       "isin": "EE3100003112",
@@ -1693,14 +1701,14 @@
     },
     {
       "values": {
-        "price": 10.65,
-        "lower": 10.416577227809345,
-        "upper": 10.688422772190709,
-        "rsi": 55.76052114674108,
-        "k": 0.7361970762316349,
-        "d": 0.5716872187355005,
-        "macd": -0.0007883070252123758,
-        "macd_signal": -0.009139089565238488
+        "price": 10.6,
+        "lower": 10.422314941654069,
+        "upper": 10.692685058345983,
+        "rsi": 52.51992701096886,
+        "k": 0.7655640736934023,
+        "d": 0.6764937382330466,
+        "macd": 0.00285206447271058,
+        "macd_signal": -0.006740858757648674
       },
       "buy": {
         "BB": false,
@@ -1717,20 +1725,31 @@
       "buy_votes": 1,
       "sell_votes": 0,
       "asset": "MDARA",
-      "date": "2026-11-30",
-      "observations": 2289,
+      "date": "2026-12-01",
+      "observations": 2290,
       "previous": {
-        "price": 10.55,
-        "lower": 10.407314941654068,
-        "upper": 10.677685058345983,
-        "rsi": 50.03504900334724,
-        "k": 0.5277200647741084,
-        "d": 0.4799322465591267,
-        "macd": -0.01051418763491974,
-        "macd_signal": -0.01122678520024501
+        "price": 10.65,
+        "lower": 10.416577227809345,
+        "upper": 10.688422772190709,
+        "rsi": 55.76052114674108,
+        "k": 0.7361970762316349,
+        "d": 0.5716872187355005,
+        "macd": -0.0007883070252123758,
+        "macd_signal": -0.009139089565238488
       },
       "buy_trigger": null,
-      "sell_trigger": null,
+      "sell_trigger": {
+        "price": 11.034630361099506,
+        "move_pct": 4.100286425467048,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
+      },
       "name": "MADARA Cosmetics",
       "type": "Share",
       "isin": "LV0000101624",
@@ -1740,20 +1759,12 @@
       "initial_models": [],
       "future_models": [
         {
-          "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 25.0
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 11.0
-        },
-        {
           "model": "stochA / SALE",
-          "maximum_gross_units": 39.0
+          "maximum_gross_units": 40.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 39.0
+          "maximum_gross_units": 33.0
         }
       ],
       "held_units": 0,
@@ -1762,17 +1773,17 @@
     },
     {
       "values": {
-        "price": 4.66,
-        "lower": 4.666325058854627,
-        "upper": 5.186674941145379,
-        "rsi": 24.426885435135368,
-        "k": 1.628327102783563e-15,
-        "d": 7.956598343146956e-16,
-        "macd": -0.1010471063451792,
-        "macd_signal": -0.07272453303220927
+        "price": 4.7,
+        "lower": 4.637566766957328,
+        "upper": 5.180433233042681,
+        "rsi": 29.622658041627123,
+        "k": 0.0843498398849551,
+        "d": 0.02811661329498529,
+        "macd": -0.1039269187816565,
+        "macd_signal": -0.07896501018209873
       },
       "buy": {
-        "BB": true,
+        "BB": false,
         "RSI": true,
         "StochRSI": true,
         "MACD": false
@@ -1783,24 +1794,24 @@
         "StochRSI": false,
         "MACD": true
       },
-      "buy_votes": 3,
+      "buy_votes": 2,
       "sell_votes": 1,
       "asset": "MODE",
-      "date": "2026-11-30",
-      "observations": 1299,
+      "date": "2026-12-01",
+      "observations": 1300,
       "previous": {
-        "price": 4.7,
-        "lower": 4.712391800232016,
-        "upper": 5.174608199767992,
-        "rsi": 26.224692118255877,
+        "price": 4.66,
+        "lower": 4.666325058854627,
+        "upper": 5.186674941145379,
+        "rsi": 24.426885435135368,
         "k": 1.628327102783563e-15,
-        "d": 0.1111111111111113,
-        "macd": -0.09182891510669133,
-        "macd_signal": -0.06564388970396678
+        "d": 7.956598343146956e-16,
+        "macd": -0.1010471063451792,
+        "macd_signal": -0.07272453303220927
       },
       "buy_trigger": {
-        "price": 4.66,
-        "move_pct": 0,
+        "price": 4.619170274855374,
+        "move_pct": -1.719781386055863,
         "votes": 3,
         "components": {
           "BB": true,
@@ -1808,7 +1819,7 @@
           "StochRSI": true,
           "MACD": false
         },
-        "active": true
+        "active": false
       },
       "sell_trigger": null,
       "name": "Modera",
@@ -1820,41 +1831,65 @@
       "initial_models": [
         {
           "model": "STOCHASTIC / NO_SALE",
-          "units": 1.0
+          "units": 28.0
         },
         {
           "model": "stochA / NO_SALE",
-          "units": 202.0
+          "units": 28.0
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 28.0
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 3.0
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 29.0
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 9.0
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 9.0
         },
         {
           "model": "NETSD R3 / NO_SALE",
-          "units": 111.0
+          "units": 138.0
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "units": 1.0
-        },
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "units": 202.0
+          "units": 28.0
         }
       ],
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 174.0
+          "maximum_gross_units": 158.0
         },
         {
           "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 131.0
+          "maximum_gross_units": 158.0
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 141.0
+          "maximum_gross_units": 217.0
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 158.0
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 124.0
+          "maximum_gross_units": 158.0
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 217.0
         }
       ],
       "held_units": 0,
@@ -1863,14 +1898,14 @@
     },
     {
       "values": {
-        "price": 21,
-        "lower": 19.18987261404891,
-        "upper": 25.47012738595108,
-        "rsi": 43.64635329125593,
-        "k": -7.66798788626129e-16,
-        "d": -4.629330085563506e-17,
-        "macd": -0.0258734347181182,
-        "macd_signal": 0.2588700724023469
+        "price": 21.2,
+        "lower": 19.347113586037217,
+        "upper": 25.412886413962774,
+        "rsi": 46.04773774648607,
+        "k": 0.03447591153983798,
+        "d": 0.01149197051327954,
+        "macd": -0.05284955281863191,
+        "macd_signal": 0.1965261473581511
       },
       "buy": {
         "BB": false,
@@ -1887,21 +1922,21 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "MOLNR",
-      "date": "2026-11-30",
-      "observations": 1025,
+      "date": "2026-12-01",
+      "observations": 1026,
       "previous": {
         "price": 21,
-        "lower": 19.06391878589518,
-        "upper": 25.516081214104812,
-        "rsi": 43.646353291255934,
+        "lower": 19.18987261404891,
+        "upper": 25.47012738595108,
+        "rsi": 43.64635329125593,
         "k": -7.66798788626129e-16,
-        "d": -4.629330085563503e-17,
-        "macd": 0.02929787870789369,
-        "macd_signal": 0.3300559491824632
+        "d": -4.629330085563506e-17,
+        "macd": -0.0258734347181182,
+        "macd_signal": 0.2588700724023469
       },
       "buy_trigger": {
-        "price": 18.750821337192782,
-        "move_pct": -10.710374584796279,
+        "price": 18.906765346429236,
+        "move_pct": -10.81714459231492,
         "votes": 3,
         "components": {
           "BB": true,
@@ -1926,14 +1961,14 @@
     },
     {
       "values": {
-        "price": 26.15,
-        "lower": 26.335243975029055,
-        "upper": 27.15475602497097,
-        "rsi": 24.51924413555918,
-        "k": 0.09907217441296429,
-        "d": 0.1632096342266212,
-        "macd": -0.1426255255094375,
-        "macd_signal": -0.0928092586489654
+        "price": 25.55,
+        "lower": 26.024831103109012,
+        "upper": 27.320168896891,
+        "rsi": 16.285548532560174,
+        "k": 0.05917872795476777,
+        "d": 0.1075605554937358,
+        "macd": -0.2162425667221122,
+        "macd_signal": -0.1174959202635948
       },
       "buy": {
         "BB": true,
@@ -1950,20 +1985,20 @@
       "buy_votes": 3,
       "sell_votes": 1,
       "asset": "MRK1T",
-      "date": "2026-11-30",
-      "observations": 4631,
+      "date": "2026-12-01",
+      "observations": 4632,
       "previous": {
-        "price": 26.55,
-        "lower": 26.47019847522607,
-        "upper": 27.09980152477396,
-        "rsi": 35.689268494716316,
-        "k": 0.1644307641134765,
-        "d": 0.2426466325507555,
-        "macd": -0.1076797670814891,
-        "macd_signal": -0.08035519193384737
+        "price": 26.15,
+        "lower": 26.335243975029055,
+        "upper": 27.15475602497097,
+        "rsi": 24.51924413555918,
+        "k": 0.09907217441296429,
+        "d": 0.1632096342266212,
+        "macd": -0.1426255255094375,
+        "macd_signal": -0.0928092586489654
       },
       "buy_trigger": {
-        "price": 26.15,
+        "price": 25.55,
         "move_pct": 0,
         "votes": 3,
         "components": {
@@ -1981,40 +2016,15 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/EE3100098328/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:50.002197+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "MARKOWITZ / SALE",
-          "units": 4.0
-        },
-        {
-          "model": "UPDATE2 / NO_SALE",
-          "units": 28.0
-        },
-        {
-          "model": "UPDATE3 / NO_SALE",
-          "units": 2.0
-        },
-        {
-          "model": "NETSD / NO_SALE",
-          "units": 2.0
-        }
-      ],
+      "initial_models": [],
       "future_models": [
         {
-          "model": "STOCHASTIC2 / SALE",
-          "maximum_gross_units": 9.0
-        },
-        {
           "model": "stochA / SALE",
-          "maximum_gross_units": 97.0
-        },
-        {
-          "model": "stochA / NO_SALE",
-          "maximum_gross_units": 46.0
+          "maximum_gross_units": 93.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 113.0
+          "maximum_gross_units": 96.0
         }
       ],
       "held_units": 26.0,
@@ -2023,14 +2033,14 @@
     },
     {
       "values": {
-        "price": 0.534,
-        "lower": 0.5041714192180617,
-        "upper": 0.5696285807819426,
-        "rsi": 49.58672818644375,
-        "k": 0.4816309686275326,
-        "d": 0.3081613751934,
-        "macd": -0.006665279821481906,
-        "macd_signal": -0.006013543638057168
+        "price": 0.526,
+        "lower": 0.5032358199859749,
+        "upper": 0.5693641800140293,
+        "rsi": 45.490992192919954,
+        "k": 0.623213039161317,
+        "d": 0.4587909439655355,
+        "macd": -0.006302535162991174,
+        "macd_signal": -0.00607134194304397
       },
       "buy": {
         "BB": false,
@@ -2047,30 +2057,19 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "NCN1T",
-      "date": "2026-11-30",
-      "observations": 5198,
+      "date": "2026-12-01",
+      "observations": 5199,
       "previous": {
-        "price": 0.52,
-        "lower": 0.5042952602823403,
-        "upper": 0.5697047397176638,
-        "rsi": 40.94695812680737,
-        "k": 0.2715288241077588,
-        "d": 0.1777406267202881,
-        "macd": -0.007845869842734055,
-        "macd_signal": -0.005850609592200984
+        "price": 0.534,
+        "lower": 0.5041714192180617,
+        "upper": 0.5696285807819426,
+        "rsi": 49.58672818644375,
+        "k": 0.4816309686275326,
+        "d": 0.3081613751934,
+        "macd": -0.006665279821481906,
+        "macd_signal": -0.006013543638057168
       },
-      "buy_trigger": {
-        "price": 0.4901912577526166,
-        "move_pct": -8.203884315989395,
-        "votes": 3,
-        "components": {
-          "BB": true,
-          "RSI": true,
-          "StochRSI": true,
-          "MACD": false
-        },
-        "active": false
-      },
+      "buy_trigger": null,
       "sell_trigger": null,
       "name": "Nordecon",
       "type": "Share",
@@ -2078,36 +2077,41 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/EE3100039496/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:50.017827+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "units": 51.0
-        },
-        {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 1.0
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "units": 51.0
-        }
-      ],
-      "future_models": [
-        {
-          "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 1.0
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 1.0
-        }
-      ],
+      "initial_models": [],
+      "future_models": [],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
     },
     {
       "values": {
+        "price": 2.84,
+        "lower": 2.827713786215821,
+        "upper": 2.950286213784177,
+        "rsi": 43.18027582336528,
+        "k": 0.6863377694658058,
+        "d": 0.521603079955721,
+        "macd": -0.01188211074138801,
+        "macd_signal": -0.01019963018235367
+      },
+      "buy": {
+        "BB": false,
+        "RSI": false,
+        "StochRSI": false,
+        "MACD": false
+      },
+      "sell": {
+        "BB": false,
+        "RSI": false,
+        "StochRSI": false,
+        "MACD": true
+      },
+      "buy_votes": 0,
+      "sell_votes": 1,
+      "asset": "NEOFI",
+      "date": "2026-12-01",
+      "observations": 1856,
+      "previous": {
         "price": 2.9,
         "lower": 2.796730303082914,
         "upper": 2.971269696917085,
@@ -2117,35 +2121,19 @@
         "macd": -0.009134678979742628,
         "macd_signal": -0.009779010042595087
       },
-      "buy": {
-        "BB": false,
-        "RSI": false,
-        "StochRSI": false,
-        "MACD": true
-      },
-      "sell": {
-        "BB": false,
-        "RSI": false,
-        "StochRSI": false,
-        "MACD": false
-      },
-      "buy_votes": 1,
-      "sell_votes": 0,
-      "asset": "NEOFI",
-      "date": "2026-11-30",
-      "observations": 1855,
-      "previous": {
-        "price": 2.92,
-        "lower": 2.795578763556341,
-        "upper": 2.976421236443658,
-        "rsi": 54.227031372230776,
-        "k": 0.3107503255446533,
-        "d": 0.1035834418482203,
-        "macd": -0.01160417983699213,
-        "macd_signal": -0.009940092808308201
-      },
       "buy_trigger": null,
-      "sell_trigger": null,
+      "sell_trigger": {
+        "price": 3.104809465331933,
+        "move_pct": 9.324276948307508,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
+      },
       "name": "NEO Finance",
       "type": "Share",
       "isin": "LT0000132953",
@@ -2160,17 +2148,17 @@
     },
     {
       "values": {
-        "price": 0.682,
-        "lower": 0.6928795604428789,
-        "upper": 0.751120439557123,
-        "rsi": 24.317641761038416,
-        "k": 0.2213188439099586,
-        "d": 0.248074567380604,
-        "macd": -0.01258685045086316,
-        "macd_signal": -0.01080957604222343
+        "price": 0.688,
+        "lower": 0.6878298247557748,
+        "upper": 0.7511701752442272,
+        "rsi": 29.42671752110249,
+        "k": 0.3328749333712332,
+        "d": 0.2850285925479794,
+        "macd": -0.01350481290129413,
+        "macd_signal": -0.01134862341403757
       },
       "buy": {
-        "BB": true,
+        "BB": false,
         "RSI": true,
         "StochRSI": false,
         "MACD": false
@@ -2181,20 +2169,20 @@
         "StochRSI": false,
         "MACD": true
       },
-      "buy_votes": 2,
+      "buy_votes": 1,
       "sell_votes": 1,
       "asset": "NTU1L",
-      "date": "2026-11-30",
-      "observations": 2199,
+      "date": "2026-12-01",
+      "observations": 2200,
       "previous": {
-        "price": 0.712,
-        "lower": 0.7013940178586764,
-        "upper": 0.7482059821413254,
-        "rsi": 36.62927497077776,
-        "k": 0.3008920003627406,
-        "d": 0.2934226594896045,
-        "macd": -0.01062120600757333,
-        "macd_signal": -0.01036525744006349
+        "price": 0.682,
+        "lower": 0.6928795604428789,
+        "upper": 0.751120439557123,
+        "rsi": 24.317641761038416,
+        "k": 0.2213188439099586,
+        "d": 0.248074567380604,
+        "macd": -0.01258685045086316,
+        "macd_signal": -0.01080957604222343
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -2212,11 +2200,15 @@
         },
         {
           "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 14.0
+          "maximum_gross_units": 1.0
         },
         {
-          "model": "stochA / SALE",
-          "maximum_gross_units": 5.0
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 1.0
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 1.0
         }
       ],
       "held_units": 0,
@@ -2225,14 +2217,14 @@
     },
     {
       "values": {
-        "price": 0.51,
-        "lower": 0.5033439074752504,
-        "upper": 0.5591560925247536,
-        "rsi": 35.09099257481963,
-        "k": 0.4921205525725778,
-        "d": 0.3554742874436644,
-        "macd": -0.01878225065045824,
-        "macd_signal": -0.0198621684235459
+        "price": 0.515,
+        "lower": 0.5035834699457243,
+        "upper": 0.5544165300542797,
+        "rsi": 37.88171418102502,
+        "k": 0.6158167306787691,
+        "d": 0.489320434259189,
+        "macd": -0.01803277532036285,
+        "macd_signal": -0.01949628980290929
       },
       "buy": {
         "BB": false,
@@ -2249,17 +2241,17 @@
       "buy_votes": 1,
       "sell_votes": 0,
       "asset": "PKG1T",
-      "date": "2026-11-30",
-      "observations": 3541,
+      "date": "2026-12-01",
+      "observations": 3542,
       "previous": {
-        "price": 0.52,
-        "lower": 0.5059965598501788,
-        "upper": 0.5605034401498254,
-        "rsi": 38.28528160679496,
-        "k": 0.3600240195262217,
-        "d": 0.2992082542647292,
-        "macd": -0.01895656642595511,
-        "macd_signal": -0.02013214786681781
+        "price": 0.51,
+        "lower": 0.5033439074752504,
+        "upper": 0.5591560925247536,
+        "rsi": 35.09099257481963,
+        "k": 0.4921205525725778,
+        "d": 0.3554742874436644,
+        "macd": -0.01878225065045824,
+        "macd_signal": -0.0198621684235459
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -2269,31 +2261,48 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/EE3100006040/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:50.293562+00:00",
       "model_eligible": true,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 266.0
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 636.0
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 400.0
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 291.0
+        }
+      ],
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 1618.0
+          "maximum_gross_units": 21.0
         },
         {
           "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 1304.0
+          "maximum_gross_units": 507.0
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 1997.0
+          "maximum_gross_units": 1312.0
         },
         {
           "model": "stochA / NO_SALE",
-          "maximum_gross_units": 593.0
+          "maximum_gross_units": 507.0
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 1239.0
+          "maximum_gross_units": 507.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 1997.0
+          "maximum_gross_units": 2.0
         }
       ],
       "held_units": 0,
@@ -2302,18 +2311,18 @@
     },
     {
       "values": {
-        "price": 3,
-        "lower": 2.921020002000403,
-        "upper": 3.120979997999604,
-        "rsi": 47.825849142940136,
+        "price": 2.7,
+        "lower": 2.833907001885612,
+        "upper": 3.178092998114395,
+        "rsi": 28.00565292440229,
         "k": -6.42718466802631e-17,
-        "d": -6.25878706744895e-16,
-        "macd": -0.00147540320504902,
-        "macd_signal": 0.002386953789585667
+        "d": -5.116087304063526e-16,
+        "macd": -0.02663260568394099,
+        "macd_signal": -0.003416958105119665
       },
       "buy": {
-        "BB": false,
-        "RSI": false,
+        "BB": true,
+        "RSI": true,
         "StochRSI": true,
         "MACD": false
       },
@@ -2323,24 +2332,24 @@
         "StochRSI": false,
         "MACD": true
       },
-      "buy_votes": 1,
+      "buy_votes": 3,
       "sell_votes": 1,
       "asset": "PRIMO",
-      "date": "2026-11-30",
-      "observations": 377,
+      "date": "2026-12-01",
+      "observations": 378,
       "previous": {
         "price": 3,
         "lower": 2.921020002000403,
         "upper": 3.120979997999604,
-        "rsi": 47.82584914294012,
-        "k": -4.070817756958907e-16,
-        "d": -7.401486830834377e-16,
-        "macd": 0.0001103410964464757,
-        "macd_signal": 0.003352543038244338
+        "rsi": 47.825849142940136,
+        "k": -6.42718466802631e-17,
+        "d": -6.25878706744895e-16,
+        "macd": -0.00147540320504902,
+        "macd_signal": 0.002386953789585667
       },
       "buy_trigger": {
-        "price": 2.728747905868774,
-        "move_pct": -9.041736471040862,
+        "price": 2.7,
+        "move_pct": 0,
         "votes": 3,
         "components": {
           "BB": true,
@@ -2348,7 +2357,7 @@
           "StochRSI": true,
           "MACD": false
         },
-        "active": false
+        "active": true
       },
       "sell_trigger": null,
       "name": "Primostar Group",
@@ -2365,14 +2374,14 @@
     },
     {
       "values": {
-        "price": 1.955,
-        "lower": 1.726235550339835,
-        "upper": 1.899264449660151,
-        "rsi": 86.4898404390089,
-        "k": 0.8112621610058278,
-        "d": 0.5758403598790661,
-        "macd": 0.02479803423678995,
-        "macd_signal": 0.01141898916867226
+        "price": 1.985,
+        "lower": 1.70876785854473,
+        "upper": 1.936232141455257,
+        "rsi": 88.30995218082033,
+        "k": 0.9999999999999982,
+        "d": 0.7957008402949626,
+        "macd": 0.03450525557816198,
+        "macd_signal": 0.01603624245057021
       },
       "buy": {
         "BB": false,
@@ -2389,21 +2398,21 @@
       "buy_votes": 1,
       "sell_votes": 3,
       "asset": "PZV1L",
-      "date": "2026-11-30",
-      "observations": 6799,
+      "date": "2026-12-01",
+      "observations": 6800,
       "previous": {
-        "price": 1.925,
-        "lower": 1.747324830564302,
-        "upper": 1.861675169435685,
-        "rsi": 84.20647051802682,
-        "k": 0.5758403598790685,
-        "d": 0.3706939943481724,
-        "macd": 0.0151019366812668,
-        "macd_signal": 0.008074227901642844
+        "price": 1.955,
+        "lower": 1.726235550339835,
+        "upper": 1.899264449660151,
+        "rsi": 86.4898404390089,
+        "k": 0.8112621610058278,
+        "d": 0.5758403598790661,
+        "macd": 0.02479803423678995,
+        "macd_signal": 0.01141898916867226
       },
       "buy_trigger": null,
       "sell_trigger": {
-        "price": 1.955,
+        "price": 1.985,
         "move_pct": 0,
         "votes": 3,
         "components": {
@@ -2424,12 +2433,28 @@
         {
           "model": "STOCHASTIC / NO_SALE",
           "units": 1.0
+        },
+        {
+          "model": "STOCHASTIC2 / NO_SALE",
+          "units": 11.0
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "units": 1.0
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "units": 1.0
+        },
+        {
+          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
+          "units": 11.0
         }
       ],
       "future_models": [
         {
-          "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 997.0
+          "model": "stochA / SALE",
+          "maximum_gross_units": 404.0
         }
       ],
       "held_units": 0,
@@ -2438,14 +2463,14 @@
     },
     {
       "values": {
-        "price": 0.82,
-        "lower": 0.8024872131047603,
-        "upper": 0.8455127868952398,
-        "rsi": 42.0916170984095,
-        "k": 0.913188445026576,
-        "d": 0.7423591951703377,
-        "macd": -0.01225831743671391,
-        "macd_signal": -0.01377395661455872
+        "price": 0.821,
+        "lower": 0.8025700093109891,
+        "upper": 0.845529990689011,
+        "rsi": 42.80983247389357,
+        "k": 0.9108764145177566,
+        "d": 0.8459546395352401,
+        "macd": -0.01123001258702383,
+        "macd_signal": -0.01326516780905175
       },
       "buy": {
         "BB": false,
@@ -2462,22 +2487,22 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "ROE1L",
-      "date": "2026-11-30",
-      "observations": 6778,
+      "date": "2026-12-01",
+      "observations": 6779,
       "previous": {
-        "price": 0.815,
-        "lower": 0.8023956500909909,
-        "upper": 0.845504349909009,
-        "rsi": 38.50610973271909,
-        "k": 0.7137990590613903,
-        "d": 0.526881962858051,
-        "macd": -0.01329068737305694,
-        "macd_signal": -0.01415286640901993
+        "price": 0.82,
+        "lower": 0.8024872131047603,
+        "upper": 0.8455127868952398,
+        "rsi": 42.0916170984095,
+        "k": 0.913188445026576,
+        "d": 0.7423591951703377,
+        "macd": -0.01225831743671391,
+        "macd_signal": -0.01377395661455872
       },
       "buy_trigger": null,
       "sell_trigger": {
-        "price": 0.8997747150932784,
-        "move_pct": 9.728623791863233,
+        "price": 0.8940765270151869,
+        "move_pct": 8.900916810619597,
         "votes": 3,
         "components": {
           "BB": true,
@@ -2493,23 +2518,20 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/LT0000102253/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:50.324697+00:00",
       "model_eligible": true,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "NETSD / SALE",
+          "units": 63.0
+        }
+      ],
       "future_models": [
         {
-          "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 241.0
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 471.0
-        },
-        {
           "model": "stochA / SALE",
-          "maximum_gross_units": 13.0
+          "maximum_gross_units": 4692.0
         },
         {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 457.0
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 3666.0
         }
       ],
       "held_units": 700.0,
@@ -2518,14 +2540,14 @@
     },
     {
       "values": {
-        "price": 4.34,
-        "lower": 4.095361020736246,
-        "upper": 4.496638979263749,
-        "rsi": 49.59899911686698,
-        "k": 0.7074489378833224,
-        "d": 0.8288007929334716,
-        "macd": 0.002671601613597474,
-        "macd_signal": -0.01087753724420275
+        "price": 4.32,
+        "lower": 4.106081649659862,
+        "upper": 4.497918350340133,
+        "rsi": 47.59433028214167,
+        "k": 0.5793446969333763,
+        "d": 0.7098887269661454,
+        "macd": 0.0004363775866780273,
+        "macd_signal": -0.008614754278026599
       },
       "buy": {
         "BB": false,
@@ -2542,75 +2564,42 @@
       "buy_votes": 1,
       "sell_votes": 0,
       "asset": "RSU1L",
-      "date": "2026-11-30",
-      "observations": 6801,
+      "date": "2026-12-01",
+      "observations": 6802,
       "previous": {
-        "price": 4.36,
-        "lower": 4.091840063948847,
-        "upper": 4.492159936051147,
-        "rsi": 51.61784228067533,
-        "k": 0.8428725460817442,
-        "d": 0.9135858283559289,
-        "macd": 0.003449336984486351,
-        "macd_signal": -0.01426482195865281
+        "price": 4.34,
+        "lower": 4.095361020736246,
+        "upper": 4.496638979263749,
+        "rsi": 49.59899911686698,
+        "k": 0.7074489378833224,
+        "d": 0.8288007929334716,
+        "macd": 0.002671601613597474,
+        "macd_signal": -0.01087753724420275
       },
       "buy_trigger": null,
-      "sell_trigger": {
-        "price": 4.661076065847571,
-        "move_pct": 7.398066033354156,
-        "votes": 3,
-        "components": {
-          "BB": true,
-          "RSI": true,
-          "StochRSI": true,
-          "MACD": false
-        },
-        "active": false
-      },
+      "sell_trigger": null,
       "name": "Roki\u0161kio s\u016bris",
       "type": "Share",
       "isin": "LT0000100372",
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/LT0000100372/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:50.402980+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "stochA / NO_SALE",
-          "units": 55.0
-        },
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "units": 55.0
-        }
-      ],
-      "future_models": [
-        {
-          "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 53.0
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 2.0
-        },
-        {
-          "model": "stochA / SALE",
-          "maximum_gross_units": 8.0
-        }
-      ],
+      "initial_models": [],
+      "future_models": [],
       "held_units": 150.0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
     },
     {
       "values": {
-        "price": 16.45,
-        "lower": 15.833259869737327,
-        "upper": 17.156740130262584,
-        "rsi": 49.74372116990916,
-        "k": 0.3240957159170662,
-        "d": 0.2976265668939666,
-        "macd": -0.03514515528676299,
-        "macd_signal": -0.01734722322014718
+        "price": 16.5,
+        "lower": 15.831136046437894,
+        "upper": 17.133863953562017,
+        "rsi": 50.70138191040027,
+        "k": 0.3643592674142386,
+        "d": 0.3238785008299129,
+        "macd": -0.02680234913737678,
+        "macd_signal": -0.0192382484035931
       },
       "buy": {
         "BB": false,
@@ -2627,17 +2616,17 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "SAF1R",
-      "date": "2026-11-30",
-      "observations": 5706,
+      "date": "2026-12-01",
+      "observations": 5707,
       "previous": {
-        "price": 16.5,
-        "lower": 15.829721756542916,
-        "upper": 17.155278243456998,
-        "rsi": 50.6574891057324,
-        "k": 0.283180519158432,
-        "d": 0.2871321932486091,
-        "macd": -0.04019149833144553,
-        "macd_signal": -0.01289774020349322
+        "price": 16.45,
+        "lower": 15.833259869737327,
+        "upper": 17.156740130262584,
+        "rsi": 49.74372116990916,
+        "k": 0.3240957159170662,
+        "d": 0.2976265668939666,
+        "macd": -0.03514515528676299,
+        "macd_signal": -0.01734722322014718
       },
       "buy_trigger": null,
       "sell_trigger": null,
@@ -2647,36 +2636,19 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/LV0000101129/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:50.434120+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 18.0
-        }
-      ],
+      "initial_models": [],
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 51.0
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 41.0
+          "maximum_gross_units": 45.0
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 146.0
-        },
-        {
-          "model": "stochA / NO_SALE",
-          "maximum_gross_units": 56.0
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 38.0
+          "maximum_gross_units": 181.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 126.0
+          "maximum_gross_units": 130.0
         }
       ],
       "held_units": 100.0,
@@ -2685,6 +2657,33 @@
     },
     {
       "values": {
+        "price": 2.22,
+        "lower": 1.985505056237177,
+        "upper": 2.430494943762725,
+        "rsi": 47.92786128666955,
+        "k": 0.8826757269844454,
+        "d": 0.6355581936455067,
+        "macd": -0.08646290935729617,
+        "macd_signal": -0.0904326889546054
+      },
+      "buy": {
+        "BB": false,
+        "RSI": false,
+        "StochRSI": false,
+        "MACD": true
+      },
+      "sell": {
+        "BB": false,
+        "RSI": false,
+        "StochRSI": true,
+        "MACD": false
+      },
+      "buy_votes": 1,
+      "sell_votes": 1,
+      "asset": "SAUNA",
+      "date": "2026-12-01",
+      "observations": 1507,
+      "previous": {
         "price": 2.09,
         "lower": 1.967234390842912,
         "upper": 2.47576560915699,
@@ -2694,35 +2693,19 @@
         "macd": -0.1001977318088687,
         "macd_signal": -0.09142513385393271
       },
-      "buy": {
-        "BB": false,
-        "RSI": false,
-        "StochRSI": false,
-        "MACD": false
-      },
-      "sell": {
-        "BB": false,
-        "RSI": false,
-        "StochRSI": false,
-        "MACD": true
-      },
-      "buy_votes": 0,
-      "sell_votes": 1,
-      "asset": "SAUNA",
-      "date": "2026-11-30",
-      "observations": 1506,
-      "previous": {
-        "price": 2.09,
-        "lower": 1.976334022039423,
-        "upper": 2.500665977960479,
-        "rsi": 34.84987484700508,
-        "k": 0.3824856162198806,
-        "d": 0.255751876449206,
-        "macd": -0.1030345745480199,
-        "macd_signal": -0.0892319843651987
-      },
       "buy_trigger": null,
-      "sell_trigger": null,
+      "sell_trigger": {
+        "price": 2.696476111465849,
+        "move_pct": 21.462887903867056,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
+      },
       "name": "Saunum Group",
       "type": "Share",
       "isin": "EE3100019753",
@@ -2733,15 +2716,15 @@
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 140.0
+          "maximum_gross_units": 121.0
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 140.0
+          "maximum_gross_units": 121.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 140.0
+          "maximum_gross_units": 121.0
         }
       ],
       "held_units": 0,
@@ -2797,12 +2780,8 @@
       "initial_models": [],
       "future_models": [
         {
-          "model": "stochA / SALE",
-          "maximum_gross_units": 188.701
-        },
-        {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 309.716
+          "maximum_gross_units": 71.052
         }
       ],
       "held_units": 0,
@@ -2858,8 +2837,8 @@
       "initial_models": [],
       "future_models": [
         {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 37.494
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 599.259
         }
       ],
       "held_units": 0,
@@ -2912,24 +2891,19 @@
       "source_url": "https://tmsapi.auxality.systems/dataaccess/RoburMorningstarConnection/timeseriesPrice?isin=SE0013876968&currencyId=EUR&startDate=2026-11-09&endDate=2026-11-19",
       "checked_at_UTC": "2026-11-19T07:54:51.284558+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "MARKOWITZ / SALE",
-          "units": 33.036
-        },
-        {
-          "model": "ROBUST / SALE",
-          "units": 32.44
-        }
-      ],
+      "initial_models": [],
       "future_models": [
         {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 56.961
+        },
+        {
           "model": "stochA / SALE",
-          "maximum_gross_units": 210.579
+          "maximum_gross_units": 361.958
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 511.16700000000003
+          "maximum_gross_units": 599.014
         }
       ],
       "held_units": 0,
@@ -2986,43 +2960,39 @@
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 12.9012
+          "maximum_gross_units": 0.0035
         },
         {
           "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 0.0238
+          "maximum_gross_units": 0.0035
         },
         {
           "model": "STOCHASTIC2 / SALE",
-          "maximum_gross_units": 0.038
-        },
-        {
-          "model": "STOCHASTIC2 / NO_SALE",
-          "maximum_gross_units": 0.0001
+          "maximum_gross_units": 0.8533
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 138.2249
+          "maximum_gross_units": 12.7187
         },
         {
           "model": "stochA / NO_SALE",
-          "maximum_gross_units": 15.7147
+          "maximum_gross_units": 0.0035
         },
         {
-          "model": "stoch2A / SALE",
-          "maximum_gross_units": 0.0014
+          "model": "stoch2A / NO_SALE",
+          "maximum_gross_units": 8.9836
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 5.591100000000001
-        },
-        {
-          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
-          "maximum_gross_units": 0.00010000000000021103
+          "maximum_gross_units": 0.0034999999999998366
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 0.011200000000000099
+          "maximum_gross_units": 0.009199999999999875
+        },
+        {
+          "model": "stoch2A / NO_INITIAL_SALES",
+          "maximum_gross_units": 8.983600000000001
         }
       ],
       "held_units": 2.6129,
@@ -3075,43 +3045,28 @@
       "source_url": "https://tmsapi.auxality.systems/dataaccess/RoburMorningstarConnection/timeseriesPrice?isin=SE0014261764&currencyId=EUR&startDate=2026-11-09&endDate=2026-11-19",
       "checked_at_UTC": "2026-11-19T07:54:51.528114+00:00",
       "model_eligible": true,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "NETSD / SALE",
+          "units": 0.741
+        }
+      ],
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 10.7634
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 0.0193
+          "maximum_gross_units": 12.0148
         },
         {
           "model": "STOCHASTIC2 / SALE",
-          "maximum_gross_units": 3.1484
-        },
-        {
-          "model": "STOCHASTIC2 / NO_SALE",
-          "maximum_gross_units": 0.6616
+          "maximum_gross_units": 13.7192
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 0.5624
-        },
-        {
-          "model": "stochA / NO_SALE",
-          "maximum_gross_units": 0.0163
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 0.01789999999999914
-        },
-        {
-          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
-          "maximum_gross_units": 0.6616
+          "maximum_gross_units": 0.3559
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 0.5367999999999995
+          "maximum_gross_units": 0.04499999999999993
         }
       ],
       "held_units": 15.4759,
@@ -3175,20 +3130,11 @@
       "source_url": "https://tmsapi.auxality.systems/dataaccess/RoburMorningstarConnection/timeseriesPrice?isin=SE0014261871&currencyId=EUR&startDate=2026-11-09&endDate=2026-11-19",
       "checked_at_UTC": "2026-11-19T07:54:51.594470+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "MARKOWITZ / NO_SALE",
-          "units": 28.767
-        },
-        {
-          "model": "ROBUST / NO_SALE",
-          "units": 47.024
-        }
-      ],
+      "initial_models": [],
       "future_models": [
         {
-          "model": "stochA / SALE",
-          "maximum_gross_units": 119.706
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 118.276
         }
       ],
       "held_units": 0,
@@ -3241,13 +3187,13 @@
       "source_url": "https://tmsapi.auxality.systems/dataaccess/RoburMorningstarConnection/timeseriesPrice?isin=SE0014261889&currencyId=EUR&startDate=2026-11-09&endDate=2026-11-19",
       "checked_at_UTC": "2026-11-19T07:54:51.795287+00:00",
       "model_eligible": true,
-      "initial_models": [
+      "initial_models": [],
+      "future_models": [
         {
-          "model": "MINIMAX / SALE",
-          "units": 34.519
+          "model": "stochA / SALE",
+          "maximum_gross_units": 240.899
         }
       ],
-      "future_models": [],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
@@ -3310,16 +3256,7 @@
       "checked_at_UTC": "2026-11-19T07:54:51.847878+00:00",
       "model_eligible": true,
       "initial_models": [],
-      "future_models": [
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 40.209
-        },
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 287.362
-        }
-      ],
+      "future_models": [],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
@@ -3582,7 +3519,7 @@
       "future_models": [
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 212.80700000000002
+          "maximum_gross_units": 139.137
         }
       ],
       "held_units": 0,
@@ -3647,12 +3584,7 @@
       "checked_at_UTC": "2026-11-19T07:54:53.967675+00:00",
       "model_eligible": true,
       "initial_models": [],
-      "future_models": [
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 47.486000000000004
-        }
-      ],
+      "future_models": [],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
@@ -3704,7 +3636,12 @@
       "checked_at_UTC": "2026-11-19T07:54:52.621519+00:00",
       "model_eligible": true,
       "initial_models": [],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 84.776
+        }
+      ],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
@@ -3881,38 +3818,8 @@
       "source_url": "https://tmsapi.auxality.systems/dataaccess/RoburMorningstarConnection/timeseriesPrice?isin=SE0017072416&currencyId=EUR&startDate=2026-11-09&endDate=2026-11-19",
       "checked_at_UTC": "2026-11-19T07:54:52.997130+00:00",
       "model_eligible": true,
-      "initial_models": [
-        {
-          "model": "MARKOWITZ / NO_SALE",
-          "units": 24.991
-        },
-        {
-          "model": "MINIMAX / NO_SALE",
-          "units": 43.911
-        },
-        {
-          "model": "ROBUST / NO_SALE",
-          "units": 38.249
-        }
-      ],
-      "future_models": [
-        {
-          "model": "stochA / SALE",
-          "maximum_gross_units": 240.406
-        },
-        {
-          "model": "stochA / NO_SALE",
-          "maximum_gross_units": 25.217
-        },
-        {
-          "model": "stoch2A / SALE",
-          "maximum_gross_units": 463.75
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 47.771
-        }
-      ],
+      "initial_models": [],
+      "future_models": [],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
@@ -4223,14 +4130,14 @@
     },
     {
       "values": {
-        "price": 1.04,
+        "price": 1.045,
         "lower": 1.027734855435094,
         "upper": 1.060765144564921,
-        "rsi": 44.54665117509712,
-        "k": 0.8818330028965006,
-        "d": 0.7469073278678483,
-        "macd": -0.005924760982298993,
-        "macd_signal": -0.007053088267080183
+        "rsi": 48.02075488414503,
+        "k": 0.8286951570274789,
+        "d": 0.8445654257407339,
+        "macd": -0.005229034053764403,
+        "macd_signal": -0.006688277424417028
       },
       "buy": {
         "BB": false,
@@ -4247,22 +4154,22 @@
       "buy_votes": 1,
       "sell_votes": 1,
       "asset": "SFG1T",
-      "date": "2026-11-30",
-      "observations": 6883,
+      "date": "2026-12-01",
+      "observations": 6884,
       "previous": {
-        "price": 1.05,
-        "lower": 1.027508805000797,
-        "upper": 1.062991194999218,
-        "rsi": 50.85957999442118,
-        "k": 0.8231681172982285,
-        "d": 0.5357208634088202,
-        "macd": -0.006217492284067871,
-        "macd_signal": -0.007335170088275481
+        "price": 1.04,
+        "lower": 1.027734855435094,
+        "upper": 1.060765144564921,
+        "rsi": 44.54665117509712,
+        "k": 0.8818330028965006,
+        "d": 0.7469073278678483,
+        "macd": -0.005924760982298993,
+        "macd_signal": -0.007053088267080183
       },
       "buy_trigger": null,
       "sell_trigger": {
-        "price": 1.095021030735158,
-        "move_pct": 5.290483724534423,
+        "price": 1.103471918156814,
+        "move_pct": 5.595398866680745,
         "votes": 3,
         "components": {
           "BB": true,
@@ -4279,38 +4186,21 @@
       "checked_at_UTC": "2026-11-19T07:54:50.528050+00:00",
       "model_eligible": true,
       "initial_models": [],
-      "future_models": [
-        {
-          "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 718.0
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 22.0
-        },
-        {
-          "model": "stochA / SALE",
-          "maximum_gross_units": 3162.0
-        },
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 2394.0
-        }
-      ],
+      "future_models": [],
       "held_units": 0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
     },
     {
       "values": {
-        "price": 0.606,
-        "lower": 0.583318499909953,
-        "upper": 0.6693815000900536,
-        "rsi": 31.291176196454746,
-        "k": 0.2350419171857276,
-        "d": 0.2117576079323348,
-        "macd": -0.01071116178144615,
-        "macd_signal": -0.008892228975681437
+        "price": 0.607,
+        "lower": 0.5822440052270693,
+        "upper": 0.6656559947729374,
+        "rsi": 32.65820187880115,
+        "k": 0.5066225567276963,
+        "d": 0.3181257544215129,
+        "macd": -0.01041556151936374,
+        "macd_signal": -0.009196895484417898
       },
       "buy": {
         "BB": false,
@@ -4327,21 +4217,21 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "TAL1T",
-      "date": "2026-11-30",
-      "observations": 5308,
+      "date": "2026-12-01",
+      "observations": 5309,
       "previous": {
-        "price": 0.607,
-        "lower": 0.5855355625255654,
-        "upper": 0.6712644374744414,
-        "rsi": 31.89234119036703,
-        "k": 0.2127127893511041,
-        "d": 0.1753321100266914,
-        "macd": -0.01083083830822851,
-        "macd_signal": -0.008437495774240257
+        "price": 0.606,
+        "lower": 0.583318499909953,
+        "upper": 0.6693815000900536,
+        "rsi": 31.291176196454746,
+        "k": 0.2350419171857276,
+        "d": 0.2117576079323348,
+        "macd": -0.01071116178144615,
+        "macd_signal": -0.008892228975681437
       },
       "buy_trigger": {
-        "price": 0.5776562667695218,
-        "move_pct": -4.677183701399046,
+        "price": 0.5762997128718531,
+        "move_pct": -5.057707928854505,
         "votes": 3,
         "components": {
           "BB": true,
@@ -4361,8 +4251,12 @@
       "initial_models": [],
       "future_models": [
         {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 5563.0
+        },
+        {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 1.0
+          "maximum_gross_units": 286.0
         }
       ],
       "held_units": 1000.0,
@@ -4372,13 +4266,13 @@
     {
       "values": {
         "price": 2.2,
-        "lower": 2.179000000000003,
-        "upper": 2.255000000000003,
+        "lower": 2.17785164875799,
+        "upper": 2.252148351242016,
         "rsi": 41.33317116705282,
-        "k": 0.5816615061794433,
-        "d": 0.3865995704406706,
-        "macd": -0.01292553480018732,
-        "macd_signal": -0.01065012707581524
+        "k": 0.7222805166979409,
+        "d": 0.5460772979166876,
+        "macd": -0.01235573562017356,
+        "macd_signal": -0.0109912487846869
       },
       "buy": {
         "BB": false,
@@ -4395,20 +4289,31 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "TEL1L",
-      "date": "2026-11-30",
-      "observations": 6695,
+      "date": "2026-12-01",
+      "observations": 6696,
       "previous": {
         "price": 2.2,
-        "lower": 2.179763367027391,
-        "upper": 2.259236632972614,
-        "rsi": 41.333171167052825,
-        "k": 0.3342898708726759,
-        "d": 0.235754662503691,
-        "macd": -0.0134647979746747,
-        "macd_signal": -0.01008127514472222
+        "lower": 2.179000000000003,
+        "upper": 2.255000000000003,
+        "rsi": 41.33317116705282,
+        "k": 0.5816615061794433,
+        "d": 0.3865995704406706,
+        "macd": -0.01292553480018732,
+        "macd_signal": -0.01065012707581524
       },
       "buy_trigger": null,
-      "sell_trigger": null,
+      "sell_trigger": {
+        "price": 2.301019659262066,
+        "move_pct": 4.591802693730251,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
+      },
       "name": "Telia Lietuva",
       "type": "Share",
       "isin": "LT0000123911",
@@ -4417,28 +4322,16 @@
       "model_eligible": true,
       "initial_models": [
         {
-          "model": "STOCHASTIC / NO_SALE",
-          "units": 1.0
-        },
-        {
           "model": "STOCHASTIC2 / NO_SALE",
-          "units": 66.0
+          "units": 340.0
         },
         {
           "model": "MARKOWITZ / NO_SALE",
-          "units": 304.0
-        },
-        {
-          "model": "NETSD R3 / NO_SALE",
-          "units": 110.0
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "units": 1.0
+          "units": 52.0
         },
         {
           "model": "STOCHASTIC2 / NO_INITIAL_SALES",
-          "units": 66.0
+          "units": 340.0
         }
       ],
       "future_models": [],
@@ -4448,14 +4341,14 @@
     },
     {
       "values": {
-        "price": 8.88,
-        "lower": 8.802035719981774,
-        "upper": 9.02596428001823,
-        "rsi": 43.25858987672274,
-        "k": 0.221877299248122,
-        "d": 0.2026332878236119,
-        "macd": -0.01496617649794452,
-        "macd_signal": -0.009391678680241159
+        "price": 8.89,
+        "lower": 8.80729857406639,
+        "upper": 9.02470142593361,
+        "rsi": 45.083330668158396,
+        "k": 0.2477599727917638,
+        "d": 0.2224009381618224,
+        "macd": -0.01501337114351742,
+        "macd_signal": -0.01051601717289641
       },
       "buy": {
         "BB": false,
@@ -4472,21 +4365,21 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "TKM1T",
-      "date": "2026-11-30",
-      "observations": 6883,
+      "date": "2026-12-01",
+      "observations": 6884,
       "previous": {
-        "price": 8.89,
+        "price": 8.88,
         "lower": 8.802035719981774,
         "upper": 9.02596428001823,
-        "rsi": 44.635785027845586,
-        "k": 0.1975655424455702,
-        "d": 0.2051548168057649,
-        "macd": -0.01367006731035403,
-        "macd_signal": -0.007998054225815319
+        "rsi": 43.25858987672274,
+        "k": 0.221877299248122,
+        "d": 0.2026332878236119,
+        "macd": -0.01496617649794452,
+        "macd_signal": -0.009391678680241159
       },
       "buy_trigger": {
-        "price": 8.736759303696756,
-        "move_pct": -1.613070904315816,
+        "price": 8.74699071857553,
+        "move_pct": -1.608653334358501,
         "votes": 3,
         "components": {
           "BB": true,
@@ -4512,13 +4405,13 @@
     {
       "values": {
         "price": 1.23,
-        "lower": 1.191267862505361,
-        "upper": 1.250732137494636,
-        "rsi": 57.29927613774645,
-        "k": 0.1441611101247396,
-        "d": 0.2754861930634203,
-        "macd": 0.006285611334805319,
-        "macd_signal": 0.005785618923033069
+        "lower": 1.196112689571365,
+        "upper": 1.249687310428633,
+        "rsi": 57.29927613774646,
+        "k": 0.1209103937404987,
+        "d": 0.18018589897622,
+        "macd": 0.006039618523822954,
+        "macd_signal": 0.005836418843191046
       },
       "buy": {
         "BB": false,
@@ -4535,21 +4428,21 @@
       "buy_votes": 2,
       "sell_votes": 0,
       "asset": "TSM1T",
-      "date": "2026-11-30",
-      "observations": 2143,
+      "date": "2026-12-01",
+      "observations": 2144,
       "previous": {
         "price": 1.23,
-        "lower": 1.187975249402428,
-        "upper": 1.250624750597569,
+        "lower": 1.191267862505361,
+        "upper": 1.250732137494636,
         "rsi": 57.29927613774645,
-        "k": 0.2754861930634196,
-        "d": 0.3925546624120476,
-        "macd": 0.006508160539589358,
-        "macd_signal": 0.005660620820090006
+        "k": 0.1441611101247396,
+        "d": 0.2754861930634203,
+        "macd": 0.006285611334805319,
+        "macd_signal": 0.005785618923033069
       },
       "buy_trigger": {
-        "price": 1.167504334333486,
-        "move_pct": -5.080948428171839,
+        "price": 1.171968301666456,
+        "move_pct": -4.718024254759657,
         "votes": 3,
         "components": {
           "BB": true,
@@ -4566,19 +4459,58 @@
       "source_url": "https://nasdaqbaltic.com/statistics/en/instrument/EE3100021635/trading/chart_price_json?start=2026-11-09&end=2026-11-18&historical=1",
       "checked_at_UTC": "2026-11-19T07:54:50.668572+00:00",
       "model_eligible": true,
-      "initial_models": [
+      "initial_models": [],
+      "future_models": [
         {
-          "model": "MINIMAX / NO_SALE",
-          "units": 369.0
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 209.0
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 209.0
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 209.0
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 209.0
         }
       ],
-      "future_models": [],
       "held_units": 330.0,
       "analysis_only": false,
       "model_status_text": "Current model-eligible asset"
     },
     {
       "values": {
+        "price": 10.8,
+        "lower": 10.78560455919872,
+        "upper": 10.919395440801317,
+        "rsi": 43.523872213015835,
+        "k": 0.4944721266494589,
+        "d": 0.6937389494037406,
+        "macd": -0.002120777455788314,
+        "macd_signal": -0.0008357918643197172
+      },
+      "buy": {
+        "BB": false,
+        "RSI": false,
+        "StochRSI": false,
+        "MACD": false
+      },
+      "sell": {
+        "BB": false,
+        "RSI": false,
+        "StochRSI": false,
+        "MACD": true
+      },
+      "buy_votes": 0,
+      "sell_votes": 1,
+      "asset": "TVE1T",
+      "date": "2026-12-01",
+      "observations": 5445,
+      "previous": {
         "price": 10.85,
         "lower": 10.78560455919872,
         "upper": 10.919395440801317,
@@ -4588,37 +4520,10 @@
         "macd": 0.003237333834364975,
         "macd_signal": -0.0005145454664525679
       },
-      "buy": {
-        "BB": false,
-        "RSI": false,
-        "StochRSI": false,
-        "MACD": true
-      },
-      "sell": {
-        "BB": false,
-        "RSI": false,
-        "StochRSI": false,
-        "MACD": false
-      },
-      "buy_votes": 1,
-      "sell_votes": 0,
-      "asset": "TVE1T",
-      "date": "2026-11-30",
-      "observations": 5444,
-      "previous": {
-        "price": 10.9,
-        "lower": 10.78560455919872,
-        "upper": 10.919395440801317,
-        "rsi": 54.71861282697833,
-        "k": 0.8013814274779073,
-        "d": 0.7750299437762904,
-        "macd": 0.004938234661658214,
-        "macd_signal": -0.001452515291656954
-      },
       "buy_trigger": null,
       "sell_trigger": {
-        "price": 11.105659027199774,
-        "move_pct": 2.356304398154596,
+        "price": 11.149302513709317,
+        "move_pct": 3.234282534345523,
         "votes": 3,
         "components": {
           "BB": true,
@@ -4636,12 +4541,24 @@
       "model_eligible": true,
       "initial_models": [
         {
+          "model": "STOCHASTIC2 / NO_SALE",
+          "units": 3.0
+        },
+        {
           "model": "MARKOWITZ / NO_SALE",
-          "units": 30.0
+          "units": 12.0
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 15.0
         },
         {
           "model": "ROBUST / NO_SALE",
-          "units": 69.0
+          "units": 31.0
+        },
+        {
+          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
+          "units": 3.0
         }
       ],
       "future_models": [],
@@ -4710,66 +4627,22 @@
       "quote_url": "https://finance.yahoo.com/quote/PFE/",
       "initial_models": [
         {
-          "model": "STOCHASTIC2 / NO_SALE",
-          "units": 28.813989
+          "model": "STOCHASTIC / NO_SALE",
+          "units": 11.347587
         },
         {
           "model": "stochA / NO_SALE",
-          "units": 14.432995
+          "units": 11.347587
         },
         {
-          "model": "MINIMAX / NO_SALE",
-          "units": 28.276817
-        },
-        {
-          "model": "UPDATE3 / NO_SALE",
-          "units": 3.0
-        },
-        {
-          "model": "UPDATE3 / SALE",
-          "units": 3.0
-        },
-        {
-          "model": "NETSD / SALE",
-          "units": 3.0
-        },
-        {
-          "model": "NETSD / NO_SALE",
-          "units": 3.0
-        },
-        {
-          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
-          "units": 28.813989000000003
-        },
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "units": 14.432995000000002
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "units": 11.347587
         }
       ],
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 29.873392
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 24.083876
-        },
-        {
-          "model": "stochA / SALE",
-          "maximum_gross_units": 37.354168
-        },
-        {
-          "model": "stochA / NO_SALE",
-          "maximum_gross_units": 11.704094
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "maximum_gross_units": 22.877193
-        },
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 92.804052
+          "maximum_gross_units": 9.615104
         }
       ],
       "held_units": 5.883,
@@ -4778,14 +4651,14 @@
     },
     {
       "values": {
-        "price": 4.41,
-        "lower": 4.386335680867601,
-        "upper": 4.433664319132397,
-        "rsi": 49.95603564897923,
-        "k": 0.2106969467937958,
-        "d": 0.1224848534914942,
-        "macd": -0.002931986711743662,
-        "macd_signal": -0.001837147502142584
+        "price": 4.4,
+        "lower": 4.385437581168969,
+        "upper": 4.433562418831031,
+        "rsi": 46.18789299272979,
+        "k": 0.2214616162242657,
+        "d": 0.1701791232861352,
+        "macd": -0.003289480947938905,
+        "macd_signal": -0.002127614191301848
       },
       "buy": {
         "BB": false,
@@ -4802,21 +4675,21 @@
       "buy_votes": 0,
       "sell_votes": 1,
       "asset": "VIRSI",
-      "date": "2026-11-30",
-      "observations": 1280,
+      "date": "2026-12-01",
+      "observations": 1281,
       "previous": {
-        "price": 4.4,
-        "lower": 4.384462988330808,
-        "upper": 4.43853701166919,
-        "rsi": 45.85418956256974,
-        "k": 0.07837880684034282,
-        "d": 0.07837880684034311,
-        "macd": -0.003451228807193729,
-        "macd_signal": -0.001563437699742315
+        "price": 4.41,
+        "lower": 4.386335680867601,
+        "upper": 4.433664319132397,
+        "rsi": 49.95603564897923,
+        "k": 0.2106969467937958,
+        "d": 0.1224848534914942,
+        "macd": -0.002931986711743662,
+        "macd_signal": -0.001837147502142584
       },
       "buy_trigger": {
-        "price": 4.335524004260057,
-        "move_pct": -1.688798089341126,
+        "price": 4.328462735598624,
+        "move_pct": -1.625846918213103,
         "votes": 3,
         "components": {
           "BB": true,
@@ -4841,14 +4714,14 @@
     },
     {
       "values": {
-        "price": 15.7,
-        "lower": 14.907672684884053,
-        "upper": 15.812327315115946,
-        "rsi": 60.15189486118951,
-        "k": 0.6888292277690468,
-        "d": 0.3734918460856649,
-        "macd": -0.0820698127747086,
-        "macd_signal": -0.09150935562531477
+        "price": 15.75,
+        "lower": 14.897988222846575,
+        "upper": 15.832011777153426,
+        "rsi": 61.3508655394166,
+        "k": 0.9460121450501409,
+        "d": 0.6634457557516333,
+        "macd": -0.03905958462807924,
+        "macd_signal": -0.08101940142586767
       },
       "buy": {
         "BB": false,
@@ -4859,26 +4732,37 @@
       "sell": {
         "BB": false,
         "RSI": false,
-        "StochRSI": false,
+        "StochRSI": true,
         "MACD": false
       },
       "buy_votes": 1,
-      "sell_votes": 0,
+      "sell_votes": 1,
       "asset": "VLP1L",
-      "date": "2026-11-30",
-      "observations": 5199,
+      "date": "2026-12-01",
+      "observations": 5200,
       "previous": {
-        "price": 15.25,
-        "lower": 14.90220118401195,
-        "upper": 15.822798815988051,
-        "rsi": 46.2053901462165,
-        "k": 0.3554958944357133,
-        "d": 0.1438821034959816,
-        "macd": -0.1306818521505928,
-        "macd_signal": -0.0938692413379663
+        "price": 15.7,
+        "lower": 14.907672684884053,
+        "upper": 15.812327315115946,
+        "rsi": 60.15189486118951,
+        "k": 0.6888292277690468,
+        "d": 0.3734918460856649,
+        "macd": -0.0820698127747086,
+        "macd_signal": -0.09150935562531477
       },
       "buy_trigger": null,
-      "sell_trigger": null,
+      "sell_trigger": {
+        "price": 16.229095378917197,
+        "move_pct": 3.041875421696494,
+        "votes": 3,
+        "components": {
+          "BB": true,
+          "RSI": true,
+          "StochRSI": true,
+          "MACD": false
+        },
+        "active": false
+      },
       "name": "Vilky\u0161ki\u0173 pienin\u0117",
       "type": "Share",
       "isin": "LT0000127508",
@@ -4888,35 +4772,15 @@
       "initial_models": [
         {
           "model": "STOCHASTIC / NO_SALE",
+          "units": 23.0
+        },
+        {
+          "model": "STOCHASTIC2 / NO_SALE",
           "units": 47.0
         },
         {
-          "model": "UPDATE2 / NO_SALE",
-          "units": 47.0
-        },
-        {
-          "model": "UPDATE2 / SALE",
-          "units": 12.0
-        },
-        {
-          "model": "UPDATE3 / NO_SALE",
-          "units": 47.0
-        },
-        {
-          "model": "UPDATE3 / SALE",
-          "units": 6.0
-        },
-        {
-          "model": "NETSD / SALE",
-          "units": 6.0
-        },
-        {
-          "model": "NETSD / NO_SALE",
-          "units": 47.0
-        },
-        {
-          "model": "NETSD R3 / SALE",
-          "units": 47.0
+          "model": "stochA / NO_SALE",
+          "units": 23.0
         },
         {
           "model": "NETSD R3 / NO_SALE",
@@ -4924,33 +4788,37 @@
         },
         {
           "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "units": 23.0
+        },
+        {
+          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
           "units": 47.0
         }
       ],
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 18.0
+          "maximum_gross_units": 19.0
         },
         {
           "model": "STOCHASTIC2 / SALE",
-          "maximum_gross_units": 72.0
-        },
-        {
-          "model": "STOCHASTIC2 / NO_SALE",
-          "maximum_gross_units": 17.0
+          "maximum_gross_units": 21.0
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 41.0
+          "maximum_gross_units": 74.0
         },
         {
-          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
-          "maximum_gross_units": 17.0
+          "model": "stoch2A / NO_SALE",
+          "maximum_gross_units": 46.0
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 62.0
+          "maximum_gross_units": 53.0
+        },
+        {
+          "model": "stoch2A / NO_INITIAL_SALES",
+          "maximum_gross_units": 46.0
         }
       ],
       "held_units": 140.0,
@@ -5013,14 +4881,60 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.104700+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "AAPL",
       "quote_url": "https://finance.yahoo.com/quote/AAPL/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.003078
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.003078
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.003078
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.003078
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.003078
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.003078
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.044004
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 3.247155
+        },
+        {
+          "model": "stoch2A / NO_SALE",
+          "maximum_gross_units": 0.017137
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 2.912715
+        },
+        {
+          "model": "stoch2A / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.017137
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5068,13 +4982,22 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ABBV?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.645828+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "ABBV",
       "quote_url": "https://finance.yahoo.com/quote/ABBV/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.003744
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.003744
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -5134,14 +5057,64 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.094457+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "AMD",
       "quote_url": "https://finance.yahoo.com/quote/AMD/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.002547
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.002557
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.531137
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.002547
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.002548
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 2.131647
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 2.131647
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 4.861066
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 10.254425
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 2.131647
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 2.131647
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 5.578596999999999
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5189,14 +5162,48 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMT?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:40.058121+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "AMT",
       "quote_url": "https://finance.yahoo.com/quote/AMT/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.005903
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "units": 0.005903
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.005903
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "units": 0.005903
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "units": 0.005903
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "units": 0.005903
+        }
+      ],
+      "future_models": [
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 13.204092
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 1.65359
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5255,14 +5262,19 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.104700+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "AMZN",
       "quote_url": "https://finance.yahoo.com/quote/AMZN/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.159545
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5321,14 +5333,80 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.498301+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "AVGO",
       "quote_url": "https://finance.yahoo.com/quote/AVGO/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.00336
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.00336
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.00336
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.00336
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.00336
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.176725
+        },
+        {
+          "model": "UPDATE2 / SALE",
+          "units": 2.519426
+        },
+        {
+          "model": "UPDATE3 / NO_SALE",
+          "units": 0.519426
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.176725
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 2.394241
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 2.394241
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.046204
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 12.602928
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 2.394241
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 2.394241
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 10.299280999999999
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5398,13 +5476,22 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.781923+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "BRK-B",
       "quote_url": "https://finance.yahoo.com/quote/BRK-B/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.001898
+        },
+        {
+          "model": "NETSD R3 / SALE",
+          "units": 1.420933
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -5475,13 +5562,22 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAT?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.442552+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "CAT",
       "quote_url": "https://finance.yahoo.com/quote/CAT/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.241985
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.241985
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -5541,14 +5637,48 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CEG?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.823727+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "CEG",
       "quote_url": "https://finance.yahoo.com/quote/CEG/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.004545
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.004545
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 3.674322
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 3.672876
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 4.5983540000000005
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 3.672876
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 3.672876
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 2.627319
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5596,14 +5726,44 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/COP?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.271679+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "COP",
       "quote_url": "https://finance.yahoo.com/quote/COP/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.007867
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.007867
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "units": 2.360052
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 1.86308
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 1.86308
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 1.86308
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 1.8630799999999998
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5673,14 +5833,19 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/COST?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.739084+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "COST",
       "quote_url": "https://finance.yahoo.com/quote/COST/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 1.097188
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5728,13 +5893,42 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CVX?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.879718+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "CVX",
       "quote_url": "https://finance.yahoo.com/quote/CVX/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.005139
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.005139
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.005139
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.005139
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.005139
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.005139
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.005139
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -5794,13 +5988,22 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DIS?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.864913+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "DIS",
       "quote_url": "https://finance.yahoo.com/quote/DIS/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.008472
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.008472
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -5860,14 +6063,19 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DUK?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.808102+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "DUK",
       "quote_url": "https://finance.yahoo.com/quote/DUK/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 10.163643
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5926,14 +6134,23 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/EQIX?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.729493+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "EQIX",
       "quote_url": "https://finance.yahoo.com/quote/EQIX/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 0.403543
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.6984589999999999
+        }
+      ],
       "held_units": 0
     },
     {
@@ -5981,14 +6198,96 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/FCX?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:40.105002+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "FCX",
       "quote_url": "https://finance.yahoo.com/quote/FCX/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "units": 16.112206
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "stochA / SALE",
+          "units": 53.707356
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "units": 16.112206
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.021483
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "units": 16.112206
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 5.963741
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 3.471558
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.227046
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 22.765051
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 3.471558
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 3.4715580000000017
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 53.569674
+        }
+      ],
       "held_units": 0
     },
     {
@@ -6036,14 +6335,56 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GE?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.333511+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "GE",
       "quote_url": "https://finance.yahoo.com/quote/GE/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 1.608715
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 1.704082
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.387261
+        },
+        {
+          "model": "UPDATE2 / NO_SALE",
+          "units": 2.463219
+        },
+        {
+          "model": "UPDATE3 / NO_SALE",
+          "units": 2.463219
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.387261
+        },
+        {
+          "model": "NETSD / NO_SALE",
+          "units": 2.463219
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 2.418911
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 3.6613
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 3.8409769999999996
+        }
+      ],
       "held_units": 0
     },
     {
@@ -6146,13 +6487,18 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.466661+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "GOOGL",
       "quote_url": "https://finance.yahoo.com/quote/GOOGL/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.003691
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -6212,14 +6558,19 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/HD?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.349144+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "HD",
       "quote_url": "https://finance.yahoo.com/quote/HD/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.026733
+        }
+      ],
       "held_units": 0
     },
     {
@@ -6267,13 +6618,30 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/JNJ?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.396013+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "JNJ",
       "quote_url": "https://finance.yahoo.com/quote/JNJ/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.004021
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.004021
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.774477
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.597675
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -6322,13 +6690,50 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/JPM?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.922570+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "JPM",
       "quote_url": "https://finance.yahoo.com/quote/JPM/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.00338
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.00338
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.00338
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.00338
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.00338
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.00338
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.00338
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.00338
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.00338
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -6399,13 +6804,22 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KO?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.051608+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "KO",
       "quote_url": "https://finance.yahoo.com/quote/KO/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 2.394812
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 1.703252
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -6465,11 +6879,11 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/LIN?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.708105+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "LIN",
       "quote_url": "https://finance.yahoo.com/quote/LIN/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
       "future_models": [],
@@ -6531,14 +6945,72 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/LLY?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.520937+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "LLY",
       "quote_url": "https://finance.yahoo.com/quote/LLY/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "units": 0.158415
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "units": 0.158415
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.032189
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.089709
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.157367
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.157367
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "units": 0.158415
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 0.537198
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 0.537198
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.032653
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 0.437077
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 0.537198
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.537198
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 2.102769
+        }
+      ],
       "held_units": 0
     },
     {
@@ -6597,14 +7069,28 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MA?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.614686+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "MA",
       "quote_url": "https://finance.yahoo.com/quote/MA/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.001642
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.001642
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.020719
+        }
+      ],
       "held_units": 0
     },
     {
@@ -6652,11 +7138,11 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MCD?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.005551+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "MCD",
       "quote_url": "https://finance.yahoo.com/quote/MCD/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
       "future_models": [],
@@ -6718,14 +7204,48 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.435022+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "META",
       "quote_url": "https://finance.yahoo.com/quote/META/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.00172
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.00172
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.00172
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.097297
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.044136
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.00172
+        }
+      ],
+      "future_models": [
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 0.843105
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.603845
+        }
+      ],
       "held_units": 0
     },
     {
@@ -6784,14 +7304,52 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MPC?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.540422+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "MPC",
       "quote_url": "https://finance.yahoo.com/quote/MPC/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.147945
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.279175
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.153766
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 2.371443
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 2.371443
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 3.606678
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 2.371443
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 2.3714429999999997
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 4.6503499999999995
+        }
+      ],
       "held_units": 0
     },
     {
@@ -6839,13 +7397,38 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MRK?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.098487+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "MRK",
       "quote_url": "https://finance.yahoo.com/quote/MRK/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.007664
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.007738
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.007664
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.007664
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.007664
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.007664
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -6905,14 +7488,19 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.104700+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "MSFT",
       "quote_url": "https://finance.yahoo.com/quote/MSFT/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.12390699999999999
+        }
+      ],
       "held_units": 0
     },
     {
@@ -6960,14 +7548,76 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.844428+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "MU",
       "quote_url": "https://finance.yahoo.com/quote/MU/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.275979
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 1.183341
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.460793
+        },
+        {
+          "model": "UPDATE2 / NO_SALE",
+          "units": 1.183341
+        },
+        {
+          "model": "UPDATE3 / NO_SALE",
+          "units": 1.183341
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.460793
+        },
+        {
+          "model": "NETSD / NO_SALE",
+          "units": 1.183341
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 1.358385
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 1.358385
+        },
+        {
+          "model": "STOCHASTIC2 / NO_SALE",
+          "maximum_gross_units": 0.323323
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 0.901209
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 1.358385
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 1.358385
+        },
+        {
+          "model": "STOCHASTIC2 / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.32332299999999997
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 3.182505
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7026,14 +7676,28 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NEE?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.146665+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "NEE",
       "quote_url": "https://finance.yahoo.com/quote/NEE/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.012817
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.012817
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.012807
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7081,14 +7745,68 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NEM?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.382214+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "NEM",
       "quote_url": "https://finance.yahoo.com/quote/NEM/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.010321
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.010335
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.010321
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.010321
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.010321
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.010321
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 8.592708
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 3.300075
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.151189
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 27.748612
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 3.300075
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 3.3000749999999996
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 23.443376
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7147,13 +7865,42 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.630087+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "NFLX",
       "quote_url": "https://finance.yahoo.com/quote/NFLX/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.017691
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.017691
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 1.73394
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.489263
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 2.540311
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.293619
+        },
+        {
+          "model": "NETSD R3 / NO_SALE",
+          "units": 7.268105
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -7202,13 +7949,58 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PG?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.989104+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "PG",
       "quote_url": "https://finance.yahoo.com/quote/PG/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "stoch2A / NO_SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.006299
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "units": 0.006299
+        },
+        {
+          "model": "stoch2A / NO_INITIAL_SALES",
+          "units": 0.006299
+        }
+      ],
       "future_models": [],
       "held_units": 0
     },
@@ -7268,14 +8060,68 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PLD?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.445502+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "PLD",
       "quote_url": "https://finance.yahoo.com/quote/PLD/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.0086
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.0086
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.0086
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.0086
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.0086
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.0086
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.0086
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 6.800196
+        },
+        {
+          "model": "STOCHASTIC / NO_SALE",
+          "maximum_gross_units": 2.612376
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 4.084295
+        },
+        {
+          "model": "stochA / NO_SALE",
+          "maximum_gross_units": 2.612376
+        },
+        {
+          "model": "STOCHASTIC / NO_INITIAL_SALES",
+          "maximum_gross_units": 2.612376
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 6.523836999999999
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7334,14 +8180,44 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RTX?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:38.458058+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "RTX",
       "quote_url": "https://finance.yahoo.com/quote/RTX/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 0.005474
+        },
+        {
+          "model": "MINIMAX / NO_SALE",
+          "units": 0.005474
+        },
+        {
+          "model": "MINIMAX / SALE",
+          "units": 0.005474
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 0.005474
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.005474
+        },
+        {
+          "model": "NETSD / SALE",
+          "units": 0.005474
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 4.297991
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7400,14 +8276,32 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SHW?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:40.167506+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "SHW",
       "quote_url": "https://finance.yahoo.com/quote/SHW/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.00303
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.00303
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 0.737025
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.073374
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7466,14 +8360,28 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SO?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.698242+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "SO",
       "quote_url": "https://finance.yahoo.com/quote/SO/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 1.467913
+        }
+      ],
+      "future_models": [
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 0.185074
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 2.082665
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7532,14 +8440,36 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:36.750670+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "TSLA",
       "quote_url": "https://finance.yahoo.com/quote/TSLA/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 1.974838
+        }
+      ],
+      "future_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "maximum_gross_units": 0.558959
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "maximum_gross_units": 0.809827
+        },
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 2.095623
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 3.3679669999999997
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7598,11 +8528,11 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/V?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.219474+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "V",
       "quote_url": "https://finance.yahoo.com/quote/V/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
       "future_models": [],
@@ -7664,14 +8594,32 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/WELL?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:39.052430+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "WELL",
       "quote_url": "https://finance.yahoo.com/quote/WELL/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.00444
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.00444
+        },
+        {
+          "model": "ROBUST / SALE",
+          "units": 0.384182
+        }
+      ],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.18203999999999998
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7730,14 +8678,44 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/WMT?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.439352+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "WMT",
       "quote_url": "https://finance.yahoo.com/quote/WMT/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
-      "initial_models": [],
-      "future_models": [],
+      "initial_models": [
+        {
+          "model": "STOCHASTIC / SALE",
+          "units": 0.008379
+        },
+        {
+          "model": "STOCHASTIC2 / SALE",
+          "units": 0.008379
+        },
+        {
+          "model": "MARKOWITZ / NO_SALE",
+          "units": 4.173887
+        },
+        {
+          "model": "MARKOWITZ / SALE",
+          "units": 0.615371
+        },
+        {
+          "model": "ROBUST / NO_SALE",
+          "units": 3.77013
+        }
+      ],
+      "future_models": [
+        {
+          "model": "stochA / SALE",
+          "maximum_gross_units": 3.580205
+        },
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 3.580205
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7796,14 +8774,19 @@
       "isin": "",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XOM?period1=1451606400&period2=1795564800&interval=1d&events=splits",
       "checked_at_UTC": "2026-11-24T06:25:37.266339+00:00",
-      "model_eligible": false,
+      "model_eligible": true,
       "ticker": "XOM",
       "quote_url": "https://finance.yahoo.com/quote/XOM/",
-      "analysis_only": true,
-      "model_status_text": "Reference-only or outside the current eligible model cohort",
+      "analysis_only": false,
+      "model_status_text": "Current model-eligible asset",
       "short_history": false,
       "initial_models": [],
-      "future_models": [],
+      "future_models": [
+        {
+          "model": "stochA / NO_INITIAL_SALES",
+          "maximum_gross_units": 0.246975
+        }
+      ],
       "held_units": 0
     },
     {
@@ -7870,130 +8853,66 @@
       "held_units": 3.277507,
       "initial_models": [
         {
-          "model": "STOCHASTIC / SALE",
-          "units": 5.460661
-        },
-        {
           "model": "STOCHASTIC2 / SALE",
-          "units": 5.460661
+          "units": 5.355948
         },
         {
           "model": "STOCHASTIC2 / NO_SALE",
-          "units": 5.44495
-        },
-        {
-          "model": "stochA / SALE",
-          "units": 18.202205
-        },
-        {
-          "model": "stochA / NO_SALE",
-          "units": 2.184264
+          "units": 0.007142
         },
         {
           "model": "stoch2A / SALE",
-          "units": 18.202205
-        },
-        {
-          "model": "stoch2A / NO_SALE",
-          "units": 16.746028
-        },
-        {
-          "model": "MARKOWITZ / SALE",
-          "units": 2.627345
-        },
-        {
-          "model": "MINIMAX / NO_SALE",
-          "units": 2.06033
-        },
-        {
-          "model": "MINIMAX / SALE",
-          "units": 3.371736
-        },
-        {
-          "model": "ROBUST / NO_SALE",
-          "units": 0.189318
-        },
-        {
-          "model": "ROBUST / SALE",
-          "units": 4.242098
+          "units": 17.853162
         },
         {
           "model": "UPDATE2 / NO_SALE",
-          "units": 3.460661
-        },
-        {
-          "model": "UPDATE2 / SALE",
-          "units": 5.460661
-        },
-        {
-          "model": "UPDATE3 / NO_SALE",
-          "units": 5.460661
+          "units": 3.355948
         },
         {
           "model": "UPDATE3 / SALE",
-          "units": 5.460661
-        },
-        {
-          "model": "NETSD / SALE",
-          "units": 5.460661
+          "units": 5.355948
         },
         {
           "model": "NETSD / NO_SALE",
-          "units": 5.460661
-        },
-        {
-          "model": "STOCHASTIC / NO_INITIAL_SALES",
-          "units": 5.460661
+          "units": 3.355948
         },
         {
           "model": "STOCHASTIC2 / NO_INITIAL_SALES",
-          "units": 5.44495
-        },
-        {
-          "model": "stochA / NO_INITIAL_SALES",
-          "units": 2.184264
-        },
-        {
-          "model": "stoch2A / NO_INITIAL_SALES",
-          "units": 16.746028
+          "units": 0.0071419999999999
         }
       ],
       "future_models": [
         {
           "model": "STOCHASTIC / SALE",
-          "maximum_gross_units": 6.090181
-        },
-        {
-          "model": "STOCHASTIC / NO_SALE",
-          "maximum_gross_units": 4.909893
+          "maximum_gross_units": 1.678162
         },
         {
           "model": "STOCHASTIC2 / SALE",
-          "maximum_gross_units": 14.26074
+          "maximum_gross_units": 17.865167
         },
         {
           "model": "STOCHASTIC2 / NO_SALE",
-          "maximum_gross_units": 6.947075
+          "maximum_gross_units": 5.072813
         },
         {
           "model": "stochA / SALE",
-          "maximum_gross_units": 4.841717
+          "maximum_gross_units": 15.68051
         },
         {
           "model": "stoch2A / NO_SALE",
-          "maximum_gross_units": 0.092737
+          "maximum_gross_units": 0.18756
         },
         {
           "model": "STOCHASTIC2 / NO_INITIAL_SALES",
-          "maximum_gross_units": 6.947075
+          "maximum_gross_units": 5.072813
         },
         {
           "model": "stochA / NO_INITIAL_SALES",
-          "maximum_gross_units": 19.702052
+          "maximum_gross_units": 22.03269
         },
         {
           "model": "stoch2A / NO_INITIAL_SALES",
-          "maximum_gross_units": 0.09273699999999963
+          "maximum_gross_units": 0.18755999999999995
         }
       ]
     },
@@ -8007,7 +8926,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/AMAT/chart/",
@@ -8061,7 +8980,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/APP/chart/",
@@ -8115,7 +9034,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/AXP/chart/",
@@ -8180,7 +9099,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/BAC/chart/",
@@ -8245,7 +9164,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/CB/chart/",
@@ -8299,7 +9218,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/CNI/chart/",
@@ -8353,7 +9272,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/CVS/chart/",
@@ -8407,7 +9326,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/DE/chart/",
@@ -8461,7 +9380,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/ECL/chart/",
@@ -8526,7 +9445,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/FDX/chart/",
@@ -8591,7 +9510,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/HUM/chart/",
@@ -8645,7 +9564,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/JCI/chart/",
@@ -8710,7 +9629,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/KHC/chart/",
@@ -8775,7 +9694,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/KOF/chart/",
@@ -8829,7 +9748,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/LRCX/chart/",
@@ -8883,7 +9802,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/MCO/chart/",
@@ -8937,7 +9856,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/OXY/chart/",
@@ -8991,7 +9910,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/SCHW/chart/",
@@ -9056,7 +9975,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/SHEL/chart/",
@@ -9110,7 +10029,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": true,
       "quote_url": "https://finance.yahoo.com/quote/SUNB/chart/",
@@ -9164,7 +10083,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/WCN/chart/",
@@ -9240,7 +10159,7 @@
       "initial_models": [],
       "future_models": [],
       "model_eligible": false,
-      "model_status_text": "Approved candidate; production model eligibility is not yet validated",
+      "model_status_text": "Reference-only or outside the current eligible model cohort",
       "analysis_only": false,
       "short_history": false,
       "quote_url": "https://finance.yahoo.com/quote/WM/chart/",
@@ -9313,7 +10232,7 @@
     ],
     "policy_scope": "Latest saved models; not a claim of new model fits"
   },
-  "model_input_sha256": "43924cd64c9ad075245176eadac6e7c29aac5665b8bb9fe5bc8f1035bb63fd84",
+  "model_input_sha256": "9cdc860eb1f835edd37f50f3ee79616a5ba4b121140ddb92358b8ee7caa3d865",
   "signal_refresh_scope": "Indicators independently recalculated from individually dated completed daily prices; portfolio memberships retain their separately published validated model snapshot",
   "signal_source_collection": "D:\\codex_temp\\portfolio\\research\\us_investment_universe\\20261201\\input-manifest.json"
 }
