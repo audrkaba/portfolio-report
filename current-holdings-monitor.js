@@ -9,9 +9,9 @@
   monitored.add(profile);
   original?.(profile,'ALL',policy);
   const raw=profile.dataset.currentAsset||profile.id.replace(/^(share-|fund-)/,'').toUpperCase();
-  const asset=raw==='US_PFE'&&holdings.units['US:PFE']?'US:PFE':raw,units=holdings.units[asset]||0;
+  const asset=raw.replace(/^US_/, 'US:'),units=holdings.units[asset]||0;
   profile.dataset.portfolioScopes=units>0?'CURRENT':'';
-  profile.dataset.saleMembership=JSON.stringify({CURRENT:units>0?['SALE','NO_SALE']:[]});
+  profile.dataset.saleMembership=JSON.stringify({CURRENT:units>0?['SALE','NO_SALE','NO_INITIAL_SALES']:[]});
   profile.dataset.signal='HOLD';profile.dataset.hasUpdate='false';profile.dataset.netsdEffect='UNCHANGED';
   if(!units)return;
   const table=profile.querySelector('table'),row=table?.tBodies[0]?.rows[0];
@@ -20,8 +20,11 @@
   set('current units',units);set('target units',units);set('change',0);
   const baskets=JSON.parse(document.getElementById('current-portfolio-baskets').textContent);
   const info=Object.values(baskets).flatMap(c=>Object.values(c)).flatMap(b=>b.rows).find(z=>z.asset===asset||z.asset===raw);
-  const value=info?units*info.price:null;
-  set('target value eur',value==null?'—':value.toFixed(2));set('weight %',value==null?'—':(value/15000*100).toFixed(2)+'%');
+  const quotes=JSON.parse(document.getElementById('current-market-quotes-data').textContent).quotes;
+  const price=quotes[asset.replace('US:','US_')]?.price??info?.price;
+  const invested=Object.entries(holdings.units).reduce((sum,[a,q])=>sum+q*(quotes[a.replace('US:','US_')]?.price??0),0);
+  const value=Number.isFinite(price)?units*price:null;
+  set('target value eur',value==null?'—':value.toFixed(2));set('weight %',value==null?'—':(value/invested*100).toFixed(2)+'%');
   const summary=profile.querySelector(':scope > summary');
   const name=info?.name||summary.textContent.split('|')[0].trim();
   summary.textContent=(info?asset+' — '+name:name)+' | Current: '+units+' units';
@@ -37,7 +40,7 @@
   const host=document.querySelector('.current-portfolio-composition');if(host){
    host.replaceChildren();const details=document.createElement('details'),summary=document.createElement('summary'),p=document.createElement('p');
    summary.textContent='Current — confirmed holdings';
-   p.textContent='Monitoring view: quantities are the user-confirmed holdings; values use the report’s latest available prices and weights use EUR 15,000 account wealth. No optimisation trades are proposed. '+(holdings.pending_model_updates?.length?'PFE is included as a confirmed holding; its model analytics and valuation are pending.':'');
+   p.textContent='Monitoring view: quantities are the user-confirmed holdings; values use the report’s latest available prices and weights use invested shares/funds value. No optimisation trades are proposed. '+(holdings.pending_model_updates?.length?'PFE is included as a confirmed holding; its model analytics and valuation are pending.':'');
    details.append(summary,p);host.append(details);
   }
  }

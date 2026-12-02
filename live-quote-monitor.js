@@ -1,6 +1,7 @@
 (()=>{
  const input=document.getElementById('current-market-quotes-data'),held=document.getElementById('current-holdings-monitor-data');if(!input||!held)return;
  const market=JSON.parse(input.textContent),holdings=JSON.parse(held.textContent),baskets=JSON.parse(document.getElementById('current-portfolio-baskets').textContent),previous=window.updateSelectedPortfolioProfile,cache=new WeakMap();
+ const certified=b=>b?.validated===true&&(b.current_rule_certified===true||b.US_trade_minimum_policy==='US_TRADE_STRICT_GT_EUR1_V2');
  const canonical=a=>a.startsWith('US_')?a.replace('US_','US:'):a;
  const historicalElement=document.getElementById('current-holdings-netsd-data'),historical=historicalElement?JSON.parse(historicalElement.textContent):null;
  const impactElement=document.getElementById('pfe-portfolio-impact-data'),impact=impactElement?JSON.parse(impactElement.textContent):null;
@@ -24,6 +25,7 @@
   const result=previous?.(profile,scope,policy);
   if(profile.dataset.currentPending==='true'&&!isCurrent)return result;
   if(isCurrent&&profile.dataset.currentPending==='true')pfeTable(profile);
+  if(isCurrent&&units<=0)return result;
   const table=tableOf(profile),f=fields(table);if(!table)return result;
   const snapshot=infoFor(asset,scope,policy);
   f.set('current units',units);
@@ -32,8 +34,8 @@
   if(isCurrent){
    if(!cache.has(profile))cache.set(profile,Object.fromEntries(['last price','bollinger lower eur','bollinger upper eur'].map(label=>[label,f.get(label)]).filter(([,v])=>v!==null)));
    if(quote){
-    f.set('last price',quote.price.toFixed(4));f.set('bollinger lower eur',quote.bollinger_lower.toFixed(4));f.set('bollinger upper eur',quote.bollinger_upper.toFixed(4));
-    f.set('target units',units);f.set('change',0);f.set('target value eur',(units*quote.price).toFixed(2));f.set('weight %',(100*units*quote.price/15000).toFixed(2)+'%');
+    f.set('last price',quote.price.toFixed(4));f.set('bollinger lower eur',Number.isFinite(quote.bollinger_lower)?quote.bollinger_lower.toFixed(4):'Unavailable');f.set('bollinger upper eur',Number.isFinite(quote.bollinger_upper)?quote.bollinger_upper.toFixed(4):'Unavailable');
+    f.set('target units',units);f.set('change',0);f.set('target value eur',(units*quote.price).toFixed(2));const invested=Object.entries(holdings.units).reduce((sum,[a,q])=>sum+q*(market.quotes[a.replace('US:','US_')]?.price??0),0);f.set('weight %',(100*units*quote.price/invested).toFixed(2)+'%');
    }
    const context=historical?.contexts[selectedHistory()],score=context?.assets[asset.replace('US:','US_')];
    if(score){f.set('individual netsd',score.netSD.toFixed(6));f.set('out',score.OUT);f.set('in',score.IN)}
@@ -53,26 +55,33 @@
     if(Number.isFinite(target)&&f.get('target units')!=null){f.set('target value eur',(target*quote.price).toFixed(2));f.set('weight %',(100*target*quote.price/15000).toFixed(2)+'%');}
    }
    const old=snapshot?.current_units;
-   const validated=baskets[scope]?.[policy]?.validated===true&&baskets[scope]?.[policy]?.current_rule_certified===true;
+   const validated=certified(baskets[scope]?.[policy]);
    const inventoryMatches=old==null||Math.abs(old-units)<=1e-9;
    note.textContent='Confirmed holding: '+units+' units. '+(old!=null?'Model input: '+old+' units. ':'')+(!inventoryMatches?'The inventory changed after this model was sealed. Its recorded target is not a newly recalculated order.':validated?'Recalculated allocation using its stated completed-session quotes.':'Target and analytics are an earlier model snapshot, not recalculated current orders.');
    if(quote)note.textContent+=' Display price, Bollinger bands and target value use the latest verified mark '+quote.date+'; target quantities remain the sealed model decision, not a new optimisation.';
-   if(baskets[scope]?.[policy]?.current_rule_certified!==true){
+   if(!certified(baskets[scope]?.[policy])){
     note.textContent+=' This is an archived allocation, not certified under the current EUR1 minimum per US-asset purchase and strict sector cap of 30% of invested shares/funds value. All original quantities remain visible for audit.';
     const heading=profile.querySelector(':scope > summary');
-    if(heading)heading.textContent=heading.textContent.replace(/(?:current|recorded) action:/g,'archived action:').replace('Conditional later BUY:','Archived conditional quantities (not current orders):');
+    if(heading)heading.textContent=heading.textContent.replace(/(?:current|recorded|archived) action:/g,'archived action:').replace('Conditional later BUY:','Archived conditional quantities (not current orders):');
     profile.dataset.currentRuleCertified='false';
    }
    if(old!=null&&Math.abs(old-units)>1e-9)f.set('change','Pending recalculation');
-   const summary=profile.querySelector(':scope > summary');if(summary){const fresh=validated&&inventoryMatches&&baskets[scope]?.[policy]?.current_rule_certified===true;summary.textContent=summary.textContent.replace(fresh?'recorded action:':'current action:',fresh?'current action:':'archived action:');summary.textContent=summary.textContent.replace(/ \| held now:.*$/,'');summary.textContent=summary.textContent.replace('Conditional later BUY:','Archived conditional quantities (not current orders):');summary.textContent+=' | held now: '+units+' units'}
+   const summary=profile.querySelector(':scope > summary');if(summary){const fresh=validated&&inventoryMatches;summary.textContent=summary.textContent.replace(/(?:current|recorded|archived) action:/g,fresh?'model action:':'archived action:');summary.textContent=summary.textContent.replace(/ \| held now:.*$/,'');summary.textContent=summary.textContent.replace(/(?:Conditional later BUY:|Archived conditional quantities \(not current orders\):)/g,fresh?'Conditional model BUY:':'Archived conditional quantities (not current orders):');summary.textContent+=' | held now: '+units+' units'}
   }
   return result;
  };
+ function selectionScope(){
+  const filters=document.querySelector('.profile-filters');if(!filters)return;
+  let note=document.getElementById('profile-selection-scope');if(!note){note=document.createElement('p');note.id='profile-selection-scope';note.setAttribute('role','status');filters.after(note)}
+  const model=document.querySelector('input[name="portfolio-scope"]:checked')?.value,policy=document.querySelector('input[name="sale-policy"]:checked')?.value;
+  note.textContent=model==='CURRENT'?'Current: only your '+Object.values(holdings.units).filter(q=>q>0).length+' confirmed shares/fund positions. No proposed trades.':'Viewing '+model+' / '+policy+' model allocations. Assets with held now: 0 are model candidates, not your holdings. Select Current to show only your confirmed positions.';
+ }
+ document.addEventListener('change',e=>{if(e.target.matches('input[name="portfolio-scope"],input[name="sale-policy"]'))queueMicrotask(selectionScope)});
  function currentNetSD(){
   document.querySelectorAll('.actual-current-netsd').forEach(e=>e.remove());
   if(document.querySelector('input[name="portfolio-scope"]:checked')?.value!=='CURRENT'||!historical)return;
   const context=historical.contexts[selectedHistory()],score=context.assets.Current,host=document.querySelector('.current-portfolio-composition');if(!host)return;
-  const p=document.createElement('p');p.className='actual-current-netsd';p.textContent='Confirmed Current portfolio historical netSD: '+score.netSD.toFixed(6)+' ('+selectedHistory()+', OUT '+score.OUT+', IN '+score.IN+', D '+score.D+'). Uses all '+Object.values(holdings.units).filter(q=>q>0).length+' confirmed holdings, including '+holdings.units.TAL1T+' TAL1T,117 VLP and5.491688 PFE, valued at the latest verified quotes. Invested-holdings returns exclude cash; '+context.observations+' training observations. This is not terminal scenario-tree netSD and does not represent reoptimised orders.';host.append(p);
+  const p=document.createElement('p');p.className='actual-current-netsd';p.textContent='Confirmed Current portfolio historical netSD: '+score.netSD.toFixed(6)+' ('+selectedHistory()+', OUT '+score.OUT+', IN '+score.IN+', D '+score.D+'). Uses all '+Object.values(holdings.units).filter(q=>q>0).length+' confirmed holdings, including '+holdings.units.TAL1T+' TAL1T, '+holdings.units.VLP1L+' VLP and '+holdings.units['US:PFE']+' PFE, valued at the latest verified quotes. Invested-holdings returns exclude cash; '+context.observations+' training observations. This is not terminal scenario-tree netSD and does not represent reoptimised orders.';host.append(p);
  }
  document.addEventListener('change',e=>{if(e.target.matches('input[name="portfolio-scope"],input[name="sale-policy"],select[name="profile-history-regime"]'))queueMicrotask(currentNetSD)});
  function initialise(){
@@ -89,7 +98,7 @@
    for(const e of [...section.children]){if(e.matches('.stock-profile')&&e.compareDocumentPosition(filters)&Node.DOCUMENT_POSITION_FOLLOWING)heading.after(e)}
    const style=document.createElement('style');style.textContent='#profile-supporting-information{margin:.45rem 0;font-size:.88rem}#profile-supporting-information>summary{font-weight:400}#selected-model-conditions{font-size:.82rem;padding:.2rem;margin:.25rem 0}#selected-model-conditions summary,#selected-model-conditions summary strong{font-weight:400!important;font-size:.82rem}#selected-model-conditions p{margin:.3rem 0;line-height:1.4}#profile-assets-heading{font-size:1rem;margin:.9rem 0 .4rem}';document.head.append(style);
   }
-  const selected=document.querySelector('input[name="portfolio-scope"]:checked');selected?.dispatchEvent(new Event('change',{bubbles:true}));
+  const selected=document.querySelector('input[name="portfolio-scope"]:checked');selected?.dispatchEvent(new Event('change',{bubbles:true}));selectionScope();
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initialise);else initialise();
 })();
