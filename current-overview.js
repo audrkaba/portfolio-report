@@ -26,7 +26,7 @@ function renderComposition(rows=compositionRows){
   const changes=periods.map(k=>{
    if(!items.length||items.some(r=>!Number.isFinite(r.changes?.[k])||r.changes[k]<=-1))return '—';
    const baseline=items.reduce((v,r)=>v+r.value_EUR/(1+r.changes[k]),0);
-   if(k==='since_last_buy'&&baseline>0)return '<span class="co-acquisition-inline">'+changeCell(value/baseline-1)+' <small>'+eur(value-baseline)+'</small></span>';
+   if(k==='since_last_buy'&&baseline>0)return changeCell(value/baseline-1);
    return baseline>0?changeCell(value/baseline-1):'—';
   });
   const cost=items.length&&items.every(r=>Number.isFinite(r.cost_basis_EUR))?items.reduce((sum,r)=>sum+r.cost_basis_EUR,0):null;
@@ -215,8 +215,8 @@ async function loadAcquisitionBasis(){
 function currentValueCell(value,cost){return '<span class="co-current-value">'+eur(value)+(Number.isFinite(cost)?' <span class="co-original-position-cost" title="Acquisition cost of remaining units">('+eur(cost)+')</span>':'')+'</span>';}
 function acquisitionCell(row){
  const ret=row.changes?.since_last_buy;if(ret==null)return changeCell(null);
- const gain=row.unrealised_gain_EUR,average=row.average_acquisition_price_EUR;
- return '<span class="co-acquisition-inline" title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+(gain==null?'':' <small>'+eur(gain)+'</small>')+'</span>';
+ const average=row.average_acquisition_price_EUR;
+ return '<span class="co-acquisition-inline" title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+'</span>';
 }
 async function load(){if(loaded)return loaded;loaded=(async()=>{const response=await fetch('current-overview.json',{cache:'no-store'});if(!response.ok)throw Error('Portfolio data HTTP'+response.status);data=await response.json();await loadAcquisitionBasis();setupPortfolioPicker();$('co-period').value=data.default_period||'1Y';await plotly();$('current-overview-price').replaceChildren();await render();})();return loaded;}
 root.addEventListener('toggle',()=>{if(root.open)load().then(render).catch(e=>{$('current-overview-price').textContent='Unable to load Current analytics: '+e.message;loaded=null;});});
