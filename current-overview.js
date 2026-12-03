@@ -29,7 +29,8 @@ function renderComposition(rows=compositionRows){
    if(k==='since_last_buy'&&baseline>0)return '<span class="co-acquisition-inline">'+changeCell(value/baseline-1)+' <small>'+eur(value-baseline)+'</small></span>';
    return baseline>0?changeCell(value/baseline-1):'—';
   });
-  return ['<strong>'+esc(label)+'</strong>','—','—',...changes,eur(value),kind==='invested'?pct(items.reduce((v,r)=>v+(r.weight||0),0)):'—','—'];
+  const cost=items.length&&items.every(r=>Number.isFinite(r.cost_basis_EUR))?items.reduce((sum,r)=>sum+r.cost_basis_EUR,0):null;
+  return ['<strong>'+esc(label)+'</strong>','—','—','—',...changes,currentValueCell(value,cost),kind==='invested'?pct(items.reduce((v,r)=>v+(r.weight||0),0)):'—','—'];
  };
  let invested=[];
  for(const [g,[label,predicate]] of groups.entries()){
@@ -41,12 +42,12 @@ function renderComposition(rows=compositionRows){
  }
  const account=raw.find(r=>r.asset==='CURRENT');
  if(account){
-  const cells=[...rows[raw.indexOf(account)]];cells[0]='<strong>Total account value</strong>';cells[8]='—';
-  if(account.partial_changes)for(const [i,k] of periods.entries())cells[i+3]='<span title="'+esc((account.change_notes?.[k]||'')+' Known value change: '+eur(account.change_amounts_EUR?.[k]))+'">'+changeCell(account.changes[k])+(account.changes[k]==null?'':'*')+'</span>';
+  const cells=[...rows[raw.indexOf(account)]];cells[0]='<strong>Total account value</strong>';cells[9]='—';
+  if(account.partial_changes)for(const [i,k] of periods.entries())cells[i+4]='<span title="'+esc((account.change_notes?.[k]||'')+' Known value change: '+eur(account.change_amounts_EUR?.[k]))+'">'+changeCell(account.changes[k])+(account.changes[k]==null?'':'*')+'</span>';
   add(cells,'co-grand-total');
  }
- const headings=['Asset','Units','Unit value, EUR','Day','Month','Year to date','Since last buy','Current value','Shares/funds weight','Quote date'];
- const widths=window.innerWidth<=500?[17,8,7,5,5,5,32,6,7,8]:[28,9,8,7,7,7,13,6,7,8];
+ const headings=['Asset','Units','Unit value, EUR','Initial unit value','Day','Month','Year to date','Since last buy','Current value','Shares/funds weight','Quote date'];
+ const widths=window.innerWidth<=500?[17,7,5,7,4,4,4,30,12,5,5]:[23,8,7,8,6,6,6,14,12,5,5];
  $('co-holdings').innerHTML=table(headings,output).replace('<table>','<table class="horizontal-summary-group co-composition-table"><colgroup>'+widths.map(w=>'<col style="width:'+w+'%">').join('')+'</colgroup>');
  $('co-holdings').querySelectorAll('tbody tr').forEach((tr,i)=>{tr.className=classes[i];});
 }
@@ -188,7 +189,7 @@ async function render(){
   }
   const compRows=data.composition.map(r=>{
     const name=r.asset==='CURRENT'?'<strong>Current portfolio</strong>':r.cash?'Cash — EUR':r.fixed_income?'<a class="co-fixed-income-link" href="#co-fi-'+esc(r.asset)+'">'+esc(r.asset+' — '+r.name)+'</a>':'<a class="co-asset-link" href="'+esc(data.profile_links[r.asset])+'">'+esc(r.asset+' — '+r.name)+'</a>';
-    return [name,r.units==null?'—':String(r.units),r.price_EUR==null?'—':Number(r.price_EUR).toFixed(4),...['day','month','YTD','since_last_buy'].map(k=>k==='since_last_buy'?acquisitionCell(r):changeCell(r.changes[k])),eur(r.value_EUR),pct(r.weight),r.date?'<time datetime="'+esc(r.date)+'" title="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'-'+r.date.slice(5,7))+'</time>':'—'];
+    return [name,r.units==null?'—':String(r.units),r.price_EUR==null?'—':Number(r.price_EUR).toFixed(4),r.average_acquisition_price_EUR==null?'—':Number(r.average_acquisition_price_EUR).toFixed(5).replace(/0+$/,'').replace(/\.$/,''),...['day','month','YTD','since_last_buy'].map(k=>k==='since_last_buy'?acquisitionCell(r):changeCell(r.changes[k])),currentValueCell(r.value_EUR,r.cost_basis_EUR),pct(r.weight),r.date?'<time datetime="'+esc(r.date)+'" title="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'-'+r.date.slice(5,7))+'</time>':'—'];
   });
   renderComposition(compRows);
   if($('co-maturity')?.open&&data.fixed_income_maturity){const m=data.fixed_income_maturity;await Plotly.react('current-overview-maturity',[line('Fixed-income principal',m.dates,m.principal_outstanding,'#b48328',{stackgroup:'principal',line:{color:'#b48328',shape:'hv'}}),line('Cash',m.dates,m.cash,'#34836c',{stackgroup:'principal',line:{color:'#34836c',shape:'hv'}})],{...layout('Scheduled principal conversion — no reinvestment assumed',310),yaxis:{title:{text:'Nominal principal and cash, EUR'},rangemode:'tozero'}},cfg);}
@@ -211,6 +212,7 @@ async function loadAcquisitionBasis(){
  }
  data.composition=basis.composition;data.acquisition_basis=basis;
 }
+function currentValueCell(value,cost){return '<span class="co-current-value">'+eur(value)+(Number.isFinite(cost)?' <span class="co-original-position-cost" title="Acquisition cost of remaining units">('+eur(cost)+')</span>':'')+'</span>';}
 function acquisitionCell(row){
  const ret=row.changes?.since_last_buy;if(ret==null)return changeCell(null);
  const gain=row.unrealised_gain_EUR,average=row.average_acquisition_price_EUR;
