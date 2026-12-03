@@ -2,13 +2,13 @@
 'use strict';
 let active=null;
 const height=(plot,normal)=>plot.closest('dialog.frontier-expanded')?Math.max(260,innerHeight-130):normal;
-function attach(panel,resize){
+function attach(panel,resize,title='Expanded interactive chart'){
  if(panel.dataset.frontierExpand)return;panel.dataset.frontierExpand='yes';
  const button=document.createElement('button');button.type='button';button.className='frontier-expand';button.textContent='Expand chart';button.setAttribute('aria-haspopup','dialog');panel.prepend(button);
  button.addEventListener('click',()=>{
   if(active)active.close();
   const placeholder=document.createComment('Frontier chart position');panel.before(placeholder);
-  const dialog=document.createElement('dialog');dialog.className='frontier-expanded';dialog.setAttribute('aria-label','Expanded interactive frontier chart');
+  const dialog=document.createElement('dialog');dialog.className='frontier-expanded';dialog.setAttribute('aria-label',title);
   const close=document.createElement('button');close.type='button';close.className='frontier-close';close.textContent='Close expanded chart (Esc)';
   const content=document.createElement('div');content.className='frontier-expanded-content';dialog.append(close,content);document.body.append(dialog);content.append(panel);button.hidden=true;
   const oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
