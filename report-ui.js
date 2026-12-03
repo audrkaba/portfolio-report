@@ -705,35 +705,42 @@ initialise();
 
 // Each baseline retains its fitted path. Only the explicit regime models react
 // to a changed initial state; no arbitrary drift adjustment is applied.
-// Preserve source cells, but display forecast records as compact column groups.
+// One transposed table per forecast dataset; never split methods into batches.
 function layoutForecastTables(scope=document,force=false){
  for(const source of scope.querySelectorAll('.weekly-forecast table:not(.forecast-transposed)')){
   const rows=[...(source.tBodies[0]?.rows||[])],heads=[...(source.tHead?.rows[0]?.cells||[])];
-  if(!rows.length||!heads.length||rows.some(r=>r.cells.length!==heads.length))continue;
-  const width=source.parentElement.getBoundingClientRect().width||innerWidth;
-  const batch=Math.max(1,Math.min(3,Math.floor((width-150)/140)));
-  const signature=JSON.stringify([batch,rows.map(r=>[...r.cells].map(c=>c.textContent))]);
+  if(!heads.length||rows.some(r=>r.cells.length!==heads.length))continue;
+  const signature=JSON.stringify([heads.map(h=>h.textContent),rows.map(r=>[...r.cells].map(c=>c.textContent))]);
   if(!force&&source.dataset.forecastLayout===signature)continue;
   source.nextElementSibling?.classList.contains('forecast-transposed-groups')&&source.nextElementSibling.remove();
-  const groups=document.createElement('div');groups.className='forecast-transposed-groups';
-  for(let start=0;start<rows.length;start+=batch){
-   const selected=rows.slice(start,start+batch),table=document.createElement('table');table.className='research-table horizontal-summary-group forecast-transposed';
-   const h=table.createTHead().insertRow();h.append(Object.assign(document.createElement('th'),{textContent:'Measure'}));
-   for(const row of selected){const c=document.createElement('th');c.scope='col';c.textContent=row.cells[0].textContent;h.append(c);}
-   const body=table.createTBody();
-   for(let j=1;j<heads.length;j++){
-    const row=body.insertRow(),label=document.createElement('th');label.scope='row';label.textContent=heads[j].textContent.trim().replaceAll('_',' ');row.append(label);
-    for(const original of selected){const c=row.insertCell();c.textContent=original.cells[j].textContent;}
-   }
-   groups.append(table);
+  const wrap=document.createElement('div');wrap.className='forecast-transposed-groups';wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Forecast comparison table; scroll horizontally to compare all columns');
+  const table=document.createElement('table');table.className='research-table horizontal-summary-group forecast-transposed';table.style.setProperty('--forecast-table-width',(180+84*rows.length)+'px');
+  const columns=document.createElement('colgroup');for(let i=0;i<=rows.length;i++){const col=document.createElement('col');col.style.width=(i?84:180)+'px';columns.append(col)}table.append(columns);
+  const header=table.createTHead().insertRow(),corner=document.createElement('th');corner.scope='col';corner.textContent='Measure';header.append(corner);
+  for(const original of rows){const th=document.createElement('th');th.scope='col';th.textContent=original.cells[0].textContent;th.dataset.method=original.dataset.method||'';header.append(th)}
+  const body=table.createTBody();
+  if(!rows.length){const caption=table.createCaption();caption.textContent='No methods selected.'}
+  else for(let j=1;j<heads.length;j++){
+   const row=body.insertRow(),label=document.createElement('th');label.scope='row';label.textContent=heads[j].textContent.trim().replaceAll('_',' ');row.append(label);
+   for(const original of rows){const cell=row.insertCell();for(const node of original.cells[j].childNodes)cell.append(node.cloneNode(true))}
   }
-  source.hidden=true;source.classList.add('horizontal-summary-group','forecast-orientation-source');source.classList.remove('fit-stacked');source.after(groups);source.dataset.forecastLayout=signature;
+  wrap.append(table);source.hidden=true;source.classList.add('horizontal-summary-group','forecast-orientation-source');source.classList.remove('fit-stacked');source.after(wrap);source.dataset.forecastLayout=signature;
  }
 }
 if(!document.getElementById('forecast-transposed-style')){
- const style=document.createElement('style');style.id='forecast-transposed-style';style.textContent='.forecast-orientation-source[hidden]{display:none!important}.weekly-forecast .forecast-transposed{display:table!important;width:100%!important;table-layout:fixed!important;margin:.6rem 0;border-collapse:collapse}.weekly-forecast .forecast-transposed :is(thead,tbody){position:static!important;display:table-row-group!important}.weekly-forecast .forecast-transposed tr{display:table-row!important}.weekly-forecast .forecast-transposed :is(th,td){display:table-cell!important;width:auto!important;white-space:normal!important;overflow-wrap:anywhere!important;writing-mode:horizontal-tb!important;transform:none!important;padding:.35rem!important;font-size:.78rem!important;vertical-align:top}.weekly-forecast .forecast-transposed tbody th{width:36%!important}.weekly-forecast .forecast-transposed :is(th,td)::before{display:none!important}';document.head.append(style);
+ const style=document.createElement('style');style.id='forecast-transposed-style';style.textContent=`
+ .forecast-orientation-source[hidden]{display:none!important}
+ .weekly-forecast .forecast-transposed-groups{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;margin:.6rem 0}
+ .weekly-forecast .forecast-transposed{display:table!important;width:var(--forecast-table-width)!important;min-width:100%;table-layout:fixed!important;margin:0!important;border-collapse:separate;border-spacing:0}
+ .weekly-forecast .forecast-transposed :is(thead,tbody){position:static!important;display:table-row-group!important}
+ .weekly-forecast .forecast-transposed tr{display:table-row!important}
+ .weekly-forecast .forecast-transposed :is(th,td){display:table-cell!important;max-width:none!important;white-space:normal!important;overflow-wrap:anywhere!important;padding:.35rem!important;font-size:.78rem!important;vertical-align:middle}
+ .weekly-forecast .forecast-transposed thead th:not(:first-child){writing-mode:vertical-rl!important;transform:rotate(180deg)!important;height:230px!important;text-align:left!important;width:84px!important}
+ .weekly-forecast .forecast-transposed thead th:first-child,.weekly-forecast .forecast-transposed tbody th{writing-mode:horizontal-tb!important;transform:none!important;width:180px!important;position:sticky!important;left:0;background:#fff;z-index:1;text-align:left!important}
+ .weekly-forecast .forecast-transposed td{writing-mode:horizontal-tb!important;transform:none!important;text-align:right}
+ .weekly-forecast .forecast-transposed :is(th,td)::before{display:none!important}
+ `;document.head.append(style);
  document.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open&&e.target.closest('.weekly-forecast'))requestAnimationFrame(()=>layoutForecastTables(e.target.closest('.weekly-forecast')));},true);
- let timer;window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(()=>layoutForecastTables(),200)});
 }
 
 // Each baseline retains its fitted path. Only the explicit regime models react
