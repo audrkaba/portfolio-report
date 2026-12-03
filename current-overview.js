@@ -47,7 +47,7 @@ function renderComposition(rows=compositionRows){
   add(cells,'co-grand-total');
  }
  const headings=['Asset','Units','Unit value, EUR','Initial unit value','Day','Month','Year to date','Since last buy','Current value (initial value)','Shares/funds weight','Quote date'];
- const widths=window.innerWidth<=500?[23,9,8,10,5,5,5,5,18,6,6]:[26,8,8,9,6,6,6,6,15,5,5];
+ const widths=window.innerWidth<=500?[19,8,7,9,5,5,5,5,28,5,4]:[22,7,7,8,6,6,6,6,24,4,4];
  $('co-holdings').innerHTML=table(headings,output).replace('<table>','<table class="horizontal-summary-group co-composition-table"><colgroup>'+widths.map(w=>'<col style="width:'+w+'%">').join('')+'</colgroup>');
  $('co-holdings').querySelectorAll('tbody tr').forEach((tr,i)=>{tr.className=classes[i];});
 }
