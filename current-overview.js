@@ -26,6 +26,7 @@ function renderComposition(rows=compositionRows){
   const changes=periods.map(k=>{
    if(!items.length||items.some(r=>!Number.isFinite(r.changes?.[k])||r.changes[k]<=-1))return '—';
    const baseline=items.reduce((v,r)=>v+r.value_EUR/(1+r.changes[k]),0);
+   if(k==='since_last_buy'&&baseline>0)return changeCell(value/baseline-1)+'<br><small>'+eur(value-baseline)+'</small>';
    return baseline>0?changeCell(value/baseline-1):'—';
   });
   return ['<strong>'+esc(label)+'</strong>','—','—',...changes,eur(value),kind==='invested'?pct(items.reduce((v,r)=>v+(r.weight||0),0)):'—','—'];
@@ -197,6 +198,17 @@ async function render(){
 }
 async function loadAcquisitionBasis(){
  const response=await fetch('current-cost-basis.json',{cache:'no-store'});if(!response.ok)throw Error('Acquisition basis HTTP '+response.status);const basis=await response.json();
+ const quoteResponse=await fetch('watch-latest-quotes.json',{cache:'no-store'});if(quoteResponse.ok){
+  const watch=await quoteResponse.json();
+  for(const row of basis.composition){
+   if(!basis.positions[row.asset])continue;const quote=watch.prices?.[row.asset];if(!(quote?.price_EUR>0)||quote.date<row.date)continue;
+   const oldPrice=row.price_EUR;
+   for(const key of ['day','month','YTD'])row.changes[key]=quote.date===row.date&&Number.isFinite(row.changes[key])?quote.price_EUR/(oldPrice/(1+row.changes[key]))-1:null;
+   row.price_EUR=quote.price_EUR;row.date=quote.date;row.value_EUR=row.units*row.price_EUR;row.unrealised_gain_EUR=row.value_EUR-row.cost_basis_EUR;row.changes.since_last_buy=row.value_EUR/row.cost_basis_EUR-1;
+  }
+  const invested=basis.composition.filter(r=>basis.positions[r.asset]);const total=invested.reduce((sum,r)=>sum+r.value_EUR,0);for(const row of invested)row.weight=row.value_EUR/total;
+  const account=basis.composition.find(r=>r.asset==='CURRENT');if(account)account.value_EUR=basis.composition.filter(r=>r.asset!=='CURRENT').reduce((sum,r)=>sum+r.value_EUR,0);
+ }
  data.composition=basis.composition;data.acquisition_basis=basis;
 }
 function acquisitionCell(row){
