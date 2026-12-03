@@ -919,6 +919,7 @@ window.renderSelectedPortfolioSensitivity=function(profile,scope,policy){
 };
 
  const profileRenderKeys=new WeakMap();
+ const policyActivity=JSON.parse(document.getElementById('asset-policy-activity-data')?.textContent||'{}');
  window.updateSelectedPortfolioProfile=function(profile,scope,policy){
   window.renderSelectedPortfolioSensitivity?.(profile,scope,policy);
   const renderKey=JSON.stringify([scope,policy,historyKey()]);
@@ -943,11 +944,13 @@ window.renderSelectedPortfolioSensitivity=function(profile,scope,policy){
   }
   modes.ALL=[...allModes];modes.ANY=[...purchaseModes];if(purchaseModes.size)scopes.add('ANY');
   profile.dataset.saleMembership=JSON.stringify(modes);profile.dataset.portfolioScopes=[...scopes].join(' ');
-  const cases=data[scope]?Object.entries(data[scope]).filter(([key])=>policy==='ALL'||policy===key).map(([key,basket])=>[scope,key,basket]):(scope==='ANY'||scope==='ALL')?Object.entries(data).flatMap(([model,cases])=>Object.entries(cases).filter(([key,b])=>(policy==='ALL'||policy===key)&&(scope==='ANY'?hasPurchase(b):(Number(b.rows.find(z=>z.asset===asset)?.units)>1e-8||Number(b.future_purchases?.[asset]?.total_maximum)>1e-8))).map(([key,b])=>[model,key,b])):[];
+  const cases=data[scope]?Object.entries(data[scope]).filter(([key])=>policy==='ALL'||policy===key).map(([key,basket])=>[scope,key,basket]):(scope==='ANY'||scope==='ALL')?Object.entries(data).flatMap(([model,cases])=>Object.entries(cases).filter(([key,b])=>(policy==='ALL'||policy===key)&&(scope==='ANY'?hasPurchase(b):(Math.abs(Number(b.rows.find(z=>z.asset===asset)?.units??0)-currentHolding(asset,b))>1e-8||Number(b.rows.find(z=>z.asset===asset)?.units)>1e-8||Number(b.future_purchases?.[asset]?.total_maximum)>1e-8||!!policyActivity.models?.[model]?.[key]?.assets[asset]))).map(([key,b])=>[model,key,b])):[];
   const plans=cases.map(([model,key,basket])=>{
    const selected=basket.rows.find(z=>z.asset===asset),target=selected?.units??0,change=Number((target-current).toFixed(6));
    return {model,key,target,change,weight:selected?.weight??0,value:selected?.value??0,decision:change>0?'BUY':change<0?'SELL':'HOLD',impact:evaluation(model,key)?.changes[asset],future:basket.future_purchases?.[asset]};
   });
+  for(const plan of plans){const tree=policyActivity.models?.[plan.model]?.[plan.key];plan.activity=tree?.assets[asset];plan.relevant=tree?!!plan.activity:(Math.abs(plan.change)>1e-8||Number(plan.future?.total_maximum)>1e-8);}
+  const relevantPlans=plans.filter(p=>p.relevant);
   const consensus=field=>plans.length>0&&plans.every(z=>z[field]===plans[0][field])?plans[0][field]:null;
   const target=consensus('target'),change=consensus('change'),weight=consensus('weight');
   setCell('current units',current);setCell('target units',target??'\u2014');setCell('change',change??'\u2014');setCell('weight %',weight==null?'\u2014':(100*weight).toFixed(2)+'%');
@@ -960,23 +963,26 @@ window.renderSelectedPortfolioSensitivity=function(profile,scope,policy){
   const intro=document.createElement('p');intro.className='profile-context-note';
   intro.textContent='Portfolio: '+(data[scope]?scope:scope==='ALL'?'All instruments':'Any portfolio')+'; policy: '+(policy==='ALL'?'Sale and No-sale':policy==='SALE'?'Sale':'No-sale')+'; history: '+(context?.label||'Full history')+(context?' ('+context.observations+' observations)':'')+'.';notes.append(intro);
   if(scope==='ANY'){const p=document.createElement('p');p.className='profile-any-purchase-explanation';p.textContent='This filter includes only assets with a positive additional purchase in at least one model under the selected sale policy, initially or later in its scenario tree. It does not combine model orders. A zero initial quantity can mean conditional later purchases; the exact stage quantities are listed below. Different model quantities have no single common target, so the table shows a dash.';notes.append(p);}
-  if(plans.length){
-   for(const plan of plans){
-    const prefix=(scope==='ANY'||scope==='ALL'?plan.model+' / ':'')+(plan.key==='SALE'?'Sale':'No-sale');
-    const p=document.createElement('p');p.className='profile-policy-note';p.dataset.model=plan.model;p.dataset.policy=plan.key;p.dataset.targetUnits=plan.target;p.dataset.changeUnits=plan.change;p.dataset.decision=plan.decision;
-    p.textContent=prefix+': initial target '+plan.target+' units; '+(plan.change>0?'BUY '+plan.change+' additional units':plan.change<0?'SELL '+Math.abs(plan.change)+' units':'no initial purchase (0 additional units)')+'; weight '+(100*plan.weight).toFixed(2)+'%; decision '+plan.decision+'.';
-    if(plan.impact){const e=plan.impact;p.dataset.tradeNetsdDelta=e.delta;p.dataset.portfolioNetsd=e.portfolio_netSD;
-     p.textContent+=' Current netSD before this trade '+fmt(e.before_netSD)+'; after this trade '+fmt(e.after_netSD)+'; change '+signed(e.delta)+'. Portfolio netSD '+fmt(e.portfolio_netSD)+'; without this asset '+fmt(e.without_asset_netSD)+'; change on removal '+signed(e.removal_delta)+'.';}
-    notes.append(p);
-    if((plan.future?.total_maximum??0)>0){
-     const future=document.createElement('p');future.className='profile-future-purchases';future.dataset.model=plan.model;future.dataset.policy=plan.key;future.dataset.commonFutureUnits=plan.future.total_minimum;
-     future.textContent=prefix+' — conditional LATER BUY, additional units: '+plan.future.stages.filter(s=>Number(s.maximum)>1e-8).map(s=>`Stage ${s.stage} (${s.date}): ${s.minimum}–${s.maximum} units (common to all ${s.nodes} stage scenarios: ${s.minimum} units)`).join('; ')+`. Cumulative later gross purchases on a complete scenario path: ${plan.future.total_minimum}–${plan.future.total_maximum} additional units (common to all complete paths: ${plan.future.total_minimum} units). These are conditional future quantities, not an instruction to buy them now.`;
-     notes.append(future);
+  if(relevantPlans.length){
+   const detail=document.createElement('details');detail.className='profile-policy-details';detail.open=false;const summary=document.createElement('summary');summary.textContent='Saved model trades and portfolio impact ('+relevantPlans.length+' plans)';detail.append(summary);notes.append(detail);
+   for(const plan of relevantPlans){
+    const policyName=plan.key==='SALE'?'Sale':plan.key==='NO_INITIAL_SALES'?'No initial non-US sales':'No-sale',prefix=plan.model+' / '+policyName;
+    const signedInitial=plan.activity?.initial_signed_units??plan.change,initialTarget=plan.activity?.initial_target_units??plan.target;
+    const units=v=>String(Number(Number(v).toFixed(8)));
+    const p=document.createElement('p');p.className='profile-policy-note';p.dataset.model=plan.model;p.dataset.policy=plan.key;p.dataset.targetUnits=initialTarget;p.dataset.changeUnits=signedInitial;p.dataset.decision=signedInitial>0?'BUY':signedInitial<0?'SELL':'HOLD';
+    p.textContent=prefix+': saved initial target '+units(initialTarget)+' units; '+(signedInitial>0?'initial BUY '+units(signedInitial)+' additional units':signedInitial<0?'initial SELL '+units(-signedInitial)+' units':'initial HOLD; trading occurs only in later conditional stages')+'; initial weight '+(100*plan.weight).toFixed(2)+'%.';
+    if(plan.impact&&Math.abs(signedInitial)>1e-8){const e=plan.impact;p.dataset.tradeNetsdDelta=e.delta;p.dataset.portfolioNetsd=e.portfolio_netSD;p.textContent+=' Initial-trade historical diagnostic: Current netSD before '+fmt(e.before_netSD)+'; after '+fmt(e.after_netSD)+'; change '+signed(e.delta)+'. Saved portfolio netSD '+fmt(e.portfolio_netSD)+'; without this asset '+fmt(e.without_asset_netSD)+'; change on removal '+signed(e.removal_delta)+'.';}
+    detail.append(p);
+    if(plan.activity?.later.length){
+     const later=document.createElement('p');later.className='profile-future-trades';later.dataset.model=plan.model;later.dataset.policy=plan.key;
+     later.textContent=prefix+' ? conditional later trades: '+plan.activity.later.map(stage=>'Session '+stage.step+': '+[stage.buy_nodes?'BUY '+units(stage.buy_minimum)+'?'+units(stage.buy_maximum)+' units ('+stage.buy_nodes+'/'+stage.nodes+' nodes)':'',stage.sell_nodes?'SELL '+units(stage.sell_minimum)+'?'+units(stage.sell_maximum)+' units ('+stage.sell_nodes+'/'+stage.nodes+' nodes)':''].filter(Boolean).join('; ')).join('. ')+'. Quantities are per decision node, not cumulative orders; branches are alternatives. These saved quantities are conditional, not instructions to trade now.';
+     detail.append(later);
+    }else if(Number(plan.future?.total_maximum)>1e-8){
+     const later=document.createElement('p');later.className='profile-future-purchases';later.dataset.model=plan.model;later.dataset.policy=plan.key;later.textContent=prefix+' ? conditional later BUY: '+plan.future.stages.filter(s=>Number(s.maximum)>1e-8).map(s=>'Stage '+s.stage+' ('+s.date+'): '+units(s.minimum)+'?'+units(s.maximum)+' units').join('; ')+'. Saved conditional quantities, not instructions to buy now.';detail.append(later);
     }
    }
-   if(target==null||weight==null){const p=document.createElement('p');p.className='profile-policy-help';p.textContent='The selected plans differ. The table shows a dash where one value cannot represent all plans; exact quantities for each model and sale policy are listed above. Select one portfolio and policy for a single initial target.';notes.append(p);}
-  }else{const p=document.createElement('p');p.textContent='Select a portfolio and policy to display its target quantities. The table retains the common instrument fields.';notes.append(p);}
-  if(diagnostic){const p=document.createElement('p');p.className='regime-asset-impact';p.textContent='Standardised addition: Current netSD '+fmt(diagnostic.current_netSD)+'; after adding '+diagnostic.add_units+' units (EUR '+diagnostic.add_value_EUR.toFixed(2)+') '+fmt(diagnostic.after_add_netSD)+'; change '+signed(diagnostic.add_delta)+'. Hypothetical diagnostic, not an executable order.';notes.append(p);}
+  }
+  if(diagnostic){const detail=document.createElement('details');detail.className='profile-hypothetical-details';detail.innerHTML='<summary>Hypothetical asset-only sensitivity</summary>';notes.append(detail);const p=document.createElement('p');p.className='regime-asset-impact';p.textContent='Standardised addition: Current netSD '+fmt(diagnostic.current_netSD)+'; after adding '+diagnostic.add_units+' units (EUR '+diagnostic.add_value_EUR.toFixed(2)+') '+fmt(diagnostic.after_add_netSD)+'; change '+signed(diagnostic.add_delta)+'. Hypothetical diagnostic, not an executable order.';detail.append(p);}
   const metricNote=document.createElement('p');metricNote.className='profile-metric-scope-note';metricNote.textContent='Individual netSD, OUT and IN use the selected history. Rachev and Sortino in the table use the full training sample; technical indicators use the latest price history. A red attractiveness score fails your EUR 1,000 weekly market-turnover minimum; open the score for its liquidity breakdown. Portfolio sensitivity follows the selected portfolio, policy and history; the original Stochastic reference diagnostics are separately labelled.';notes.append(metricNote);
   // Section 1.1 displays the initial allocation. Possible later purchases are
   // explanatory notes, not an initial update and must not admit HOLD rows.
