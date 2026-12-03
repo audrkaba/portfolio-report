@@ -26,7 +26,7 @@ function renderComposition(rows=compositionRows){
   const changes=periods.map(k=>{
    if(!items.length||items.some(r=>!Number.isFinite(r.changes?.[k])||r.changes[k]<=-1))return '—';
    const baseline=items.reduce((v,r)=>v+r.value_EUR/(1+r.changes[k]),0);
-   if(k==='since_last_buy'&&baseline>0)return changeCell(value/baseline-1)+'<br><small>'+eur(value-baseline)+'</small>';
+   if(k==='since_last_buy'&&baseline>0)return '<span class="co-acquisition-inline">'+changeCell(value/baseline-1)+' <small>'+eur(value-baseline)+'</small></span>';
    return baseline>0?changeCell(value/baseline-1):'—';
   });
   return ['<strong>'+esc(label)+'</strong>','—','—',...changes,eur(value),kind==='invested'?pct(items.reduce((v,r)=>v+(r.weight||0),0)):'—','—'];
@@ -45,8 +45,8 @@ function renderComposition(rows=compositionRows){
   if(account.partial_changes)for(const [i,k] of periods.entries())cells[i+3]='<span title="'+esc((account.change_notes?.[k]||'')+' Known value change: '+eur(account.change_amounts_EUR?.[k]))+'">'+changeCell(account.changes[k])+(account.changes[k]==null?'':'*')+'</span>';
   add(cells,'co-grand-total');
  }
- const headings=['Asset','Units','Unit value, EUR','Day','Month','Year to date','Since last buy','Value, EUR','Shares/funds weight','Quote date'];
- const widths=[28,9,8,7,7,7,7,12,7,8];
+ const headings=['Asset','Units','Unit value, EUR','Day','Month','Year to date','Since last buy','Current value','Shares/funds weight','Quote date'];
+ const widths=window.innerWidth<=500?[17,8,7,5,5,5,32,6,7,8]:[28,9,8,7,7,7,13,6,7,8];
  $('co-holdings').innerHTML=table(headings,output).replace('<table>','<table class="horizontal-summary-group co-composition-table"><colgroup>'+widths.map(w=>'<col style="width:'+w+'%">').join('')+'</colgroup>');
  $('co-holdings').querySelectorAll('tbody tr').forEach((tr,i)=>{tr.className=classes[i];});
 }
@@ -214,7 +214,7 @@ async function loadAcquisitionBasis(){
 function acquisitionCell(row){
  const ret=row.changes?.since_last_buy;if(ret==null)return changeCell(null);
  const gain=row.unrealised_gain_EUR,average=row.average_acquisition_price_EUR;
- return '<span title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+(gain==null?'':'<br><small>'+eur(gain)+'</small>')+'</span>';
+ return '<span class="co-acquisition-inline" title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+(gain==null?'':' <small>'+eur(gain)+'</small>')+'</span>';
 }
 async function load(){if(loaded)return loaded;loaded=(async()=>{const response=await fetch('current-overview.json',{cache:'no-store'});if(!response.ok)throw Error('Portfolio data HTTP'+response.status);data=await response.json();await loadAcquisitionBasis();setupPortfolioPicker();$('co-period').value=data.default_period||'1Y';await plotly();$('current-overview-price').replaceChildren();await render();})();return loaded;}
 root.addEventListener('toggle',()=>{if(root.open)load().then(render).catch(e=>{$('current-overview-price').textContent='Unable to load Current analytics: '+e.message;loaded=null;});});
