@@ -47,7 +47,7 @@ function renderComposition(rows=compositionRows){
   add(cells,'co-grand-total');
  }
  const headings=['Asset','Units','Unit value, EUR','Initial unit value','Day','Month','Year to date','Since last buy','Current value (initial value)','Shares/funds weight','Quote date'];
- const widths=window.innerWidth<=500?[17,7,5,7,4,4,4,30,12,5,5]:[23,8,7,8,6,6,6,14,12,5,5];
+ const widths=window.innerWidth<=500?[23,9,8,10,5,5,5,5,18,6,6]:[26,8,8,9,6,6,6,6,15,5,5];
  $('co-holdings').innerHTML=table(headings,output).replace('<table>','<table class="horizontal-summary-group co-composition-table"><colgroup>'+widths.map(w=>'<col style="width:'+w+'%">').join('')+'</colgroup>');
  $('co-holdings').querySelectorAll('tbody tr').forEach((tr,i)=>{tr.className=classes[i];});
 }
@@ -216,7 +216,7 @@ function currentValueCell(value,cost){return '<span class="co-current-value">'+e
 function acquisitionCell(row){
  const ret=row.changes?.since_last_buy;if(ret==null)return changeCell(null);
  const average=row.average_acquisition_price_EUR;
- return '<span class="co-acquisition-inline" title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+'</span>';
+ return '<span class="co-acquisition-percent" title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+'</span>';
 }
 async function load(){if(loaded)return loaded;loaded=(async()=>{const response=await fetch('current-overview.json',{cache:'no-store'});if(!response.ok)throw Error('Portfolio data HTTP'+response.status);data=await response.json();await loadAcquisitionBasis();setupPortfolioPicker();$('co-period').value=data.default_period||'1Y';await plotly();$('current-overview-price').replaceChildren();await render();})();return loaded;}
 root.addEventListener('toggle',()=>{if(root.open)load().then(render).catch(e=>{$('current-overview-price').textContent='Unable to load Current analytics: '+e.message;loaded=null;});});
