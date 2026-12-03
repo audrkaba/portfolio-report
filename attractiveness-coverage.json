@@ -1,7 +1,7 @@
 {
-  "checked_UTC": "2026-12-02T09:23:49.739094+00:00",
-  "score_snapshot": "2026-12-02T09:21:22.229783+00:00",
-  "source_snapshot_generated_at": "2026-12-01T22:00:10.475543+00:00",
+  "checked_UTC": "2026-12-03T07:04:31.990365+00:00",
+  "score_snapshot": "2026-12-03T07:03:33.347380+00:00",
+  "source_snapshot_generated_at": "2026-12-02T09:21:22.229783+00:00",
   "market_data_refreshed": false,
   "weights": {
     "valuation": 0.4,
@@ -1845,22 +1845,22 @@
       "asset": "US_AAPL",
       "name": "Apple Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 52.39048006934152,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 40.2616992229825,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         }
       }
     },
@@ -1868,22 +1868,22 @@
       "asset": "US_ABBV",
       "name": "AbbVie Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 27.712706673750844,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 50.368782527893956,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         }
       }
     },
@@ -1891,22 +1891,22 @@
       "asset": "US_AMAT",
       "name": "Applied Materials, Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 66.4757196568039,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 52.642918256764304,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         }
       }
     },
@@ -1914,22 +1914,22 @@
       "asset": "US_AMD",
       "name": "ADVANCED MICRO DEVICES INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 54.29033165439075,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 58.70151299830834,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         }
       }
     },
@@ -1937,22 +1937,22 @@
       "asset": "US_AMT",
       "name": "AMERICAN TOWER CORP /MA/",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 54.45634021056916,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 51.99958843393861,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 7,
-          "scored": false
+          "valid_peers": 4,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -1960,22 +1960,22 @@
       "asset": "US_AMZN",
       "name": "AMAZON COM INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 60.651621291506,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 37.74983831503006,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
-          "scored": false
+          "valid_peers": 4,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 3,
+          "scored": true
         }
       }
     },
@@ -1983,22 +1983,22 @@
       "asset": "US_APP",
       "name": "AppLovin Corporation",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 40.77970714060322,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 24.027517269190042,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 3,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 2,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2006,22 +2006,22 @@
       "asset": "US_AVGO",
       "name": "Broadcom Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 52.354278227131836,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 39.66769779205891,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         }
       }
     },
@@ -2029,22 +2029,22 @@
       "asset": "US_AXP",
       "name": "American Express Company",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 61.19430203832274,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 43.864681574976764,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 7,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2052,22 +2052,22 @@
       "asset": "US_BAC",
       "name": "Bank of America Corporation",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 46.63917048110499,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 56.16233299793831,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 7,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2075,22 +2075,22 @@
       "asset": "US_BRK_B",
       "name": "BERKSHIRE HATHAWAY INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 67.36573128961022,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 37.95643466616936,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 7,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2098,22 +2098,22 @@
       "asset": "US_CAT",
       "name": "CATERPILLAR INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 51.364583448145886,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 46.352317730606565,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -2121,22 +2121,22 @@
       "asset": "US_CB",
       "name": "Chubb Limited",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 63.516894357592996,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 33.69620073643756,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 7,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2144,22 +2144,22 @@
       "asset": "US_CEG",
       "name": "Constellation Energy Corp",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 38.91409074066826,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 50.233453821852514,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2167,22 +2167,22 @@
       "asset": "US_CNI",
       "name": "Canadian National Railway Company",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 57.647960992494994,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 23.64658944591671,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -2190,22 +2190,22 @@
       "asset": "US_COP",
       "name": "CONOCOPHILLIPS",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 49.49162483754715,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 34.37287936970178,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2213,22 +2213,22 @@
       "asset": "US_COST",
       "name": "COSTCO WHOLESALE CORP /NEW",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 44.789791627562614,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 35.34537497730471,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         }
       }
     },
@@ -2236,22 +2236,22 @@
       "asset": "US_CVS",
       "name": "CVS Health Corporation",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 64.98411955218808,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 58.67337061520547,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         }
       }
     },
@@ -2259,22 +2259,22 @@
       "asset": "US_CVX",
       "name": "CHEVRON CORP",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 43.010215206975914,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 38.43716248421228,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2282,22 +2282,22 @@
       "asset": "US_DE",
       "name": "Deere & Company",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 55.99359308302297,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 45.16849081411081,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -2305,22 +2305,22 @@
       "asset": "US_DIS",
       "name": "Walt Disney Co",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 60.4816885170685,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 23.16437710612655,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 3,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 2,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2328,22 +2328,22 @@
       "asset": "US_DUK",
       "name": "Duke Energy CORP",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 54.58397538363874,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 25.676198433488047,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2351,22 +2351,22 @@
       "asset": "US_ECL",
       "name": "Ecolab Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 42.7087151077238,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 31.55213648415468,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2374,22 +2374,22 @@
       "asset": "US_EQIX",
       "name": "EQUINIX INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 49.04090338462871,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 47.013599863690196,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 7,
-          "scored": false
+          "valid_peers": 4,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2397,22 +2397,22 @@
       "asset": "US_FCX",
       "name": "FREEPORT-MCMORAN INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 57.64914169725779,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 62.352944792513355,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2420,22 +2420,22 @@
       "asset": "US_FDX",
       "name": "FedEx Corporation",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 66.23601960166552,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 28.401527720528357,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -2443,22 +2443,22 @@
       "asset": "US_GE",
       "name": "GENERAL ELECTRIC CO",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 41.70341284463669,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 27.660324832238818,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -2466,22 +2466,22 @@
       "asset": "US_GEV",
       "name": "GE Vernova Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 37.41424787411426,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 45.16390487449182,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -2489,22 +2489,22 @@
       "asset": "US_GOOGL",
       "name": "Alphabet Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 56.20885174731492,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 35.94244064359423,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 3,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 2,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2512,22 +2512,22 @@
       "asset": "US_HD",
       "name": "HOME DEPOT, INC.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 44.860094043560935,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 25.685469401094046,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
-          "scored": false
+          "valid_peers": 4,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 3,
+          "scored": true
         }
       }
     },
@@ -2535,22 +2535,22 @@
       "asset": "US_HUM",
       "name": "Humana Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 53.02351533376225,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 46.95639019687228,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         }
       }
     },
@@ -2558,22 +2558,22 @@
       "asset": "US_JCI",
       "name": "Johnson Controls International plc",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 53.937878500924334,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 39.154504570500904,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -2581,22 +2581,22 @@
       "asset": "US_JNJ",
       "name": "JOHNSON & JOHNSON",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 57.28661023112895,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 53.70781610051811,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         }
       }
     },
@@ -2604,22 +2604,22 @@
       "asset": "US_JPM",
       "name": "JPMORGAN CHASE & CO",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 43.25865911590575,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 50.36832545041782,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 7,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2627,22 +2627,22 @@
       "asset": "US_KHC",
       "name": "The Kraft Heinz Company",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 62.58609079861705,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 44.33144837967141,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         }
       }
     },
@@ -2650,22 +2650,22 @@
       "asset": "US_KO",
       "name": "COCA COLA CO",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 49.39966084401434,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 51.36459889567329,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         }
       }
     },
@@ -2673,22 +2673,22 @@
       "asset": "US_KOF",
       "name": "Coca-Cola FEMSA, S.A.B. de C.V.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 64.94636210730137,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 46.63636564158493,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         }
       }
     },
@@ -2696,22 +2696,22 @@
       "asset": "US_LIN",
       "name": "LINDE PLC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 50.343725476766856,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 27.75851163924991,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2719,22 +2719,22 @@
       "asset": "US_LLY",
       "name": "ELI LILLY & Co",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 46.15692699000838,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 45.15879866732358,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         }
       }
     },
@@ -2742,22 +2742,22 @@
       "asset": "US_LRCX",
       "name": "Lam Research Corporation",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 58.87453840770811,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 53.06201386486528,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         }
       }
     },
@@ -2765,22 +2765,22 @@
       "asset": "US_MA",
       "name": "Mastercard Inc",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 44.664891239504236,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 33.411032652316436,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 7,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2788,21 +2788,21 @@
       "asset": "US_MCD",
       "name": "MCDONALDS CORP",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 45.262844795560056,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 58.75,
       "technical_component": 42.78103515838624,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
-          "scored": false
+          "valid_peers": 4,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 3,
           "scored": false
         }
       }
@@ -2811,22 +2811,22 @@
       "asset": "US_MCO",
       "name": "Moody's Corporation",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 55.54043471727418,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 51.920416565619114,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 7,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2834,22 +2834,22 @@
       "asset": "US_META",
       "name": "Meta Platforms, Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 66.67587941913618,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 37.71335571837769,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 3,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 2,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2857,22 +2857,22 @@
       "asset": "US_MPC",
       "name": "Marathon Petroleum Corp",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 39.29431778139675,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 46.61810798724602,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2880,22 +2880,22 @@
       "asset": "US_MRK",
       "name": "Merck & Co., Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 61.35207393203878,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 47.21375030310948,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         }
       }
     },
@@ -2903,22 +2903,22 @@
       "asset": "US_MSFT",
       "name": "MICROSOFT CORP",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 79.91702574004735,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 65.24082993624896,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         }
       }
     },
@@ -2926,22 +2926,22 @@
       "asset": "US_MU",
       "name": "MICRON TECHNOLOGY INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 68.42999421870266,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 57.71206498126958,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         }
       }
     },
@@ -2949,22 +2949,22 @@
       "asset": "US_NEE",
       "name": "NEXTERA ENERGY INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 43.18865535086434,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 28.68253959471271,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -2972,22 +2972,22 @@
       "asset": "US_NEM",
       "name": "NEWMONT Corp /DE/",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 70.23174677960154,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 55.397529366498475,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -2995,22 +2995,22 @@
       "asset": "US_NFLX",
       "name": "NETFLIX INC",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 57.66338201462847,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 52.35946924723022,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 3,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 2,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -3018,22 +3018,22 @@
       "asset": "US_NVDA",
       "name": "NVIDIA CORP",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 58.59904180125243,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 60.05741527780188,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 8,
+          "scored": true
         }
       }
     },
@@ -3041,22 +3041,22 @@
       "asset": "US_OXY",
       "name": "Occidental Petroleum Corporation",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 54.248785738492494,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 48.71528831708276,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -3064,22 +3064,22 @@
       "asset": "US_PFE",
       "name": "Pfizer Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 60.917312929655736,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 46.41441468553232,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 0,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         }
       }
     },
@@ -3087,22 +3087,22 @@
       "asset": "US_PG",
       "name": "PROCTER & GAMBLE Co",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 56.772369651047995,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 30.490791860238676,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         }
       }
     },
@@ -3110,22 +3110,22 @@
       "asset": "US_PLD",
       "name": "Prologis, Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 62.50747570714714,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 38.11256275035908,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 7,
-          "scored": false
+          "valid_peers": 4,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -3133,22 +3133,22 @@
       "asset": "US_RTX",
       "name": "RTX Corp",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 50.457687929311064,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 29.792163852020238,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -3156,22 +3156,22 @@
       "asset": "US_SCHW",
       "name": "The Charles Schwab Corporation",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 52.731558970194065,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 37.353087231058026,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 7,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -3179,22 +3179,22 @@
       "asset": "US_SHEL",
       "name": "Shell plc",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 56.77824494361061,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 39.39334466694328,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -3202,22 +3202,22 @@
       "asset": "US_SHW",
       "name": "SHERWIN WILLIAMS CO",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 48.89978708440977,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 32.71966405849234,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 5,
+          "scored": true
         }
       }
     },
@@ -3225,22 +3225,22 @@
       "asset": "US_SO",
       "name": "SOUTHERN CO",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 52.291542572467854,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 30.004636481786243,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -3248,22 +3248,22 @@
       "asset": "US_SUNB",
       "name": "Sunbelt Rentals Holdings, Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 12.0,
+      "status": "rated",
+      "score": 67.43924328251913,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 70.75,
       "technical_component": 28.238743714858984,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -3271,22 +3271,22 @@
       "asset": "US_TSLA",
       "name": "Tesla, Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 46.05721965751365,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 26.947658504062396,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
-          "scored": false
+          "valid_peers": 4,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 3,
+          "scored": true
         }
       }
     },
@@ -3294,22 +3294,22 @@
       "asset": "US_V",
       "name": "VISA INC.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 51.63833045392169,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 35.54653198411342,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": false
+          "valid_peers": 7,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 7,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -3317,22 +3317,22 @@
       "asset": "US_WCN",
       "name": "Waste Connections, Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 48.398396321763215,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 47.56039352922509,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -3340,22 +3340,22 @@
       "asset": "US_WELL",
       "name": "WELLTOWER INC.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 50.90448344541779,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 40.83831421894422,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 7,
-          "scored": false
+          "valid_peers": 4,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
           "valid_peers": 4,
-          "scored": false
+          "scored": true
         }
       }
     },
@@ -3363,22 +3363,22 @@
       "asset": "US_WM",
       "name": "Waste Management, Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 48.69767612713954,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 31.341173390214955,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 11,
+          "scored": true
         }
       }
     },
@@ -3386,22 +3386,22 @@
       "asset": "US_WMT",
       "name": "Walmart Inc.",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 50.13151623140723,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 34.54168545643777,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 12,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 9,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         }
       }
     },
@@ -3409,21 +3409,21 @@
       "asset": "US_XOM",
       "name": "ExxonMobil Holdings Corp",
       "type": "Share",
-      "status": "fundamentals_unavailable",
-      "score": null,
-      "reason": "The US fundamental-data adapter is not implemented: it returns no financial statements. Valuation and business-quality inputs are absent; verified price history and a technical component cannot establish the combined score. US issuer-disclosure tone and verified weekly turnover are also unavailable in this adapter.",
-      "evidence_coverage_pct": 20.0,
+      "status": "rated",
+      "score": 53.74585400720827,
+      "reason": "Combined score available under the stated experimental stock method.",
+      "evidence_coverage_pct": 58.75,
       "technical_component": 50.02365680916527,
       "price_date": "2026-12-01",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
-          "scored": false
+          "valid_peers": 6,
+          "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 1,
+          "valid_peers": 5,
           "scored": false
         }
       }
