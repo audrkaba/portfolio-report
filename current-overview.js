@@ -46,7 +46,7 @@ function renderComposition(rows=compositionRows){
   if(account.partial_changes)for(const [i,k] of periods.entries())cells[i+4]='<span title="'+esc((account.change_notes?.[k]||'')+' Known value change: '+eur(account.change_amounts_EUR?.[k]))+'">'+changeCell(account.changes[k])+(account.changes[k]==null?'':'*')+'</span>';
   add(cells,'co-grand-total');
  }
- const headings=['Asset','Units','Unit value, EUR','Initial unit value','Day','Month','Year to date','Since last buy','Current value','Shares/funds weight','Quote date'];
+ const headings=['Asset','Units','Unit value, EUR','Initial unit value','Day','Month','Year to date','Since last buy','Current value (initial value)','Shares/funds weight','Quote date'];
  const widths=window.innerWidth<=500?[17,7,5,7,4,4,4,30,12,5,5]:[23,8,7,8,6,6,6,14,12,5,5];
  $('co-holdings').innerHTML=table(headings,output).replace('<table>','<table class="horizontal-summary-group co-composition-table"><colgroup>'+widths.map(w=>'<col style="width:'+w+'%">').join('')+'</colgroup>');
  $('co-holdings').querySelectorAll('tbody tr').forEach((tr,i)=>{tr.className=classes[i];});
