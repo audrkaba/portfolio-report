@@ -79,6 +79,7 @@
  document.addEventListener('change',e=>{if(e.target.matches('input[name="portfolio-scope"],input[name="sale-policy"]'))queueMicrotask(selectionScope)});
  function currentNetSD(){
   document.querySelectorAll('.actual-current-netsd').forEach(e=>e.remove());
+  if(holdings.analytics_recalculation_pending)return;
   if(document.querySelector('input[name="portfolio-scope"]:checked')?.value!=='CURRENT'||!historical)return;
   const context=historical.contexts[selectedHistory()],score=context.assets.Current,host=document.querySelector('.current-portfolio-composition');if(!host)return;
   const p=document.createElement('p');p.className='actual-current-netsd';p.textContent='Confirmed Current portfolio historical netSD: '+score.netSD.toFixed(6)+' ('+selectedHistory()+', OUT '+score.OUT+', IN '+score.IN+', D '+score.D+'). Uses all '+Object.values(holdings.units).filter(q=>q>0).length+' confirmed holdings, including '+holdings.units.TAL1T+' TAL1T, '+holdings.units.VLP1L+' VLP and '+holdings.units['US:PFE']+' PFE, valued at the latest verified quotes. Invested-holdings returns exclude cash; '+context.observations+' training observations. This is not terminal scenario-tree netSD and does not represent reoptimised orders.';host.append(p);
