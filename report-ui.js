@@ -244,27 +244,28 @@ function initialiseFrontierExplorer(box) {
     initialiseDividendExplorer(box.querySelector('.dividend-explorer'));
     const canvases=[...box.querySelectorAll('canvas')], leftModel=box.querySelector('.front-model-left'), rightModel=box.querySelector('.front-model-right'), compareSelect=box.querySelector('.frontier-multiselect'), xzoom=box.querySelector('.front-xzoom'), yzoom=box.querySelector('.front-yzoom'), status=box.querySelector('.frontier-status');
     function draw(canvas,modelValue){
-      const d=data.models[modelValue], frontier=d.frontier, points=d.portfolios;
+      const d=data.models[modelValue], displayPoint=p=>modelValue==='NetSD'?{...p,risk:1-p.risk}:p, frontier=d.frontier.map(displayPoint), points=d.portfolios.map(displayPoint);
       const ratio=Math.min(Math.max(window.devicePixelRatio||1,2),3), rect=canvas.getBoundingClientRect();
       canvas.width=Math.max(900,Math.round(rect.width*ratio));canvas.height=Math.round(rect.height*ratio);
       const ctx=canvas.getContext('2d');ctx.setTransform(ratio,0,0,ratio,0,0);const W=canvas.width/ratio,H=canvas.height/ratio,L=82,R=28,T=45,B=68;
       ctx.clearRect(0,0,W,H);ctx.font='12px system-ui';
       const risks=[...frontier.map(p=>p.risk),...points.map(p=>p.risk)], means=[...frontier.map(p=>p.mean),...points.map(p=>p.mean)];
-      const fullX=[Math.min(...risks,0),Math.max(...risks)*1.10],fullY=[Math.min(...means,0),Math.max(...means)*1.10];
+      const fullX=modelValue==='NetSD'?[-1,1]:[Math.min(...risks,0),Math.max(...risks)*1.10],fullY=[Math.min(...means,0),Math.max(...means)*1.10];
       const xf=Number(xzoom.value)/100,yf=Number(yzoom.value)/100;
       const x0=fullX[0],x1=x0+(fullX[1]-x0)*xf,y0=fullY[0],y1=y0+(fullY[1]-y0)*yf;
       const sx=x=>L+(x-x0)/(x1-x0||1)*(W-L-R), sy=y=>H-B-(y-y0)/(y1-y0||1)*(H-T-B);
       ctx.strokeStyle='#9aabb5';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(L,T);ctx.lineTo(L,H-B);ctx.lineTo(W-R,H-B);ctx.stroke();
+      if(modelValue==='NetSD'&&x0<=0&&x1>=0){ctx.strokeStyle='#8996a0';ctx.beginPath();ctx.moveTo(sx(0),T);ctx.lineTo(sx(0),H-B);ctx.stroke();}
       for(let j=0;j<=6;j++){const v=x0+(x1-x0)*j/6,px=sx(v);ctx.fillStyle='#344c5a';ctx.fillText(v.toFixed(5),px-22,H-B+20);}
       for(let j=0;j<=6;j++){const v=y0+(y1-y0)*j/6,py=sy(v);ctx.fillStyle='#344c5a';ctx.fillText(v.toFixed(5),8,py+4);}
-      ctx.font='bold 13px system-ui';ctx.fillStyle='#173246';ctx.fillText(d.risk_label,L,H-18);ctx.save();ctx.translate(18,(T+H-B)/2);ctx.rotate(-Math.PI/2);ctx.fillText('Mean daily return',0,0);ctx.restore();
+      ctx.font='bold 13px system-ui';ctx.fillStyle='#173246';ctx.fillText(modelValue==='NetSD'?'netSD (higher is better)':d.risk_label,L,H-18);ctx.save();ctx.translate(18,(T+H-B)/2);ctx.rotate(-Math.PI/2);ctx.fillText('Mean daily return',0,0);ctx.restore();
       ctx.strokeStyle='#007f8b';ctx.lineWidth=3;ctx.beginPath();frontier.forEach((p,i)=>{const px=sx(p.risk),py=sy(p.mean);if(i===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);});ctx.stroke();
       const selected=new Set([...compareSelect.selectedOptions].map(x=>x.value)), labelled=new Set(['Current',...selected,...(box.frontierPinnedNames||[])]);canvas.frontierHitPoints=[];canvas.frontierViewWidth=W;canvas.frontierViewHeight=H;
       points.forEach((p,pi)=>{if(p.risk<x0||p.risk>x1||p.mean<y0||p.mean>y1)return;canvas.frontierHitPoints.push({name:p.name,label:p.label||p.name,x:sx(p.risk),y:sy(p.mean)});const isCurrent=p.name==='Current',isSelected=selected.has(p.name),isShare=p.type==='share';ctx.beginPath();if(isShare&&isSelected){ctx.rect(sx(p.risk)-6,sy(p.mean)-6,12,12);}else{ctx.arc(sx(p.risk),sy(p.mean),isCurrent||isSelected?7:(isShare?3:4),0,2*Math.PI);}ctx.fillStyle=isCurrent?'#d7191c':isSelected?(p.name==='Baltic_NetSD'?'#0072b2':p.name==='curent_update_baltic'?'#009e73':palette[pi%palette.length]):(isShare?'#d5dadd':'#8f9ba2');ctx.fill();ctx.strokeStyle=isSelected?'#17212b':'#fff';ctx.lineWidth=isSelected?1.5:1;ctx.stroke();if(labelled.has(p.name)){ctx.font='bold 12px system-ui';ctx.fillStyle='#17212b';const label=p.label||p.name,tw=ctx.measureText(label).width;ctx.fillText(label,Math.max(2,Math.min(W-tw-4,sx(p.risk)+9)),Math.max(14,sy(p.mean)-7));}});
       ctx.strokeStyle='#007f8b';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(L,T-20);ctx.lineTo(L+28,T-20);ctx.stroke();ctx.fillStyle='#17212b';ctx.font='12px system-ui';ctx.fillText(modelValue==='NetSD'?(frontier.length?'Observed nondominated envelope':'Discrete netSD candidate points'):modelValue==='Robust'?'Empirical mean-CVaR relaxation':'Efficient frontier',L+36,T-16);
       return points.find(p=>p.name==='Current');
     }
-    function render(){const left=draw(canvases[0],leftModel.value),right=draw(canvases[1],rightModel.value);status.textContent=`Left ${leftModel.value}: Current risk ${left.risk.toFixed(6)}, mean ${left.mean.toFixed(6)} | Right ${rightModel.value}: Current risk ${right.risk.toFixed(6)}, mean ${right.mean.toFixed(6)}. ${data.models[leftModel.value].note||''} ${data.models[rightModel.value].note||''}`;box.querySelector('.front-xout').value=`${xzoom.value}%`;box.querySelector('.front-yout').value=`${yzoom.value}%`;}
+    function render(){const left=draw(canvases[0],leftModel.value),right=draw(canvases[1],rightModel.value);status.textContent=`Left ${leftModel.value}: Current ${leftModel.value==='NetSD'?'netSD':'risk'} ${left.risk.toFixed(6)}, mean ${left.mean.toFixed(6)} | Right ${rightModel.value}: Current ${rightModel.value==='NetSD'?'netSD':'risk'} ${right.risk.toFixed(6)}, mean ${right.mean.toFixed(6)}. ${data.models[leftModel.value].note||''} ${data.models[rightModel.value].note||''}`;box.querySelector('.front-xout').value=`${xzoom.value}%`;box.querySelector('.front-yout').value=`${yzoom.value}%`;}
     [leftModel,rightModel,xzoom,yzoom,compareSelect].forEach(x=>x.addEventListener('input',render));
     canvases.forEach(canvas=>canvas.addEventListener('wheel',e=>{e.preventDefault();const control=e.shiftKey?yzoom:xzoom;control.value=Math.max(20,Math.min(100,Number(control.value)+Math.sign(e.deltaY)*4));render();},{passive:false}));
     box.querySelector('.front-reset').addEventListener('click',()=>{xzoom.value=100;yzoom.value=100;render();});
