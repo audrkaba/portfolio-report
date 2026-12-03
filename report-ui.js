@@ -270,6 +270,7 @@ function initialiseFrontierExplorer(box) {
     canvases.forEach(canvas=>canvas.addEventListener('wheel',e=>{e.preventDefault();const control=e.shiftKey?yzoom:xzoom;control.value=Math.max(20,Math.min(100,Number(control.value)+Math.sign(e.deltaY)*4));render();},{passive:false}));
     box.querySelector('.front-reset').addEventListener('click',()=>{xzoom.value=100;yzoom.value=100;render();});
     box.querySelector('.front-save').addEventListener('click',()=>{canvases.forEach((canvas,index)=>{const a=document.createElement('a');a.download=`${index?'right':'left'}_${index?rightModel.value:leftModel.value}_interactive_frontier.png`;a.href=canvas.toDataURL('image/png');a.click();});});
+    canvases.forEach(canvas=>window.FrontierView?.attach(canvas.closest('.frontier-panel'),render));
     installFrontierPointLabels(box,canvases,render);window.addEventListener('resize',render);render();box.dataset.loaded='yes';
   }).catch(err=>{box.innerHTML=`<p>Interactive frontier could not be loaded: ${err.message}</p>`;box.dataset.loaded='';});
 }
