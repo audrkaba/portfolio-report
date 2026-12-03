@@ -28,7 +28,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Confirm Pages artifact and use REST metadata lookup
+      - name: Confirm Pages artifact and reuse verified metadata
         env:
           GITHUB_TOKEN: ${{ github.token }}
           PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
@@ -47,17 +47,22 @@ jobs:
                   artifacts = json.load(response)['artifacts']
               matches = [a for a in artifacts if a['name'] == expected and not a['expired'] and a['size_in_bytes'] > 0]
               if len(matches) == 1:
-                  print('Confirmed current-run artifact:', expected)
+                  artifact = matches[0]
+                  metadata = {'id': artifact['id'], 'name': artifact['name'], 'size': artifact['size_in_bytes']}
+                  path = Path(os.environ['RUNNER_TEMP']) / 'portfolio-pages-artifact.json'
+                  path.write_text(json.dumps(metadata))
+                  print('Confirmed current-run artifact:', expected, 'id:', metadata['id'])
                   break
               time.sleep(4)
           else:
               raise RuntimeError('Uploaded Pages artifact not available through REST metadata')
-          # The bundled official client supports findBy, which uses REST rather
-          # than the internal listing that repeatedly returned an empty list.
+          # Reuse the exact current-run artifact already verified above.
+          # A second listing (internal or REST SDK) has returned an empty list
+          # despite the immediately preceding successful REST confirmation.
           bundle = Path(os.environ['RUNNER_WORKSPACE']).parent / '_actions/actions/deploy-pages/v4/dist/index.js'
           source = bundle.read_text()
           old = 'await artifactClient.listArtifacts()'
-          new = "await artifactClient.listArtifacts({findBy: {token: process.env.GITHUB_TOKEN, workflowRunId: Number(process.env.GITHUB_RUN_ID), repositoryOwner: process.env.GITHUB_REPOSITORY.split('/')[0], repositoryName: process.env.GITHUB_REPOSITORY.split('/')[1]}})"
+          new = "({artifacts: [JSON.parse(require('node:fs').readFileSync(require('node:path').join(process.env.RUNNER_TEMP, 'portfolio-pages-artifact.json'), 'utf8'))]})"
           assert source.count(old) == 1, 'Upstream action changed; do not patch an unknown bundle'
           bundle.write_text(source.replace(old, new, 1))
           PY
