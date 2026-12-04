@@ -4017,6 +4017,116 @@
       "gurobi_units": 3.5698,
       "price_EUR": 116.65438410984568,
       "traded_nodes": 1
+    },
+    {
+      "asset": "BERCM",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 0.0,
+      "baseline_units": 220.0,
+      "gurobi_units": 0.0,
+      "price_EUR": 0.39,
+      "traded_nodes": 0
+    },
+    {
+      "asset": "DGR1R",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 0.0,
+      "baseline_units": 1.0,
+      "gurobi_units": 1.0,
+      "price_EUR": 1.895,
+      "traded_nodes": 1
+    },
+    {
+      "asset": "KNE1L",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 1000.0,
+      "baseline_units": 1003.0,
+      "gurobi_units": 1003.0,
+      "price_EUR": 0.453,
+      "traded_nodes": 1
+    },
+    {
+      "asset": "MODE",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 0.0,
+      "baseline_units": 87.0,
+      "gurobi_units": 0.0,
+      "price_EUR": 4.7,
+      "traded_nodes": 0
+    },
+    {
+      "asset": "MRK1T",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 30.0,
+      "baseline_units": 39.0,
+      "gurobi_units": 39.0,
+      "price_EUR": 25.6,
+      "traded_nodes": 1
+    },
+    {
+      "asset": "PZV1L",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 0.0,
+      "baseline_units": 213.0,
+      "gurobi_units": 213.0,
+      "price_EUR": 1.985,
+      "traded_nodes": 1
+    },
+    {
+      "asset": "VLP1L",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 140.0,
+      "baseline_units": 163.0,
+      "gurobi_units": 163.0,
+      "price_EUR": 15.7,
+      "traded_nodes": 1
+    },
+    {
+      "asset": "US_AMD",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 0.0,
+      "baseline_units": 0.0,
+      "gurobi_units": 0.0,
+      "price_EUR": 421.6562269712602,
+      "traded_nodes": 20
+    },
+    {
+      "asset": "US_GOOGL",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 0.074033,
+      "baseline_units": 0.0,
+      "gurobi_units": 0.074033,
+      "price_EUR": 268.634860798464,
+      "traded_nodes": 0
+    },
+    {
+      "asset": "US_NVDA",
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "STOCHASTIC2",
+      "current_units": 3.463741,
+      "baseline_units": 5.610326,
+      "gurobi_units": 8.830205,
+      "price_EUR": 139.75681763145093,
+      "traded_nodes": 1
     }
   ],
   "input_hash": "39caac29e6158e3f35553dc4171b73f1c820ba7cf6687dd6ffe15079afd0e8d9",
@@ -6798,6 +6908,385 @@
         "automatic_24GB"
       ],
       "combined_case_wall_seconds": 358.57526529999996
+    },
+    {
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "input_hash": "39caac29e6158e3f35553dc4171b73f1c820ba7cf6687dd6ffe15079afd0e8d9",
+      "baseline": {
+        "validation": {
+          "passed": true,
+          "checks": {
+            "physical_lattice": true,
+            "bounds": true,
+            "cash": true,
+            "strict_US": true,
+            "purchase_caps": true,
+            "sectors": true,
+            "US_cap": true,
+            "fund_count": true,
+            "reference_only": true,
+            "mean_floor": true,
+            "initial_non_US_sales": true,
+            "later_non_US_sales": true,
+            "new_lots": true
+          },
+          "nodes": 4421,
+          "outcomes": 16000,
+          "minimum_cash_EUR": 2.3440395580109907e-07
+        },
+        "terminal": {
+          "netSD": 0.4742857142857143,
+          "OUT": 171,
+          "IN": 5,
+          "D": 350,
+          "expected_return": 0.00922919849144005,
+          "scenarios": 16000,
+          "probability_mass": 1.0,
+          "OUT_by_order": [
+            19,
+            76,
+            76
+          ],
+          "IN_by_order": [
+            1,
+            2,
+            2
+          ]
+        },
+        "expected_penalty": 0.06676155990079859,
+        "objective": 0.40752415438491574
+      },
+      "best": {
+        "passed": true,
+        "checks": {
+          "physical_lattice": true,
+          "bounds": true,
+          "cash": true,
+          "strict_US": true,
+          "purchase_caps": true,
+          "sectors": true,
+          "US_cap": true,
+          "fund_count": true,
+          "reference_only": true,
+          "mean_floor": true,
+          "initial_no_nonUS_sales": true,
+          "later_no_nonUS_sales": true,
+          "new_lots": true,
+          "proved_penalty_lower_bound": true,
+          "canonical_score_match": true,
+          "canonical_mean_match": true,
+          "canonical_penalty_match": true,
+          "global_bound_consistency": true,
+          "baseline_independently_verified": true
+        },
+        "terminal": {
+          "netSD": 0.5314285714285715,
+          "OUT": 190,
+          "IN": 4,
+          "D": 350,
+          "expected_return": 0.010764910155393331
+        },
+        "expected_penalty": 0.0525049683390964,
+        "objective": 0.47892360308947507,
+        "expected_penalty_lower_bound": 0.03546748134804468,
+        "penalty_components": {
+          "effective_positions": 0.01047926028055604,
+          "new_share_count": 0.0013499999999999994,
+          "small_new_positions": 0.005849753767004074,
+          "dividend": 0.03311748134804468,
+          "liquidity": 0.0017084729434915973
+        },
+        "nodes": 4421,
+        "outcomes": 16000,
+        "minimum_cash_EUR": 2.50008749560493e-05,
+        "model": "STOCHASTIC2",
+        "policy": "NO_SALE",
+        "configuration": "Gurobi14_standalone_env_3600s",
+        "baseline": {
+          "passed": true,
+          "checks": {
+            "physical_lattice": true,
+            "bounds": true,
+            "cash": true,
+            "strict_US": true,
+            "purchase_caps": true,
+            "sectors": true,
+            "US_cap": true,
+            "fund_count": true,
+            "reference_only": true,
+            "mean_floor": true,
+            "initial_no_nonUS_sales": true,
+            "later_no_nonUS_sales": true,
+            "new_lots": true,
+            "proved_penalty_lower_bound": true
+          },
+          "terminal": {
+            "netSD": 0.4742857142857143,
+            "OUT": 171,
+            "IN": 5,
+            "D": 350,
+            "expected_return": 0.00922919849144005
+          },
+          "expected_penalty": 0.06676155990079864,
+          "objective": 0.4075241543849157,
+          "expected_penalty_lower_bound": 0.044215179916434616,
+          "penalty_components": {
+            "effective_positions": 0.01083914662241977,
+            "new_share_count": 0.0038272305981695317,
+            "small_new_positions": 0.007047332110565526,
+            "dividend": 0.0393879493182651,
+            "liquidity": 0.005659901251378692
+          },
+          "nodes": 4421,
+          "outcomes": 16000,
+          "minimum_cash_EUR": 2.3440395580109907e-07
+        },
+        "method": "Independent prefix-CDF/TSD extrema, full reference graph, exact saved-node cash/quantity replay and NumPy penalty decomposition",
+        "policy_sha256": "bb233f9b450b20a74eecf4c28bd5b61a61a069a42c94a88db478a04b9562cec5"
+      },
+      "original_upper_bound": 0.9929821699688001,
+      "original_gap_absolute": 0.5140585668793249,
+      "original_gap_percent": 107.33623558396343,
+      "global_optimality_proved": false,
+      "threads": 2,
+      "asset_count": 139,
+      "decision_nodes": 4421,
+      "terminal_outcomes": 16000,
+      "common_solver_control": {
+        "gurobi": {
+          "solver": "Gurobi14 CLI",
+          "status": 9,
+          "returncode": 0,
+          "seconds": 3620.430274600003,
+          "master_upper_bound": 0.9929821699688001,
+          "master_incumbent": null,
+          "common_matrix_sha256": "307c38e162ea297837e12ef93fe50b9b412ac14241bfd38eb3cfde88d2b562fc",
+          "original_scoring": "returned policy only; no Python incumbent callback",
+          "presolve": 2
+        },
+        "highs": {
+          "solver": "SciPy-HiGHS separate process",
+          "status": 1,
+          "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+          "seconds": 3611.098116699999,
+          "threads": 2,
+          "presolve": true,
+          "master_upper_bound": null,
+          "master_incumbent": null,
+          "option_warnings": [
+            "Unrecognized options detected: {'threads', 'mip_feasibility_tolerance', 'primal_feasibility_tolerance'}. These will be passed to HiGHS verbatim."
+          ],
+          "common_matrix_sha256": "307c38e162ea297837e12ef93fe50b9b412ac14241bfd38eb3cfde88d2b562fc"
+        },
+        "identical_formulation": true,
+        "common_MPS_sha256": "4ee410c65cc1aa1a4a9634d5766db0ac448fafa91a056abbe89b62aa3284065e",
+        "matrix_source": "Re-read exact same MPS file consumed by standalone CLI",
+        "cold_starts": true,
+        "time_limit_per_solver": 3600,
+        "threads_per_solver": 2,
+        "no_scenario_or_asset_reduction": true,
+        "Gurobi_interface": "standalone CLI",
+        "Gurobi_presolve": 2,
+        "HiGHS_presolve": true,
+        "timing_scope": "Standalone Gurobi and HiGHS receive the same MPS; recorded timing includes conversion and independent returned-policy evaluation. Best retained candidate includes the supplied warm candidates. Not an isolated-host speed estimate."
+      },
+      "seconds_total": 11040.1441663,
+      "warm_sources": [
+        "Preserved verified incumbent replayed under this target policy: NO_INITIAL_SALES"
+      ],
+      "iterations": [
+        {
+          "solver": "Gurobi14 CLI",
+          "status": 9,
+          "returncode": 0,
+          "seconds": 3620.430274600003,
+          "master_upper_bound": 0.9929821699688001,
+          "master_incumbent": null,
+          "common_matrix_sha256": "307c38e162ea297837e12ef93fe50b9b412ac14241bfd38eb3cfde88d2b562fc",
+          "original_scoring": "returned policy only; no Python incumbent callback",
+          "presolve": 2
+        },
+        {
+          "solver": "Gurobi14 CLI",
+          "status": 9,
+          "returncode": 0,
+          "seconds": 3627.674654800001,
+          "master_upper_bound": 0.9929821699688001,
+          "master_incumbent": 0.47892360408949997,
+          "common_matrix_sha256": "307c38e162ea297837e12ef93fe50b9b412ac14241bfd38eb3cfde88d2b562fc",
+          "original_scoring": "returned policy only; no Python incumbent callback",
+          "presolve": 2,
+          "original_candidate": {
+            "validation": {
+              "passed": true,
+              "checks": {
+                "physical_lattice": true,
+                "bounds": true,
+                "cash": true,
+                "strict_US": true,
+                "purchase_caps": true,
+                "sectors": true,
+                "US_cap": true,
+                "fund_count": true,
+                "reference_only": true,
+                "mean_floor": true,
+                "initial_non_US_sales": true,
+                "later_non_US_sales": true,
+                "new_lots": true
+              },
+              "nodes": 4421,
+              "outcomes": 16000,
+              "minimum_cash_EUR": 2.50008749560493e-05
+            },
+            "terminal": {
+              "netSD": 0.5314285714285715,
+              "OUT": 190,
+              "IN": 4,
+              "D": 350,
+              "expected_return": 0.01076491015539333,
+              "scenarios": 16000,
+              "probability_mass": 1.0,
+              "OUT_by_order": [
+                25,
+                82,
+                83
+              ],
+              "IN_by_order": [
+                1,
+                1,
+                2
+              ]
+            },
+            "expected_penalty": 0.05250496833909642,
+            "objective": 0.47892360308947507
+          }
+        }
+      ],
+      "point_cuts": 1,
+      "time_limit_seconds": 3600,
+      "time_limit_environment_variable": "PORTFOLIO_SOLVER_TIME_LIMIT_SECONDS",
+      "code_sha256": "b0c2b21e634de90faf104351a15b3522b833fb67109791bddbc30012b603f8c1",
+      "model_size": {
+        "nodes": 4421,
+        "outcomes": 16000,
+        "assets": 139,
+        "variables": 3732592,
+        "integer_variables": 2007132,
+        "constraints": 5485845,
+        "quadratic_constraints": 0,
+        "nonzeros": 25874816,
+        "build_and_reference_seconds": 93.7516992000019,
+        "no_scenario_or_asset_reduction": true
+      },
+      "protected_inputs_unchanged": true,
+      "independent_validation": {
+        "passed": true,
+        "checks": {
+          "physical_lattice": true,
+          "bounds": true,
+          "cash": true,
+          "strict_US": true,
+          "purchase_caps": true,
+          "sectors": true,
+          "US_cap": true,
+          "fund_count": true,
+          "reference_only": true,
+          "mean_floor": true,
+          "initial_no_nonUS_sales": true,
+          "later_no_nonUS_sales": true,
+          "new_lots": true,
+          "proved_penalty_lower_bound": true,
+          "canonical_score_match": true,
+          "canonical_mean_match": true,
+          "canonical_penalty_match": true,
+          "global_bound_consistency": true,
+          "baseline_independently_verified": true
+        },
+        "terminal": {
+          "netSD": 0.5314285714285715,
+          "OUT": 190,
+          "IN": 4,
+          "D": 350,
+          "expected_return": 0.010764910155393331
+        },
+        "expected_penalty": 0.0525049683390964,
+        "objective": 0.47892360308947507,
+        "expected_penalty_lower_bound": 0.03546748134804468,
+        "penalty_components": {
+          "effective_positions": 0.01047926028055604,
+          "new_share_count": 0.0013499999999999994,
+          "small_new_positions": 0.005849753767004074,
+          "dividend": 0.03311748134804468,
+          "liquidity": 0.0017084729434915973
+        },
+        "nodes": 4421,
+        "outcomes": 16000,
+        "minimum_cash_EUR": 2.50008749560493e-05,
+        "model": "STOCHASTIC2",
+        "policy": "NO_SALE",
+        "configuration": "Gurobi14_standalone_env_3600s",
+        "baseline": {
+          "passed": true,
+          "checks": {
+            "physical_lattice": true,
+            "bounds": true,
+            "cash": true,
+            "strict_US": true,
+            "purchase_caps": true,
+            "sectors": true,
+            "US_cap": true,
+            "fund_count": true,
+            "reference_only": true,
+            "mean_floor": true,
+            "initial_no_nonUS_sales": true,
+            "later_no_nonUS_sales": true,
+            "new_lots": true,
+            "proved_penalty_lower_bound": true
+          },
+          "terminal": {
+            "netSD": 0.4742857142857143,
+            "OUT": 171,
+            "IN": 5,
+            "D": 350,
+            "expected_return": 0.00922919849144005
+          },
+          "expected_penalty": 0.06676155990079864,
+          "objective": 0.4075241543849157,
+          "expected_penalty_lower_bound": 0.044215179916434616,
+          "penalty_components": {
+            "effective_positions": 0.01083914662241977,
+            "new_share_count": 0.0038272305981695317,
+            "small_new_positions": 0.007047332110565526,
+            "dividend": 0.0393879493182651,
+            "liquidity": 0.005659901251378692
+          },
+          "nodes": 4421,
+          "outcomes": 16000,
+          "minimum_cash_EUR": 2.3440395580109907e-07
+        },
+        "method": "Independent prefix-CDF/TSD extrema, full reference graph, exact saved-node cash/quantity replay and NumPy penalty decomposition",
+        "policy_sha256": "bb233f9b450b20a74eecf4c28bd5b61a61a069a42c94a88db478a04b9562cec5"
+      },
+      "configuration": "Gurobi14_standalone_env_3600s",
+      "Gurobi_version": "14.0.0 CLI",
+      "numeric_stack": {
+        "builder": "NumPy1.26.4/SciPy1.13.1",
+        "HiGHS": "SciPy1.17.1"
+      },
+      "scope": "Full native weekly law: all139 assets,4421 decision nodes and16000 outcomes; identical capped investor constraints. Dated research snapshot, not current-order promotion.",
+      "Gurobi_internal_soft_memory_limit_GB": 64,
+      "Gurobi_root_method": "dual simplex; presolve2; standalone process",
+      "HiGHS_memory_scope": "Project host-RAM guard; no matching internal backend soft cap",
+      "policy_artifact": "STOCHASTIC2_NO_SALE_policy.npz",
+      "incumbent_pool_origin": {
+        "configuration": "Gurobi14_standalone_env_3600s",
+        "policy": "NO_SALE"
+      },
+      "combined_bounds_from_configurations": [
+        "Gurobi14_standalone_env_3600s"
+      ],
+      "combined_case_wall_seconds": 11040.1441663
     }
   ],
   "configuration_runs": [
@@ -9653,6 +10142,333 @@
       "Gurobi_root_method": "automatic",
       "HiGHS_memory_scope": "Shared project host-RAM guard; no matching internal backend soft cap",
       "policy_artifact": "automatic_24GB__STOCHASTIC2_SALE_policy.npz"
+    },
+    {
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "input_hash": "39caac29e6158e3f35553dc4171b73f1c820ba7cf6687dd6ffe15079afd0e8d9",
+      "baseline": {
+        "validation": {
+          "passed": true,
+          "checks": {
+            "physical_lattice": true,
+            "bounds": true,
+            "cash": true,
+            "strict_US": true,
+            "purchase_caps": true,
+            "sectors": true,
+            "US_cap": true,
+            "fund_count": true,
+            "reference_only": true,
+            "mean_floor": true,
+            "initial_non_US_sales": true,
+            "later_non_US_sales": true,
+            "new_lots": true
+          },
+          "nodes": 4421,
+          "outcomes": 16000,
+          "minimum_cash_EUR": 2.3440395580109907e-07
+        },
+        "terminal": {
+          "netSD": 0.4742857142857143,
+          "OUT": 171,
+          "IN": 5,
+          "D": 350,
+          "expected_return": 0.00922919849144005,
+          "scenarios": 16000,
+          "probability_mass": 1.0,
+          "OUT_by_order": [
+            19,
+            76,
+            76
+          ],
+          "IN_by_order": [
+            1,
+            2,
+            2
+          ]
+        },
+        "expected_penalty": 0.06676155990079859,
+        "objective": 0.40752415438491574
+      },
+      "best": {
+        "validation": {
+          "passed": true,
+          "checks": {
+            "physical_lattice": true,
+            "bounds": true,
+            "cash": true,
+            "strict_US": true,
+            "purchase_caps": true,
+            "sectors": true,
+            "US_cap": true,
+            "fund_count": true,
+            "reference_only": true,
+            "mean_floor": true,
+            "initial_non_US_sales": true,
+            "later_non_US_sales": true,
+            "new_lots": true
+          },
+          "nodes": 4421,
+          "outcomes": 16000,
+          "minimum_cash_EUR": 2.50008749560493e-05
+        },
+        "terminal": {
+          "netSD": 0.5314285714285715,
+          "OUT": 190,
+          "IN": 4,
+          "D": 350,
+          "expected_return": 0.010764910155393331,
+          "scenarios": 16000,
+          "probability_mass": 1.0,
+          "OUT_by_order": [
+            25,
+            82,
+            83
+          ],
+          "IN_by_order": [
+            1,
+            1,
+            2
+          ]
+        },
+        "expected_penalty": 0.05250496833909642,
+        "objective": 0.47892360308947507
+      },
+      "original_upper_bound": 0.9929821699688001,
+      "original_gap_absolute": 0.5140585668793249,
+      "original_gap_percent": 107.33623558396343,
+      "global_optimality_proved": false,
+      "threads": 2,
+      "asset_count": 139,
+      "decision_nodes": 4421,
+      "terminal_outcomes": 16000,
+      "common_solver_control": {
+        "gurobi": {
+          "solver": "Gurobi14 CLI",
+          "status": 9,
+          "returncode": 0,
+          "seconds": 3620.430274600003,
+          "master_upper_bound": 0.9929821699688001,
+          "master_incumbent": null,
+          "common_matrix_sha256": "307c38e162ea297837e12ef93fe50b9b412ac14241bfd38eb3cfde88d2b562fc",
+          "original_scoring": "returned policy only; no Python incumbent callback",
+          "presolve": 2
+        },
+        "highs": {
+          "solver": "SciPy-HiGHS separate process",
+          "status": 1,
+          "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+          "seconds": 3611.098116699999,
+          "threads": 2,
+          "presolve": true,
+          "master_upper_bound": null,
+          "master_incumbent": null,
+          "option_warnings": [
+            "Unrecognized options detected: {'threads', 'mip_feasibility_tolerance', 'primal_feasibility_tolerance'}. These will be passed to HiGHS verbatim."
+          ],
+          "common_matrix_sha256": "307c38e162ea297837e12ef93fe50b9b412ac14241bfd38eb3cfde88d2b562fc"
+        },
+        "identical_formulation": true,
+        "common_MPS_sha256": "4ee410c65cc1aa1a4a9634d5766db0ac448fafa91a056abbe89b62aa3284065e",
+        "matrix_source": "Re-read exact same MPS file consumed by standalone CLI",
+        "cold_starts": true,
+        "time_limit_per_solver": 3600,
+        "threads_per_solver": 2,
+        "no_scenario_or_asset_reduction": true,
+        "Gurobi_interface": "standalone CLI",
+        "Gurobi_presolve": 2,
+        "HiGHS_presolve": true,
+        "timing_scope": "Standalone Gurobi and HiGHS receive the same MPS; recorded timing includes conversion and independent returned-policy evaluation. Best retained candidate includes the supplied warm candidates. Not an isolated-host speed estimate."
+      },
+      "seconds_total": 11040.1441663,
+      "warm_sources": [
+        "Preserved verified incumbent replayed under this target policy: NO_INITIAL_SALES"
+      ],
+      "iterations": [
+        {
+          "solver": "Gurobi14 CLI",
+          "status": 9,
+          "returncode": 0,
+          "seconds": 3620.430274600003,
+          "master_upper_bound": 0.9929821699688001,
+          "master_incumbent": null,
+          "common_matrix_sha256": "307c38e162ea297837e12ef93fe50b9b412ac14241bfd38eb3cfde88d2b562fc",
+          "original_scoring": "returned policy only; no Python incumbent callback",
+          "presolve": 2
+        },
+        {
+          "solver": "Gurobi14 CLI",
+          "status": 9,
+          "returncode": 0,
+          "seconds": 3627.674654800001,
+          "master_upper_bound": 0.9929821699688001,
+          "master_incumbent": 0.47892360408949997,
+          "common_matrix_sha256": "307c38e162ea297837e12ef93fe50b9b412ac14241bfd38eb3cfde88d2b562fc",
+          "original_scoring": "returned policy only; no Python incumbent callback",
+          "presolve": 2,
+          "original_candidate": {
+            "validation": {
+              "passed": true,
+              "checks": {
+                "physical_lattice": true,
+                "bounds": true,
+                "cash": true,
+                "strict_US": true,
+                "purchase_caps": true,
+                "sectors": true,
+                "US_cap": true,
+                "fund_count": true,
+                "reference_only": true,
+                "mean_floor": true,
+                "initial_non_US_sales": true,
+                "later_non_US_sales": true,
+                "new_lots": true
+              },
+              "nodes": 4421,
+              "outcomes": 16000,
+              "minimum_cash_EUR": 2.50008749560493e-05
+            },
+            "terminal": {
+              "netSD": 0.5314285714285715,
+              "OUT": 190,
+              "IN": 4,
+              "D": 350,
+              "expected_return": 0.01076491015539333,
+              "scenarios": 16000,
+              "probability_mass": 1.0,
+              "OUT_by_order": [
+                25,
+                82,
+                83
+              ],
+              "IN_by_order": [
+                1,
+                1,
+                2
+              ]
+            },
+            "expected_penalty": 0.05250496833909642,
+            "objective": 0.47892360308947507
+          }
+        }
+      ],
+      "point_cuts": 1,
+      "time_limit_seconds": 3600,
+      "time_limit_environment_variable": "PORTFOLIO_SOLVER_TIME_LIMIT_SECONDS",
+      "code_sha256": "b0c2b21e634de90faf104351a15b3522b833fb67109791bddbc30012b603f8c1",
+      "model_size": {
+        "nodes": 4421,
+        "outcomes": 16000,
+        "assets": 139,
+        "variables": 3732592,
+        "integer_variables": 2007132,
+        "constraints": 5485845,
+        "quadratic_constraints": 0,
+        "nonzeros": 25874816,
+        "build_and_reference_seconds": 93.7516992000019,
+        "no_scenario_or_asset_reduction": true
+      },
+      "protected_inputs_unchanged": true,
+      "independent_validation": {
+        "passed": true,
+        "checks": {
+          "physical_lattice": true,
+          "bounds": true,
+          "cash": true,
+          "strict_US": true,
+          "purchase_caps": true,
+          "sectors": true,
+          "US_cap": true,
+          "fund_count": true,
+          "reference_only": true,
+          "mean_floor": true,
+          "initial_no_nonUS_sales": true,
+          "later_no_nonUS_sales": true,
+          "new_lots": true,
+          "proved_penalty_lower_bound": true,
+          "canonical_score_match": true,
+          "canonical_mean_match": true,
+          "canonical_penalty_match": true,
+          "global_bound_consistency": true,
+          "baseline_independently_verified": true
+        },
+        "terminal": {
+          "netSD": 0.5314285714285715,
+          "OUT": 190,
+          "IN": 4,
+          "D": 350,
+          "expected_return": 0.010764910155393331
+        },
+        "expected_penalty": 0.0525049683390964,
+        "objective": 0.47892360308947507,
+        "expected_penalty_lower_bound": 0.03546748134804468,
+        "penalty_components": {
+          "effective_positions": 0.01047926028055604,
+          "new_share_count": 0.0013499999999999994,
+          "small_new_positions": 0.005849753767004074,
+          "dividend": 0.03311748134804468,
+          "liquidity": 0.0017084729434915973
+        },
+        "nodes": 4421,
+        "outcomes": 16000,
+        "minimum_cash_EUR": 2.50008749560493e-05,
+        "model": "STOCHASTIC2",
+        "policy": "NO_SALE",
+        "configuration": "Gurobi14_standalone_env_3600s",
+        "baseline": {
+          "passed": true,
+          "checks": {
+            "physical_lattice": true,
+            "bounds": true,
+            "cash": true,
+            "strict_US": true,
+            "purchase_caps": true,
+            "sectors": true,
+            "US_cap": true,
+            "fund_count": true,
+            "reference_only": true,
+            "mean_floor": true,
+            "initial_no_nonUS_sales": true,
+            "later_no_nonUS_sales": true,
+            "new_lots": true,
+            "proved_penalty_lower_bound": true
+          },
+          "terminal": {
+            "netSD": 0.4742857142857143,
+            "OUT": 171,
+            "IN": 5,
+            "D": 350,
+            "expected_return": 0.00922919849144005
+          },
+          "expected_penalty": 0.06676155990079864,
+          "objective": 0.4075241543849157,
+          "expected_penalty_lower_bound": 0.044215179916434616,
+          "penalty_components": {
+            "effective_positions": 0.01083914662241977,
+            "new_share_count": 0.0038272305981695317,
+            "small_new_positions": 0.007047332110565526,
+            "dividend": 0.0393879493182651,
+            "liquidity": 0.005659901251378692
+          },
+          "nodes": 4421,
+          "outcomes": 16000,
+          "minimum_cash_EUR": 2.3440395580109907e-07
+        },
+        "method": "Independent prefix-CDF/TSD extrema, full reference graph, exact saved-node cash/quantity replay and NumPy penalty decomposition",
+        "policy_sha256": "bb233f9b450b20a74eecf4c28bd5b61a61a069a42c94a88db478a04b9562cec5"
+      },
+      "configuration": "Gurobi14_standalone_env_3600s",
+      "Gurobi_version": "14.0.0 CLI",
+      "numeric_stack": {
+        "builder": "NumPy1.26.4/SciPy1.13.1",
+        "HiGHS": "SciPy1.17.1"
+      },
+      "scope": "Full native weekly law: all139 assets,4421 decision nodes and16000 outcomes; identical capped investor constraints. Dated research snapshot, not current-order promotion.",
+      "Gurobi_internal_soft_memory_limit_GB": 64,
+      "Gurobi_root_method": "dual simplex; presolve2; standalone process",
+      "HiGHS_memory_scope": "Project host-RAM guard; no matching internal backend soft cap",
+      "policy_artifact": "Gurobi14_standalone_env_3600s__STOCHASTIC2_NO_SALE_policy.npz"
     }
   ],
   "attained_points": [
@@ -9973,6 +10789,36 @@
       "penalty": 0.04873518796257468,
       "method": "Gurobi root + old recourse",
       "policy": "NO_SALE"
+    },
+    {
+      "context": "STOCHASTIC2",
+      "label": "STOCHASTIC2 / NO_SALE / Earlier heuristic",
+      "mean_percent": 0.9229198491440049,
+      "netSD": 0.4742857142857143,
+      "objective": 0.40752415438491574,
+      "penalty": 0.06676155990079859,
+      "method": "Earlier heuristic",
+      "policy": "NO_SALE"
+    },
+    {
+      "context": "STOCHASTIC2",
+      "label": "STOCHASTIC2 / NO_SALE / Gurobi14_standalone_env_3600s",
+      "mean_percent": 1.076491015539333,
+      "netSD": 0.5314285714285715,
+      "objective": 0.47892360308947507,
+      "penalty": 0.0525049683390964,
+      "method": "Full native Gurobi14_standalone_env_3600s",
+      "policy": "NO_SALE"
+    },
+    {
+      "context": "STOCHASTIC2",
+      "label": "STOCHASTIC2 / NO_SALE / Selected verified incumbent",
+      "mean_percent": 1.076491015539333,
+      "netSD": 0.5314285714285715,
+      "objective": 0.47892360308947507,
+      "penalty": 0.0525049683390964,
+      "method": "Selected verified incumbent",
+      "policy": "NO_SALE"
     }
   ],
   "failed_configurations": [
@@ -10222,6 +11068,102 @@
           "nodes": 4421,
           "outcomes": 16000,
           "minimum_cash_EUR": 2.6748114123620326e-07
+        }
+      },
+      {
+        "model": "STOCHASTIC2",
+        "policy": "NO_SALE",
+        "origin": {
+          "configuration": "Gurobi14_standalone_env_3600s",
+          "policy": "NO_SALE"
+        },
+        "validation": {
+          "passed": true,
+          "checks": {
+            "physical_lattice": true,
+            "bounds": true,
+            "cash": true,
+            "strict_US": true,
+            "purchase_caps": true,
+            "sectors": true,
+            "US_cap": true,
+            "fund_count": true,
+            "reference_only": true,
+            "mean_floor": true,
+            "initial_no_nonUS_sales": true,
+            "later_no_nonUS_sales": true,
+            "new_lots": true,
+            "proved_penalty_lower_bound": true,
+            "canonical_score_match": true,
+            "canonical_mean_match": true,
+            "canonical_penalty_match": true,
+            "global_bound_consistency": true,
+            "baseline_independently_verified": true
+          },
+          "terminal": {
+            "netSD": 0.5314285714285715,
+            "OUT": 190,
+            "IN": 4,
+            "D": 350,
+            "expected_return": 0.010764910155393331
+          },
+          "expected_penalty": 0.0525049683390964,
+          "objective": 0.47892360308947507,
+          "expected_penalty_lower_bound": 0.03546748134804468,
+          "penalty_components": {
+            "effective_positions": 0.01047926028055604,
+            "new_share_count": 0.0013499999999999994,
+            "small_new_positions": 0.005849753767004074,
+            "dividend": 0.03311748134804468,
+            "liquidity": 0.0017084729434915973
+          },
+          "nodes": 4421,
+          "outcomes": 16000,
+          "minimum_cash_EUR": 2.50008749560493e-05,
+          "model": "STOCHASTIC2",
+          "policy": "NO_SALE",
+          "configuration": "Gurobi14_standalone_env_3600s",
+          "baseline": {
+            "passed": true,
+            "checks": {
+              "physical_lattice": true,
+              "bounds": true,
+              "cash": true,
+              "strict_US": true,
+              "purchase_caps": true,
+              "sectors": true,
+              "US_cap": true,
+              "fund_count": true,
+              "reference_only": true,
+              "mean_floor": true,
+              "initial_no_nonUS_sales": true,
+              "later_no_nonUS_sales": true,
+              "new_lots": true,
+              "proved_penalty_lower_bound": true
+            },
+            "terminal": {
+              "netSD": 0.4742857142857143,
+              "OUT": 171,
+              "IN": 5,
+              "D": 350,
+              "expected_return": 0.00922919849144005
+            },
+            "expected_penalty": 0.06676155990079864,
+            "objective": 0.4075241543849157,
+            "expected_penalty_lower_bound": 0.044215179916434616,
+            "penalty_components": {
+              "effective_positions": 0.01083914662241977,
+              "new_share_count": 0.0038272305981695317,
+              "small_new_positions": 0.007047332110565526,
+              "dividend": 0.0393879493182651,
+              "liquidity": 0.005659901251378692
+            },
+            "nodes": 4421,
+            "outcomes": 16000,
+            "minimum_cash_EUR": 2.3440395580109907e-07
+          },
+          "method": "Independent prefix-CDF/TSD extrema, full reference graph, exact saved-node cash/quantity replay and NumPy penalty decomposition",
+          "policy_sha256": "bb233f9b450b20a74eecf4c28bd5b61a61a069a42c94a88db478a04b9562cec5"
         }
       }
     ]

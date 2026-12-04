@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "checks": {
+    "physical_lattice": true,
+    "bounds": true,
+    "cash": true,
+    "strict_US": true,
+    "purchase_caps": true,
+    "sectors": true,
+    "US_cap": true,
+    "fund_count": true,
+    "reference_only": true,
+    "mean_floor": true,
+    "initial_no_nonUS_sales": true,
+    "later_no_nonUS_sales": true,
+    "new_lots": true,
+    "proved_penalty_lower_bound": true,
+    "canonical_score_match": true,
+    "canonical_mean_match": true,
+    "canonical_penalty_match": true,
+    "global_bound_consistency": true,
+    "baseline_independently_verified": true
+  },
+  "terminal": {
+    "netSD": 0.5314285714285715,
+    "OUT": 190,
+    "IN": 4,
+    "D": 350,
+    "expected_return": 0.010764910155393331
+  },
+  "expected_penalty": 0.0525049683390964,
+  "objective": 0.47892360308947507,
+  "expected_penalty_lower_bound": 0.03546748134804468,
+  "penalty_components": {
+    "effective_positions": 0.01047926028055604,
+    "new_share_count": 0.0013499999999999994,
+    "small_new_positions": 0.005849753767004074,
+    "dividend": 0.03311748134804468,
+    "liquidity": 0.0017084729434915973
+  },
+  "nodes": 4421,
+  "outcomes": 16000,
+  "minimum_cash_EUR": 2.50008749560493e-05,
+  "model": "STOCHASTIC2",
+  "policy": "NO_SALE",
+  "configuration": "Gurobi14_standalone_env_3600s",
+  "baseline": {
+    "passed": true,
+    "checks": {
+      "physical_lattice": true,
+      "bounds": true,
+      "cash": true,
+      "strict_US": true,
+      "purchase_caps": true,
+      "sectors": true,
+      "US_cap": true,
+      "fund_count": true,
+      "reference_only": true,
+      "mean_floor": true,
+      "initial_no_nonUS_sales": true,
+      "later_no_nonUS_sales": true,
+      "new_lots": true,
+      "proved_penalty_lower_bound": true
+    },
+    "terminal": {
+      "netSD": 0.4742857142857143,
+      "OUT": 171,
+      "IN": 5,
+      "D": 350,
+      "expected_return": 0.00922919849144005
+    },
+    "expected_penalty": 0.06676155990079864,
+    "objective": 0.4075241543849157,
+    "expected_penalty_lower_bound": 0.044215179916434616,
+    "penalty_components": {
+      "effective_positions": 0.01083914662241977,
+      "new_share_count": 0.0038272305981695317,
+      "small_new_positions": 0.007047332110565526,
+      "dividend": 0.0393879493182651,
+      "liquidity": 0.005659901251378692
+    },
+    "nodes": 4421,
+    "outcomes": 16000,
+    "minimum_cash_EUR": 2.3440395580109907e-07
+  },
+  "method": "Independent prefix-CDF/TSD extrema, full reference graph, exact saved-node cash/quantity replay and NumPy penalty decomposition",
+  "policy_sha256": "bb233f9b450b20a74eecf4c28bd5b61a61a069a42c94a88db478a04b9562cec5"
+}
