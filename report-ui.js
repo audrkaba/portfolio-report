@@ -184,6 +184,7 @@ function initialiseDominanceExplorer(box) {
       function differenceRange(i0,i1){let mn=Infinity,mx=-Infinity;comparisonNames.forEach(k=>{const r=arrayRange(differences[k],i0,i1);mn=Math.min(mn,r[0]);mx=Math.max(mx,r[1]);});if(mx===mn){mx+=1;mn-=1}return[mn,mx];}
       function axes(p,x0,x1,y0,y1,label) { ctx.strokeStyle='#9aabb5';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(p.l,p.t);ctx.lineTo(p.l,p.b);ctx.lineTo(p.r,p.b);ctx.stroke();ctx.fillStyle='#263d4b';ctx.fillText(label,p.l,p.t-9); for(let j=0;j<=6;j++){const xx=p.l+(p.r-p.l)*j/6,xv=x0+(x1-x0)*j/6;ctx.fillText(xv.toFixed(5),xx-22,p.b+17);} for(let j=0;j<=5;j++){const yy=p.b-(p.b-p.t)*j/5,yv=y0+(y1-y0)*j/5;ctx.fillText(yv.toExponential(2),Math.max(1,p.l-62),yy+4);} if(x0<=0&&x1>=0){const zx=p.l+(0-x0)/(x1-x0)*(p.r-p.l);ctx.strokeStyle='#17212b';ctx.lineWidth=2;ctx.setLineDash([6,4]);ctx.beginPath();ctx.moveTo(zx,p.t);ctx.lineTo(zx,p.b);ctx.stroke();ctx.setLineDash([]);} if(y0<=0&&y1>=0){const zy=p.b-(0-y0)/(y1-y0)*(p.b-p.t);ctx.strokeStyle='#17212b';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(p.l,zy);ctx.lineTo(p.r,zy);ctx.stroke();ctx.fillStyle='#17212b';ctx.font='bold 13px system-ui';ctx.fillText('0',p.l-15,zy+4);ctx.font='12px system-ui';} }
       function seriesStyle(k,ki){
+        if(window.ChartEntityStyles){const s=ChartEntityStyles.style(k);return{colour:s.color,dash:s.canvasDash,width:k===baseName?3.6:2.2,alpha:1}}
         if(k===baseName)return{colour:profile==='Portfolio'?'#111111':'#c2185b',dash:[],width:3.6,alpha:1};
         if(k==='Current')return{colour:'#009e73',dash:[12,5],width:3.0,alpha:1};
         if(k==='Baltic_NetSD')return{colour:'#0072b2',dash:[2,4],width:3.0,alpha:1};
@@ -240,7 +241,7 @@ function initialiseFrontierExplorer(box) {
       <div class="frontier-panel"><label>Left frontier model<select class="front-model-left">${models.map(x=>`<option${x==='Markowitz'?' selected':''}>${x}</option>`).join('')}</select></label><canvas class="frontier-canvas"></canvas></div>
       <div class="frontier-panel"><label>Right frontier model<select class="front-model-right">${models.map(x=>`<option${x==='NetSD'?' selected':''}>${x}</option>`).join('')}</select></label><canvas class="frontier-canvas"></canvas></div>
     </div><p class="frontier-status"></p>
-    <details class="frontier-dividend-copy" open><summary><strong>Mean return and five-year average dividend yield versus all portfolios</strong></summary><div class="dividend-explorer" data-source="${box.dataset.source?'interactive/dominance/LongDividends.json':''}" data-highlight="${box.dataset.highlight||''}" data-static="figures/return_dividend_all_portfolios.png"></div><p>The horizontal axis is realised mean one-period return. The vertical axis is the five-year average annual historical dividend yield measured using the share price at each ex-dividend date. Other eligible shares are transparent background points; portfolios are labelled. This is historical and is not a dividend forecast.</p></details>`;
+    <details class="frontier-dividend-copy" open><summary><strong>Mean return and five-year average dividend yield versus all portfolios</strong></summary><div class="dividend-explorer" data-source="${box.dataset.source?'interactive/dominance/LongDividends.json':''}" data-highlight="${box.dataset.highlight||''}" data-static="figures/return_dividend_all_portfolios.png"></div><p>The horizontal axis is realised mean one-period return. The vertical axis is the five-year mean annual cash dividend divided by the dated snapshot price; see the data scope below. Other eligible shares are transparent background points; portfolios are labelled. This is historical and is not a dividend forecast.</p></details>`;
     initialiseDividendExplorer(box.querySelector('.dividend-explorer'));
     const canvases=[...box.querySelectorAll('canvas')], leftModel=box.querySelector('.front-model-left'), rightModel=box.querySelector('.front-model-right'), compareSelect=box.querySelector('.frontier-multiselect'), xzoom=box.querySelector('.front-xzoom'), yzoom=box.querySelector('.front-yzoom'), status=box.querySelector('.frontier-status');
     function draw(canvas,modelValue){
@@ -261,7 +262,7 @@ function initialiseFrontierExplorer(box) {
       ctx.font='bold 13px system-ui';ctx.fillStyle='#173246';ctx.fillText(modelValue==='NetSD'?'netSD (higher is better)':d.risk_label,L,H-18);ctx.save();ctx.translate(18,(T+H-B)/2);ctx.rotate(-Math.PI/2);ctx.fillText('Mean daily return',0,0);ctx.restore();
       ctx.strokeStyle='#007f8b';ctx.lineWidth=3;ctx.beginPath();frontier.forEach((p,i)=>{const px=sx(p.risk),py=sy(p.mean);if(i===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);});ctx.stroke();
       const selected=new Set([...compareSelect.selectedOptions].map(x=>x.value)), labelled=new Set(['Current',...selected,...(box.frontierPinnedNames||[])]);canvas.frontierHitPoints=[];canvas.frontierViewWidth=W;canvas.frontierViewHeight=H;
-      points.forEach((p,pi)=>{if(p.risk<x0||p.risk>x1||p.mean<y0||p.mean>y1)return;canvas.frontierHitPoints.push({name:p.name,label:p.label||p.name,x:sx(p.risk),y:sy(p.mean)});const isCurrent=p.name==='Current',isSelected=selected.has(p.name),isShare=p.type==='share';ctx.beginPath();if(isShare&&isSelected){ctx.rect(sx(p.risk)-6,sy(p.mean)-6,12,12);}else{ctx.arc(sx(p.risk),sy(p.mean),isCurrent||isSelected?7:(isShare?3:4),0,2*Math.PI);}ctx.fillStyle=isCurrent?'#d7191c':isSelected?(p.name==='Baltic_NetSD'?'#0072b2':p.name==='curent_update_baltic'?'#009e73':palette[pi%palette.length]):(isShare?'#d5dadd':'#8f9ba2');ctx.fill();ctx.strokeStyle=isSelected?'#17212b':'#fff';ctx.lineWidth=isSelected?1.5:1;ctx.stroke();if(labelled.has(p.name)){ctx.font='bold 12px system-ui';ctx.fillStyle='#17212b';const label=p.label||p.name,tw=ctx.measureText(label).width;ctx.fillText(label,Math.max(2,Math.min(W-tw-4,sx(p.risk)+9)),Math.max(14,sy(p.mean)-7));}});
+      points.forEach((p,pi)=>{if(p.risk<x0||p.risk>x1||p.mean<y0||p.mean>y1)return;canvas.frontierHitPoints.push({name:p.name,label:p.label||p.name,x:sx(p.risk),y:sy(p.mean)});const isCurrent=p.name==='Current',isSelected=selected.has(p.name),isShare=p.type==='share';ctx.beginPath();if(isShare&&isSelected){ctx.rect(sx(p.risk)-6,sy(p.mean)-6,12,12);}else{ctx.arc(sx(p.risk),sy(p.mean),isCurrent||isSelected?7:(isShare?3:4),0,2*Math.PI);}ctx.fillStyle=window.ChartEntityStyles?ChartEntityStyles.style(p.name).color:isCurrent?'#d7191c':isSelected?(p.name==='Baltic_NetSD'?'#0072b2':p.name==='curent_update_baltic'?'#009e73':palette[pi%palette.length]):(isShare?'#d5dadd':'#8f9ba2');ctx.fill();ctx.strokeStyle=isSelected?'#17212b':'#fff';ctx.lineWidth=isSelected?1.5:1;ctx.stroke();if(labelled.has(p.name)){ctx.font='bold 12px system-ui';ctx.fillStyle='#17212b';const label=p.label||p.name,tw=ctx.measureText(label).width;ctx.fillText(label,Math.max(2,Math.min(W-tw-4,sx(p.risk)+9)),Math.max(14,sy(p.mean)-7));}});
       ctx.strokeStyle='#007f8b';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(L,T-20);ctx.lineTo(L+28,T-20);ctx.stroke();ctx.fillStyle='#17212b';ctx.font='12px system-ui';ctx.fillText(modelValue==='NetSD'?(frontier.length?'Observed nondominated envelope':'Discrete netSD candidate points'):modelValue==='Robust'?'Empirical mean-CVaR relaxation':'Efficient frontier',L+36,T-16);
       return points.find(p=>p.name==='Current');
     }
@@ -296,6 +297,7 @@ function initialiseCumulativeExplorer(box) {
     </div><canvas class="cumulative-canvas"></canvas><p class="cumulative-status"></p>`;
     const select=box.querySelector('.cumulative-multiselect'), canvas=box.querySelector('canvas'), status=box.querySelector('.cumulative-status');
     function styleFor(name,index){
+      if(window.ChartEntityStyles){const s=ChartEntityStyles.style(name);return{colour:s.color,dash:s.canvasDash,width:2.4}}
       if(name==='Current')return{colour:'#d7191c',dash:[],width:3.4};
       if(name==='Baltic_NetSD')return{colour:'#0072b2',dash:[10,4],width:3};
       if(name==='curent_update_baltic')return{colour:'#009e73',dash:[2,4],width:3};
@@ -370,10 +372,11 @@ const dividendScatterVariants={};
 function initialiseDividendExplorer(box) {
   if(!box||box.dataset.loaded)return;
   box.dataset.loaded='loading';
-  const source=box.dataset.source||'interactive/return_dividend.json';
+  const source=box.dataset.source==='interactive/dominance/LongDividends.json'?'profile-return-dividend.json':box.dataset.source||'interactive/return_dividend.json';
   if(!dividendScatterVariants[source])dividendScatterVariants[source]=fetch(source+'?v='+reportVersion).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();});
   dividendScatterVariants[source].then(data=>{
-    const highlight=box.dataset.highlight||'', points=data.points;
+    const highlight=box.dataset.highlight||'', points=data.points.filter(p=>Number.isFinite(p.mean)&&Number.isFinite(p.yield_percent));
+    const unavailable=[...(data.missing||[]),...data.points.filter(p=>!Number.isFinite(p.mean)||!Number.isFinite(p.yield_percent))];if(!points.length){box.dataset.loaded='';box.textContent='Return/dividend coordinates unavailable: no complete dividend histories.';return;}
     const ns='http://www.w3.org/2000/svg';
     const make=(tag,attrs={},parent=null,text=null)=>{const e=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(text!==null)e.textContent=text;if(parent)parent.appendChild(e);return e;};
     box.innerHTML='<div class="dividend-toolbar"><span>Hover for details · click a point to pin/unpin its name.</span><button type="button" class="dividend-clear">Clear labels</button><button type="button" class="dividend-save">Save SVG</button></div><div class="dividend-plot"></div><div class="dividend-tooltip" role="tooltip" hidden></div><p class="dividend-selection" aria-live="polite"></p>';
@@ -398,26 +401,26 @@ function initialiseDividendExplorer(box) {
     make('path',{d:`M ${L} ${T} V ${B} H ${R}`,fill:'none',stroke:'#8ea3ad'},svg);
     if(xmin<0&&xmax>0)make('line',{x1:sx(0),y1:T,x2:sx(0),y2:B,stroke:'#7d919b','stroke-dasharray':'4 4'},svg);
     make('text',{x:(L+R)/2,y:498,'text-anchor':'middle',fill:'#29485a','font-size':13},svg,'Mean daily return (%)');
-    make('text',{x:18,y:(T+B)/2,transform:`rotate(-90 18 ${(T+B)/2})`,'text-anchor':'middle',fill:'#29485a','font-size':13},svg,'Five-year average annual dividend yield (%)');
-    const legend=[['#788c97','Shares'],['#d28b00','Accumulating funds: no cash payout'],['#007f8b','Portfolios'],['#c2185b','Selected asset']];
+    make('text',{x:18,y:(T+B)/2,transform:`rotate(-90 18 ${(T+B)/2})`,'text-anchor':'middle',fill:'#29485a','font-size':13},svg,data.y_label||'Five-year average annual dividend yield (%)');
+    const legend=[['#53616a','Shares: circles'],['#53616a','Funds: triangles'],['#53616a','Portfolios: diamonds'],['#53616a','Selected: thicker outline']];
     legend.forEach(([colour,name],i)=>{const x=L+[0,135,460,610][i];if(i===1)make('path',{d:`M ${x} 13 L ${x+5} 22 L ${x-5} 22 Z`,fill:colour},svg);else if(i===2)make('path',{d:`M ${x} 13 L ${x+5} 18 L ${x} 23 L ${x-5} 18 Z`,fill:colour},svg);else make('circle',{cx:x,cy:18,r:4,fill:colour},svg);make('text',{x:x+10,y:22,fill:'#29485a'},svg,name);});
     const pointLayer=make('g',{},svg), labelLayer=make('g',{'class':'dividend-labels','pointer-events':'none'},svg);
     const pinned=new Set(points.filter(p=>p.type==='portfolio'||p.id===highlight).map(p=>p.id));
     const nodes=new Map(), colours=new Map(), tip=box.querySelector('.dividend-tooltip');
     const palette=['#111111','#0072b2','#d55e00','#009e73','#6a3d9a','#b2182b','#008080'];let pi=0;
     points.forEach(p=>{
-      const x=sx(p.mean),y=sy(p.yield_percent),colour=p.id===highlight?'#c2185b':p.type==='portfolio'?palette[pi++%palette.length]:p.type==='fund'?'#d28b00':'#788c97';
+      const x=sx(p.mean),y=sy(p.yield_percent),colour=window.ChartEntityStyles?ChartEntityStyles.style(p.id).color:(p.id===highlight?'#c2185b':p.type==='portfolio'?palette[pi++%palette.length]:p.type==='fund'?'#d28b00':'#788c97');
       colours.set(p.id,colour);
       const node=make('g',{'class':'dividend-point','data-name':p.id,tabindex:0,role:'button','aria-label':`${p.label}: ${p.name}. Mean return ${p.mean.toFixed(5)}%, dividend yield ${p.yield_percent.toFixed(3)}%. Click to pin or unpin.`,style:'cursor:pointer'},pointLayer);
       make('circle',{cx:x,cy:y,r:9,fill:'transparent'},node);
-      const attrs={fill:colour,'fill-opacity':p.id===highlight||p.type==='portfolio'?1:p.type==='fund'?.6:.33,stroke:colour,'stroke-width':p.id===highlight?2:1};
+      const attrs={fill:p.partial_dividends?'white':colour,'fill-opacity':p.id===highlight||p.type==='portfolio'?1:p.type==='fund'?.6:.33,stroke:colour,'stroke-width':p.id===highlight?3:1,'stroke-dasharray':window.ChartEntityStyles?ChartEntityStyles.style(p.id).canvasDash.join(' '):''};
       if(p.type==='portfolio')make('path',{...attrs,d:`M ${x} ${y-6} L ${x+6} ${y} L ${x} ${y+6} L ${x-6} ${y} Z`},node);
       else if(p.type==='fund')make('path',{...attrs,d:`M ${x} ${y-6} L ${x+6} ${y+4} L ${x-6} ${y+4} Z`},node);
       else make('circle',{...attrs,cx:x,cy:y,r:p.id===highlight?6:4.5},node);
       nodes.set(p.id,node);
       const showTip=e=>{
         const label=p.type==='share'?`${p.id} — ${p.name}`:p.name;
-        tip.textContent=`${label}\nMean daily return: ${p.mean.toFixed(5)}%\n5-year average dividend yield: ${p.yield_percent.toFixed(3)}%`;
+        tip.textContent=`${label}\nMean daily return: ${p.mean.toFixed(5)}%\nHistorical cash dividend / value: ${p.yield_percent.toFixed(3)}%${p.partial_dividends?' ? KNOWN COMPONENT ONLY; '+(100*p.dividend_value_coverage).toFixed(1)+'% of invested value has dividend data':''}`;
         tip.hidden=false;
         const rect=box.getBoundingClientRect(),nr=node.getBoundingClientRect();
         const x=(Number.isFinite(e.clientX)?e.clientX:nr.x+nr.width/2)-rect.left;
@@ -438,16 +441,16 @@ function initialiseDividendExplorer(box) {
         let best=null,score=Infinity;
         offsets.forEach(([dx,dy])=>{const r={x:Math.max(L,Math.min(R-w,x+dx)),y:Math.max(T+13,Math.min(B-4,y+dy)),w,h};const overlap=occupied.reduce((s,o)=>s+(r.x<o.x+o.w&&r.x+r.w>o.x&&r.y-h<o.y&&r.y>o.y-o.h?1:0),0);if(overlap<score){score=overlap;best=r;}});
         occupied.push(best);
-        make('line',{x1:x,y1:y,x2:best.x+w/2,y2:best.y-5,stroke:colours.get(p.id),'stroke-opacity':.45,'stroke-width':.8},labelLayer);
-        make('text',{'class':'dividend-pinned-label','data-name':p.id,x:best.x,y:best.y,fill:p.type==='share'?'#29485a':colours.get(p.id),'font-size':11,'font-weight':600,stroke:'white','stroke-width':3,'paint-order':'stroke'},labelLayer,p.label);
+        make('line',{x1:x,y1:y,x2:best.x+w/2,y2:best.y-5,stroke:colours.get(p.id),'stroke-dasharray':window.ChartEntityStyles?ChartEntityStyles.style(p.id).canvasDash.join(' '):'','stroke-opacity':.45,'stroke-width':.8},labelLayer);
+        make('text',{'class':'dividend-pinned-label','data-name':p.id,x:best.x,y:best.y,fill:colours.get(p.id),'font-size':11,'font-weight':600,stroke:'white','stroke-width':3,'paint-order':'stroke'},labelLayer,p.label);
       });
       nodes.forEach((node,name)=>node.setAttribute('aria-pressed',String(pinned.has(name))));
       box.querySelector('.dividend-selection').textContent=`${pinned.size} names pinned · ${data.observations} observations (${data.sample_start}–${data.sample_end}). Click again to remove a name.`;
     }
     box.querySelector('.dividend-clear').addEventListener('click',()=>{pinned.clear();renderLabels();});
     box.querySelector('.dividend-save').addEventListener('click',()=>{const blob=new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='return_dividend_'+(highlight||'all')+'.svg';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
-    if(box.dataset.static){const fallback=document.createElement('details');fallback.className='dividend-static';const summary=document.createElement('summary');summary.textContent='Static PNG';fallback.appendChild(summary);const img=document.createElement('img');img.src=box.dataset.static+(box.dataset.static.includes('?')?'&':'?')+'report='+reportVersion;img.alt='Static mean-return and dividend-yield comparison';fallback.appendChild(img);box.appendChild(fallback);}
-    renderLabels();box.dataset.loaded='yes';
+    if(box.dataset.static){const fallback=document.createElement('details');fallback.className='dividend-static';const summary=document.createElement('summary');summary.textContent='Archived original PNG ? legacy styling';fallback.appendChild(summary);const img=document.createElement('img');img.src=box.dataset.static+(box.dataset.static.includes('?')?'&':'?')+'report='+reportVersion;img.alt='Static mean-return and dividend-yield comparison';fallback.appendChild(img);box.appendChild(fallback);}
+    renderLabels();const scope=document.createElement('p');scope.className='dividend-data-scope';scope.textContent=(data.scope||'Retained historical dividend comparison; refer to its dated dataset.')+' '+(unavailable.length?'Not plotted: '+unavailable.map(p=>p.label||p.id).join(', ')+' ? missing return or complete dividend coverage.':'');box.append(scope);box.dataset.loaded='yes';
   }).catch(err=>{box.dataset.loaded='';box.textContent='Interactive return/dividend graph could not be loaded: '+err.message;});
 }
 const dividendObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){initialiseDividendExplorer(e.target);dividendObserver.unobserve(e.target);}}),{rootMargin:'200px'});
@@ -788,7 +791,7 @@ function initialiseForecastComparison(box) {
   if(history.length){
    const labels=[history[0],history[Math.floor(history.length/3)],history[Math.floor(2*history.length/3)]];
    for(const [i,p] of labels.entries()){ctx.fillStyle='#40515e';ctx.textAlign=i===0?'left':'center';ctx.fillText(p.date.slice(5),xTime(Date.parse(p.date+'T12:00:00Z')),height-bottom+18);}
-   ctx.strokeStyle='#65717c';ctx.lineWidth=2;ctx.beginPath();history.forEach((p,i)=>{const xx=xTime(Date.parse(p.date+'T12:00:00Z'));if(i)ctx.lineTo(xx,y(p.price));else ctx.moveTo(xx,y(p.price));});ctx.stroke();
+   ctx.strokeStyle=window.ChartEntityStyles?ChartEntityStyles.style(box.closest('details.stock-profile')?.dataset.currentAsset||box.closest('details.stock-profile')?.id.replace(/^(share-|fund-)/,'')||'History').color:'#65717c';ctx.lineWidth=2;ctx.beginPath();history.forEach((p,i)=>{const xx=xTime(Date.parse(p.date+'T12:00:00Z'));if(i)ctx.lineTo(xx,y(p.price));else ctx.moveTo(xx,y(p.price));});ctx.stroke();
    ctx.setLineDash([4,3]);ctx.strokeStyle='#738692';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x(0),top);ctx.lineTo(x(0),height-bottom);ctx.stroke();ctx.setLineDash([]);
   }
   for(const j of (history.length?[0,20]:[0,5,10,15,20]).filter(j=>j<times.length)){
@@ -1094,3 +1097,5 @@ window.renderSelectedPortfolioSensitivity=function(profile,scope,policy){
  }
  document.addEventListener('change',e=>{if(e.target.matches('input[name="portfolio-scope"],input[name="sale-policy"],select[name="profile-history-regime"]'))queueMicrotask(render)});render();
 })();
+
+document.addEventListener('toggle',event=>{if(event.target.tagName==='DETAILS'&&event.target.open)event.target.querySelectorAll('.dividend-explorer').forEach(initialiseDividendExplorer)},true);

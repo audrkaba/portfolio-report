@@ -87,6 +87,7 @@ function bindValueAutoscale(plot){
 // Stable rainbow colours identify a portfolio; stroke identifies its sales policy.
 const portfolioStyleKeys=['MODEL:STOCHASTIC','MODEL:STOCHASTIC2','MODEL:STOCHA','MODEL:STOCH2A','MODEL:MARKOWITZ','MODEL:MINIMAX','MODEL:ROBUST','MODEL:UPDATE2','MODEL:UPDATE3','MODEL:NETSD','REGIME:NETSD:R1','REGIME:NETSD:R2','REGIME:NETSD:R3','REGIME:NETSD:R4'];
 function comparisonStyle(p){
+ if(window.ChartEntityStyles)return ChartEntityStyles.style(p.id||p.label);
  const policy=String(p.policy||String(p.id).split(':').at(-1)).toUpperCase();
  const key=String(p.id||p.model||p.label).replace(/:(NO_INITIAL_SALES|NO_SALE|SALE)$/i,'').toUpperCase();
  const index=portfolioStyleKeys.indexOf(key);
