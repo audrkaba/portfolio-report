@@ -11,10 +11,11 @@
   }
   const summary=root.querySelector(':scope > summary');if(summary){summary.style.display='list-item';summary.style.cursor='pointer'}
   const data=JSON.parse(dataNode.textContent),number=(x,d=2)=>Number.isFinite(x)?x.toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
-  let latestQuotes={};
+  let latestQuotes={},costBasis=null;
+  const holdingUnits=r=>Number(costBasis?.holdings?.[r.asset]??actualHoldings?.[r.asset.replace(/^US_/,'US:')]??actualHoldings?.[r.asset]??r.held_units??0);
   const holdingsNode=document.getElementById('current-holdings-monitor-data');
   const actualHoldings=holdingsNode?JSON.parse(holdingsNode.textContent).units:null;
-  const isHeld=r=>actualHoldings?Number(actualHoldings[r.asset.replace(/^US_/,'US:')]??actualHoldings[r.asset]??0)>0:Number(r.held_units||0)>0;
+  const isHeld=r=>holdingUnits(r)>0;
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const stamp=new Date(data.checked_at_UTC).toLocaleString('en-GB',{timeZone:'Europe/Vilnius',dateStyle:'medium',timeStyle:'short'});
   root.querySelector('#watch-dates').textContent='Checking latest quote snapshot; signal calculations use their separately dated historical inputs.';
@@ -42,12 +43,24 @@
    const quote=el('a',fresh?`${quoteKind} \u20ac${number(fresh.price_EUR,4)}${fresh.native_currency==='USD'?' (USD '+number(fresh.native_price,4)+')':''} \u00b7 ${observed}${fresh.session?' \u00b7 '+fresh.session:''}${fresh.refresh_ok===false?' \u00b7 retained; latest check failed':''}`:'Latest quote \u2014 unavailable','watch-quote watch-latest-quote');quote.style.fontWeight='600';
    if(fresh){quote.href=fresh.source_url;quote.target='_blank';quote.rel='noopener';quote.title='Source checked '+fresh.checked_at_UTC+(fresh.native_currency==='USD'?'; USD '+number(fresh.native_price,4)+' converted with ECB rate dated '+fresh.FX_date:'');}
    name.append(quote);
+   const basis=costBasis?.positions?.[r.asset],average=Number(basis?.average_acquisition_price),units=holdingUnits(r);
+   const purchase=el('span',undefined,'watch-quote watch-acquisition-price');
+   if(units>0&&basis?.currency==='EUR'&&Number.isFinite(average)&&average>0){
+    purchase.textContent='Average acquisition price EUR '+average.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:6});purchase.dataset.average=String(average);name.append(purchase);
+    if(fresh&&Number.isFinite(fresh.price_EUR)&&fresh.price_EUR>0){
+     const current=units*fresh.price_EUR,initial=units*average,gain=current-initial,percent=(fresh.price_EUR/average-1)*100;
+     const profit=el('span','Current value EUR '+number(current)+' | Initial value EUR '+number(initial)+' | '+(gain>0?'+':'')+number(gain)+' EUR ('+(percent>0?'+':'')+number(percent)+'%)','watch-quote watch-position-value');
+     const color=gain>0?'#16713a':gain<0?'#b42318':'inherit';profit.style.color=color;profit.style.fontWeight='600';quote.style.color=color;
+     profit.dataset.gain=String(gain);profit.dataset.currentValue=String(current);profit.dataset.initialValue=String(initial);profit.title='Latest EUR quote versus user-confirmed average acquisition cost for '+number(units,6)+' currently held units. Unrealised price gain/loss; excludes dividends and fees. '+(fresh.refresh_ok===false?'Retained quote; latest provider check failed.':'');name.append(profit);
+    }
+   }else{purchase.textContent=units>0?'Average acquisition price '+(costBasis?'unavailable':'loading'):'Average acquisition price ? no current holding';name.append(purchase);}
+
    const source=el('a',`Signal close €${number(v.price,4)} · ${r.date}`,'watch-quote');source.href=r.source_url;if(r.source_url?.includes('nasdaqbaltic.com')&&r.source_url.includes('chart_price_json')){const u=new URL(r.source_url);const from=new Date(r.date+'T12:00:00Z');from.setUTCDate(from.getUTCDate()-30);u.searchParams.set('start',from.toISOString().slice(0,10));u.searchParams.set('end',r.date);source.href=u.href;}source.target='_blank';source.rel='noopener';source.title='Historical close used to calculate indicators; separate from the latest quote';source.style.fontSize='.85em';source.style.opacity='.75';name.append(source);
    if(!r.model_eligible)name.append(el('span',r.model_status_text||'Short history — observation only','watch-name'));
    const signal=el('div');signal.append(el('span',`${t.active?'● ACTIVE':'◇ NEAR'} ${side.toUpperCase()} · ${r[side+'_votes']}/4`,'watch-signal'));
    signal.append(el('span',t.active?'Threshold already reached':`Trigger €${number(t.price,4)} (${t.move_pct>=0?'+':''}${number(t.move_pct,2)}%)`,'watch-quote'));
    if(!t.active)signal.append(el('span','At trigger: '+Object.keys(t.components).filter(k=>t.components[k]).join(' + '),'watch-quote'));
-   if(side==='sell')signal.append(el('span',r.held_units>0?`Held: ${number(r.held_units,6)} units`:'Not held — observation only','watch-quote'));
+   if(side==='sell')signal.append(el('span',holdingUnits(r)>0?`Held: ${number(holdingUnits(r),6)} units`:'Not held — observation only','watch-quote'));
    const indicators=el('div',undefined,'watch-indicators');
    const entries=[['BB',`BB €${number(v.lower,4)}–${number(v.upper,4)}`],['RSI',`RSI ${number(v.rsi,1)}`],['StochRSI',`Stoch RSI K/D % ${number(Math.max(0,Math.min(1,v.k))*100,1)}/${number(Math.max(0,Math.min(1,v.d))*100,1)}`],['MACD',`MACD ${number(v.macd,4)} / signal ${number(v.macd_signal,4)}`]];
    entries.forEach(([key,text])=>{const n=el('span',`${r[side][key]?'✓ ':''}${text}`,r[side][key]?'watch-vote':'');n.title=`${key}: ${r[side][key]?'currently votes '+side.toUpperCase():'no '+side.toUpperCase()+' vote'}`;indicators.append(n);});
@@ -84,6 +97,7 @@
    root.querySelector('#watch-status').textContent=`${counts.buy} BUY · ${counts.sell} SELL · within ${near}%`;
   }
   root.querySelector('#watch-near-pct').addEventListener('change',render);render();root.dataset.ready='true';
+  fetch('current-cost-basis.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Acquisition basis unavailable');return r.json()}).then(b=>{costBasis=b;root.dataset.costBasis='ready';render();}).catch(()=>{costBasis={};root.dataset.costBasis='unavailable';render();});
   fetch('watch-latest-quotes.json?checked='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Quote snapshot unavailable');return r.json()}).then(q=>{latestQuotes=q;render();root.dataset.latestQuotes='ready';const checked=new Date(q.checked_at_UTC).toLocaleString('en-GB',{timeZone:'Europe/Vilnius',dateStyle:'medium',timeStyle:'short'}),failures=Object.keys(q.errors||{}).length;root.querySelector('#watch-dates').textContent='Latest prices checked '+checked+' (Europe/Vilnius). Provider observations may be delayed; each quote shows its own date/time. Signal calculations use closes through '+data.completed_session_cutoff+'; individual Signal close dates are shown separately.'+(failures?' '+failures+' latest checks failed; retained quotes are marked.':'');}).catch(()=>{root.dataset.latestQuotes='unavailable';root.querySelector('#watch-dates').textContent='Latest quote snapshot unavailable. Signal dates below do not represent a fresh quote check.';});
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
