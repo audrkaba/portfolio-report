@@ -34,7 +34,7 @@ html body #current-portfolio-overview :is(.co-composition-table,.co-performance-
 
 
 /* Composition column sizes follow their widest displayed value, including totals. */
-html body #current-portfolio-overview #co-composition #co-holdings{max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain}
+html body #current-portfolio-overview #co-composition #co-holdings{max-width:100%;min-width:0;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain}
 html body #current-portfolio-overview #co-composition table.co-composition-table{table-layout:auto!important;width:max-content!important;min-width:0!important;max-width:none!important}
 html body #current-portfolio-overview #co-composition table.co-composition-table :is(th,td){width:auto!important;min-width:0!important;max-width:none!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;font-size:.82rem!important;padding:.3rem .3rem!important}
 @media(max-width:500px){html body #current-portfolio-overview #co-composition table.co-composition-table :is(th,td){font-size:.78rem!important;padding:.3rem .2rem!important}}
