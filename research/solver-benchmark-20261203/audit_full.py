@@ -46,12 +46,12 @@ if __name__=='__main__':
   for n,k in enumerate(parent,1):lower[n]=lower[k]*min(1.,np.min(P[n]/P[k]))-1e-7
   mu=I['H'].mean(0);initial=15000-I['p0']@I['current'];minmean=float(np.min(np.sum(P*(I['current']*mu),axis=1)/(P@I['current']+initial)));assert lower.min()>0 and minmean>0
   configs=json.loads((BASE/'release-configurations.json').read_text())
-  for policy in sorted({x['policy'] for x in configs if x['model']==model}):
+  for policy in ['SALE','NO_SALE','NO_INITIAL_SALES']:
    original=dict(np.load(D/model/policy/'policy.npz'));baseline=verify(I,policy,original['q0'],original['qs'],refs,prob,M,valid)
    for cfg in [x for x in configs if x['model']==model and x['policy']==policy]:
     config=cfg['name'];home=Path(cfg['home']);folder=home/model/policy;r=json.loads((folder/'result.json').read_text());q=dict(np.load(folder/'best-policy.npz'));v=verify(I,policy,q['q0'],q['qs'],refs,prob,M,valid);v['checks']['canonical_score_match']=all(v['terminal'][k]==r['best']['terminal'][k] for k in ['netSD','OUT','IN','D']);v['checks']['canonical_mean_match']=abs(v['terminal']['expected_return']-r['best']['terminal']['expected_return'])<1e-12;v['checks']['canonical_penalty_match']=abs(v['expected_penalty']-r['best']['expected_penalty'])<1e-10;v['checks']['global_bound_consistency']=r['original_upper_bound']>=v['objective']-1e-7;v['checks']['baseline_independently_verified']=baseline['passed'] and abs(baseline['objective']-r['baseline']['objective'])<1e-10;v['passed']=all(v['checks'].values());v.update(model=model,policy=policy,configuration=config,baseline=baseline,global_positive_wealth_lower_bound_EUR=float(lower.min()),positive_Current_mean_floor_min=minmean,method='independent prefix-CDF/TSD extrema, full reference graph, vectorised node/cash replay and NumPy penalty decomposition');(folder/'independent-validation.json').write_text(json.dumps(v,indent=2));proofs.append(v);print(config,model,policy,v['passed'],v['objective'],flush=True)
   candidates=[x for x in configs if x['model']==model]
-  for target in sorted({x['policy'] for x in candidates}):
+  for target in ['SALE','NO_SALE','NO_INITIAL_SALES']:
    options=[]
    for cfg in candidates:
     q=dict(np.load(Path(cfg['home'])/model/cfg['policy']/'best-policy.npz'));v=verify(I,target,q['q0'],q['qs'],refs,prob,M,valid)
@@ -59,5 +59,5 @@ if __name__=='__main__':
    assert options
    v,q,cfg=max(options,key=lambda x:x[0]['objective']);folder=BASE/'pooled'/model/target;folder.mkdir(parents=True,exist_ok=True);np.savez_compressed(folder/'best-policy.npz',q0=q['q0'],qs=q['qs']);record=dict(model=model,policy=target,origin=dict(configuration=cfg['name'],policy=cfg['policy']),validation=v);(folder/'independent-validation.json').write_text(json.dumps(record,indent=2));pooled.append(record)
    print('Pooled',model,target,v['passed'],v['objective'],cfg['name'],cfg['policy'],flush=True)
- (BASE/'pooled-validation.json').write_text(json.dumps(dict(passed=len(pooled)==len({(x['model'],x['policy']) for x in configs}) and all(v['validation']['passed'] for v in pooled),cases=pooled),indent=2))
+ (BASE/'pooled-validation.json').write_text(json.dumps(dict(passed=len(pooled)==6 and all(v['validation']['passed'] for v in pooled),cases=pooled),indent=2))
  (BASE/'independent-validation.json').write_text(json.dumps(dict(passed=all(v['passed'] for v in proofs),cases=proofs),indent=2));assert len(proofs)==len(configs) and all(v['passed'] for v in proofs),'Independent full-law validation failed; do not publish'

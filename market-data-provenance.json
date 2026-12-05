@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "model_run": "20261203_us_robur_full_e32b7e7a_h16fb5165",
-  "model_input_hash": "804bfc5fe28cbcf5f58c926e99db78b1ca188e9966ae908f20819eb7627af970",
-  "official_sources_checked_at_UTC": "2026-12-03T21:15:45.628250+00:00",
-  "official_sources_checked_at_Vilnius": "2026-12-03T23:15:45.628250+02:00",
+  "model_run": "20261204_us_robur_full_78f8a063_h16fb5165",
+  "model_input_hash": "d64e70c4f712315027d4c5665cf975601c79b1b84a584d571efea3fff25833bf",
+  "official_sources_checked_at_UTC": "2026-12-04T21:15:48.679322+00:00",
+  "official_sources_checked_at_Vilnius": "2026-12-04T23:15:48.679322+02:00",
   "share_observations": [
-    "2026-12-03"
+    "2026-12-04"
   ],
   "fund_NAV_observations": [
-    "2026-12-02"
+    "2026-12-03"
   ],
-  "share_last": "2026-12-03",
-  "fund_last": "2026-12-02",
+  "share_last": "2026-12-04",
+  "fund_last": "2026-12-03",
   "quote_records": 158,
   "decision_assets": 139,
   "training": {
     "enabled": true,
-    "minimum_training_observations": 1006,
+    "minimum_training_observations": 1007,
     "diagnostic_observations": 126,
     "excluded_by_user": [
       "AIR",
@@ -170,23 +170,23 @@
     "eligible_assets": 139,
     "excluded_assets": 21,
     "train_start": "2022-07-18",
-    "train_end": "2026-06-09",
-    "test_start": "2026-06-10",
-    "test_end": "2026-12-02",
-    "origin": "2026-12-02",
+    "train_end": "2026-06-10",
+    "test_start": "2026-06-11",
+    "test_end": "2026-12-03",
+    "origin": "2026-12-03",
     "calendar": "Observed Baltic sessions; forward fill only after first genuine price; never before inception",
     "diagnostic_warning": "126-day segment is a descriptive fixed-allocation diagnostic, not an independent strategy backtest: current forecast centres use data through their current origin",
     "sha256": {
-      "data\\full_universe\\extended_history\\prices_inception_screened.csv": "98eb4b384167b851b2a09fb6cbe0d0d948dbe3d61a7e707324b54c49bc8e95f8",
-      "data\\full_universe\\share_prices.csv": "410c816d0e0186851fdf0ccbf4d12299a920e191372a2737f623b0636d006a89",
-      "data\\full_universe\\fund_nav_eur.csv": "df728951a99a4307264fe32887c3475929f8c49c517a2a2c6c7534ee1a8a38da"
+      "data\\full_universe\\extended_history\\prices_inception_screened.csv": "46791213419ca9b6e7c104573cadbdbe51aa22f4d73cd37bafa2e1b6fd4e9bdc",
+      "data\\full_universe\\share_prices.csv": "28f0c374a1481cc20225b01a9a380f11088d42c4c2d14e0689e06d17ab9e348a",
+      "data\\full_universe\\fund_nav_eur.csv": "eefce91226c4120ade9fb69733a50d1aa60c87ff4667be8d6904441f63ea35df"
     }
   },
-  "model_manifest_sha256": "2f0737cce728b498e5d098cd88ca444a652cb78acb75214b27b9306b929585fc",
-  "quote_snapshot_sha256": "684d33f634d324b952b294a50fe0146a2b7b8bec98fde9e2565290bbd1160318",
+  "model_manifest_sha256": "d873f4d9ee78bd60c6cc8d42331a083718a279453ebaf37c0b20a2d5673ba433",
+  "quote_snapshot_sha256": "1003772ec824aa8184d5227bf53e2de89cade31fbb4f4f07f054b944de70c424",
   "price_file_sha256": {
-    "data\\full_universe\\share_prices.csv": "410c816d0e0186851fdf0ccbf4d12299a920e191372a2737f623b0636d006a89",
-    "data\\full_universe\\fund_nav_eur.csv": "df728951a99a4307264fe32887c3475929f8c49c517a2a2c6c7534ee1a8a38da"
+    "data\\full_universe\\share_prices.csv": "28f0c374a1481cc20225b01a9a380f11088d42c4c2d14e0689e06d17ab9e348a",
+    "data\\full_universe\\fund_nav_eur.csv": "eefce91226c4120ade9fb69733a50d1aa60c87ff4667be8d6904441f63ea35df"
   },
   "scope": "Observation dates and actual official-source check time used by the completed model snapshot; not a claim of a new download at website build time."
 }

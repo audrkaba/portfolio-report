@@ -1,9 +1,9 @@
 {
-  "snapshot": "2026-12-04T10:08:19.746683+00:00",
+  "snapshot": "2026-12-04T22:37:57.636989+00:00",
   "rows": [
     {
       "asset": "US_AAPL",
-      "score": 53.17454525346751,
+      "score": 53.37849274474169,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -12,34 +12,34 @@
         "roa": 32.67226633180735,
         "debt_equity": 0.608494732052849,
         "revenue_growth_3y": 7.728770061033341,
-        "equity_m": 103530.9873464487,
-        "assets_m": 373647.363073797,
-        "net_income_m": 122079.06160524614,
-        "operating_cash_flow_m": 134014.0389766325,
-        "free_cash_flow_m": 125663.6187309504,
+        "equity_m": 103780.20553652439,
+        "assets_m": 374546.80122210906,
+        "net_income_m": 122372.92843255254,
+        "operating_cash_flow_m": 134336.63549671325,
+        "free_cash_flow_m": 125966.11424868066,
         "cash_conversion_3y": 1.118204952126202,
-        "eps_annual": 8.321788122286875,
-        "eps_median_3y": 6.917890459037592,
+        "eps_annual": 8.341820201833164,
+        "eps_median_3y": 6.934543097861309,
         "shares_m": 14720.306,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
-        "retrieved_at": "2026-12-04T10:07:14.295366+00:00",
+        "retrieved_at": "2026-12-04T22:36:50.891844+00:00",
         "cik": 320193,
         "entity_name": "Apple Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
         "annual_periods": [
           {
@@ -665,12 +665,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_ABBV",
-      "score": 26.691228012319005,
+      "score": 27.347452088900717,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -679,34 +680,34 @@
         "roa": 3.124813377127501,
         "debt_equity": null,
         "revenue_growth_3y": 1.7521016862072525,
-        "equity_m": -3020.227209753394,
-        "assets_m": 123727.71774268034,
-        "net_income_m": 3866.2602752378316,
-        "operating_cash_flow_m": 17576.429297127554,
-        "free_cash_flow_m": 16455.158400295557,
+        "equity_m": -3027.4974539394498,
+        "assets_m": 124025.55318951949,
+        "net_income_m": 3875.5670771224886,
+        "operating_cash_flow_m": 17618.739005647625,
+        "free_cash_flow_m": 16494.769002870104,
         "cash_conversion_3y": 2,
-        "eps_annual": 2.1889720144084235,
-        "eps_median_3y": 2.2166805209199225,
+        "eps_annual": 2.194241273956115,
+        "eps_median_3y": 2.2220164799555593,
         "shares_m": 1773.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json",
-        "retrieved_at": "2026-12-04T10:07:15.327162+00:00",
+        "retrieved_at": "2026-12-04T22:36:51.657464+00:00",
         "cik": 1551152,
         "entity_name": "AbbVie Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "6ec0b9f0faeeb8ec745ed192956acb87604fe695b36755173727c0c789411ff6",
         "annual_periods": [
           {
@@ -1331,12 +1332,13 @@
         "Non-positive equity; ROE and book multiple are unreliable",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_AMAT",
-      "score": 65.96714126950346,
+      "score": 68.17343743084929,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -1345,34 +1347,34 @@
         "roa": 19.27876801013802,
         "debt_equity": 0.3161890766593191,
         "revenue_growth_3y": 3.2447526413378114,
-        "equity_m": 18855.63868107509,
-        "assets_m": 33526.36926203011,
-        "net_income_m": 6463.4709522490075,
-        "operating_cash_flow_m": 7350.143160616975,
-        "free_cash_flow_m": 5262.769003417382,
+        "equity_m": 18901.027682621978,
+        "assets_m": 33607.07341912786,
+        "net_income_m": 6479.029719470419,
+        "operating_cash_flow_m": 7367.836311452643,
+        "free_cash_flow_m": 5275.43745949449,
         "cash_conversion_3y": 1.2050481736450034,
-        "eps_annual": 8.044703057171885,
-        "eps_median_3y": 8.016994550660385,
+        "eps_annual": 8.06406814183872,
+        "eps_median_3y": 8.036292935839274,
         "shares_m": 808.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006951.json",
-        "retrieved_at": "2026-12-04T10:07:16.065123+00:00",
+        "retrieved_at": "2026-12-04T22:36:52.863584+00:00",
         "cik": 6951,
         "entity_name": "APPLIED MATERIALS INC /DE",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "65ecfedd5bfd3768d30286b52badee080c655cc8d1077524bdb6ca8928380fa7",
         "annual_periods": [
           {
@@ -1994,12 +1996,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_AMD",
-      "score": 52.67977576033353,
+      "score": 54.960226189627114,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -2008,34 +2011,34 @@
         "roa": 5.635285859137353,
         "debt_equity": 0.037270432864013714,
         "revenue_growth_3y": 13.693523348816527,
-        "equity_m": 58186.94005726424,
-        "assets_m": 71050.15239678581,
-        "net_income_m": 4003.87919091161,
-        "operating_cash_flow_m": 7120.162556571534,
-        "free_cash_flow_m": 6220.559711831533,
+        "equity_m": 58327.006758633455,
+        "assets_m": 71221.18322377557,
+        "net_income_m": 4013.517266919729,
+        "operating_cash_flow_m": 7137.302101657253,
+        "free_cash_flow_m": 6235.533746875289,
         "cash_conversion_3y": 1.8611483316333943,
-        "eps_annual": 2.466057079523414,
-        "eps_median_3y": 0.9328530525538007,
+        "eps_annual": 2.47199333395056,
+        "eps_median_3y": 0.935098601981298,
         "shares_m": 1636.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
-        "retrieved_at": "2026-12-04T10:07:17.215956+00:00",
+        "retrieved_at": "2026-12-04T22:36:52.863584+00:00",
         "cik": 2488,
         "entity_name": "ADVANCED MICRO DEVICES INC",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "dcde3491321ccee802ee64ede0c7253ea4f7e4708709122b685ba2a1d7488be8",
         "annual_periods": [
           {
@@ -2658,12 +2661,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_AMT",
-      "score": 53.6482042037247,
+      "score": 48.43542044703633,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -2672,34 +2676,34 @@
         "roa": 4.00298146553907,
         "debt_equity": null,
         "revenue_growth_3y": 3.6396468136560944,
-        "equity_m": 3373.510667775007,
-        "assets_m": 58363.72032880761,
-        "net_income_m": 2336.2889073612264,
-        "operating_cash_flow_m": 5046.64265262769,
-        "free_cash_flow_m": 3494.5968412302577,
+        "equity_m": 3381.631330432367,
+        "assets_m": 58504.21257290991,
+        "net_income_m": 2341.912785853162,
+        "operating_cash_flow_m": 5058.790852698824,
+        "free_cash_flow_m": 3503.0089806499395,
         "cash_conversion_3y": 2,
-        "eps_annual": 4.996767340906992,
-        "eps_median_3y": 4.461069548351344,
+        "eps_annual": 5.008795481899824,
+        "eps_median_3y": 4.471808165910564,
         "shares_m": 468.757,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001053507.json",
-        "retrieved_at": "2026-12-04T10:07:17.215956+00:00",
+        "retrieved_at": "2026-12-04T22:36:54.819629+00:00",
         "cik": 1053507,
         "entity_name": "AMERICAN TOWER CORP /MA/",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "70cabab7ecb7a40801111e2e584a2d503ed276a1e95791c140254098e7c330ff",
         "annual_periods": [
           {
@@ -3284,12 +3288,13 @@
         "REIT: earnings/book proxies are not FFO/AFFO or NAV; scored within the declared REIT peer group when coverage permits.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_AMZN",
-      "score": 61.608302876639705,
+      "score": 63.06916036459924,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -3298,34 +3303,34 @@
         "roa": 9.494622525493801,
         "debt_equity": 0.1597022368725141,
         "revenue_growth_3y": 11.728456546856748,
-        "equity_m": 379666.57430497825,
-        "assets_m": 755557.402789323,
-        "net_income_m": 71737.323358271,
-        "operating_cash_flow_m": 128857.48591484253,
+        "equity_m": 380580.50180538837,
+        "assets_m": 757376.1688732525,
+        "net_income_m": 71910.0083325618,
+        "operating_cash_flow_m": 129167.66966021665,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.9173454936449512,
-        "eps_annual": 6.733167082294265,
-        "eps_median_3y": 5.227671561836151,
+        "eps_annual": 6.749375057865012,
+        "eps_median_3y": 5.240255531895195,
         "shares_m": 10827.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-        "retrieved_at": "2026-12-04T10:07:19.122539+00:00",
+        "retrieved_at": "2026-12-04T22:36:54.819629+00:00",
         "cik": 1018724,
         "entity_name": "AMAZON.COM, INC.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
         "annual_periods": [
           {
@@ -3887,12 +3892,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_APP",
-      "score": 42.55162382607737,
+      "score": 44.115229289742395,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -3901,34 +3907,34 @@
         "roa": 45.915496837984406,
         "debt_equity": 1.645680762984085,
         "revenue_growth_3y": 24.83179611059525,
-        "equity_m": 1971.6181767802716,
-        "assets_m": 6705.098365198116,
-        "net_income_m": 3078.6792278562853,
-        "operating_cash_flow_m": 3667.769465225824,
+        "equity_m": 1976.3642255346724,
+        "assets_m": 6721.238774187575,
+        "net_income_m": 3086.090176835478,
+        "operating_cash_flow_m": 3676.598463105268,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.5074368469050416,
-        "eps_annual": 9.088390135771682,
-        "eps_median_3y": 4.322527015793849,
+        "eps_annual": 9.110267567817795,
+        "eps_median_3y": 4.332932135913341,
         "shares_m": 341.97,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751008.json",
-        "retrieved_at": "2026-12-04T10:07:19.122539+00:00",
+        "retrieved_at": "2026-12-04T22:36:55.069814+00:00",
         "cik": 1751008,
         "entity_name": "AppLovin Corporation",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "5a74cbf4b23978e7967e78dc9fff11def18a0b96af2315f4c81bb4891fdf1789",
         "annual_periods": [
           {
@@ -4536,12 +4542,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_AVGO",
-      "score": 52.01264252612857,
+      "score": 57.87946761493723,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -4550,34 +4557,34 @@
         "roa": 13.516704463095879,
         "debt_equity": null,
         "revenue_growth_3y": 24.298209651489678,
-        "equity_m": 75082.66371109264,
-        "assets_m": 158023.4598688464,
-        "net_income_m": 21359.564052830887,
-        "operating_cash_flow_m": 25433.63812690496,
-        "free_cash_flow_m": 24858.224808349496,
+        "equity_m": 75263.40153689473,
+        "assets_m": 158403.8514952319,
+        "net_income_m": 21410.98046477178,
+        "operating_cash_flow_m": 25494.861586890103,
+        "free_cash_flow_m": 24918.063142301635,
         "cash_conversion_3y": 1.4916670989166303,
-        "eps_annual": 4.534958899048675,
-        "eps_median_3y": 3.1310612357993906,
+        "eps_annual": 4.545875381909083,
+        "eps_median_3y": 3.138598277937228,
         "shares_m": 4853.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
-        "retrieved_at": "2026-12-04T10:07:19.565367+00:00",
+        "retrieved_at": "2026-12-04T22:36:57.009918+00:00",
         "cik": 1730168,
         "entity_name": "Broadcom Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf",
         "annual_periods": [
           {
@@ -5148,12 +5155,13 @@
         "Consolidated total-equity proxy includes any noncontrolling/preferred interests; this is not exact common-share book value.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_AXP",
-      "score": 61.00709226934777,
+      "score": 62.56181015355371,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -5162,34 +5170,34 @@
         "roa": 3.5910442190020397,
         "debt_equity": 1.6845014040748043,
         "revenue_growth_3y": 6.4719935032843345,
-        "equity_m": 30917.151565530618,
-        "assets_m": 277133.09319294355,
-        "net_income_m": 9951.971922046736,
-        "operating_cash_flow_m": 17020.411933130137,
-        "free_cash_flow_m": 14780.6409901173,
+        "equity_m": 30991.57485418017,
+        "assets_m": 277800.203684844,
+        "net_income_m": 9975.928154800482,
+        "operating_cash_flow_m": 17061.38320525877,
+        "free_cash_flow_m": 14816.220720303674,
         "cash_conversion_3y": 1.7017833490492829,
-        "eps_annual": 14.232936178073336,
-        "eps_median_3y": 12.967581047381545,
+        "eps_annual": 14.267197481714655,
+        "eps_median_3y": 12.998796407740022,
         "shares_m": 696.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
-        "retrieved_at": "2026-12-04T10:07:20.293888+00:00",
+        "retrieved_at": "2026-12-04T22:36:57.416581+00:00",
         "cik": 4962,
         "entity_name": "AMERICAN EXPRESS CO",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "e0f88341930d943f34039276fcd1ff8650219870001b035dc6e107e7f74d87a9",
         "annual_periods": [
           {
@@ -5812,12 +5820,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_BAC",
-      "score": 48.845446635357234,
+      "score": 50.118485499224924,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -5826,35 +5835,35 @@
         "roa": 0.8516187350845815,
         "debt_equity": 1.0480571686733082,
         "revenue_growth_3y": 6.001724348275994,
-        "equity_m": 280080.3546688834,
-        "assets_m": 3151138.8196176225,
-        "net_income_m": 26835.68855638681,
-        "operating_cash_flow_m": 11649.579754317909,
+        "equity_m": 280754.55976298486,
+        "assets_m": 3158724.192204425,
+        "net_income_m": 26900.287010461994,
+        "operating_cash_flow_m": 11677.622442366448,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 0.6370239121153481,
-        "eps_annual": 3.5651611711462086,
-        "eps_median_3y": 2.983282534404729,
+        "eps_annual": 3.5737431719285246,
+        "eps_median_3y": 2.9904638459401904,
         "shares_m": 7680.9,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000070858.json",
-        "retrieved_at": "2026-12-04T10:07:21.605466+00:00",
+        "retrieved_at": "2026-12-04T22:36:57.416581+00:00",
         "cik": 70858,
         "entity_name": "BofA Finance LLC",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
-        "raw_sha256": "7efb04f86f924a7a34d9a8697583f6d5975fab75a5fc57a0316f514bd0d7a687",
+        "asof": "2026-12-04",
+        "raw_sha256": "befdd0ffa33b4f92a1b5e68a212907f8abdc00a5e8f59a1e88bd70b9f7ba7d73",
         "annual_periods": [
           {
             "end": "2025-12-31",
@@ -6420,12 +6429,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_BRK_B",
-      "score": 66.85005281199406,
+      "score": 65.08817534019434,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -6434,34 +6444,34 @@
         "roa": 5.479407221218548,
         "debt_equity": null,
         "revenue_growth_3y": 5.967950139894684,
-        "equity_m": 662620.3010991041,
-        "assets_m": 1128822.3884732611,
-        "net_income_m": 61852.77546873556,
-        "operating_cash_flow_m": 42457.744527569965,
-        "free_cash_flow_m": 23129.214002031957,
+        "equity_m": 664215.3504305156,
+        "assets_m": 1131539.672252569,
+        "net_income_m": 62001.66651235996,
+        "operating_cash_flow_m": 42559.9481529488,
+        "free_cash_flow_m": 23184.8902879363,
         "cash_conversion_3y": 0.5138175562868198,
-        "eps_annual": 28.66906807056433,
-        "eps_median_3y": 38.117668790985505,
+        "eps_annual": 28.738079807425237,
+        "eps_median_3y": 38.20942505323581,
         "shares_m": 2157.335139,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
-        "retrieved_at": "2026-12-04T10:07:22.542868+00:00",
+        "retrieved_at": "2026-12-04T22:36:58.214806+00:00",
         "cik": 1067983,
         "entity_name": "BERKSHIRE HATHAWAY INC",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "ecdd61c2ed055d8c38a9ba64cd3135a27f94580d3a35eba1aad6bd8352f7896c",
         "annual_periods": [
           {
@@ -6945,12 +6955,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_CAT",
-      "score": 50.264576042108324,
+      "score": 51.14753850201876,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -6959,34 +6970,34 @@
         "roa": 9.01151290764315,
         "debt_equity": 1.4399099352659723,
         "revenue_growth_3y": 4.382210190328206,
-        "equity_m": 19689.664727071213,
-        "assets_m": 91054.7704812044,
-        "net_income_m": 8205.41239493858,
-        "operating_cash_flow_m": 10842.338597949569,
-        "free_cash_flow_m": 8236.815368984946,
+        "equity_m": 19737.06138320526,
+        "assets_m": 91273.95611517451,
+        "net_income_m": 8225.164336635497,
+        "operating_cash_flow_m": 10868.43810758263,
+        "free_cash_flow_m": 8256.642903434868,
         "cash_conversion_3y": 1.2277588525260394,
-        "eps_annual": 17.456359102244388,
-        "eps_median_3y": 18.694005726424678,
+        "eps_annual": 17.49837977965003,
+        "eps_median_3y": 18.739005647625216,
         "shares_m": 472.3,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000018230.json",
-        "retrieved_at": "2026-12-04T10:07:22.542868+00:00",
+        "retrieved_at": "2026-12-04T22:36:59.998001+00:00",
         "cik": 18230,
         "entity_name": "CATERPILLAR INC",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "0fe50d57bf90ee91f2997ca309353b4b86c2adc192ba9c469623ea7c2f52cfb7",
         "annual_periods": [
           {
@@ -7607,12 +7618,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_CB",
-      "score": 63.26812072961979,
+      "score": 62.43059241603121,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -7621,34 +7633,34 @@
         "roa": 3.785889757534141,
         "debt_equity": 0.2132407771465759,
         "revenue_growth_3y": 11.2860548968303,
-        "equity_m": 68123.21049228779,
-        "assets_m": 251525.81509189986,
-        "net_income_m": 9522.4900711185,
-        "operating_cash_flow_m": 11837.073981712385,
+        "equity_m": 68287.19563003426,
+        "assets_m": 252131.28414035737,
+        "net_income_m": 9545.412461809092,
+        "operating_cash_flow_m": 11865.56800296269,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.4625073321292512,
-        "eps_annual": 23.94938579477233,
-        "eps_median_3y": 21.187771312459592,
+        "eps_annual": 24.007036385519857,
+        "eps_median_3y": 21.238774187575224,
         "shares_m": 401.513338,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896159.json",
-        "retrieved_at": "2026-12-04T10:07:23.482081+00:00",
+        "retrieved_at": "2026-12-04T22:37:00.952103+00:00",
         "cik": 896159,
         "entity_name": "CHUBB LIMITED",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "2afcfb59864f71e3a8df4439cb3d06b4f8a19f7460a446b95d69da797e349dc3",
         "annual_periods": [
           {
@@ -8216,12 +8228,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_CEG",
-      "score": 37.078551689896614,
+      "score": 39.7985304917779,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -8230,34 +8243,34 @@
         "roa": 4.050725776869465,
         "debt_equity": 0.4994144795756699,
         "revenue_growth_3y": 1.6593688985437893,
-        "equity_m": 13408.14630091438,
-        "assets_m": 52876.1429758936,
-        "net_income_m": 2141.867553338875,
-        "operating_cash_flow_m": 3913.3647363073796,
-        "free_cash_flow_m": 1189.618546227025,
+        "equity_m": 13440.422183131192,
+        "assets_m": 53003.425608739926,
+        "net_income_m": 2147.0234237570594,
+        "operating_cash_flow_m": 3922.7849273215443,
+        "free_cash_flow_m": 1192.4821775761502,
         "cash_conversion_3y": 0.05661290234149163,
-        "eps_annual": 6.834764939503095,
-        "eps_median_3y": 6.834764939503095,
+        "eps_annual": 6.851217479862975,
+        "eps_median_3y": 6.851217479862975,
         "shares_m": 314.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json",
-        "retrieved_at": "2026-12-04T10:07:25.357709+00:00",
+        "retrieved_at": "2026-12-04T22:37:00.952103+00:00",
         "cik": 1868275,
         "entity_name": "CONSTELLATION ENERGY CORPORATION",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "a8687375ee9f368b8d024f1541f8aafbb4f082c1f0b27dfea8abf79fa7e16a08",
         "annual_periods": [
           {
@@ -8880,12 +8893,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_CNI",
-      "score": 57.778497071167564,
+      "score": 57.877129909360455,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -8894,34 +8908,34 @@
         "roa": 8.060797540773631,
         "debt_equity": 0.9829840504451038,
         "revenue_growth_3y": 0.38230694980991853,
-        "equity_m": 13969.816697972667,
-        "assets_m": 37926.67918906665,
-        "net_income_m": 3057.192823369389,
-        "operating_cash_flow_m": 4565.710214392123,
-        "free_cash_flow_m": 2196.385776280847,
+        "equity_m": 13994.290163508955,
+        "assets_m": 37993.12224240851,
+        "net_income_m": 3062.548663379185,
+        "operating_cash_flow_m": 4573.7087983389565,
+        "free_cash_flow_m": 2200.2335842200887,
         "cash_conversion_3y": 1.4125748564989815,
-        "eps_annual": 4.90964440702118,
-        "eps_median_3y": 4.90964440702118,
+        "eps_annual": 4.918245522969116,
+        "eps_median_3y": 4.918245522969116,
         "shares_m": 623.7,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016868.json",
-        "retrieved_at": "2026-12-04T10:07:26.387290+00:00",
+        "retrieved_at": "2026-12-04T22:37:01.828251+00:00",
         "cik": 16868,
         "entity_name": "CANADIAN NATIONAL RAILWAY CO",
         "native_currency": "CAD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.5439,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.5412,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "6ccf0b631dedd75ff5bad530ce5b0e22ed5e864515e2447709366fcb24b8ec40",
         "annual_periods": [
           {
@@ -9522,12 +9536,13 @@
         "Debt ratio numerator uses LongTermDebt; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_COP",
-      "score": 51.08254833118232,
+      "score": 51.14231295735145,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -9536,34 +9551,34 @@
         "roa": 6.52867417315215,
         "debt_equity": null,
         "revenue_growth_3y": -5.31317917946541,
-        "equity_m": 59561.2819802346,
-        "assets_m": 112624.91918352268,
-        "net_income_m": 7352.914011268125,
-        "operating_cash_flow_m": 18283.919830054492,
+        "equity_m": 59704.6569762059,
+        "assets_m": 112896.02814554206,
+        "net_income_m": 7370.613832052588,
+        "operating_cash_flow_m": 18327.93259883344,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.942653970579259,
-        "eps_annual": 5.874203380437795,
-        "eps_median_3y": 7.222684030664081,
+        "eps_annual": 5.888343671882233,
+        "eps_median_3y": 7.240070363855199,
         "shares_m": 1253.446,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001163165.json",
-        "retrieved_at": "2026-12-04T10:07:26.387290+00:00",
+        "retrieved_at": "2026-12-04T22:37:03.485712+00:00",
         "cik": 1163165,
         "entity_name": "ConocoPhillips",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "ff9fe5718463fb92148c7a1c1d8d55118337258af6533d896723d4935729b4c2",
         "annual_periods": [
           {
@@ -10077,12 +10092,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_COST",
-      "score": 43.218992851216356,
+      "score": 42.463687414787486,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -10091,34 +10107,34 @@
         "roa": 10.361053399966309,
         "debt_equity": 0.10932044800715024,
         "revenue_growth_3y": 7.783929915683552,
-        "equity_m": 33068.25528770666,
-        "assets_m": 82243.4654105477,
-        "net_income_m": 8521.289369169668,
-        "operating_cash_flow_m": 14608.848249746006,
-        "free_cash_flow_m": 8665.373603029462,
+        "equity_m": 33147.856679937046,
+        "assets_m": 82441.44060735116,
+        "net_income_m": 8541.801685029164,
+        "operating_cash_flow_m": 14644.014443107118,
+        "free_cash_flow_m": 8686.232756226274,
         "cash_conversion_3y": 1.6333515984663767,
-        "eps_annual": 19.192758843631662,
-        "eps_median_3y": 16.846771958991408,
+        "eps_annual": 19.238959355615222,
+        "eps_median_3y": 16.88732524766225,
         "shares_m": 444.427,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
-        "retrieved_at": "2026-12-04T10:07:27.153833+00:00",
+        "retrieved_at": "2026-12-04T22:37:04.345902+00:00",
         "cik": 909832,
         "entity_name": "COSTCO WHOLESALE CORP /NEW",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "b675ced201b27ede2b0d26ca6fd873befe96a1afa9679339a2d0b964187dcdff",
         "annual_periods": [
           {
@@ -10744,12 +10760,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_CVS",
-      "score": 60.929907378348744,
+      "score": 60.31608714156105,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -10758,34 +10775,34 @@
         "roa": 0.6973313665012739,
         "debt_equity": null,
         "revenue_growth_3y": 7.629279336360439,
-        "equity_m": 69468.92029186293,
-        "assets_m": 234171.97746374804,
-        "net_income_m": 1632.9546504110097,
-        "operating_cash_flow_m": 9826.360025861273,
-        "free_cash_flow_m": 7210.677011175764,
+        "equity_m": 69636.14480140727,
+        "assets_m": 234735.6726229053,
+        "net_income_m": 1636.8854735672621,
+        "operating_cash_flow_m": 9850.013887603,
+        "free_cash_flow_m": 7228.034441255439,
         "cash_conversion_3y": 1.860945289552563,
-        "eps_annual": 1.293063637203288,
-        "eps_median_3y": 3.389673963240048,
+        "eps_annual": 1.2961762799740764,
+        "eps_median_3y": 3.397833533932043,
         "shares_m": 1271.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064803.json",
-        "retrieved_at": "2026-12-04T10:07:28.918882+00:00",
+        "retrieved_at": "2026-12-04T22:37:04.345902+00:00",
         "cik": 64803,
         "entity_name": "CVS HEALTH Corp",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "e2151290dfbb08cd7846cdaae3910d145e6181d2dba3320e0fa67461ae013589",
         "annual_periods": [
           {
@@ -11356,12 +11373,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_CVX",
-      "score": 42.94697926294887,
+      "score": 42.901482557193674,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -11370,34 +11388,34 @@
         "roa": 3.7958470673925655,
         "debt_equity": null,
         "revenue_growth_3y": -7.851155870921067,
-        "equity_m": 172208.36796896646,
-        "assets_m": 299262.9537267941,
-        "net_income_m": 11359.564052830885,
-        "operating_cash_flow_m": 31346.633416458855,
+        "equity_m": 172622.90528654755,
+        "assets_m": 299983.3348764003,
+        "net_income_m": 11386.908619572261,
+        "operating_cash_flow_m": 31422.090547171556,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.8165079579177001,
-        "eps_annual": 6.142052276715619,
-        "eps_median_3y": 9.01450078507435,
+        "eps_annual": 6.156837329876863,
+        "eps_median_3y": 9.036200351819275,
         "shares_m": 1856.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json",
-        "retrieved_at": "2026-12-04T10:07:29.872633+00:00",
+        "retrieved_at": "2026-12-04T22:37:05.206384+00:00",
         "cik": 93410,
         "entity_name": "Chevron Corp",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "43eaec6a9fa044700a81b6c2283acf92d0e29e710c1c33150429ef5e68e70336",
         "annual_periods": [
           {
@@ -11908,12 +11926,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_DE",
-      "score": 53.66034744140807,
+      "score": 53.086319575359575,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -11922,34 +11941,34 @@
         "roa": 4.742631797426318,
         "debt_equity": null,
         "revenue_growth_3y": -4.5631121848623835,
-        "equity_m": 23967.85813244666,
-        "assets_m": 97899.69520642837,
-        "net_income_m": 4643.022074443521,
-        "operating_cash_flow_m": 6889.258335642376,
-        "free_cash_flow_m": 5633.139373787753,
+        "equity_m": 24025.55318951949,
+        "assets_m": 98135.35783723729,
+        "net_income_m": 4654.198685306917,
+        "operating_cash_flow_m": 6905.842051661883,
+        "free_cash_flow_m": 5646.699379687066,
         "cash_conversion_3y": 1.2096011553635433,
-        "eps_annual": 17.13309319294357,
-        "eps_median_3y": 23.764662418029,
+        "eps_annual": 17.174335709656514,
+        "eps_median_3y": 23.821868345523562,
         "shares_m": 271.7,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
-        "retrieved_at": "2026-12-04T10:07:29.872633+00:00",
+        "retrieved_at": "2026-12-04T22:37:06.895515+00:00",
         "cik": 315189,
         "entity_name": "DEERE & CO",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "b845478ca3e2c2a83471cfb92524b33d83ec47fd3c1c68614f3f2487f1606b6c",
         "annual_periods": [
           {
@@ -12520,12 +12539,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_DIS",
-      "score": 61.27091082032209,
+      "score": 61.51035107166299,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -12534,34 +12554,34 @@
         "roa": 4.802122849741435,
         "debt_equity": 0.3328136200716846,
         "revenue_growth_3y": 4.79241131288024,
-        "equity_m": 103075.64422277639,
-        "assets_m": 190392.53717557955,
-        "net_income_m": 9142.883531910964,
-        "operating_cash_flow_m": 17798.097349219544,
-        "free_cash_flow_m": 9764.477694652258,
+        "equity_m": 103323.76631793352,
+        "assets_m": 190850.84714378297,
+        "net_income_m": 9164.8921396167,
+        "operating_cash_flow_m": 17840.94065364318,
+        "free_cash_flow_m": 9787.982594204239,
         "cash_conversion_3y": 1.8019828685286263,
-        "eps_annual": 5.209199224161817,
-        "eps_median_3y": 5.209199224161817,
+        "eps_annual": 5.2217387278955645,
+        "eps_median_3y": 5.2217387278955645,
         "shares_m": 1759.0,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
-        "retrieved_at": "2026-12-04T10:07:30.793636+00:00",
+        "retrieved_at": "2026-12-04T22:37:07.974536+00:00",
         "cik": 1744489,
         "entity_name": "WALT DISNEY CO/",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "e1ec77cdb22f421ebc1d9c03c4a46526ad642a668682e50a9e8cdf262c81b210",
         "annual_periods": [
           {
@@ -13187,12 +13207,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_DUK",
-      "score": 53.62493202563482,
+      "score": 53.1743565062372,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -13201,34 +13222,34 @@
         "roa": 2.5095025953324885,
         "debt_equity": 1.5452335943829327,
         "revenue_growth_3y": 3.4433011925018464,
-        "equity_m": 47882.14648563776,
-        "assets_m": 180785.07435115916,
-        "net_income_m": 4536.8061328161075,
-        "operating_cash_flow_m": 11388.196176226102,
-        "free_cash_flow_m": -1564.6070010159785,
+        "equity_m": 47997.40764744005,
+        "assets_m": 181220.2573835756,
+        "net_income_m": 4547.727062309044,
+        "operating_cash_flow_m": 11415.609665771686,
+        "free_cash_flow_m": -1568.3732987686324,
         "cash_conversion_3y": 2,
-        "eps_annual": 5.828022536251963,
-        "eps_median_3y": 5.273852406021982,
+        "eps_annual": 5.842051661883159,
+        "eps_median_3y": 5.286547541894269,
         "shares_m": 777.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326160.json",
-        "retrieved_at": "2026-12-04T10:07:32.544148+00:00",
+        "retrieved_at": "2026-12-04T22:37:07.974536+00:00",
         "cik": 1326160,
         "entity_name": "Duke Energy CORP",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "d4ba5f503c8ca958712e56729c5ef5620fe84e189f6bd3eec97d16e1659c28b5",
         "annual_periods": [
           {
@@ -13851,12 +13872,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_ECL",
-      "score": 41.138171760629156,
+      "score": 41.126220186017,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -13865,34 +13887,34 @@
         "roa": 8.404497839757372,
         "debt_equity": null,
         "revenue_growth_3y": 4.263026829089522,
-        "equity_m": 9024.475847418491,
-        "assets_m": 22809.919645331116,
-        "net_income_m": 1917.0592038422462,
-        "operating_cash_flow_m": 2727.0712108617345,
-        "free_cash_flow_m": 1758.8436316615869,
+        "equity_m": 9046.199425979077,
+        "assets_m": 22864.827330802706,
+        "net_income_m": 1921.6739190815663,
+        "operating_cash_flow_m": 2733.6357744653274,
+        "free_cash_flow_m": 1763.0774928247383,
         "cash_conversion_3y": 1.5040341937922175,
-        "eps_annual": 6.77011175764293,
-        "eps_median_3y": 6.77011175764293,
+        "eps_annual": 6.786408665864272,
+        "eps_median_3y": 6.786408665864272,
         "shares_m": 285.2,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000031462.json",
-        "retrieved_at": "2026-12-04T10:07:33.463373+00:00",
+        "retrieved_at": "2026-12-04T22:37:08.819154+00:00",
         "cik": 31462,
         "entity_name": "ECOLAB INC.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "2e70dce750294cadaabba4ff96b04c9774d29050442107417aac334c83de4986",
         "annual_periods": [
           {
@@ -14463,12 +14485,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_EQIX",
-      "score": 47.765744270597075,
+      "score": 47.8954300498477,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -14477,34 +14500,34 @@
         "roa": 3.363144914177524,
         "debt_equity": null,
         "revenue_growth_3y": 8.263811735138082,
-        "equity_m": 13074.720605892675,
-        "assets_m": 37074.905329269415,
-        "net_income_m": 1246.8827930174564,
-        "operating_cash_flow_m": 3612.265632215757,
+        "equity_m": 13106.193870937876,
+        "assets_m": 37164.151467456715,
+        "net_income_m": 1249.8842699750023,
+        "operating_cash_flow_m": 3620.9610221275807,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 2,
-        "eps_annual": 12.736676826452387,
-        "eps_median_3y": 9.559434746467165,
+        "eps_annual": 12.767336357744652,
+        "eps_median_3y": 9.58244606980835,
         "shares_m": 98.123,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001101239.json",
-        "retrieved_at": "2026-12-04T10:07:33.450120+00:00",
+        "retrieved_at": "2026-12-04T22:37:10.524193+00:00",
         "cik": 1101239,
         "entity_name": "EQUINIX INC",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "436347a175253ace5ed69600c3dc226d16db0f35b99445d4d4a7074539360766",
         "annual_periods": [
           {
@@ -15058,12 +15081,13 @@
         "REIT: earnings/book proxies are not FFO/AFFO or NAV; scored within the declared REIT peer group when coverage permits.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_FCX",
-      "score": 56.10659552018385,
+      "score": 55.730025619150396,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -15072,34 +15096,34 @@
         "roa": 3.7890900338680007,
         "debt_equity": 0.4716122546166464,
         "revenue_growth_3y": 2.67044387899662,
-        "equity_m": 17455.43548536067,
-        "assets_m": 53724.02327514547,
-        "net_income_m": 2035.651611711462,
-        "operating_cash_flow_m": 5181.490717650319,
+        "equity_m": 17497.45393945005,
+        "assets_m": 53853.34691232293,
+        "net_income_m": 2040.5518007591888,
+        "operating_cash_flow_m": 5193.96352189612,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 2,
-        "eps_annual": 1.4165981988249563,
-        "eps_median_3y": 1.2132908854942437,
+        "eps_annual": 1.4200082120801594,
+        "eps_median_3y": 1.216211500532004,
         "shares_m": 1443.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831259.json",
-        "retrieved_at": "2026-12-04T10:07:34.371774+00:00",
+        "retrieved_at": "2026-12-04T22:37:11.775760+00:00",
         "cik": 831259,
         "entity_name": "Freeport-McMoRan Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "f05706467b417185e1d3642922d33ecdfc84f6feda5c69fecb3ac1e84b436bb6",
         "annual_periods": [
           {
@@ -15615,12 +15639,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_FDX",
-      "score": 65.3553441823336,
+      "score": 65.72650288518425,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -15629,34 +15654,34 @@
         "roa": 4.473553877720166,
         "debt_equity": 0.7360255316459696,
         "revenue_growth_3y": 1.65973957325114,
-        "equity_m": 29229.70351898033,
-        "assets_m": 91379.88362427265,
-        "net_income_m": 4087.9283273298233,
-        "operating_cash_flow_m": 8243.280687170962,
+        "equity_m": 29300.064808813997,
+        "assets_m": 91599.851865568,
+        "net_income_m": 4097.768725118044,
+        "operating_cash_flow_m": 8263.123784834737,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.8811352882135328,
-        "eps_annual": 17.28087189433823,
-        "eps_median_3y": 16.080169945506604,
+        "eps_annual": 17.32247014165355,
+        "eps_median_3y": 16.118877881677623,
         "shares_m": 239.0,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
-        "retrieved_at": "2026-12-04T10:07:36.137448+00:00",
+        "retrieved_at": "2026-12-04T22:37:11.775760+00:00",
         "cik": 1048911,
         "entity_name": "FedEx Corporation",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "2d6033b0ba4434bb71d5eb31f4e118ebff1f1152e181694d4aac8efd258816b8",
         "annual_periods": [
           {
@@ -16224,12 +16249,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_GE",
-      "score": 41.36423962082433,
+      "score": 42.09700635199251,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -16238,34 +16264,34 @@
         "roa": 6.686691915893953,
         "debt_equity": 1.0959468865449484,
         "revenue_growth_3y": 16.311425766145415,
-        "equity_m": 17250.39253717558,
-        "assets_m": 120226.28613651058,
-        "net_income_m": 8039.161355869585,
-        "operating_cash_flow_m": 7884.917336288907,
+        "equity_m": 17291.917415054162,
+        "assets_m": 120515.69299138967,
+        "net_income_m": 8058.513100638829,
+        "operating_cash_flow_m": 7903.897787241922,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 0.7546658896821758,
-        "eps_annual": 7.573658446476401,
-        "eps_median_3y": 7.573658446476401,
+        "eps_annual": 7.591889639848161,
+        "eps_median_3y": 7.591889639848161,
         "shares_m": 1068.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040545.json",
-        "retrieved_at": "2026-12-04T10:07:37.090978+00:00",
+        "retrieved_at": "2026-12-04T22:37:12.714923+00:00",
         "cik": 40545,
         "entity_name": "GENERAL ELECTRIC COMPANY",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216",
         "annual_periods": [
           {
@@ -16833,12 +16859,13 @@
         "Debt ratio numerator uses LongTermDebt; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_GEV",
-      "score": 34.37889021199772,
+      "score": 37.824964378351915,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -16847,34 +16874,34 @@
         "roa": 7.750412593627015,
         "debt_equity": null,
         "revenue_growth_3y": 8.680262289389894,
-        "equity_m": 10324.189526184538,
-        "assets_m": 58202.64154428743,
-        "net_income_m": 4510.9448600720425,
-        "operating_cash_flow_m": 4606.0773990948555,
+        "equity_m": 10349.041755393018,
+        "assets_m": 58342.74604203314,
+        "net_income_m": 4521.803536709564,
+        "operating_cash_flow_m": 4617.165077307656,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.3426966974003056,
-        "eps_annual": 16.55121455620209,
-        "eps_median_3y": 5.218435392998984,
+        "eps_annual": 16.591056383668178,
+        "eps_median_3y": 5.23099712989538,
         "shares_m": 276.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
-        "retrieved_at": "2026-12-04T10:07:37.088111+00:00",
+        "retrieved_at": "2026-12-04T22:37:14.388279+00:00",
         "cik": 1996810,
         "entity_name": "GE Vernova Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "1f824563aae3bc13d97f82cb379cf644d9bdc2c1e10fa12493f7dfb626cbdfce",
         "annual_periods": [
           {
@@ -17376,12 +17403,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_GOOGL",
-      "score": 57.84697027117413,
+      "score": 59.28713408812111,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -17390,34 +17418,34 @@
         "roa": 22.202959610671265,
         "debt_equity": 0.11208987032376916,
         "revenue_growth_3y": 12.508720166050935,
-        "equity_m": 383545.76521658816,
-        "assets_m": 549811.5821557218,
-        "net_income_m": 122074.44352082755,
-        "operating_cash_flow_m": 152131.70776761798,
-        "free_cash_flow_m": 67669.71460238294,
+        "equity_m": 384469.0306453106,
+        "assets_m": 551135.0800851772,
+        "net_income_m": 122368.29923155262,
+        "operating_cash_flow_m": 152497.91685955002,
+        "free_cash_flow_m": 67832.60809184334,
         "cash_conversion_3y": 1.2921664965658435,
-        "eps_annual": 10.076660201348481,
-        "eps_median_3y": 7.5090052646162375,
+        "eps_annual": 10.100916581797982,
+        "eps_median_3y": 7.527080825849459,
         "shares_m": 12230.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-        "retrieved_at": "2026-12-04T10:07:37.890387+00:00",
+        "retrieved_at": "2026-12-04T22:37:15.420763+00:00",
         "cik": 1652044,
         "entity_name": "Alphabet Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
         "annual_periods": [
           {
@@ -18039,12 +18067,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_HD",
-      "score": 48.14038399264033,
+      "score": 47.71690005855928,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -18053,34 +18082,34 @@
         "roa": 13.469717874304202,
         "debt_equity": 3.8552251619448996,
         "revenue_growth_3y": 1.5139902155354878,
-        "equity_m": 11834.303131061235,
-        "assets_m": 97067.51639419969,
-        "net_income_m": 13074.720605892675,
-        "operating_cash_flow_m": 15078.045626674055,
+        "equity_m": 11862.790482362743,
+        "assets_m": 97301.17581705397,
+        "net_income_m": 13106.193870937876,
+        "operating_cash_flow_m": 15114.341264697712,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.2964433650526719,
-        "eps_annual": 13.170776761799205,
-        "eps_median_3y": 13.81730858040085,
+        "eps_annual": 13.20248125173595,
+        "eps_median_3y": 13.850569391722988,
         "shares_m": 995.0,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
-        "retrieved_at": "2026-12-04T10:07:39.653429+00:00",
+        "retrieved_at": "2026-12-04T22:37:15.420763+00:00",
         "cik": 354950,
         "entity_name": "HOME DEPOT,\u00a0INC.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "0aa535de219a99716dc9bdcf2d26a28598ef883137f770741042ded520bd546c",
         "annual_periods": [
           {
@@ -18644,12 +18673,13 @@
         "Debt ratio numerator uses LongTermDebt; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_HUM",
-      "score": 51.03427415224736,
+      "score": 51.276045510229125,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -18658,34 +18688,34 @@
         "roa": 2.429000797399252,
         "debt_equity": 0.7005153763379962,
         "revenue_growth_3y": 6.8897228259299,
-        "equity_m": 16308.303315784613,
-        "assets_m": 45173.17816569687,
-        "net_income_m": 1097.2568578553617,
-        "operating_cash_flow_m": 850.6511499030203,
-        "free_cash_flow_m": 346.35633139373783,
+        "equity_m": 16347.560411073047,
+        "assets_m": 45281.91834089436,
+        "net_income_m": 1099.898157578002,
+        "operating_cash_flow_m": 852.6988241829459,
+        "free_cash_flow_m": 347.19007499305616,
         "cash_conversion_3y": 1.4582300167876705,
-        "eps_annual": 9.11609864228318,
-        "eps_median_3y": 9.24540500600351,
+        "eps_annual": 9.138042773817238,
+        "eps_median_3y": 9.267660401814647,
         "shares_m": 120.826,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049071.json",
-        "retrieved_at": "2026-12-04T10:07:40.559338+00:00",
+        "retrieved_at": "2026-12-04T22:37:16.171606+00:00",
         "cik": 49071,
         "entity_name": "HUMANA INC",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "dbcb26838f1989b01eb88689b3a05b886d700bb8cf8ab0c70cd060228699b0e9",
         "annual_periods": [
           {
@@ -19308,12 +19338,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_JCI",
-      "score": 52.299805707904135,
+      "score": 53.4659418581859,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -19322,34 +19353,34 @@
         "roa": 7.106384038657932,
         "debt_equity": 0.6341194621996914,
         "revenue_growth_3y": 4.747920484680845,
-        "equity_m": 12571.34940426711,
-        "assets_m": 37080.44703057172,
-        "net_income_m": 2635.078969243558,
-        "operating_cash_flow_m": 3576.2445737508083,
+        "equity_m": 12601.610961947967,
+        "assets_m": 37169.7065086566,
+        "net_income_m": 2641.4220905471716,
+        "operating_cash_flow_m": 3584.8532543283027,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.017623965781624,
-        "eps_annual": 4.331763184631016,
-        "eps_median_3y": 4.331763184631016,
+        "eps_annual": 4.342190537913156,
+        "eps_median_3y": 4.342190537913156,
         "shares_m": 611.0,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000833444.json",
-        "retrieved_at": "2026-12-04T10:07:40.574352+00:00",
+        "retrieved_at": "2026-12-04T22:37:17.782258+00:00",
         "cik": 833444,
         "entity_name": "JOHNSON CONTROLS INTERNATIONAL PLC",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "c4174c72694a2b49d62f3c8965dda4a3505fa5ccfb29b670193e9caeb51526c4",
         "annual_periods": [
           {
@@ -19919,12 +19950,13 @@
         "Debt ratio numerator uses LongTermDebt; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_JNJ",
-      "score": 57.41081921679954,
+      "score": 55.37456936845386,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -19933,34 +19965,34 @@
         "roa": 13.455147833944078,
         "debt_equity": 0.48364073383694695,
         "revenue_growth_3y": 5.619043664980716,
-        "equity_m": 75315.41516578924,
-        "assets_m": 183993.71940519073,
-        "net_income_m": 24756.626951140668,
-        "operating_cash_flow_m": 22656.32215756904,
-        "free_cash_flow_m": 18193.405375450264,
+        "equity_m": 75496.71326729005,
+        "assets_m": 184436.62623831126,
+        "net_income_m": 24816.220720303674,
+        "operating_cash_flow_m": 22710.86010554578,
+        "free_cash_flow_m": 18237.200259235255,
         "cash_conversion_3y": 1.0962173451632886,
-        "eps_annual": 10.279855915766142,
-        "eps_median_3y": 10.279855915766142,
+        "eps_annual": 10.304601425793908,
+        "eps_median_3y": 10.304601425793908,
         "shares_m": 2429.4,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
-        "retrieved_at": "2026-12-04T10:07:41.418446+00:00",
+        "retrieved_at": "2026-12-04T22:37:18.736388+00:00",
         "cik": 200406,
         "entity_name": "Johnson & Johnson",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "9ce98e50414e9a6704eaf485e1868c2298c6ae36acc85a82c0a3737485303be7",
         "annual_periods": [
           {
@@ -20583,12 +20615,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_JPM",
-      "score": 43.391964038883934,
+      "score": 44.08426791409447,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -20597,35 +20630,35 @@
         "roa": 1.2583561210422833,
         "debt_equity": null,
         "revenue_growth_3y": 12.334586906468159,
-        "equity_m": 334753.8561004895,
-        "assets_m": 4086912.3487577355,
-        "net_income_m": 51427.911702225916,
-        "operating_cash_flow_m": -136493.95030941165,
+        "equity_m": 335559.6704008888,
+        "assets_m": 4096750.300898065,
+        "net_income_m": 51551.70817516896,
+        "operating_cash_flow_m": -136822.51643366355,
         "free_cash_flow_m": null,
         "cash_conversion_3y": -0.4890378453190668,
-        "eps_annual": 18.51851851851852,
-        "eps_median_3y": 18.27837812875219,
+        "eps_annual": 18.563096009628737,
+        "eps_median_3y": 18.32237755763355,
         "shares_m": 2781.5,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
-        "retrieved_at": "2026-12-04T10:07:43.293857+00:00",
+        "retrieved_at": "2026-12-04T22:37:18.736388+00:00",
         "cik": 19617,
         "entity_name": "JPMORGAN CHASE & CO",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
-        "raw_sha256": "6f5c79b318dabbe3211b94679e995b6398dbf712eca54943bc629d8c5cedcab7",
+        "asof": "2026-12-04",
+        "raw_sha256": "e7be391e437a0721488c98c7521c4596d0f71d98cca215e56a8fed4b56318e30",
         "annual_periods": [
           {
             "end": "2025-12-31",
@@ -21140,12 +21173,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_KHC",
-      "score": 60.010777976948994,
+      "score": 59.647809353253486,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -21154,34 +21188,34 @@
         "roa": -7.147922627344533,
         "debt_equity": null,
         "revenue_growth_3y": -1.9876974428780114,
-        "equity_m": 38481.573843169856,
-        "assets_m": 75538.93045164864,
-        "net_income_m": -5399.464302207444,
-        "operating_cash_flow_m": 4121.178535143622,
-        "free_cash_flow_m": 3381.361411286598,
+        "equity_m": 38574.20609202851,
+        "assets_m": 75720.76659568558,
+        "net_income_m": -5412.46180909175,
+        "operating_cash_flow_m": 4131.098972317378,
+        "free_cash_flow_m": 3389.50097213221,
         "cash_conversion_3y": 1.458712912235197,
-        "eps_annual": -4.553431236723007,
-        "eps_median_3y": 2.09661032603676,
+        "eps_annual": -4.564392185908711,
+        "eps_median_3y": 2.1016572539579665,
         "shares_m": 1187.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001637459.json",
-        "retrieved_at": "2026-12-04T10:07:44.247585+00:00",
+        "retrieved_at": "2026-12-04T22:37:19.596864+00:00",
         "cik": 1637459,
         "entity_name": "Kraft Heinz Co",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "0f08734d95cc07e9bd0c1869a2307448ed8c0bdd1a74f53e6e4267607231b4de",
         "annual_periods": [
           {
@@ -21753,12 +21787,13 @@
         "Latest annual net loss",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_KO",
-      "score": 47.902589573204544,
+      "score": 46.62360699183071,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -21767,34 +21802,34 @@
         "roa": 12.50477026408182,
         "debt_equity": null,
         "revenue_growth_3y": 3.688157311929263,
-        "equity_m": 29711.831532280412,
-        "assets_m": 96809.82728364275,
-        "net_income_m": 12105.846494873926,
-        "operating_cash_flow_m": 6842.153874572828,
-        "free_cash_flow_m": 4891.475016163296,
+        "equity_m": 29783.353393204332,
+        "assets_m": 97042.86640125915,
+        "net_income_m": 12134.987501157299,
+        "operating_cash_flow_m": 6858.624201462827,
+        "free_cash_flow_m": 4903.249699101934,
         "cash_conversion_3y": 0.7626351628772768,
-        "eps_annual": 2.8170314953357347,
-        "eps_median_3y": 2.290569871617253,
+        "eps_annual": 2.8238126099435235,
+        "eps_median_3y": 2.2960836959540782,
         "shares_m": 4313.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021344.json",
-        "retrieved_at": "2026-12-04T10:07:44.247585+00:00",
+        "retrieved_at": "2026-12-04T22:37:21.427537+00:00",
         "cik": 21344,
         "entity_name": "COCA COLA CO",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "87a4173fcd3d662d18d19e0e885095aa5e3812b74c54d1ee55808ff1540a8081",
         "annual_periods": [
           {
@@ -22381,12 +22416,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_KOF",
-      "score": 64.79386185474803,
+      "score": 63.06753019651718,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -22395,34 +22431,34 @@
         "roa": 7.580935909378487,
         "debt_equity": 0.49133390788087716,
         "revenue_growth_3y": 9.821252134355984,
-        "equity_m": 6870.685320337796,
-        "assets_m": 14781.593206479598,
-        "net_income_m": 1120.5831073682627,
-        "operating_cash_flow_m": 1446.1607868753847,
-        "free_cash_flow_m": 428.02562138436303,
+        "equity_m": 6834.999205243523,
+        "assets_m": 14704.818094267468,
+        "net_income_m": 1114.7628353171078,
+        "operating_cash_flow_m": 1438.6494749932212,
+        "free_cash_flow_m": 425.8024702901329,
         "cash_conversion_3y": 1.6930520600877663,
-        "eps_annual": 5.338571650116782,
-        "eps_median_3y": 5.300976075115958,
+        "eps_annual": 5.310843283372759,
+        "eps_median_3y": 5.273442978560276,
         "shares_m": 210.0875,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000910631.json",
-        "retrieved_at": "2026-12-04T10:07:45.168648+00:00",
+        "retrieved_at": "2026-12-04T22:37:22.334664+00:00",
         "cik": 910631,
         "entity_name": "COCA COLA FEMSA SAB DE CV",
         "native_currency": "MXN",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 21.2791,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 21.3902,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 80,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "ec0f4f22e9cd52086e61f8d1ddd39c8fec683dc5d24f121bc3f2e809d67c2d70",
         "annual_periods": [
           {
@@ -22945,12 +22981,13 @@
         "Debt ratio numerator uses Issuer statement debt Reported diluted ordinary shares in millions; ADS denominator uses80 ordinary shares per ADS; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_LIN",
-      "score": 49.26196304212633,
+      "score": 52.22494725127053,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -22959,34 +22996,34 @@
         "roa": 7.9454484720734415,
         "debt_equity": 0.5408027193097137,
         "revenue_growth_3y": 0.6174647495774233,
-        "equity_m": 35323.72771774268,
-        "assets_m": 80185.64699362704,
-        "net_income_m": 6371.109263877344,
-        "operating_cash_flow_m": 9559.434746467165,
-        "free_cash_flow_m": 4700.286321233953,
+        "equity_m": 35408.758448291825,
+        "assets_m": 80378.66864179242,
+        "net_income_m": 6386.445699472271,
+        "operating_cash_flow_m": 9582.44606980835,
+        "free_cash_flow_m": 4711.6007777057675,
         "cash_conversion_3y": 1.4789407944650532,
-        "eps_annual": 13.567932021797358,
-        "eps_median_3y": 12.662787475755058,
+        "eps_annual": 13.600592537727987,
+        "eps_median_3y": 12.693269141746134,
         "shares_m": 472.195,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json",
-        "retrieved_at": "2026-12-04T10:07:46.886649+00:00",
+        "retrieved_at": "2026-12-04T22:37:22.334664+00:00",
         "cik": 1707925,
         "entity_name": "Linde plc",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "faeccf860ecf8f18af89c7f059191b0aa900d00645f1a0168b8511b1cbbe1b9f",
         "annual_periods": [
           {
@@ -23605,12 +23642,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_LLY",
-      "score": 44.99804846389744,
+      "score": 40.6714002174034,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -23619,34 +23657,34 @@
         "roa": 18.350581457377572,
         "debt_equity": 1.5401545129074807,
         "revenue_growth_3y": 31.679106814469083,
-        "equity_m": 24508.17400942089,
-        "assets_m": 103884.73261291216,
-        "net_income_m": 19063.45247991133,
-        "operating_cash_flow_m": 15528.770665927772,
+        "equity_m": 24567.169706508656,
+        "assets_m": 104134.80233311729,
+        "net_income_m": 19109.34172761781,
+        "operating_cash_flow_m": 15566.151282288676,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 0.8188053236886303,
-        "eps_annual": 21.24318832548259,
-        "eps_median_3y": 10.86173455250762,
+        "eps_annual": 21.29432459957411,
+        "eps_median_3y": 10.887880751782241,
         "shares_m": 899.3,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
-        "retrieved_at": "2026-12-04T10:07:47.714485+00:00",
+        "retrieved_at": "2026-12-04T22:37:23.210506+00:00",
         "cik": 59478,
         "entity_name": "ELI LILLY AND COMPANY",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "72ec001637e16887021c76251eaf05056bdaaf9a4e68ef62316b9be99861dbdc",
         "annual_periods": [
           {
@@ -24213,12 +24251,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_LRCX",
-      "score": 57.614662364846055,
+      "score": 59.8673555389364,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -24227,34 +24266,34 @@
         "roa": 30.87749832201737,
         "debt_equity": 0.2984474041652577,
         "revenue_growth_3y": 10.02464346510974,
-        "equity_m": 11518.353191096332,
-        "assets_m": 21732.46790431329,
-        "net_income_m": 6710.4424124873,
-        "operating_cash_flow_m": 5410.230904220929,
+        "equity_m": 11546.079992593277,
+        "assets_m": 21784.781964632904,
+        "net_income_m": 6726.595685584668,
+        "operating_cash_flow_m": 5423.2543283029345,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.057916948712812,
-        "eps_annual": 5.347741756719313,
-        "eps_median_3y": 3.8514824050983654,
+        "eps_annual": 5.360614757892788,
+        "eps_median_3y": 3.860753633922785,
         "shares_m": 1261.102,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000707549.json",
-        "retrieved_at": "2026-12-04T10:07:47.713470+00:00",
+        "retrieved_at": "2026-12-04T22:37:24.915602+00:00",
         "cik": 707549,
         "entity_name": "LAM RESEARCH CORPORATION",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "46289dd93caeb9cf61ad8a0884f51999549c8179f17ad7b0ef9bdadfe9aff626",
         "annual_periods": [
           {
@@ -24812,12 +24851,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_MA",
-      "score": 44.13216820600152,
+      "score": 44.12652886777413,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -24826,34 +24866,34 @@
         "roa": 27.63816311834112,
         "debt_equity": 2.3589246477963033,
         "revenue_growth_3y": 13.818623683215158,
-        "equity_m": 7146.0238293156,
-        "assets_m": 50020.31957144177,
-        "net_income_m": 13824.697515470583,
-        "operating_cash_flow_m": 16299.990763831163,
-        "free_cash_flow_m": 15848.34210769373,
+        "equity_m": 7163.225627256735,
+        "assets_m": 50140.72771039719,
+        "net_income_m": 13857.97611332284,
+        "operating_cash_flow_m": 16339.227849273215,
+        "free_cash_flow_m": 15886.49199148227,
         "cash_conversion_3y": 1.1324065202159648,
-        "eps_annual": 15.276623256673131,
-        "eps_median_3y": 12.847510852498385,
+        "eps_annual": 15.31339690769373,
+        "eps_median_3y": 12.87843718174243,
         "shares_m": 906.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json",
-        "retrieved_at": "2026-12-04T10:07:48.466240+00:00",
+        "retrieved_at": "2026-12-04T22:37:25.838960+00:00",
         "cik": 1141391,
         "entity_name": "Mastercard Incorporated",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "eec2f64179fe268380a6f9f4b5e3da53a9c1c5adb988aa31cc40c8372c0d8899",
         "annual_periods": [
           {
@@ -25477,12 +25517,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_MCD",
-      "score": 33.728456326410104,
+      "score": 32.61525741116202,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -25491,34 +25532,34 @@
         "roa": 14.387969419474082,
         "debt_equity": null,
         "revenue_growth_3y": 5.061091825101549,
-        "equity_m": -1654.1978387364923,
-        "assets_m": 54969.058834395495,
-        "net_income_m": 7908.93137526554,
-        "operating_cash_flow_m": 9745.08174009421,
-        "free_cash_flow_m": 6637.110926387734,
+        "equity_m": -1658.1797981668362,
+        "assets_m": 55101.37950189797,
+        "net_income_m": 7927.969632441441,
+        "operating_cash_flow_m": 9768.53995000463,
+        "free_cash_flow_m": 6653.087677066937,
         "cash_conversion_3y": 1.1719917385032674,
-        "eps_annual": 11.083402604599613,
-        "eps_median_3y": 10.741664357624458,
+        "eps_annual": 11.110082399777797,
+        "eps_median_3y": 10.76752152578465,
         "shares_m": 0.0007164,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
-        "retrieved_at": "2026-12-04T10:07:50.153399+00:00",
+        "retrieved_at": "2026-12-04T22:37:25.838960+00:00",
         "cik": 63908,
         "entity_name": "MCDONALDS CORP",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "426688e51562a0bf08a4ede782fbaa7ff97eed5c18477bcffab165b3d5743359",
         "annual_periods": [
           {
@@ -26137,12 +26178,13 @@
         "Non-positive equity; ROE and book multiple are unreliable",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_MCO",
-      "score": 53.657111458444184,
+      "score": 51.75709057282855,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -26151,34 +26193,34 @@
         "roa": 15.533796588755527,
         "debt_equity": 1.7252096694622594,
         "revenue_growth_3y": 12.171030307613218,
-        "equity_m": 3744.3428465872353,
-        "assets_m": 14620.855269234322,
-        "net_income_m": 2271.1739170592036,
-        "operating_cash_flow_m": 2679.4125796619564,
-        "free_cash_flow_m": 2378.3134755703336,
+        "equity_m": 3753.356170724933,
+        "assets_m": 14656.050365706878,
+        "net_income_m": 2276.641051754467,
+        "operating_cash_flow_m": 2685.8624201462826,
+        "free_cash_flow_m": 2384.038514952319,
         "cash_conversion_3y": 1.2990918636020976,
-        "eps_annual": 12.68125981342939,
-        "eps_median_3y": 10.455343123672302,
+        "eps_annual": 12.711785945745763,
+        "eps_median_3y": 10.48051106379039,
         "shares_m": 179.9,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001059556.json",
-        "retrieved_at": "2026-12-04T10:07:51.184898+00:00",
+        "retrieved_at": "2026-12-04T22:37:26.699576+00:00",
         "cik": 1059556,
         "entity_name": "MOODYS CORP /DE/",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "e19d147d869001e46cc47a59ca31a4a48cfe80d8c24ad1f44563d0b333927b0a",
         "annual_periods": [
           {
@@ -26802,12 +26844,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_META",
-      "score": 68.8265750147546,
+      "score": 68.92786052588482,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -26816,34 +26859,34 @@
         "roa": 16.517631502017643,
         "debt_equity": 0.27040687156778354,
         "revenue_growth_3y": 19.8888696139498,
-        "equity_m": 200649.30266925282,
-        "assets_m": 338063.1753948462,
-        "net_income_m": 55840.02955574028,
-        "operating_cash_flow_m": 106954.83513438626,
-        "free_cash_flow_m": 42587.05089129029,
+        "equity_m": 201132.30256457735,
+        "assets_m": 338876.9558374224,
+        "net_income_m": 55974.446810480506,
+        "operating_cash_flow_m": 107212.29515785574,
+        "free_cash_flow_m": 42689.565780946206,
         "cash_conversion_3y": 1.7329158846179158,
-        "eps_annual": 22.148332871524893,
-        "eps_median_3y": 22.148332871524893,
+        "eps_annual": 22.201647995555966,
+        "eps_median_3y": 22.201647995555966,
         "shares_m": 2574.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-        "retrieved_at": "2026-12-04T10:07:51.184898+00:00",
+        "retrieved_at": "2026-12-04T22:37:28.357400+00:00",
         "cik": 1326801,
         "entity_name": "Meta Platforms, Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
         "annual_periods": [
           {
@@ -27461,12 +27504,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_MPC",
-      "score": 39.24741096413264,
+      "score": 39.133303108813365,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -27475,34 +27519,34 @@
         "roa": 4.815675064022393,
         "debt_equity": null,
         "revenue_growth_3y": -9.230969226469643,
-        "equity_m": 15991.502724669808,
-        "assets_m": 77542.25547243004,
-        "net_income_m": 3734.1830608663527,
-        "operating_cash_flow_m": 7622.610141313383,
-        "free_cash_flow_m": 4402.881684677195,
+        "equity_m": 16029.997222479398,
+        "assets_m": 77728.91398944541,
+        "net_income_m": 3743.1719285251365,
+        "operating_cash_flow_m": 7640.95917044718,
+        "free_cash_flow_m": 4413.48023331173,
         "cash_conversion_3y": 1.8198580093741383,
-        "eps_annual": 12.228687540408238,
-        "eps_median_3y": 12.228687540408238,
+        "eps_annual": 12.258124247754838,
+        "eps_median_3y": 12.258124247754838,
         "shares_m": 306.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001510295.json",
-        "retrieved_at": "2026-12-04T10:07:51.996581+00:00",
+        "retrieved_at": "2026-12-04T22:37:29.358547+00:00",
         "cik": 1510295,
         "entity_name": "Marathon Petroleum Corporation",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "b70c0bdd5687638ae19151d8d52cf18ffac7f4c9af124e7e48e0ba1ae6779027",
         "annual_periods": [
           {
@@ -28073,12 +28117,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_MRK",
-      "score": 59.691387209074,
+      "score": 58.71953661983936,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -28087,34 +28132,34 @@
         "roa": 13.337132669910716,
         "debt_equity": 0.8886818994031099,
         "revenue_growth_3y": 3.121489842779779,
-        "equity_m": 48587.78978479726,
-        "assets_m": 126411.74840676087,
-        "net_income_m": 16859.702595363444,
-        "operating_cash_flow_m": 15213.817308580401,
-        "free_cash_flow_m": 11415.9046827376,
+        "equity_m": 48704.7495602259,
+        "assets_m": 126716.04481066567,
+        "net_income_m": 16900.287010461994,
+        "operating_cash_flow_m": 15250.43977409499,
+        "free_cash_flow_m": 11443.384871771132,
         "cash_conversion_3y": 1.3855231000963797,
-        "eps_annual": 6.742403251131431,
-        "eps_median_3y": 6.243650133924448,
+        "eps_annual": 6.758633459864827,
+        "eps_median_3y": 6.258679751874826,
         "shares_m": 2507.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json",
-        "retrieved_at": "2026-12-04T10:07:53.653201+00:00",
+        "retrieved_at": "2026-12-04T22:37:29.358547+00:00",
         "cik": 310158,
         "entity_name": "Merck\u00a0& Co., Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "b8c8442de6a33be22bd258e1649763fc3cd7f0dd9ed678e77f0f0ce982706358",
         "annual_periods": [
           {
@@ -28737,12 +28782,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_MSFT",
-      "score": 80.18411293634503,
+      "score": 81.71414896514291,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -28751,34 +28797,34 @@
         "roa": 17.636238488559766,
         "debt_equity": 0.07022584298363198,
         "revenue_growth_3y": 16.120019561712297,
-        "equity_m": 408596.1023367507,
-        "assets_m": 700448.8778054863,
-        "net_income_m": 123532.83458021612,
-        "operating_cash_flow_m": 168961.85462270252,
-        "free_cash_flow_m": 61870.32418952618,
+        "equity_m": 409579.6685492084,
+        "assets_m": 702134.9875011572,
+        "net_income_m": 123830.2009073234,
+        "operating_cash_flow_m": 169368.5769836126,
+        "free_cash_flow_m": 62019.25747615961,
         "cash_conversion_3y": 1.3499766908130109,
-        "eps_annual": 16.62510390689942,
-        "eps_median_3y": 12.65355130691789,
+        "eps_annual": 16.665123599666696,
+        "eps_median_3y": 12.684010739746318,
         "shares_m": 7453.0,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-        "retrieved_at": "2026-12-04T10:07:54.825025+00:00",
+        "retrieved_at": "2026-12-04T22:37:30.172414+00:00",
         "cik": 789019,
         "entity_name": "MICROSOFT CORP",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
         "annual_periods": [
           {
@@ -29395,12 +29441,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_MU",
-      "score": 66.41724250190298,
+      "score": 65.59245073550046,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -29409,34 +29456,34 @@
         "roa": 43.37631707914727,
         "debt_equity": 0.02017661767043894,
         "revenue_growth_3y": 104.21375015091026,
-        "equity_m": 127808.25713494043,
-        "assets_m": 180925.46411748408,
-        "net_income_m": 78478.8029925187,
-        "operating_cash_flow_m": 82825.34404728918,
-        "free_cash_flow_m": 54459.22231458391,
+        "equity_m": 128115.91519303767,
+        "assets_m": 181360.9850939728,
+        "net_income_m": 78667.71595222664,
+        "operating_cash_flow_m": 83024.71993333951,
+        "free_cash_flow_m": 54590.31571150819,
         "cash_conversion_3y": 1.6851283016943435,
-        "eps_annual": 69.62224069455989,
-        "eps_median_3y": 7.065669160432253,
+        "eps_annual": 69.78983427460419,
+        "eps_median_3y": 7.082677529858346,
         "shares_m": 1143.0,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-        "retrieved_at": "2026-12-04T10:07:54.825025+00:00",
+        "retrieved_at": "2026-12-04T22:37:32.143621+00:00",
         "cik": 723125,
         "entity_name": "Micron Technology,\u00a0Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "56d14301d93e62b0bef324765be8c70ac7519413b0ba005836886532ceb2aa5f",
         "annual_periods": [
           {
@@ -30058,12 +30105,13 @@
         "Debt ratio numerator uses LongTermDebt; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_NEE",
-      "score": 41.35011733886967,
+      "score": 41.294980982209836,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -30072,34 +30120,34 @@
         "roa": 3.2131289341437848,
         "debt_equity": 1.6399794901845883,
         "revenue_growth_3y": 3.902699190980652,
-        "equity_m": 50436.87078599797,
-        "assets_m": 196472.7071210862,
-        "net_income_m": 6312.921400203196,
-        "operating_cash_flow_m": 11531.35679320218,
+        "equity_m": 50558.28164058883,
+        "assets_m": 196945.65318026108,
+        "net_income_m": 6328.117766873437,
+        "operating_cash_flow_m": 11559.114896768819,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.7605348217677976,
-        "eps_annual": 3.0571718851020595,
-        "eps_median_3y": 3.121825066962224,
+        "eps_annual": 3.0645310619387094,
+        "eps_median_3y": 3.129339875937413,
         "shares_m": 2070.6,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
-        "retrieved_at": "2026-12-04T10:07:55.716334+00:00",
+        "retrieved_at": "2026-12-04T22:37:33.113867+00:00",
         "cik": 753308,
         "entity_name": "NEXTERA ENERGY INC",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954",
         "annual_periods": [
           {
@@ -30666,12 +30714,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_NEM",
-      "score": 67.88035222735775,
+      "score": 63.354392010041835,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -30680,34 +30729,34 @@
         "roa": 12.403494336583742,
         "debt_equity": 0.15103197803171228,
         "revenue_growth_3y": 23.905770508879232,
-        "equity_m": 31280.133000831258,
-        "assets_m": 52757.92001477787,
-        "net_income_m": 6543.825621132355,
-        "operating_cash_flow_m": 9544.6568763277,
+        "equity_m": 31355.43005277289,
+        "assets_m": 52884.91806314229,
+        "net_income_m": 6559.5778168688075,
+        "operating_cash_flow_m": 9567.632626608647,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.679556043739234,
-        "eps_annual": 5.920384224623627,
-        "eps_median_3y": 2.696961300452572,
+        "eps_annual": 5.934635681881307,
+        "eps_median_3y": 2.7034533839459307,
         "shares_m": 1108.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001164727.json",
-        "retrieved_at": "2026-12-04T10:07:57.387682+00:00",
+        "retrieved_at": "2026-12-04T22:37:33.113867+00:00",
         "cik": 1164727,
         "entity_name": "NEWMONT CORPORATION",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "26775f107d7e26532edfb2fee083de83a64de460b2a7490699253eef02f2e69a",
         "annual_periods": [
           {
@@ -31274,12 +31323,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_NFLX",
-      "score": 58.34797264165434,
+      "score": 59.99747995781862,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -31288,34 +31338,34 @@
         "roa": 19.751429722107453,
         "debt_equity": 0.5058697777775106,
         "revenue_growth_3y": 12.636660280332501,
-        "equity_m": 24582.51408515748,
-        "assets_m": 51350.321418675536,
-        "net_income_m": 10142.422647085989,
-        "operating_cash_flow_m": 9374.039900249376,
-        "free_cash_flow_m": 8738.388288537913,
+        "equity_m": 24641.688732524766,
+        "assets_m": 51473.93111748912,
+        "net_income_m": 10166.837329876864,
+        "operating_cash_flow_m": 9396.604943986667,
+        "free_cash_flow_m": 8759.42320155541,
         "cash_conversion_3y": 1.0381157811469315,
-        "eps_annual": 2.3829315599889167,
-        "eps_median_3y": 1.8749422739447676,
+        "eps_annual": 2.3886677159522267,
+        "eps_median_3y": 1.8794556059624106,
         "shares_m": 4343.863,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
-        "retrieved_at": "2026-12-04T10:07:58.325079+00:00",
+        "retrieved_at": "2026-12-04T22:37:34.114706+00:00",
         "cik": 1065280,
         "entity_name": "Netflix, Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "fd31bc147b36495f6912e063188aea71434077236f4e995268620b47fda99e61",
         "annual_periods": [
           {
@@ -31933,12 +31983,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_NVDA",
-      "score": 58.957192664350885,
+      "score": 60.78661903441838,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -31960,7 +32011,7 @@
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
-        "retrieved_at": "2026-12-04T08:53:30.528555+00:00",
+        "retrieved_at": "2026-12-04T21:57:06.329519+00:00",
         "cik": 1045810,
         "entity_name": "NVIDIA CORP",
         "native_currency": "USD",
@@ -31969,12 +32020,12 @@
           "native_per_EUR": 1.0935,
           "price_date": "2026-11-25",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
         "annual_periods": [
           {
@@ -32536,12 +32587,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_OXY",
-      "score": 54.785881120711444,
+      "score": 55.3097710781643,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -32550,34 +32602,34 @@
         "roa": 1.914807687739054,
         "debt_equity": 0.593800299716934,
         "revenue_growth_3y": -15.875652973759236,
-        "equity_m": 33281.6107878452,
-        "assets_m": 77755.61097256857,
-        "net_income_m": 1488.8704165512145,
-        "operating_cash_flow_m": 9727.533019303593,
-        "free_cash_flow_m": 3791.4473076567842,
+        "equity_m": 33361.72576613276,
+        "assets_m": 77942.78307564114,
+        "net_income_m": 1492.4544023701508,
+        "operating_cash_flow_m": 9750.948986204981,
+        "free_cash_flow_m": 3800.5740209239884,
         "cash_conversion_3y": 2,
-        "eps_annual": 1.5239678581324465,
-        "eps_median_3y": 2.3921677288260828,
+        "eps_annual": 1.527636329969447,
+        "eps_median_3y": 2.397926117952041,
         "shares_m": 1000.1,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000797468.json",
-        "retrieved_at": "2026-12-04T10:07:58.341159+00:00",
+        "retrieved_at": "2026-12-04T22:37:35.898257+00:00",
         "cik": 797468,
         "entity_name": "OCCIDENTAL PETROLEUM CORPORATION",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "e619e346707090702d29bef82bec25e59a97905bdd05fa29d0381cf01471e32d",
         "annual_periods": [
           {
@@ -33199,12 +33251,13 @@
         "Debt ratio numerator uses LongTermDebt; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_PFE",
-      "score": 59.5172035342664,
+      "score": 57.108578090096564,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -33226,7 +33279,7 @@
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
-        "retrieved_at": "2026-12-04T08:53:30.778095+00:00",
+        "retrieved_at": "2026-12-04T21:57:06.345144+00:00",
         "cik": 78003,
         "entity_name": "PFIZER INC",
         "native_currency": "USD",
@@ -33235,12 +33288,12 @@
           "native_per_EUR": 1.0935,
           "price_date": "2026-11-25",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "8f379293683cf844f7305fbf11e15716090a9cfe2a2af9cc0ef35bb4d77c6bce",
         "annual_periods": [
           {
@@ -33863,12 +33916,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_PG",
-      "score": 55.41126959759043,
+      "score": 55.30363258166529,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -33877,34 +33931,34 @@
         "roa": 12.45168786209404,
         "debt_equity": 0.42057778350610375,
         "revenue_growth_3y": 2.002108076371556,
-        "equity_m": 50162.55657153413,
-        "assets_m": 116856.93174471229,
-        "net_income_m": 14550.660386071857,
-        "operating_cash_flow_m": 18062.2517779625,
-        "free_cash_flow_m": 13990.02493765586,
+        "equity_m": 50283.307101194325,
+        "assets_m": 117138.22794185723,
+        "net_income_m": 14585.686510508285,
+        "operating_cash_flow_m": 18105.730950837882,
+        "free_cash_flow_m": 14023.701509119526,
         "cash_conversion_3y": 1.2457532099088011,
-        "eps_annual": 6.234413965087282,
-        "eps_median_3y": 6.160524614389951,
+        "eps_annual": 6.2494213498750115,
+        "eps_median_3y": 6.175354133876493,
         "shares_m": 2422.5,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json",
-        "retrieved_at": "2026-12-04T10:07:59.247870+00:00",
+        "retrieved_at": "2026-12-04T22:37:36.852219+00:00",
         "cik": 80424,
         "entity_name": "PROCTER & GAMBLE Co",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "c6ae61e012a2b4aadeaa49400847842dd637a4a4a03cbdf4dfff27dffd78f8d1",
         "annual_periods": [
           {
@@ -34527,12 +34581,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_PLD",
-      "score": 61.99914987765397,
+      "score": 61.47485900657219,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -34541,34 +34596,34 @@
         "roa": 3.365281375227583,
         "debt_equity": 0.6586760618062715,
         "revenue_growth_3y": 13.737763998785768,
-        "equity_m": 49130.11729934423,
-        "assets_m": 91183.38967396325,
-        "net_income_m": 3068.577629999076,
-        "operating_cash_flow_m": 4625.874203380438,
+        "equity_m": 49248.38255717063,
+        "assets_m": 91402.88491806314,
+        "net_income_m": 3075.964262568281,
+        "operating_cash_flow_m": 4637.00953615406,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.52855236674719,
-        "eps_annual": 3.3065484437055512,
-        "eps_median_3y": 3.3065484437055512,
+        "eps_annual": 3.3145079159337096,
+        "eps_median_3y": 3.3145079159337096,
         "shares_m": 956.832,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045609.json",
-        "retrieved_at": "2026-12-04T10:08:01.059864+00:00",
+        "retrieved_at": "2026-12-04T22:37:36.852219+00:00",
         "cik": 1045609,
         "entity_name": "Prologis, Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "bf02fc24ba58c247ecabb4cd90539833f2823d85d3c925b9aa587081881cc00d",
         "annual_periods": [
           {
@@ -35136,12 +35191,13 @@
         "REIT: earnings/book proxies are not FFO/AFFO or NAV; scored within the declared REIT peer group when coverage permits.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_RTX",
-      "score": 48.33943592367928,
+      "score": 48.13040318769648,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -35150,34 +35206,34 @@
         "roa": 3.935024170120237,
         "debt_equity": null,
         "revenue_growth_3y": 9.720778747483294,
-        "equity_m": 60261.3835780918,
-        "assets_m": 158011.4528493581,
-        "net_income_m": 6217.788861180383,
-        "operating_cash_flow_m": 9759.859610233674,
-        "free_cash_flow_m": 7333.518056710076,
+        "equity_m": 60406.44384779187,
+        "assets_m": 158391.81557263213,
+        "net_income_m": 6232.7562262753445,
+        "operating_cash_flow_m": 9783.353393204332,
+        "free_cash_flow_m": 7351.171187852976,
         "cash_conversion_3y": 1.689749441646975,
-        "eps_annual": 4.636556756257504,
-        "eps_median_3y": 3.3065484437055512,
+        "eps_annual": 4.647717803907045,
+        "eps_median_3y": 3.3145079159337096,
         "shares_m": 1356.4,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101829.json",
-        "retrieved_at": "2026-12-04T10:08:02.012496+00:00",
+        "retrieved_at": "2026-12-04T22:37:37.727933+00:00",
         "cik": 101829,
         "entity_name": "RTX CORPORATION",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "24494083f9c3c39826a9fe6ce29da4dcd4777701e72c59b507e8e2dd15d15ed5",
         "annual_periods": [
           {
@@ -35787,12 +35843,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_SCHW",
-      "score": 56.4469703827988,
+      "score": 57.20068118474967,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -35801,34 +35858,34 @@
         "roa": 1.7142740761107547,
         "debt_equity": null,
         "revenue_growth_3y": 4.833166660957922,
-        "equity_m": 45649.76447769465,
-        "assets_m": 453491.27182044886,
-        "net_income_m": 7774.0833102429115,
-        "operating_cash_flow_m": 8599.796804285581,
-        "free_cash_flow_m": 8093.654752008866,
+        "equity_m": 45759.6518840848,
+        "assets_m": 454582.90898990835,
+        "net_income_m": 7792.796963244144,
+        "operating_cash_flow_m": 8620.49810202759,
+        "free_cash_flow_m": 8113.137672437737,
         "cash_conversion_3y": 1.1978725924684406,
-        "eps_annual": 4.313290846956682,
-        "eps_median_3y": 2.770850651149903,
+        "eps_annual": 4.323673733913526,
+        "eps_median_3y": 2.777520599944449,
         "shares_m": 1809.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json",
-        "retrieved_at": "2026-12-04T10:08:02.012496+00:00",
+        "retrieved_at": "2026-12-04T22:37:39.370025+00:00",
         "cik": 316709,
         "entity_name": "SCHWAB CHARLES CORP",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "55ba2c693da17a4f00ec4050154f31146ea0a3983902b444aae844cd41df7923",
         "annual_periods": [
           {
@@ -36399,12 +36456,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_SHEL",
-      "score": 55.53215731640452,
+      "score": 55.30916175138817,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -36413,34 +36471,34 @@
         "roa": 4.816254894019171,
         "debt_equity": null,
         "revenue_growth_3y": -11.210939088386507,
-        "equity_m": 161071.39558511128,
-        "assets_m": 342061.5128844555,
-        "net_income_m": 16474.554354853608,
-        "operating_cash_flow_m": 39588.9904867461,
+        "equity_m": 161459.1241551708,
+        "assets_m": 342884.9180631423,
+        "net_income_m": 16514.211647069715,
+        "operating_cash_flow_m": 39684.288491806314,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 2,
-        "eps_annual": 5.593316478187549,
-        "eps_median_3y": 5.310848519156552,
+        "eps_annual": 5.606780623029033,
+        "eps_median_3y": 5.323632711499675,
         "shares_m": 2974.3,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001306965.json",
-        "retrieved_at": "2026-12-04T10:08:02.919743+00:00",
+        "retrieved_at": "2026-12-04T22:37:40.730910+00:00",
         "cik": 1306965,
         "entity_name": "Shell plc",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 2,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "983ef410d735b30a1887f61084d4e2c5e67dfc1ec6817c824cabb5b40910de60",
         "annual_periods": [
           {
@@ -36900,12 +36958,13 @@
         "One NYSE Shell ADS represents two ordinary shares; EPS and average share count adjusted consistently.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_SHW",
-      "score": 47.384771843225195,
+      "score": 47.05424543585959,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -36914,34 +36973,34 @@
         "roa": 9.916337537690577,
         "debt_equity": 2.0269882347824195,
         "revenue_growth_3y": 2.1002538082392608,
-        "equity_m": 4247.0675163942,
-        "assets_m": 23923.247436963145,
-        "net_income_m": 2372.3099658261754,
-        "operating_cash_flow_m": 3187.956035836335,
+        "equity_m": 4257.290991574854,
+        "assets_m": 23980.83510786038,
+        "net_income_m": 2378.0205536524395,
+        "operating_cash_flow_m": 3195.630034256087,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.3313702634337634,
-        "eps_annual": 9.577907084141497,
-        "eps_median_3y": 9.577907084141497,
+        "eps_annual": 9.60096287380798,
+        "eps_median_3y": 9.60096287380798,
         "shares_m": 250.4,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000089800.json",
-        "retrieved_at": "2026-12-04T10:08:04.685329+00:00",
+        "retrieved_at": "2026-12-04T22:37:40.730910+00:00",
         "cik": 89800,
         "entity_name": "THE SHERWIN-WILLIAMS COMPANY",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "736f5bac1390cbeee698eeb7d7dd6bd7037470e5e8ce88a9c70cb0370bf04e5a",
         "annual_periods": [
           {
@@ -37507,12 +37566,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_SO",
-      "score": 49.32804118766659,
+      "score": 49.76768709642461,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -37521,34 +37581,34 @@
         "roa": 2.78769586437195,
         "debt_equity": null,
         "revenue_growth_3y": 3.71549880460198,
-        "equity_m": 33264.9856839383,
-        "assets_m": 143825.6211323543,
-        "net_income_m": 4009.4208922139096,
-        "operating_cash_flow_m": 9053.29269419045,
-        "free_cash_flow_m": -2710.8155537083217,
+        "equity_m": 33345.0606425331,
+        "assets_m": 144171.83594111656,
+        "net_income_m": 4019.0723081196184,
+        "operating_cash_flow_m": 9075.085640218498,
+        "free_cash_flow_m": -2717.340986945653,
         "cash_conversion_3y": 1.966549295774648,
-        "eps_annual": 3.639050521843539,
-        "eps_median_3y": 3.639050521843539,
+        "eps_annual": 3.6478103879270436,
+        "eps_median_3y": 3.6478103879270436,
         "shares_m": 1109.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092122.json",
-        "retrieved_at": "2026-12-04T10:08:05.560195+00:00",
+        "retrieved_at": "2026-12-04T22:37:41.592035+00:00",
         "cik": 92122,
         "entity_name": "SOUTHERN CO",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "018f20266a7e64fcfc41bf1775aa5d8c12acd1043f3ccab2ac9e0395f156d2db",
         "annual_periods": [
           {
@@ -38120,12 +38180,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_SUNB",
-      "score": 65.73606550779357,
+      "score": 67.91244392958998,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -38134,34 +38195,34 @@
         "roa": 5.950242500449075,
         "debt_equity": 0.9492509110541234,
         "revenue_growth_3y": null,
-        "equity_m": 6843.077491456544,
-        "assets_m": 20567.100766602012,
-        "net_income_m": 1223.7923709245406,
-        "operating_cash_flow_m": 3494.966287983744,
+        "equity_m": 6859.550041662808,
+        "assets_m": 20616.609573187667,
+        "net_income_m": 1226.738264975465,
+        "operating_cash_flow_m": 3503.3793167299323,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 2,
-        "eps_annual": 2.9093931837073983,
-        "eps_median_3y": 3.2880761060312182,
+        "eps_annual": 2.916396629941672,
+        "eps_median_3y": 3.29599111193408,
         "shares_m": 421.007068,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002083785.json",
-        "retrieved_at": "2026-12-04T10:08:05.560195+00:00",
+        "retrieved_at": "2026-12-04T22:37:43.436786+00:00",
         "cik": 2083785,
         "entity_name": "Sunbelt Rentals Holdings, Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "407076881840f57b4c069d1732b7343c9aea53c37150cbb307a888704ded415b",
         "annual_periods": [
           {
@@ -38562,12 +38623,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_TSLA",
-      "score": 46.345542805452865,
+      "score": 48.044665904535904,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -38576,34 +38638,34 @@
         "roa": 2.753145726601164,
         "debt_equity": 0.08015875914630434,
         "revenue_growth_3y": 5.193110653889232,
-        "equity_m": 75863.1199778332,
-        "assets_m": 127279.94827745452,
-        "net_income_m": 3504.202456820911,
-        "operating_cash_flow_m": 13620.578184169206,
-        "free_cash_flow_m": 5744.897016717466,
+        "equity_m": 76045.73650587907,
+        "assets_m": 127586.33459864827,
+        "net_income_m": 3512.6377187297467,
+        "operating_cash_flow_m": 13653.365429126932,
+        "free_cash_flow_m": 5758.726043884824,
         "cash_conversion_3y": 1.6279307509389516,
-        "eps_annual": 1.0898679227856285,
-        "eps_median_3y": 2.0596656506880944,
+        "eps_annual": 1.0924914359781501,
+        "eps_median_3y": 2.0646236459587075,
         "shares_m": 3528.0,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
-        "retrieved_at": "2026-12-04T10:08:06.386814+00:00",
+        "retrieved_at": "2026-12-04T22:37:44.374933+00:00",
         "cik": 1318605,
         "entity_name": "Tesla, Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1",
         "annual_periods": [
           {
@@ -39226,12 +39288,13 @@
         "Debt ratio numerator uses LongTermDebt; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_V",
-      "score": 50.641234582786,
+      "score": 50.679219719165374,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -39240,34 +39303,34 @@
         "roa": 24.908859686307757,
         "debt_equity": 0.5359862645731218,
         "revenue_growth_3y": 12.019788160438715,
-        "equity_m": 33352.72928789139,
-        "assets_m": 87152.48914750162,
-        "net_income_m": 21708.691234875776,
-        "operating_cash_flow_m": 21915.5814168283,
+        "equity_m": 33433.01546153134,
+        "assets_m": 87362.28127025274,
+        "net_income_m": 21760.94806036478,
+        "operating_cash_flow_m": 21968.336265160633,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.0565437115840906,
-        "eps_annual": 11.397432345063267,
-        "eps_median_3y": 9.439364551584003,
+        "eps_annual": 11.424868067771502,
+        "eps_median_3y": 9.462086843810757,
         "shares_m": 1907.0,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
-        "retrieved_at": "2026-12-04T10:08:07.921193+00:00",
+        "retrieved_at": "2026-12-04T22:37:44.374933+00:00",
         "cik": 1403161,
         "entity_name": "VISA INC.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "ac85fe9b07ad93c9794908d5537c5ebe2f3551af882c3b84fba87bd1b0d76023",
         "annual_periods": [
           {
@@ -39750,12 +39813,13 @@
         "Financial-sector proxy: regulatory capital, credit losses and insurer solvency are not scored.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_WCN",
-      "score": 50.06889152155582,
+      "score": 48.20025208717427,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -39764,34 +39828,34 @@
         "roa": 5.095075511741646,
         "debt_equity": null,
         "revenue_growth_3y": 9.49091856104085,
-        "equity_m": 7615.573104276346,
-        "assets_m": 19515.436408977555,
-        "net_income_m": 994.3262214833287,
-        "operating_cash_flow_m": 2229.6748868569316,
-        "free_cash_flow_m": 1140.5199963055325,
+        "equity_m": 7633.905193963521,
+        "assets_m": 19562.413665401353,
+        "net_income_m": 996.7197481714655,
+        "operating_cash_flow_m": 2235.0421257290986,
+        "free_cash_flow_m": 1143.2654383853346,
         "cash_conversion_3y": 2,
-        "eps_annual": 3.8607185739355314,
-        "eps_median_3y": 2.7339059758012376,
+        "eps_annual": 3.870012035922599,
+        "eps_median_3y": 2.74048699194519,
         "shares_m": 257.976741,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318220.json",
-        "retrieved_at": "2026-12-04T10:08:08.843453+00:00",
+        "retrieved_at": "2026-12-04T22:37:45.156848+00:00",
         "cik": 1318220,
         "entity_name": "WASTE CONNECTIONS, INC.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "0c53b0810dcff142ea55da356e0f57971918c60bdd27a42471f8c020b1533173",
         "annual_periods": [
           {
@@ -40375,12 +40439,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_WELL",
-      "score": 47.15786285602465,
+      "score": 46.95477143572003,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -40389,34 +40454,34 @@
         "roa": 1.391980068896435,
         "debt_equity": 0.455673647001443,
         "revenue_growth_3y": 26.514254184874897,
-        "equity_m": 38911.51565530618,
-        "assets_m": 62162.23053477418,
-        "net_income_m": 865.2858594255102,
-        "operating_cash_flow_m": 2661.5655306179,
+        "equity_m": 39005.18285343949,
+        "assets_m": 62311.86649384316,
+        "net_income_m": 867.3687621516526,
+        "operating_cash_flow_m": 2667.9724099620403,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 2,
-        "eps_annual": 1.3022998060404543,
-        "eps_median_3y": 1.3022998060404543,
+        "eps_annual": 1.3054346819738911,
+        "eps_median_3y": 1.3054346819738911,
         "shares_m": 679.521,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000766704.json",
-        "retrieved_at": "2026-12-04T10:08:08.843453+00:00",
+        "retrieved_at": "2026-12-04T22:37:46.877735+00:00",
         "cik": 766704,
         "entity_name": "WELLTOWER INC.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "064ea0abf437fac5a6ceb48246fdd397e9def28ea09d70289f929ba8ecd22c5a",
         "annual_periods": [
           {
@@ -40985,12 +41050,13 @@
         "REIT: earnings/book proxies are not FFO/AFFO or NAV; scored within the declared REIT peer group when coverage permits.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_WM",
-      "score": 48.44648200513897,
+      "score": 47.54191400223994,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -40999,34 +41065,34 @@
         "roa": 5.908148794589287,
         "debt_equity": null,
         "revenue_growth_3y": 8.561117877409675,
-        "equity_m": 9226.932668329178,
-        "assets_m": 42333.97986515193,
-        "net_income_m": 2501.154521104646,
-        "operating_cash_flow_m": 5581.416828299622,
+        "equity_m": 9249.143597815017,
+        "assets_m": 42435.885566151286,
+        "net_income_m": 2507.1752615498563,
+        "operating_cash_flow_m": 5594.852328488103,
         "free_cash_flow_m": null,
         "cash_conversion_3y": 1.9876183539694101,
-        "eps_annual": 6.206705458575782,
-        "eps_median_3y": 6.206705458575782,
+        "eps_annual": 6.221646143875566,
+        "eps_median_3y": 6.221646143875566,
         "shares_m": 404.2,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000823768.json",
-        "retrieved_at": "2026-12-04T10:08:09.684359+00:00",
+        "retrieved_at": "2026-12-04T22:37:48.113356+00:00",
         "cik": 823768,
         "entity_name": "Waste Management, Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "f1319453df01c540de4ef887d12cc466fe215a75ba581da2c8020c2ef3586aa2",
         "annual_periods": [
           {
@@ -41555,12 +41621,13 @@
         "ROE uses average annual opening/closing equity; ROA uses annual closing assets.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_WMT",
-      "score": 50.72179536545499,
+      "score": 50.13231631421011,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -41569,34 +41636,34 @@
         "roa": 7.690713392443127,
         "debt_equity": 0.34757119768714173,
         "revenue_growth_3y": 5.249178280649192,
-        "equity_m": 92007.94310519997,
-        "assets_m": 262924.1710538469,
-        "net_income_m": 20220.744435208275,
-        "operating_cash_flow_m": 38390.13577168191,
-        "free_cash_flow_m": 13783.134755703335,
+        "equity_m": 92229.4232015554,
+        "assets_m": 263557.07804832887,
+        "net_income_m": 20269.41949819461,
+        "operating_cash_flow_m": 38482.547912230344,
+        "free_cash_flow_m": 13816.313304323674,
         "cash_conversion_3y": 1.924525924685974,
-        "eps_annual": 2.5307102613835784,
-        "eps_median_3y": 2.235152858594255,
+        "eps_annual": 2.536802147949264,
+        "eps_median_3y": 2.2405332839551892,
         "shares_m": 8022.0,
         "fiscal_year": 2026
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
-        "retrieved_at": "2026-12-04T10:08:11.419160+00:00",
+        "retrieved_at": "2026-12-04T22:37:48.113356+00:00",
         "cik": 104169,
         "entity_name": "Walmart Inc.",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b",
         "annual_periods": [
           {
@@ -42215,12 +42282,13 @@
         "Debt ratio numerator uses LongTermDebtNoncurrent; it is not total liabilities.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     },
     {
       "asset": "US_XOM",
-      "score": 52.988329762063955,
+      "score": 51.726482017239164,
       "financials": {
         "pe_ttm": null,
         "pb": null,
@@ -42229,34 +42297,34 @@
         "roa": 6.424339614236715,
         "debt_equity": null,
         "revenue_growth_3y": -7.045839578922997,
-        "equity_m": 239573.28899972292,
-        "assets_m": 414685.5084510945,
-        "net_income_m": 26640.8053939226,
-        "operating_cash_flow_m": 48000.36944675349,
-        "free_cash_flow_m": 21808.44185831717,
+        "equity_m": 240149.98611239696,
+        "assets_m": 415683.7329876863,
+        "net_income_m": 26704.9347282659,
+        "operating_cash_flow_m": 48115.91519303768,
+        "free_cash_flow_m": 21860.93880196278,
         "cash_conversion_3y": 1.6576772327934042,
-        "eps_annual": 6.18823312090145,
-        "eps_median_3y": 7.241156368338413,
+        "eps_annual": 6.203129339875937,
+        "eps_median_3y": 7.258587167854828,
         "shares_m": null,
         "fiscal_year": 2025
       },
       "provenance": {
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000034088.json",
-        "retrieved_at": "2026-12-04T10:08:12.481496+00:00",
+        "retrieved_at": "2026-12-04T22:37:48.973115+00:00",
         "cik": 2115436,
         "entity_name": "ExxonMobil Holdings Corporation",
         "native_currency": "USD",
         "fx": {
-          "date": "2026-12-03",
-          "native_per_EUR": 1.0827,
-          "price_date": "2026-12-03",
+          "date": "2026-12-04",
+          "native_per_EUR": 1.0801,
+          "price_date": "2026-12-04",
           "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "sha256": "1e90d502b63226955d03f7a082489577b843144d8efd78e1e1af90617764fdb3"
+          "sha256": "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47"
         },
         "ordinary_shares_per_listed_unit": 1,
         "annual_observations": 3,
         "accounting_method": "SEC_ANNUAL_V1",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "raw_sha256": "9b95535419e5662e3deed01de803e83deead477a4c81316e1c45186368fdd8b8",
         "annual_periods": [
           {
@@ -42775,7 +42843,8 @@
         "Explicit predecessor financial bridge: 2025 and earlier Exxon Mobil Corporation annual statements, CIK34088; Holdings CIK2115436 succeeded on2026-07-01 with1:1 common-share exchange. No quarterly annualisation or price-history changes.",
         "Verified US weekly traded turnover is unavailable in this snapshot; liquidity minimum is not certified.",
         "US issuer-disclosure tone remains unavailable; missing tone is not neutral.",
-        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely."
+        "Research volume coverage is incomplete; this is not evidence that the US stock itself trades sparsely.",
+        "Official turnover retained through 2026-12-03; latest source check failed for 2026-12-04"
       ]
     }
   ]
