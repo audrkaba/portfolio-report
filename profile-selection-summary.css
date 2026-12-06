@@ -1,0 +1,13 @@
+#profile-selection-performance{margin:.8rem 0 1.1rem;padding:.7rem;border:1px solid #b8c5d3;border-radius:.45rem;min-width:0;max-width:100%;box-sizing:border-box}
+#profile-selection-performance h4{font-size:1.04rem;margin:0 0 .4rem}
+#profile-selection-performance h5{font-size:.96rem;margin:.7rem 0 .4rem}
+#profile-selection-performance .pss-sample,#profile-selection-performance .pss-method{font-size:.82rem;line-height:1.4;margin:.4rem 0;overflow-wrap:anywhere}
+#profile-selection-performance .pss-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.5rem}
+#profile-selection-performance .pss-card{border:1px solid #d5dee7;border-radius:.3rem;padding:.55rem;min-width:0;box-sizing:border-box}
+#profile-selection-performance h6{font-size:.9rem;line-height:1.3;margin:0 0 .5rem;overflow-wrap:anywhere}
+#profile-selection-performance dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.25rem .4rem;margin:0;font-size:.86rem}
+#profile-selection-performance dt{font-weight:400}
+#profile-selection-performance dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#profile-selection-performance .pss-better{color:#176132;font-weight:600}
+#profile-selection-performance .pss-worse{color:#a22626;font-weight:600}
+@media(max-width:420px){#profile-selection-performance .pss-grid{grid-template-columns:1fr 1fr}#profile-selection-performance .pss-card{padding:.4rem}#profile-selection-performance dl{grid-template-columns:1fr}#profile-selection-performance dd{text-align:left;margin-bottom:.15rem}}

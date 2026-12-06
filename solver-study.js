@@ -1,29 +1,6 @@
 (()=>{'use strict';const host=document.getElementById('solver-impact-results');if(!host)return;const input=document.getElementById('solver-study-data');if(!input)return;const data=JSON.parse(input.textContent),picker=document.getElementById('solver-study-context');let promise;
-function addComparisons(){
- const make=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e},fmt=x=>Number(x).toLocaleString('en-GB',{maximumFractionDigits:6});
- const note=()=>make('p','Dated research snapshot: share closes '+data.market.share_last+'; published fund NAVs '+data.market.fund_last+'. Holdings and quantities refer to this snapshot. Latest display quotes remain separate. This comparison does not replace a newly validated current-input order revision.');
- const panel=(id,title)=>{const e=make('details');e.id=id;e.className='research-subsection solver-study solver-allocation-panel';e.append(make('summary',title),note());return e};
- const table=(headers,rows)=>{const wrap=make('div');wrap.className='solver-table-wrap';const t=make('table');t.className='horizontal-summary-group solver-comparison-table';const head=make('thead'),hr=make('tr');headers.forEach(x=>{const c=make('th',x);c.scope='col';hr.append(c)});head.append(hr);t.append(head);const body=make('tbody');rows.forEach(row=>{const tr=make('tr');row.forEach((v,i)=>{const c=make(i?'td':'th',String(v));if(!i)c.scope='row';tr.append(c)});body.append(tr)});t.append(body);wrap.append(t);return wrap};
- const portfolio=document.getElementById('analytics-1');
- if(portfolio&&!document.getElementById('gurobi-portfolio-comparison')){
-  const p=panel('gurobi-portfolio-comparison','Gurobi portfolio comparisons — snapshot '+data.market.share_last);
-  p.append(make('p','Native cases use the unchanged original objective: terminal netSD less complete penalties. Best retained candidates include transferred roots and compatible-policy replay; this is not proof of long-run OOS superiority.'));
-  p.append(table(['Portfolio / policy','Earlier f','Best verified f','netSD','Expected 4-week return, %','Original gap, %'],data.full_native.map(x=>[x.model+' / '+x.policy,fmt(x.baseline.objective),fmt(x.best.objective),fmt(x.best.terminal.netSD),fmt(100*x.best.terminal.expected_return),fmt(x.original_gap_percent)])));
-  p.append(make('p','Deterministic comparisons minimise each model\u2019s own risk objective. Historical daily means and native four-week forecasts have different horizons.'));
-  p.append(table(['Portfolio / policy','Earlier risk','Gurobi risk','Risk reduction, %','Earlier netSD','Gurobi netSD'],data.deterministic.map(x=>[x.scope+' / '+x.policy,Number(x.baseline.risk_objective).toPrecision(8),Number(x.candidate.risk_objective).toPrecision(8),fmt(x.risk_reduction_percent),fmt(x.baseline.netSD),fmt(x.candidate.netSD)])));
-  const a=make('a','Full methods, original-objective bounds and exact quantity downloads');a.href='#solver-impact-results';p.append(a);portfolio.insertBefore(p,portfolio.children[1]||null);
- }
- const groups=new Map();(data.asset_allocations||[]).forEach(x=>{if(!groups.has(x.asset))groups.set(x.asset,[]);groups.get(x.asset).push(x)});
- groups.forEach((rows,asset)=>{
-  const profile=document.getElementById('share-'+asset.toLowerCase())||document.getElementById('fund-'+asset)||document.getElementById('fund-'+asset.toLowerCase());if(!profile)return;
-  const id='gurobi-allocation-'+asset;if(document.getElementById(id))return;
-  const p=panel(id,'Gurobi allocation comparison — snapshot '+data.market.share_last);
-  p.append(table(['Portfolio / policy','Held in snapshot','Earlier target','Gurobi-derived target','Target minus held','Nodes with a trade'],rows.map(x=>[x.model+' / '+x.policy,fmt(x.current_units),fmt(x.baseline_units),fmt(x.gurobi_units),fmt(x.gurobi_units-x.current_units),x.traded_nodes])));
-  p.append(make('p','A zero initial change can coexist with conditional later trades. The node count covers the complete saved policy; it is not a list of simultaneous orders. Quantities retain the source physical precision.'));
-  const a=make('a','Open portfolio comparison and validation');a.href='#gurobi-portfolio-comparison';p.append(a);profile.insertBefore(p,profile.children[1]||null);
- });
-}
-addComparisons();
+// Solver-method comparisons belong exclusively to research chapter4.
+document.querySelectorAll('#gurobi-portfolio-comparison,[id^="gurobi-allocation-"],.solver-allocation-panel,.current-input-solver-allocation').forEach(n=>{if(!n.closest('#analytics-4'))n.remove()});
 // Keep every comparison readable without clipping long solver tables.
 const solverWidths=new WeakMap();
 function fitSolverTables(){for(const wrap of document.querySelectorAll('.solver-study .solver-table-wrap')){const table=wrap.querySelector('table');if(!table)continue;const headers=[...table.querySelectorAll('thead th')].map(e=>e.textContent);for(const row of table.tBodies)for(const tr of row.rows)for(const [i,cell] of [...tr.cells].entries())cell.dataset.label=headers[i]||'';const width=wrap.clientWidth;if(!width||solverWidths.get(wrap)===width)continue;solverWidths.set(wrap,width);wrap.classList.remove('solver-stacked');const natural=table.getBoundingClientRect().width;wrap.classList.toggle('solver-stacked',natural>width+2)}}

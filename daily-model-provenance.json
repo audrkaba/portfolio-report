@@ -1,6 +1,6 @@
 {
   "run": "20261204_us_robur_full_78f8a063_h16fb5165",
-  "forecast_refitted": true,
+  "forecast_refitted": false,
   "model_input_hash": "d64e70c4f712315027d4c5665cf975601c79b1b84a584d571efea3fff25833bf",
   "market": {
     "as_of": "2026-12-04T21:15:48.679322+00:00",
@@ -332,6 +332,131 @@
       "started_UTC": "2026-12-04T21:17:32.698856+00:00",
       "completed_UTC": "2026-12-04T21:18:05.677696+00:00"
     },
+    "gurobi_asset_sensitivity_tables": {
+      "started_UTC": "2026-12-06T12:23:43.122262+00:00",
+      "completed_UTC": "2026-12-06T12:23:53.591077+00:00"
+    },
+    "gurobi_chapter3_asset_sensitivity": {
+      "started_UTC": "2026-12-06T12:22:37.371918+00:00",
+      "completed_UTC": "2026-12-06T12:23:43.106077+00:00"
+    },
+    "gurobi_check_chapter4_layout": {
+      "started_UTC": "2026-12-06T15:59:53.478683+00:00",
+      "completed_UTC": "2026-12-06T16:00:28.650690+00:00"
+    },
+    "gurobi_check_report_language": {
+      "started_UTC": "2026-12-06T16:01:25.900622+00:00",
+      "completed_UTC": "2026-12-06T16:02:24.057184+00:00"
+    },
+    "gurobi_check_report_math": {
+      "started_UTC": "2026-12-06T16:00:28.665695+00:00",
+      "completed_UTC": "2026-12-06T16:01:25.884377+00:00"
+    },
+    "gurobi_current_and_comparisons": {
+      "started_UTC": "2026-12-06T12:56:26.184808+00:00",
+      "completed_UTC": "2026-12-06T13:03:16.122253+00:00"
+    },
+    "gurobi_equal_weight_controls": {
+      "started_UTC": "2026-12-06T14:53:09.166963+00:00",
+      "completed_UTC": "2026-12-06T14:56:27.021043+00:00"
+    },
+    "gurobi_export_trees": {
+      "started_UTC": "2026-12-06T12:52:15.637404+00:00",
+      "completed_UTC": "2026-12-06T12:52:31.387416+00:00"
+    },
+    "gurobi_final_report_contract": {
+      "started_UTC": "2026-12-06T14:57:10.947974+00:00",
+      "completed_UTC": "2026-12-06T15:10:02.947511+00:00"
+    },
+    "gurobi_historical_performance": {
+      "started_UTC": "2026-12-06T12:23:53.606090+00:00",
+      "completed_UTC": "2026-12-06T12:52:15.637404+00:00"
+    },
+    "gurobi_integrate_profiles": {
+      "started_UTC": "2026-12-06T12:52:44.919403+00:00",
+      "completed_UTC": "2026-12-06T12:53:09.481209+00:00"
+    },
+    "gurobi_market_figures": {
+      "started_UTC": "2026-12-06T12:53:09.497026+00:00",
+      "completed_UTC": "2026-12-06T12:53:13.887360+00:00"
+    },
+    "gurobi_native_figures": {
+      "started_UTC": "2026-12-06T12:53:13.903752+00:00",
+      "completed_UTC": "2026-12-06T12:56:26.168590+00:00"
+    },
+    "gurobi_prepare_sensitivity_inputs": {
+      "started_UTC": "2026-12-06T12:22:30.872336+00:00",
+      "completed_UTC": "2026-12-06T12:22:37.371412+00:00"
+    },
+    "gurobi_private_report_validation": {},
+    "gurobi_profile_selection_summary_9a8a57f385e6": {
+      "started_UTC": "2026-12-06T18:20:28.167341+00:00",
+      "completed_UTC": "2026-12-06T18:20:31.556943+00:00"
+    },
+    "gurobi_regime_evaluations": {
+      "started_UTC": "2026-12-06T12:21:32.817679+00:00",
+      "completed_UTC": "2026-12-06T12:21:48.512521+00:00"
+    },
+    "gurobi_technical_watch": {
+      "started_UTC": "2026-12-06T14:56:27.033558+00:00",
+      "completed_UTC": "2026-12-06T14:57:10.931946+00:00"
+    },
+    "gurobi_terminal_report": {
+      "started_UTC": "2026-12-06T12:52:31.387416+00:00",
+      "completed_UTC": "2026-12-06T12:52:44.903737+00:00"
+    },
+    "gurobi_validate_stoch2A_NO_INITIAL_SALES": {
+      "started_UTC": "2026-12-06T12:21:24.199813+00:00",
+      "completed_UTC": "2026-12-06T12:21:32.793485+00:00"
+    },
+    "gurobi_validate_stoch2A_NO_SALE": {
+      "started_UTC": "2026-12-06T12:21:15.684822+00:00",
+      "completed_UTC": "2026-12-06T12:21:24.184800+00:00"
+    },
+    "gurobi_validate_stoch2A_SALE": {
+      "started_UTC": "2026-12-06T12:21:07.199963+00:00",
+      "completed_UTC": "2026-12-06T12:21:15.668566+00:00"
+    },
+    "gurobi_validate_STOCHASTIC2_NO_INITIAL_SALES": {
+      "started_UTC": "2026-12-06T12:20:58.684400+00:00",
+      "completed_UTC": "2026-12-06T12:21:07.184950+00:00"
+    },
+    "gurobi_validate_STOCHASTIC2_NO_SALE": {
+      "started_UTC": "2026-12-06T12:20:50.153382+00:00",
+      "completed_UTC": "2026-12-06T12:20:58.668776+00:00"
+    },
+    "gurobi_validate_STOCHASTIC2_SALE": {
+      "started_UTC": "2026-12-06T12:20:41.747387+00:00",
+      "completed_UTC": "2026-12-06T12:20:50.153382+00:00"
+    },
+    "gurobi_validate_STOCHASTIC_NO_INITIAL_SALES": {
+      "started_UTC": "2026-12-06T12:20:24.449746+00:00",
+      "completed_UTC": "2026-12-06T12:20:28.762254+00:00"
+    },
+    "gurobi_validate_STOCHASTIC_NO_SALE": {
+      "started_UTC": "2026-12-06T12:20:20.122296+00:00",
+      "completed_UTC": "2026-12-06T12:20:24.434732+00:00"
+    },
+    "gurobi_validate_STOCHASTIC_SALE": {
+      "started_UTC": "2026-12-06T12:20:13.512468+00:00",
+      "completed_UTC": "2026-12-06T12:20:20.122296+00:00"
+    },
+    "gurobi_validate_stochA_NO_INITIAL_SALES": {
+      "started_UTC": "2026-12-06T12:20:37.434585+00:00",
+      "completed_UTC": "2026-12-06T12:20:41.731133+00:00"
+    },
+    "gurobi_validate_stochA_NO_SALE": {
+      "started_UTC": "2026-12-06T12:20:33.105879+00:00",
+      "completed_UTC": "2026-12-06T12:20:37.418432+00:00"
+    },
+    "gurobi_validate_stochA_SALE": {
+      "started_UTC": "2026-12-06T12:20:28.778702+00:00",
+      "completed_UTC": "2026-12-06T12:20:33.090874+00:00"
+    },
+    "gurobi_whole_tree_sensitivity": {
+      "started_UTC": "2026-12-06T12:21:48.528269+00:00",
+      "completed_UTC": "2026-12-06T12:22:30.872336+00:00"
+    },
     "historical_performance": {
       "started_UTC": "2026-12-04T22:55:20.147269+00:00",
       "completed_UTC": "2026-12-04T22:59:15.516522+00:00"
@@ -500,5 +625,8 @@
       "started_UTC": "2026-12-04T22:54:03.149286+00:00",
       "completed_UTC": "2026-12-04T22:54:38.097610+00:00"
     }
-  }
+  },
+  "reused_forecast_model_input_hash": "d64e70c4f712315027d4c5665cf975601c79b1b84a584d571efea3fff25833bf",
+  "solver_revision_UTC": "2026-12-06T12:15:41.809827+00:00",
+  "solver_provenance": "current-solver-provenance.json"
 }
