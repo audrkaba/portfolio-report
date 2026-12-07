@@ -44,3 +44,10 @@ html body #current-portfolio-overview #co-composition table.co-composition-table
 #co-performance .co-performance-tabs button[aria-selected="true"]{background:#075b78;color:#fff;border-color:#075b78}
 #co-performance .co-performance-tabs button:focus-visible{outline:2px solid #d17a22;outline-offset:2px}
 #co-performance #co-performance-sample{margin:.35rem 0;font-size:.8rem}
+
+/* Best metric cells expose the exact saved candidate, including regimes. */
+#current-portfolio-overview button.co-best-value{font:inherit;color:inherit;background:transparent;border:0;border-bottom:1px dotted currentColor;padding:2px;cursor:pointer}
+#co-saved-composition{margin:12px 0;padding:12px;border:1px solid #b9c9d4;background:#fff;overflow:visible}
+#co-saved-composition[hidden]{display:none}
+#co-saved-composition table{width:100%;table-layout:auto}
+#co-saved-composition th,#co-saved-composition td{white-space:normal;overflow-wrap:anywhere}

@@ -105,6 +105,16 @@ function setupPortfolioPicker(){
   groups.get(p.group).append(option);
  }
 }
+function showSavedComposition(id){
+ const portfolio=data.portfolio_comparison.portfolios.find(p=>p.id===id);
+ if(!portfolio)return;
+ let panel=$('co-saved-composition');
+ if(!panel){panel=document.createElement('section');panel.id='co-saved-composition';panel.setAttribute('aria-live','polite');$('co-best-methods').after(panel)}
+ const names=new Map(data.composition.map(row=>[row.asset,row.name]));
+ const rows=Object.entries(portfolio.units).sort((a,b)=>a[0].localeCompare(b[0])).map(([asset,units])=>[esc(asset),esc(data.names?.[asset]||names.get(asset)||asset),esc(new Intl.NumberFormat('en',{useGrouping:false,maximumFractionDigits:10}).format(units))]);
+ panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' — saved initial composition</h4><p>Saved model allocation; '+rows.length+' invested positions. Quantities are the original saved targets, including small residual holdings. Cash and later conditional scenario trades are excluded. History through '+esc(data.asof)+'. Use the declared model input snapshot; these are saved model targets, not a live order list.</p>'+table(['Asset','Name','Target units'],rows).replace('<table>','<table class="horizontal-summary-group co-saved-composition-table">');
+ panel.hidden=false;panel.querySelector('h4').focus();panel.scrollIntoView({block:'nearest'});
+}
 function renderPerformance(selectedPortfolios,baltic){
   const fullPerformance=performanceWindow==='FULL'?data.periods.ALL:performanceWindows?.windows[performanceWindow];
   const windowNames={FULL:'Full',IS:'In-sample',OOS:'Out-of-sample'};
@@ -119,11 +129,11 @@ function renderPerformance(selectedPortfolios,baltic){
    const cells=['SALE','NO_SALE'].map(policy=>{
     const best=fullPerformance.best_observed_by_policy?.[policy]?.[metric];
     const label=best?.portfolio.split('|').map(part=>part.trim()).filter(part=>!['SALE','NO_SALE','NO-SALE','NO SALE'].includes(part.toUpperCase())).join(' | ');
-    return best?'<span class="co-best-value" tabindex="0" title="'+esc(label)+'" aria-label="'+esc(format(best.value)+'; '+label)+'">'+format(best.value)+'</span>':'—';
+    return best?'<button type="button" class="co-best-value" data-composition-id="'+esc(best.candidate_id)+'" title="'+esc(label+'; open saved composition')+'" aria-label="'+esc(format(best.value)+'; '+label+'; open saved composition')+'">'+format(best.value)+'</button>':'—';
    });
    return [esc(label),...columns.map(c=>format(fullPerformance.metrics[c][metric])),...selectedPerformance.map(p=>format((performanceWindow==='FULL'?p.performance:fullPerformance.portfolio_metrics?.[p.id])?.[metric])),...cells];
   })).replace('<table>','<table class="horizontal-summary-group co-performance-table"><colgroup>'+[24,...Array(columns.length+2+selectedPerformance.length).fill(76/(columns.length+2+selectedPerformance.length))].map(w=>'<col style="width:'+w+'%">').join('')+'</colgroup>')).join('');
-  $('co-best-note').textContent=`Same saved portfolios and candidate catalogue as Full; only the date window changes. ${windowNames[performanceWindow]}: ${fullPerformance.first} to ${fullPerformance.last}. Complete-window allocations: ${fullPerformance.hypotheses_evaluated_by_policy.SALE} Sale and ${fullPerformance.hypotheses_evaluated_by_policy.NO_SALE} No-sale. Best cells identify the portfolio on hover or focus. Missing history is not backfilled. Fixed initial invested holdings; excludes cash and later scenario trades. These are date-window diagnostics of today's saved allocations, not an independently selected forward OOS strategy. The preceding boundary close anchors the first OOS return; IS and OOS returns do not overlap.`;
+  $('co-best-note').textContent=`Same saved portfolios and candidate catalogue as Full; only the date window changes. ${windowNames[performanceWindow]}: ${fullPerformance.first} to ${fullPerformance.last}. Complete-window allocations: ${fullPerformance.hypotheses_evaluated_by_policy.SALE} Sale and ${fullPerformance.hypotheses_evaluated_by_policy.NO_SALE} No-sale. Click any best-result value to open its exact saved initial composition, including the sale policy and regime. Missing history is not backfilled. Fixed initial invested holdings; excludes cash and later scenario trades. These are date-window diagnostics of today's saved allocations, not an independently selected forward OOS strategy. The preceding boundary close anchors the first OOS return; IS and OOS returns do not overlap.`;
 }
 async function render(){
  if(!data||!root.open)return;if(rendering){pending=true;return;}rendering=true;root.dataset.rendering='true';
@@ -242,6 +252,8 @@ $('co-composition').addEventListener('toggle',()=>{if($('co-composition').open)r
 $('co-portfolios-reset').addEventListener('click',()=>{for(const option of $('co-portfolios').options)option.selected=false;render().catch(console.error)});
 root.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&window.Plotly)requestAnimationFrame(()=>d.querySelectorAll('.js-plotly-plot').forEach(p=>Plotly.Plots.resize(p)));}));
 root.addEventListener('click',event=>{
+ const best=event.target.closest('[data-composition-id]');if(best){showSavedComposition(best.dataset.compositionId);return;}
+ if(event.target.closest('[data-close-composition]')){$('co-saved-composition').hidden=true;root.querySelector('[data-composition-id]')?.focus();return;}
  const fixed=event.target.closest('a.co-fixed-income-link');if(fixed){const target=document.getElementById(fixed.hash.slice(1));if(target){event.preventDefault();for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;target.scrollIntoView({block:'start'});}return;}
  const link=event.target.closest('a.co-asset-link');if(!link)return;const target=document.getElementById(link.hash.slice(1));if(!target)return;event.preventDefault();
  for(const [name,value] of [['portfolio-scope','CURRENT'],['profile-update-mode','ALL'],['profile-instrument-type','ALL']]){const r=document.querySelector('input[name="'+name+'"][value="'+value+'"]');if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}));}}
