@@ -1,8 +1,8 @@
 {
   "passed": true,
-  "observed_at_UTC": "2026-12-06T12:56:48.731563+00:00",
-  "scope": "Completed financial revision. Individual genuine quote dates retained. Historical Current metrics are the full-history fixed-quantity reconstruction, distinct from terminal model objectives.",
-  "models_recalculated": true,
+  "observed_at_UTC": "2026-12-07T07:58:31.167681+00:00",
+  "scope": "Current quantities/valuation updated; trading policies retain their previous inventory until reoptimisation completes. Individual genuine quote dates retained. Historical Current metrics are the full-history fixed-quantity reconstruction, distinct from terminal model objectives.",
+  "models_recalculated": false,
   "rows": [
     {
       "asset": "AIR",
@@ -352,8 +352,8 @@
       "date": "2026-12-04",
       "price_EUR": 25.35,
       "previous_price_EUR": 25.4,
-      "units": 30.0,
-      "value_EUR": 760.5
+      "units": 36.0,
+      "value_EUR": 912.6
     },
     {
       "asset": "NCN1T",
@@ -856,8 +856,8 @@
       "date": "2026-12-04",
       "price_EUR": 538.7927156809843,
       "previous_price_EUR": 530.5809753141741,
-      "units": 0,
-      "value_EUR": 0.0
+      "units": 0.018993,
+      "value_EUR": 10.233290048928934
     },
     {
       "asset": "US_CAT",
@@ -1018,8 +1018,8 @@
       "date": "2026-12-04",
       "price_EUR": 264.2255482348278,
       "previous_price_EUR": 269.4282732567453,
-      "units": 0.074033,
-      "value_EUR": 19.561410012469004
+      "units": 0.186551,
+      "value_EUR": 49.291540248755354
     },
     {
       "asset": "US_HD",
@@ -1225,8 +1225,8 @@
       "date": "2026-12-04",
       "price_EUR": 128.51587589907763,
       "previous_price_EUR": 139.06900094598572,
-      "units": 3.463741,
-      "value_EUR": 445.14570850254705
+      "units": 3.670128,
+      "value_EUR": 471.66971458173
     },
     {
       "asset": "US_OXY",
@@ -1427,8 +1427,8 @@
       "value_EUR": 0.0
     }
   ],
-  "current_value_EUR": 12938.32353018216,
-  "positions": 18,
+  "current_value_EUR": 13156.910956546559,
+  "positions": 19,
   "historical_Current_netSD": 0.3888888888888889,
   "historical_Current_denominator": 252
 }
