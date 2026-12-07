@@ -6,7 +6,7 @@
     "KNE1L": 1000,
     "VLP1L": 140,
     "RSU1L": 150,
-    "MRK1T": 26,
+    "MRK1T": 36,
     "GRG1L": 543,
     "HAE1T": 100,
     "TAL1T": 1000,
@@ -14,96 +14,106 @@
     "TSM1T": 330,
     "SE0014261764": 15.4759,
     "US:PFE": 5.883,
-    "US:NVDA": 3.277507,
+    "US:NVDA": 3.670128,
     "AKO1L": 150,
-    "SE0014261756": 2.6129
+    "SE0014261756": 2.6129,
+    "US:GOOGL": 0.186551,
+    "US:BRK_B": 0.018993
   },
-  "confirmed_at": "2026-11-27T05:56:54.468032+00:00",
-  "public_disclosure_authorized": true,
+  "confirmed_at": "2026-12-07T07:15:52.090064+00:00",
   "quantity_precision_overrides": {
     "US:PFE": 6,
     "US:NVDA": 6,
     "US_NVDA": 6,
     "SE0014261764": 4,
-    "SE0014261756": 4
+    "SE0014261756": 4,
+    "US_PFE": 6,
+    "US_GOOGL": 6,
+    "US_BRK_B": 6,
+    "US:BRK.B": 6
   },
-  "pending_quantity_updates": {
-    "SE0014261756": {
-      "model_units": 0,
-      "actual_units": 2.6129
-    }
-  },
+  "scope": "Confirmed actual Current inventory; not model target quantities",
+  "source_public_commit": "fc1fc315723b20976ed9f19e3bacc6c38ba75309",
+  "cash_reconciliation_pending": true,
+  "public_disclosure_authorized": true,
+  "analytics_recalculation_pending": true,
   "valuation_quotes": {
-    "TKM1T": {
-      "date": "2026-11-27",
-      "price_EUR": 8.89
-    },
-    "SAF1R": {
-      "date": "2026-11-27",
-      "price_EUR": 16.5
-    },
     "APG1L": {
-      "date": "2026-11-27",
-      "price_EUR": 3.87
-    },
-    "KNE1L": {
-      "date": "2026-11-27",
-      "price_EUR": 0.458
-    },
-    "VLP1L": {
-      "date": "2026-11-27",
-      "price_EUR": 15.25
+      "date": "2026-12-04",
+      "price_EUR": 3.91
     },
     "RSU1L": {
-      "date": "2026-11-27",
-      "price_EUR": 4.36
+      "date": "2026-12-04",
+      "price_EUR": 4.34
     },
-    "MRK1T": {
-      "date": "2026-11-27",
-      "price_EUR": 26.55
-    },
-    "GRG1L": {
-      "date": "2026-11-27",
-      "price_EUR": 0.952
-    },
-    "HAE1T": {
-      "date": "2026-11-27",
-      "price_EUR": 5.04
-    },
-    "TAL1T": {
-      "date": "2026-11-27",
-      "price_EUR": 0.607
-    },
-    "ROE1L": {
-      "date": "2026-11-27",
-      "price_EUR": 0.815
-    },
-    "TSM1T": {
-      "date": "2026-11-27",
-      "price_EUR": 1.23
-    },
-    "SE0014261764": {
-      "date": "2026-11-25",
-      "price_EUR": 22.589
-    },
-    "US_PFE": {
-      "date": "2026-11-27",
-      "price_EUR": 26.02902254266679
-    },
-    "US_NVDA": {
-      "date": "2026-11-27",
-      "price_EUR": 137.3459938789487
+    "VLP1L": {
+      "date": "2026-12-04",
+      "price_EUR": 15.5
     },
     "AKO1L": {
-      "date": "2026-11-27",
+      "date": "2026-12-04",
       "price_EUR": 1.6949999999999998
     },
+    "ROE1L": {
+      "date": "2026-12-04",
+      "price_EUR": 0.816
+    },
+    "GRG1L": {
+      "date": "2026-12-04",
+      "price_EUR": 0.946
+    },
+    "HAE1T": {
+      "date": "2026-12-04",
+      "price_EUR": 5.0
+    },
+    "KNE1L": {
+      "date": "2026-12-04",
+      "price_EUR": 0.453
+    },
+    "MRK1T": {
+      "date": "2026-12-04",
+      "price_EUR": 25.35
+    },
+    "SAF1R": {
+      "date": "2026-12-04",
+      "price_EUR": 16.5
+    },
+    "TAL1T": {
+      "date": "2026-12-04",
+      "price_EUR": 0.603
+    },
+    "TSM1T": {
+      "date": "2026-12-04",
+      "price_EUR": 1.234
+    },
+    "TKM1T": {
+      "date": "2026-12-04",
+      "price_EUR": 8.89
+    },
     "SE0014261756": {
-      "date": "2026-11-25",
-      "price_EUR": 19.1361
+      "date": "2026-12-03",
+      "price_EUR": 19.6708
+    },
+    "SE0014261764": {
+      "date": "2026-12-03",
+      "price_EUR": 25.1267
+    },
+    "US_NVDA": {
+      "date": "2026-12-04",
+      "price_EUR": 123.72002592352558
+    },
+    "US_PFE": {
+      "date": "2026-12-04",
+      "price_EUR": 26.72761781316545
+    },
+    "US_GOOGL": {
+      "date": "2026-12-04",
+      "price_EUR": 260.98592722896024
+    },
+    "US_BRK_B": {
+      "date": "2026-12-04",
+      "price_EUR": 539.8203870012035
     }
   },
-  "cash_reconciliation_pending": true,
-  "scope": "Confirmed17 shares/fund positions; High Dividend C2.6129 added. Fixed income remains separate. Cash is last reported, not reconciled to this purchase.",
-  "valuation_checked_at_UTC": "2026-11-28T07:03:35.814158+00:00"
+  "valuation_checked_at_UTC": "2026-12-07T07:38:39.505140+00:00"
 }

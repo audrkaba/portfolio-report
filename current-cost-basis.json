@@ -1,7 +1,7 @@
 {
   "label": "Since last buy",
-  "reported_at_UTC": "2026-12-03T11:55:29.361023+00:00",
-  "computed_at_UTC": "2026-12-06T19:53:52.948368+00:00",
+  "reported_at_UTC": "2026-12-07T07:15:52.090064+00:00",
+  "computed_at_UTC": "2026-12-07T07:38:39.505140+00:00",
   "holdings": {
     "TKM1T": 288,
     "SAF1R": 100,
@@ -9,7 +9,7 @@
     "KNE1L": 1000,
     "VLP1L": 140,
     "RSU1L": 150,
-    "MRK1T": 30,
+    "MRK1T": 36,
     "GRG1L": 543,
     "HAE1T": 100,
     "TAL1T": 1000,
@@ -17,10 +17,11 @@
     "TSM1T": 330,
     "SE0014261764": 15.4759,
     "US_PFE": 5.883,
-    "US_NVDA": 3.463741,
+    "US_NVDA": 3.670128,
     "AKO1L": 150,
     "SE0014261756": 2.6129,
-    "US_GOOGL": 0.074033
+    "US_GOOGL": 0.186551,
+    "US_BRK_B": 0.018993
   },
   "positions": {
     "APG1L": {
@@ -72,10 +73,10 @@
       "source": "user_confirmed_average_acquisition_price"
     },
     "MRK1T": {
-      "units": 30,
-      "average_acquisition_price": "25.24",
+      "units": 36,
+      "average_acquisition_price": "25.25056",
       "currency": "EUR",
-      "source": "user_confirmed_average_acquisition_price"
+      "source": "user_confirmed_open_position_basis_20261207"
     },
     "SAF1R": {
       "units": 100,
@@ -114,10 +115,10 @@
       "source": "user_confirmed_average_acquisition_price"
     },
     "US_NVDA": {
-      "units": 3.463741,
-      "average_acquisition_price": "142.39",
+      "units": 3.670128,
+      "average_acquisition_price": "141.6844317146431950057327700832232554287",
       "currency": "EUR",
-      "source": "user_confirmed_average_acquisition_price"
+      "source": "user_confirmed_open_position_basis_20261207"
     },
     "US_PFE": {
       "units": 5.883,
@@ -126,10 +127,16 @@
       "source": "user_confirmed_average_acquisition_price"
     },
     "US_GOOGL": {
-      "units": 0.074033,
-      "average_acquisition_price": "270.15",
+      "units": 0.186551,
+      "average_acquisition_price": "268.0232215319135249878049434202979346131",
       "currency": "EUR",
-      "source": "user_confirmed_average_acquisition_price"
+      "source": "user_confirmed_open_position_basis_20261207"
+    },
+    "US_BRK_B": {
+      "units": 0.018993,
+      "average_acquisition_price": "526.5097667561733270152161322592534091507",
+      "currency": "EUR",
+      "source": "user_confirmed_open_position_basis_20261207"
     }
   },
   "composition": [
@@ -139,7 +146,7 @@
       "units": null,
       "price_EUR": null,
       "date": "2026-12-04",
-      "value_EUR": 33769.858402907776,
+      "value_EUR": 33987.111031068314,
       "weight": 1,
       "changes": {
         "day": null,
@@ -165,7 +172,7 @@
       "cost_basis_EUR": 556.0,
       "unrealised_gain_EUR": 226.0,
       "since_last_buy": 0.4064748201438849,
-      "weight": 0.06051920336421329
+      "weight": 0.05951850429167694
     },
     {
       "asset": "RSU1L",
@@ -184,7 +191,7 @@
       "cost_basis_EUR": 624.0,
       "unrealised_gain_EUR": 27.0,
       "since_last_buy": 0.04326923076923077,
-      "weight": 0.05038107594642308
+      "weight": 0.04954801316353157
     },
     {
       "asset": "VLP1L",
@@ -203,7 +210,7 @@
       "cost_basis_EUR": 1689.0006,
       "unrealised_gain_EUR": 480.9994,
       "since_last_buy": 0.284783439390134,
-      "weight": 0.1679369198214103
+      "weight": 0.16516004387843858
     },
     {
       "asset": "AKO1L",
@@ -222,7 +229,7 @@
       "cost_basis_EUR": 250.0005,
       "unrealised_gain_EUR": 4.24949999999997,
       "since_last_buy": 0.01699796600406787,
-      "weight": 0.019676480121932516
+      "weight": 0.019351124956724884
     },
     {
       "asset": "ROE1L",
@@ -241,7 +248,7 @@
       "cost_basis_EUR": 497.0,
       "unrealised_gain_EUR": 74.2,
       "since_last_buy": 0.14929577464788732,
-      "weight": 0.04420533115299057
+      "weight": 0.043474385743485756
     },
     {
       "asset": "GRG1L",
@@ -260,7 +267,7 @@
       "cost_basis_EUR": 537.57,
       "unrealised_gain_EUR": -23.892,
       "since_last_buy": -0.044444444444444446,
-      "weight": 0.039753687142867464
+      "weight": 0.03909635070017906
     },
     {
       "asset": "HAE1T",
@@ -279,7 +286,7 @@
       "cost_basis_EUR": 475.75,
       "unrealised_gain_EUR": 24.25,
       "since_last_buy": 0.05097214923804519,
-      "weight": 0.03869514281599316
+      "weight": 0.038055309649409806
     },
     {
       "asset": "KNE1L",
@@ -298,26 +305,26 @@
       "cost_basis_EUR": 475.98,
       "unrealised_gain_EUR": -22.98,
       "since_last_buy": -0.04827933946804488,
-      "weight": 0.0350577993912898
+      "weight": 0.034478110542365284
     },
     {
       "asset": "MRK1T",
       "name": "Merko Ehitus",
-      "units": 30,
+      "units": 36,
       "price_EUR": 25.35,
       "date": "2026-12-04",
-      "value_EUR": 760.5,
-      "average_acquisition_price_EUR": 25.24,
+      "value_EUR": 912.6,
+      "average_acquisition_price_EUR": 25.25056,
       "changes": {
         "day": -0.0019685039370077595,
         "month": -0.061111111111111005,
         "YTD": -0.19009584664536738,
-        "since_last_buy": 0.004358161648177496
+        "since_last_buy": 0.003938130481066559
       },
-      "cost_basis_EUR": 757.2,
-      "unrealised_gain_EUR": 3.3,
-      "since_last_buy": 0.004358161648177496,
-      "weight": 0.05885531222312559
+      "cost_basis_EUR": 909.02016,
+      "unrealised_gain_EUR": 3.57984,
+      "since_last_buy": 0.003938130481066559,
+      "weight": 0.06945855117210278
     },
     {
       "asset": "SAF1R",
@@ -336,7 +343,7 @@
       "cost_basis_EUR": 718.0,
       "unrealised_gain_EUR": 932.0,
       "since_last_buy": 1.298050139275766,
-      "weight": 0.1276939712927774
+      "weight": 0.12558252184305235
     },
     {
       "asset": "TAL1T",
@@ -355,7 +362,7 @@
       "cost_basis_EUR": 604.31,
       "unrealised_gain_EUR": -1.31,
       "since_last_buy": -0.002167761579321871,
-      "weight": 0.046666342236087746
+      "weight": 0.045894703437188225
     },
     {
       "asset": "TSM1T",
@@ -374,7 +381,7 @@
       "cost_basis_EUR": 422.4,
       "unrealised_gain_EUR": -15.18,
       "since_last_buy": -0.0359375,
-      "weight": 0.03151487211505746
+      "weight": 0.03099376639086532
     },
     {
       "asset": "TKM1T",
@@ -393,7 +400,7 @@
       "cost_basis_EUR": 2700.57888,
       "unrealised_gain_EUR": -140.25888,
       "since_last_buy": -0.05193659812669497,
-      "weight": 0.1981438961092872
+      "weight": 0.19486754080315385
     },
     {
       "asset": "SE0014261756",
@@ -412,7 +419,7 @@
       "cost_basis_EUR": 50.010906,
       "unrealised_gain_EUR": 1.38692732,
       "since_last_buy": 0.0277324973876698,
-      "weight": 0.003977693001500023
+      "weight": 0.003911920924602705
     },
     {
       "asset": "SE0014261764",
@@ -431,26 +438,26 @@
       "cost_basis_EUR": 374.999937598,
       "unrealised_gain_EUR": 13.858358932,
       "since_last_buy": 0.03695562996828059,
-      "weight": 0.030093854638824327
+      "weight": 0.029596245768382337
     },
     {
       "asset": "US_NVDA",
       "name": "NVIDIA CORP",
-      "units": 3.463741,
+      "units": 3.670128,
       "price_EUR": 123.72002592352558,
       "date": "2026-12-04",
-      "value_EUR": 428.5341263123785,
-      "average_acquisition_price_EUR": 142.39,
+      "value_EUR": 454.0683313026571,
+      "average_acquisition_price_EUR": 141.68443171464318,
       "changes": {
         "day": -0.11036949225242276,
         "month": -0.3034759915702786,
         "YTD": -0.22053066777403452,
-        "since_last_buy": -0.13111857627975573
+        "since_last_buy": -0.1267916705718133
       },
-      "cost_basis_EUR": 493.20208099,
-      "unrealised_gain_EUR": -64.66795467762158,
-      "since_last_buy": -0.13111857627975573,
-      "weight": 0.03316437843836867
+      "cost_basis_EUR": 520.0,
+      "unrealised_gain_EUR": -65.93166869734291,
+      "since_last_buy": -0.1267916705718133,
+      "weight": 0.03455942189942683
     },
     {
       "asset": "US_PFE",
@@ -469,26 +476,45 @@
       "cost_basis_EUR": 155.01705,
       "unrealised_gain_EUR": 2.2215255948523422,
       "since_last_buy": 0.014330846799447818,
-      "weight": 0.012168738277652294
+      "weight": 0.011967525366188475
     },
     {
       "asset": "US_GOOGL",
       "name": "Alphabet Inc.",
-      "units": 0.074033,
+      "units": 0.186551,
       "price_EUR": 260.98592722896024,
       "date": "2026-12-04",
-      "value_EUR": 19.321571150541615,
-      "average_acquisition_price_EUR": 270.15,
+      "value_EUR": 48.68718571048976,
+      "average_acquisition_price_EUR": 268.0232215319135,
       "changes": {
         "day": -0.03133429883114058,
         "month": 0.017730424888207308,
         "YTD": -0.020260496824190732,
-        "since_last_buy": -0.03392216461610128
+        "since_last_buy": -0.026256285790204767
       },
-      "cost_basis_EUR": 20.00001495,
-      "unrealised_gain_EUR": -0.6784437994583865,
-      "since_last_buy": -0.03392216461610128,
-      "weight": 0.001495301910199162
+      "cost_basis_EUR": 50.0,
+      "unrealised_gain_EUR": -1.3128142895102384,
+      "since_last_buy": -0.026256285790204767,
+      "weight": 0.0037056118563420165
+    },
+    {
+      "asset": "US_BRK_B",
+      "name": "BERKSHIRE HATHAWAY INC",
+      "units": 0.018993,
+      "price_EUR": 539.8203870012035,
+      "date": "2026-12-04",
+      "value_EUR": 10.252808610313858,
+      "average_acquisition_price_EUR": 526.5097667561733,
+      "changes": {
+        "day": 0.01741376362308955,
+        "month": 0.05029546672896945,
+        "YTD": 0.26188990834254233,
+        "since_last_buy": 0.02528086103138581
+      },
+      "cost_basis_EUR": 10.0,
+      "unrealised_gain_EUR": 0.2528086103138581,
+      "since_last_buy": 0.02528086103138581,
+      "weight": 0.0007803476128832578
     },
     {
       "asset": "VTL139081",
@@ -586,7 +612,7 @@
     },
     {
       "asset": "CASH_EUR",
-      "name": "Cash \u2014 EUR",
+      "name": "Cash \u00e2\u20ac\u201d EUR",
       "units": null,
       "price_EUR": 1.0,
       "value_EUR": 0.09,
@@ -603,8 +629,8 @@
       "weight": null
     }
   ],
-  "invested_value_EUR": 12921.518402907772,
-  "invested_cost_basis_EUR": 11401.019969538,
+  "invested_value_EUR": 13138.771031068312,
+  "invested_cost_basis_EUR": 11619.638033598,
   "method": "weighted_average_open_position_cost",
   "scope": "Open-position unrealised price P/L; cash dividends and realised sales shown separately; unreported fees or transaction dates are not inferred.",
   "historical_analytics_inventory": {
@@ -627,5 +653,5 @@
     "SE0014261756": 2.6129,
     "US_GOOGL": 0.074033
   },
-  "analytics_recalculation_pending": false
+  "analytics_recalculation_pending": true
 }
