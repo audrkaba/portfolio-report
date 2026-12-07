@@ -54,6 +54,8 @@
       table.after(groups);table.hidden=true;table.dataset.horizontalColumns=String(count);
     }
     for(const table of document.querySelectorAll('table')){
+      // This comparison deliberately remains one compact table with3 data rows.
+      if(table.closest('#profile-selection-performance'))continue;
       if(!table.getClientRects().length)continue;
       if(!table.classList.contains('report-fit-table'))table.classList.add('report-fit-table');
       const headings=labels(table);
@@ -107,9 +109,6 @@
     const direct=chapterThreeFragments.test(location.pathname);
     for(const table of document.querySelectorAll('table')){
       if(!direct&&!table.closest('#analytics-3'))continue;
-      // The scientific chapter's compact schemas already fit their container.
-      // Retain their intentional row/column orientation at every viewport.
-      if(table.classList.contains('c3-compact'))continue;
       if(table.style.display==='none'||(table.hidden&&!table.dataset.chapter3Source)){
         const view=chapterThreeState.get(table);if(view)view.group.hidden=true;continue;
       }

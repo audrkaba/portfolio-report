@@ -12,3 +12,6 @@
 #profile-selection-performance td::before{display:none!important}
 #profile-selection-performance .pss-better{color:#176132;font-weight:600}
 #profile-selection-performance .pss-worse{color:#a22626;font-weight:600}
+#profile-selection-performance table.pss-table{table-layout:auto!important;width:max-content!important;min-width:0!important;max-width:none!important}
+#profile-selection-performance table.pss-table :is(th,td){writing-mode:horizontal-tb!important;transform:none!important;height:auto!important;min-height:0!important;padding:.18rem .35rem!important;line-height:1.25!important;vertical-align:middle!important;white-space:normal!important}
+#profile-selection-performance table.pss-table td{white-space:nowrap!important}
