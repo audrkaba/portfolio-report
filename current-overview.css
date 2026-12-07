@@ -51,15 +51,3 @@ html body #current-portfolio-overview #co-composition table.co-composition-table
 #co-saved-composition[hidden]{display:none}
 #co-saved-composition table{width:100%;table-layout:auto}
 #co-saved-composition th,#co-saved-composition td{white-space:normal;overflow-wrap:anywhere}
-
-/* Preserve natural column sizing on desktop; labelled records fit narrow windows. */
-@media(max-width:1100px){
-html body #current-portfolio-overview #co-composition #co-holdings{overflow:visible!important}
-html body #current-portfolio-overview #co-composition table.co-composition-table{display:block!important;width:100%!important;max-width:100%!important}
-html body #current-portfolio-overview #co-composition table.co-composition-table thead{display:none!important}
-html body #current-portfolio-overview #co-composition table.co-composition-table tbody{display:block!important}
-html body #current-portfolio-overview #co-composition table.co-composition-table tr{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem;border-bottom:1px solid #cbd9df;padding:.5rem 0}
-html body #current-portfolio-overview #co-composition table.co-composition-table :is(th,td){display:block!important;width:auto!important;max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important;text-align:left!important;box-sizing:border-box}
-html body #current-portfolio-overview #co-composition table.co-composition-table td:first-child{grid-column:1/-1}
-html body #current-portfolio-overview #co-composition table.co-composition-table td::before{content:attr(data-label);display:block!important;font-weight:600;font-size:.75rem;color:#405765}
-}

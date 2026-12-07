@@ -1,6 +1,7 @@
 (()=>{
  const input=document.getElementById('current-market-quotes-data'),held=document.getElementById('current-holdings-monitor-data');if(!input||!held)return;
  const market=JSON.parse(input.textContent),holdings=JSON.parse(held.textContent),baskets=JSON.parse(document.getElementById('current-portfolio-baskets').textContent),previous=window.updateSelectedPortfolioProfile,cache=new WeakMap();
+ const capitalRow=Object.values(baskets).flatMap(m=>Object.values(m)).flatMap(b=>b.rows||[]).find(r=>r.weight>0&&r.value>0),modelWealth=capitalRow?capitalRow.value/capitalRow.weight:NaN;
  const certified=b=>b?.validated===true&&(b.current_rule_certified===true||b.US_trade_minimum_policy==='US_TRADE_STRICT_GT_EUR1_V2');
  const canonical=a=>a.startsWith('US_')?a.replace('US_','US:'):a;
  const historicalElement=document.getElementById('current-holdings-netsd-data'),historical=historicalElement?JSON.parse(historicalElement.textContent):null;
@@ -39,7 +40,7 @@
    }
    const context=historical?.contexts[selectedHistory()],score=context?.assets[asset.replace('US:','US_')];
    if(score){f.set('individual netsd',score.netSD.toFixed(6));f.set('out',score.OUT);f.set('in',score.IN)}
-   note.textContent='Confirmed holding: '+units+' units. '+(quote?'Latest verified EUR price '+quote.price.toFixed(4)+' dated '+quote.date+'. ':'')+'Current monitoring proposes no trades. '+(score?'Historical netSD: '+selectedHistory()+', '+context.observations+' common-history observations ('+context.first_return_date+' to '+context.last_return_date+'); D='+score.D+' on the complete '+context.network_nodes+'-node network including all eligible assets and confirmed Current. Excludes cash; includes all genuine observations in the declared common-history sample. The sample dates and retrospective regime are stated explicitly.':'Historical asset analytics unavailable for this sample.');
+   note.textContent='Confirmed holding: '+units+' units. '+(quote?'Latest verified EUR price '+quote.price.toFixed(4)+' dated '+quote.date+'. ':'')+'Current monitoring proposes no trades. '+(score?'Historical netSD: '+selectedHistory()+', '+context.observations+' training observations ('+context.first_return_date+' to '+context.last_return_date+'); D='+score.D+' on the complete '+context.network_nodes+'-node network including all eligible assets and confirmed Current. Excludes cash and the 126 diagnostic observations. The native historical metrics use the refreshed common training/diagnostic split.':'Historical analytics pending.');
    if(profile.dataset.currentPending==='true'){
     const text=profile.querySelector(':scope > p:not(.confirmed-holding-scope)');if(text)text.textContent='Confirmed PFE holding, latest completed-session quote and regime-dependent historical netSD are shown. Reoptimised trading allocations and full scenario-tree evaluation remain pending.';
     let p=profile.querySelector('.pfe-portfolio-impact');if(!p){p=document.createElement('p');p.className='pfe-portfolio-impact';table.after(p)}
@@ -52,7 +53,7 @@
     if(Number.isFinite(quote.bollinger_lower))f.set('bollinger lower eur',quote.bollinger_lower.toFixed(4));
     if(Number.isFinite(quote.bollinger_upper))f.set('bollinger upper eur',quote.bollinger_upper.toFixed(4));
     const target=Number(String(f.get('target units')??'').replace(/[,\s]/g,''));
-    if(Number.isFinite(target)&&f.get('target units')!=null){f.set('target value eur',(target*quote.price).toFixed(2));f.set('weight %',(100*target*quote.price/15000).toFixed(2)+'%');}
+    if(Number.isFinite(target)&&f.get('target units')!=null){f.set('target value eur',(target*quote.price).toFixed(2));f.set('weight %',(100*target*quote.price/modelWealth).toFixed(2)+'%');}
    }
    const old=snapshot?.current_units;
    const validated=certified(baskets[scope]?.[policy]);
@@ -82,7 +83,7 @@
   if(holdings.analytics_recalculation_pending)return;
   if(document.querySelector('input[name="portfolio-scope"]:checked')?.value!=='CURRENT'||!historical)return;
   const context=historical.contexts[selectedHistory()],score=context.assets.Current,host=document.querySelector('.current-portfolio-composition');if(!host)return;
-  const p=document.createElement('p');p.className='actual-current-netsd';p.textContent='Confirmed Current portfolio historical netSD: '+score.netSD.toFixed(6)+' ('+selectedHistory()+', OUT '+score.OUT+', IN '+score.IN+', D '+score.D+'). Uses all '+Object.values(holdings.units).filter(q=>q>0).length+' confirmed holdings, including '+holdings.units.TAL1T+' TAL1T, '+holdings.units.VLP1L+' VLP and '+holdings.units['US:PFE']+' PFE, valued at the latest verified quotes. Invested-holdings returns exclude cash; '+context.observations+' common-history observations. This is not terminal scenario-tree netSD and does not represent reoptimised orders.';host.append(p);
+  const p=document.createElement('p');p.className='actual-current-netsd';p.textContent='Confirmed Current portfolio historical netSD: '+score.netSD.toFixed(6)+' ('+selectedHistory()+', OUT '+score.OUT+', IN '+score.IN+', D '+score.D+'). Uses all '+Object.values(holdings.units).filter(q=>q>0).length+' confirmed holdings, including '+holdings.units.TAL1T+' TAL1T, '+holdings.units.VLP1L+' VLP and '+holdings.units['US:PFE']+' PFE, valued at the latest verified quotes. Invested-holdings returns exclude cash; '+context.observations+' training observations. This is not terminal scenario-tree netSD and does not represent reoptimised orders.';host.append(p);
  }
  document.addEventListener('change',e=>{if(e.target.matches('input[name="portfolio-scope"],input[name="sale-policy"],select[name="profile-history-regime"]'))queueMicrotask(currentNetSD)});
  function initialise(){

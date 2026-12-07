@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T23:19:05.294151+02:00",
+  "checked_at": "2026-12-07T12:02:46.287699+02:00",
   "horizon_through": "2028-10-02",
   "assets": {
     "SE0013876927": {
@@ -2397,7 +2397,7 @@
           "title": "Takeover offer period",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=bb4766732155e0d391fb954d3ec9915fc&lang=en&src=notices",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -3114,25 +3114,6 @@
         },
         {
           "asset": "SAF1R",
-          "date": "2026-12-04",
-          "end_date": "2026-12-04",
-          "date_precision": "day",
-          "type": "AGM",
-          "title": "Annual General Meeting",
-          "status": "Scheduled (official calendar)",
-          "url": "https://view.news.eu.nasdaq.com/view?id=b9742f0a40f5c38573c4bd3115f6756fd&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
-          "amount": null,
-          "currency": null,
-          "source": "Nasdaq Baltic investor calendar",
-          "verification": "Current official calendar snapshot; publication time not backdated",
-          "date_basis": "Scheduled event",
-          "windows": {},
-          "note": "",
-          "id": "ce724cebaf0bb7de"
-        },
-        {
-          "asset": "SAF1R",
           "date": "2027-02-10",
           "end_date": "2027-02-10",
           "date_precision": "day",
@@ -3140,7 +3121,7 @@
           "title": "Interim report, 6 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -3159,7 +3140,7 @@
           "title": "Interim report, 9 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -3178,7 +3159,7 @@
           "title": "Interim report, 12 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -5242,7 +5223,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b337d586c83f536b3ac25a5a9f73359a3&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -5315,7 +5296,7 @@
           "id": "6bfe2a1943e0b586"
         }
       ],
-      "coverage": "Issuer dividend declarations verified on 2026-12-04; a complete forward earnings/news calendar is not claimed."
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_NVDA": {
       "events": [
@@ -5421,7 +5402,7 @@
           "id": "541907cd362cf72b"
         }
       ],
-      "coverage": "Issuer dividend declarations verified on 2026-12-04; a complete forward earnings/news calendar is not claimed. Verified court and government schedules checked 2026-12-07; conditional dates remain labelled."
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed. Verified court and government schedules checked 2026-12-07; conditional dates remain labelled."
     },
     "US_AMAT": {
       "events": [],
@@ -5436,12 +5417,71 @@
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_BAC": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_BAC",
+          "date": "2026-12-24",
+          "end_date": "2026-12-24",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/10/bank-of-america-declares-fourth-quarter-2026-stock-dividends",
+          "known_at": "2026-10-21",
+          "status": "Declared (issuer)",
+          "amount": 0.32,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "6ddfb4b215678fae"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_CB": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_CB",
+          "date": "2026-12-11",
+          "end_date": "2026-12-11",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://news.chubb.com/2026-11-19-Chubb-Limited-Board-Declares-Quarterly-Dividend",
+          "known_at": "2026-11-19",
+          "status": "Declared (issuer)",
+          "amount": 1.02,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "b31504a4a5c69f3a"
+        },
+        {
+          "asset": "US_CB",
+          "date": "2027-01-05",
+          "end_date": "2027-01-05",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://news.chubb.com/2026-11-19-Chubb-Limited-Board-Declares-Quarterly-Dividend",
+          "known_at": "2026-11-19",
+          "status": "Declared (issuer)",
+          "amount": 1.02,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "e87d63425fec9edb"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_CNI": {
       "events": [],
@@ -5472,32 +5512,151 @@
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_KHC": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_KHC",
+          "date": "2026-12-23",
+          "end_date": "2026-12-23",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://news.kraftheinzcompany.com/press-releases-details/2026/The-Kraft-Heinz-Company-Declares-Regular-Quarterly-Dividend-of-0-40-Per-Share-d4cc51dc0/default.aspx",
+          "known_at": "2026-11-04",
+          "status": "Declared (issuer)",
+          "amount": 0.4,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "f0f5787d31b66676"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_KOF": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_KOF",
+          "date": "2026-12-08",
+          "end_date": "2026-12-08",
+          "date_precision": "day",
+          "type": "Underlying issuer dividend",
+          "title": "Local Mexican UBL dividend payment; US ADS receipt date, FX and fees are not verified",
+          "url": "https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2026/coca-cola-femsa-results-1q26-vf.pdf",
+          "known_at": "2026-12-07",
+          "status": "Scheduled underlying-share event; not US ADS payment date",
+          "amount": null,
+          "currency": null,
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "0d9d78eecdce1666"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_LRCX": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_LRCX",
+          "date": "2027-01-06",
+          "end_date": "2027-01-06",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://newsroom.lamresearch.com/2026-11-05-Lam-Research-Corporation-Announces-25-Billion-Share-Repurchase-Authorization-and-Declares-Quarterly-Dividend",
+          "known_at": "2026-11-05",
+          "status": "Declared (issuer)",
+          "amount": 0.33,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "d566772284ce53f1"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_MCO": {
       "events": [],
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_OXY": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_OXY",
+          "date": "2026-12-10",
+          "end_date": "2026-12-10",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://www.oxy.com/news/news-releases/occidental-announces-dividend5/",
+          "known_at": "2026-10-26",
+          "status": "Declared (issuer)",
+          "amount": 0.28,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "1b69599ec50e738e"
+        },
+        {
+          "asset": "US_OXY",
+          "date": "2027-01-15",
+          "end_date": "2027-01-15",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://www.oxy.com/news/news-releases/occidental-announces-dividend5/",
+          "known_at": "2026-10-26",
+          "status": "Declared (issuer)",
+          "amount": 0.28,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "8b605d76c099a77b"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_SCHW": {
       "events": [],
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_SHEL": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_SHEL",
+          "date": "2026-12-07",
+          "end_date": "2026-12-07",
+          "date_precision": "day",
+          "type": "Dividend currency announcement",
+          "title": "Q3 GBP/EUR conversion announcement; US ADS dividends remain payable in USD",
+          "url": "https://www.shell.com/investors/dividend-information/dividend-announcements/third-quarter-2026-interim-dividend.html",
+          "known_at": "2026-10-29",
+          "status": "Scheduled (issuer)",
+          "amount": null,
+          "currency": null,
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "c11f776b65590e69"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_WCN": {
       "events": [],
@@ -5512,8 +5671,47 @@
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_ABBV": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_ABBV",
+          "date": "2027-01-15",
+          "end_date": "2027-01-15",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results",
+          "known_at": "2026-10-30",
+          "status": "Declared (issuer)",
+          "amount": 1.82,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "933ae90d38a09446"
+        },
+        {
+          "asset": "US_ABBV",
+          "date": "2027-02-16",
+          "end_date": "2027-02-16",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results",
+          "known_at": "2026-10-30",
+          "status": "Declared (issuer)",
+          "amount": 1.82,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "68bd404d62b0c02a"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_AMD": {
       "events": [],
@@ -5528,8 +5726,28 @@
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_AVGO": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_AVGO",
+          "date": "2026-12-09",
+          "end_date": "2026-12-09",
+          "date_precision": "day",
+          "type": "Earnings",
+          "title": "Fiscal Q4 and full-year results; earnings conference call",
+          "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+          "known_at": "2026-11-09",
+          "status": "Scheduled (issuer)",
+          "amount": null,
+          "currency": null,
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "f0192c4a0c033dc3"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_BRK_B": {
       "events": [],
@@ -5552,11 +5770,50 @@
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_CVX": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_CVX",
+          "date": "2026-12-10",
+          "end_date": "2026-12-10",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm",
+          "known_at": "2026-10-30",
+          "status": "Declared (issuer)",
+          "amount": 1.78,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "bf0df085d3ad641a"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_DIS": {
       "events": [
+        {
+          "asset": "US_DIS",
+          "date": "2026-12-16",
+          "end_date": "2026-12-16",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://investors.thewaltdisneycompany.com/news/news-details/2026/The-Walt-Disney-Company-Declares-Cash-Dividend-of-2-00-Per-Share/default.aspx",
+          "known_at": "2026-11-17",
+          "status": "Declared (issuer)",
+          "amount": 1.0,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "656d3bb764a38734"
+        },
         {
           "asset": "US_DIS",
           "date": "2027-01-14",
@@ -5580,13 +5837,90 @@
           "venue_time": "09:00",
           "venue_timezone": "America/Los_Angeles",
           "id": "10569bf8246836b0"
+        },
+        {
+          "asset": "US_DIS",
+          "date": "2027-01-22",
+          "end_date": "2027-01-22",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://investors.thewaltdisneycompany.com/news/news-details/2026/The-Walt-Disney-Company-Declares-Cash-Dividend-of-2-00-Per-Share/default.aspx",
+          "known_at": "2026-11-17",
+          "status": "Declared (issuer)",
+          "amount": 1.0,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "8b70cc5c7a5868db"
+        },
+        {
+          "asset": "US_DIS",
+          "date": "2027-06-11",
+          "end_date": "2027-06-11",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://investors.thewaltdisneycompany.com/news/news-details/2026/The-Walt-Disney-Company-Declares-Cash-Dividend-of-2-00-Per-Share/default.aspx",
+          "known_at": "2026-11-17",
+          "status": "Declared (issuer)",
+          "amount": 1.0,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "9f66d35c6ddc3af9"
+        },
+        {
+          "asset": "US_DIS",
+          "date": "2027-07-13",
+          "end_date": "2027-07-13",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://investors.thewaltdisneycompany.com/news/news-details/2026/The-Walt-Disney-Company-Declares-Cash-Dividend-of-2-00-Per-Share/default.aspx",
+          "known_at": "2026-11-17",
+          "status": "Declared (issuer)",
+          "amount": 1.0,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "196eec4b7f984ce1"
         }
       ],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events. Verified court and government schedules checked 2026-12-07; conditional dates remain labelled."
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed. Verified court and government schedules checked 2026-12-07; conditional dates remain labelled."
     },
     "US_DUK": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_DUK",
+          "date": "2026-12-16",
+          "end_date": "2026-12-16",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://news.duke-energy.com/releases/duke-energy-announces-dividend-payments-to-shareholders-6928288",
+          "known_at": "2026-10-01",
+          "status": "Declared (issuer)",
+          "amount": 1.085,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "4458718a1cd5642d"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_EQIX": {
       "events": [],
@@ -5608,7 +5942,7 @@
           "end_date": "2026-10-28",
           "type": "Dividend declaration",
           "title": "Dividend declaration ? declared common-share cash dividend",
-          "url": "https://abc.xyz/investor/faqs-and-general-information/",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
           "known_at": "2026-10-28",
           "status": "Declared (issuer)",
           "amount": 0.22,
@@ -5619,7 +5953,7 @@
           "source": "Issuer publication",
           "date_basis": "Issuer declaration",
           "windows": {},
-          "id": "abd57bbb3af952c1"
+          "id": "8c068a6098992f15"
         },
         {
           "asset": "US_GOOGL",
@@ -5627,7 +5961,7 @@
           "end_date": "2026-12-07",
           "type": "Record date",
           "title": "Record date ? declared common-share cash dividend",
-          "url": "https://abc.xyz/investor/faqs-and-general-information/",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
           "known_at": "2026-10-28",
           "status": "Declared (issuer)",
           "amount": 0.22,
@@ -5638,7 +5972,7 @@
           "source": "Issuer publication",
           "date_basis": "Scheduled event",
           "windows": {},
-          "id": "658dca7274f6e1ef"
+          "id": "a725f92e4019f556"
         },
         {
           "asset": "US_GOOGL",
@@ -5666,7 +6000,7 @@
           "end_date": "2026-12-14",
           "type": "Dividend payment",
           "title": "Dividend payment ? declared common-share cash dividend",
-          "url": "https://abc.xyz/investor/faqs-and-general-information/",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
           "known_at": "2026-10-28",
           "status": "Declared (issuer)",
           "amount": 0.22,
@@ -5677,7 +6011,7 @@
           "source": "Issuer publication",
           "date_basis": "Scheduled event",
           "windows": {},
-          "id": "f260d5e44c2a779f"
+          "id": "1e031eff1c59d0b7"
         },
         {
           "asset": "US_GOOGL",
@@ -5964,31 +6298,149 @@
           "id": "53e4dd778d291c2f"
         }
       ],
-      "coverage": "Issuer dividend declarations verified on 2026-12-04; a complete forward earnings/news calendar is not claimed. Verified court and government schedules checked 2026-12-07; conditional dates remain labelled."
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed. Verified court and government schedules checked 2026-12-07; conditional dates remain labelled."
     },
     "US_HD": {
       "events": [],
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_JNJ": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_JNJ",
+          "date": "2026-12-08",
+          "end_date": "2026-12-08",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Quarterly-Dividend-for-Fourth-Quarter-2026/default.aspx",
+          "known_at": "2026-10-13",
+          "status": "Declared (issuer)",
+          "amount": 1.34,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "5d1888bb3d09cc96"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_JPM": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_JPM",
+          "date": "2027-04-13",
+          "end_date": "2027-04-13",
+          "date_precision": "day",
+          "type": "Earnings",
+          "title": "Q1 results and earnings conference call",
+          "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
+          "known_at": "2026-10-27",
+          "status": "Scheduled (issuer)",
+          "amount": null,
+          "currency": null,
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "9f4e94e29678b730"
+        },
+        {
+          "asset": "US_JPM",
+          "date": "2027-07-13",
+          "end_date": "2027-07-13",
+          "date_precision": "day",
+          "type": "Earnings",
+          "title": "Q2 results and earnings conference call",
+          "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
+          "known_at": "2026-10-27",
+          "status": "Scheduled (issuer)",
+          "amount": null,
+          "currency": null,
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "e3adb6decf83a518"
+        },
+        {
+          "asset": "US_JPM",
+          "date": "2027-10-12",
+          "end_date": "2027-10-12",
+          "date_precision": "day",
+          "type": "Earnings",
+          "title": "Q3 results and earnings conference call",
+          "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
+          "known_at": "2026-10-27",
+          "status": "Scheduled (issuer)",
+          "amount": null,
+          "currency": null,
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "e447e4bc0f050aa1"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_KO": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_KO",
+          "date": "2026-12-15",
+          "end_date": "2026-12-15",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://www.coca-colacompany.com/media-center/coca-cola-declares-quarterly-dividend",
+          "known_at": "2026-10-15",
+          "status": "Declared (issuer)",
+          "amount": 0.53,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "cdbfc27131b9c919"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_LIN": {
       "events": [],
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_LLY": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_LLY",
+          "date": "2026-12-10",
+          "end_date": "2026-12-10",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-declares-fourth-quarter-2026-dividend",
+          "known_at": "2026-10-26",
+          "status": "Declared (issuer)",
+          "amount": 1.73,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "c5b66854d48e4218"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_MA": {
       "events": [],
@@ -6000,6 +6452,44 @@
     },
     "US_META": {
       "events": [
+        {
+          "asset": "US_META",
+          "date": "2026-12-14",
+          "end_date": "2026-12-14",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
+          "known_at": "2026-12-03",
+          "status": "Declared (issuer)",
+          "amount": 0.525,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "45c9002318827f02"
+        },
+        {
+          "asset": "US_META",
+          "date": "2026-12-22",
+          "end_date": "2026-12-22",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
+          "known_at": "2026-12-03",
+          "status": "Declared (issuer)",
+          "amount": 0.525,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "55527eba82700e48"
+        },
         {
           "asset": "US_META",
           "date": "2028-10-02",
@@ -6021,43 +6511,221 @@
           "id": "a4a80a4b5beb7960"
         }
       ],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events. Verified court and government schedules checked 2026-12-07; conditional dates remain labelled."
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed. Verified court and government schedules checked 2026-12-07; conditional dates remain labelled."
     },
     "US_MPC": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_MPC",
+          "date": "2026-12-10",
+          "end_date": "2026-12-10",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://ir.marathonpetroleum.com/investor/news-releases/news-details/2026/Marathon-Petroleum-Corp--Increases-Quarterly-Dividend/default.aspx",
+          "known_at": "2026-10-28",
+          "status": "Declared (issuer)",
+          "amount": 1.1,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "d3af0ee353eddcc6"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_MRK": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_MRK",
+          "date": "2026-12-15",
+          "end_date": "2026-12-15",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/",
+          "known_at": "2026-11-17",
+          "status": "Declared (issuer)",
+          "amount": 0.88,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "24a71b987c326336"
+        },
+        {
+          "asset": "US_MRK",
+          "date": "2027-01-08",
+          "end_date": "2027-01-08",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/",
+          "known_at": "2026-11-17",
+          "status": "Declared (issuer)",
+          "amount": 0.88,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "0d8a90648daccd84"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_MSFT": {
       "events": [],
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_MU": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_MU",
+          "date": "2026-12-17",
+          "end_date": "2026-12-17",
+          "date_precision": "day",
+          "type": "Earnings",
+          "title": "Fiscal Q1 results; conference call at14:30 Mountain Time",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/",
+          "known_at": "2026-11-19",
+          "status": "Scheduled (issuer)",
+          "amount": null,
+          "currency": null,
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "f001245677bff54c"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_NEE": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_NEE",
+          "date": "2026-12-15",
+          "end_date": "2026-12-15",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/10-22-2026-195230923",
+          "known_at": "2026-10-22",
+          "status": "Declared (issuer)",
+          "amount": 0.6232,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "453402e2a450d2ba"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_NEM": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_NEM",
+          "date": "2026-12-21",
+          "end_date": "2026-12-21",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://www.newmont.com/investors/news-release/news-details/2026/Newmont-Reports-Third-Quarter-2026-Results-with-Record-Third-Quarter-Adjusted-Net-Income-Positioned-to-Achieve-Full-Year-Guidance-Provides-Update-on-Red-Chris-Block-Cave-Project/default.aspx",
+          "known_at": "2026-12-07",
+          "status": "Declared (issuer)",
+          "amount": 0.26,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "cce0acd805b1d540"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_NFLX": {
       "events": [],
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_PG": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_PG",
+          "date": "2027-01-22",
+          "end_date": "2027-01-22",
+          "date_precision": "day",
+          "type": "Earnings",
+          "title": "Anticipated fiscal Q2 earnings call; issuer date remains provisional",
+          "url": "https://www.pginvestor.com/events-and-presentations/",
+          "known_at": "2026-12-07",
+          "status": "Anticipated (issuer)",
+          "amount": null,
+          "currency": null,
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "45621e6858ebadf6"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_PLD": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_PLD",
+          "date": "2026-12-16",
+          "end_date": "2026-12-16",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://ir.prologis.com/news-events/press-releases/detail/1057/prologis-declares-quarterly-dividend",
+          "known_at": "2026-12-02",
+          "status": "Declared (issuer)",
+          "amount": 1.07,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "b1626f1313f6f9f3"
+        },
+        {
+          "asset": "US_PLD",
+          "date": "2026-12-31",
+          "end_date": "2026-12-31",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://ir.prologis.com/news-events/press-releases/detail/1057/prologis-declares-quarterly-dividend",
+          "known_at": "2026-12-02",
+          "status": "Declared (issuer)",
+          "amount": 1.07,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "aefd676b06e65b13"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_RTX": {
       "events": [],
@@ -6068,8 +6736,28 @@
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_SO": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_SO",
+          "date": "2026-12-07",
+          "end_date": "2026-12-07",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://southerncompany.mediaroom.com/2026-10-20-Southern-Company-announces-quarterly-dividend",
+          "known_at": "2026-10-20",
+          "status": "Declared (issuer)",
+          "amount": 0.76,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "d7d2b01e9dff0d74"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_TSLA": {
       "events": [],
@@ -6084,8 +6772,47 @@
       "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
     },
     "US_WMT": {
-      "events": [],
-      "coverage": "Future issuer-calendar coverage not yet verified for this US reference asset. Empty does not mean no announced events."
+      "events": [
+        {
+          "asset": "US_WMT",
+          "date": "2026-12-11",
+          "end_date": "2026-12-11",
+          "date_precision": "day",
+          "type": "Record date",
+          "title": "Record date for declared common-share dividend",
+          "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000174/0000104169-26-000174.pdf",
+          "known_at": "2026-02-19",
+          "status": "Declared (issuer)",
+          "amount": 0.2475,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "a933dc7d1e56c98a"
+        },
+        {
+          "asset": "US_WMT",
+          "date": "2027-01-04",
+          "end_date": "2027-01-04",
+          "date_precision": "day",
+          "type": "Dividend payment",
+          "title": "Declared common-share cash dividend payment",
+          "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000174/0000104169-26-000174.pdf",
+          "known_at": "2026-02-19",
+          "status": "Declared (issuer)",
+          "amount": 0.2475,
+          "currency": "USD",
+          "source": "Issuer publication",
+          "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+          "date_basis": "Scheduled event",
+          "windows": {},
+          "note": "",
+          "id": "786f4b98e56b9d70"
+        }
+      ],
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "US_XOM": {
       "events": [],
@@ -7537,7 +8264,7 @@
           "title": "Annual General Meeting",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b7fa095d602c1a29f4abde237540019f8&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -8891,7 +9618,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -8910,7 +9637,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -8929,7 +9656,7 @@
           "title": "Interim report, 12 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -8948,7 +9675,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -8967,7 +9694,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -8986,7 +9713,7 @@
           "title": "Interim report, 3 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9005,7 +9732,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9024,7 +9751,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9043,7 +9770,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9062,7 +9789,7 @@
           "title": "Interim report, 6 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9081,7 +9808,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9100,7 +9827,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9119,7 +9846,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9138,7 +9865,7 @@
           "title": "Interim report, 9 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9157,7 +9884,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9176,7 +9903,7 @@
           "title": "Activity results",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9865,7 +10592,7 @@
           "title": "Interim report, 6 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9884,7 +10611,7 @@
           "title": "Investors’ event",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9903,7 +10630,7 @@
           "title": "Interim report, 9 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9922,7 +10649,7 @@
           "title": "Investors’ event",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9941,7 +10668,7 @@
           "title": "Interim report, 12 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9960,7 +10687,7 @@
           "title": "Investors’ event",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -9984,7 +10711,7 @@
           "title": "Annual General Meeting",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b70f4940cb222c178395206ac01351c24&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -14758,7 +15485,7 @@
           "id": "3271c7b45e234e67"
         }
       ],
-      "coverage": "Nasdaq Baltic calendar checked through 2027-12-31."
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "GRG1L": {
       "events": [],
@@ -16516,7 +17243,7 @@
           "title": "Extraordinary General Meeting",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=bdd14217830a779ce0cca90246e76a028&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -16556,7 +17283,7 @@
           "title": "Extraordinary General Meeting",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -16575,7 +17302,7 @@
           "title": "Dividend ex-date",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -16594,7 +17321,7 @@
           "title": "Dividend record date",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -16795,7 +17522,7 @@
           "id": "cd68f5efb00a33dd"
         }
       ],
-      "coverage": "Nasdaq Baltic calendar checked through 2027-12-31."
+      "coverage": "Issuer/SEC event dates retrieved 2026-12-07; provisional dates remain labelled; complete forward news coverage is not claimed."
     },
     "INC1L": {
       "events": [],
@@ -16820,7 +17547,7 @@
           "title": "Dividend ex-date",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b557599a414885a1797124b253a00a04f&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -16839,7 +17566,7 @@
           "title": "Dividend record date",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b557599a414885a1797124b253a00a04f&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -16883,7 +17610,7 @@
           "title": "Interim report, 12 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=bf26681be7d3fc1e7775c0f61319b8115&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -16907,7 +17634,7 @@
           "title": "Extraordinary General Meeting",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b451100fc3f5fe42d409a1cc47450e809&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -17823,7 +18550,7 @@
           "title": "Audited annual report",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b3032e627daba5e2aec464d3926032174&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -18684,7 +19411,7 @@
           "title": "Interim report, 12 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -18703,7 +19430,7 @@
           "title": "Interim report, 3 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -18722,7 +19449,7 @@
           "title": "Audited annual report",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -18741,7 +19468,7 @@
           "title": "Interim report, 6 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -18760,7 +19487,7 @@
           "title": "Interim report, 9 months",
           "status": "Scheduled (official calendar)",
           "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-          "known_at": "2026-12-04T23:19:05.294151+02:00",
+          "known_at": "2026-12-07T12:02:46.287699+02:00",
           "amount": null,
           "currency": null,
           "source": "Nasdaq Baltic investor calendar",
@@ -35369,184 +36096,184 @@
   },
   "source_snapshots": [
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31",
-      "sha256": "54d06e52691c21cea9b6ca38b962d662781baf3e088d027460b193fcd347a2a3",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31",
+      "sha256": "58912258750e96c90365fb86b17cb2eefa64bcda3371acbae7958bc3ddd4be99",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=2",
-      "sha256": "52c4bb0814025d0c95fe185baefdc9de28153b540be3b31b86624cc220d3a244",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=2",
+      "sha256": "b2e4257c94bfce514ec73ab93675d0dc62e33f8ba53b3a7819230505df245795",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=3",
-      "sha256": "f45efc920dfda950e4c670f3612c5ddb782c989e6852730da101ff2950339b5c",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=3",
+      "sha256": "33169fb18923e5c77bec864068cb4f7db2c45cd7deb4afa4a9af9c75f555edd5",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=4",
-      "sha256": "c2f385d00a25c56aee93d6e7c55eb339755332b52353bcd48885104a75236f6f",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=4",
+      "sha256": "cece6b67b1b0d09ef02efc887a993f93a9ec3d2874cb9a5489e6c94906e5c841",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=5",
-      "sha256": "091dbbfc47171be18acb6eb306dc6520b656c91ad43864ce270380f97ad7a47b",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=5",
+      "sha256": "9ca1465b1e868e5b908e29e2d2d775500a877377c1ef2fe78279324008983f1b",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=6",
-      "sha256": "f8b016e27a56faa0379e15d1982b7fc3574b3d18d2f5950f4d383e90b2887dd3",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=6",
+      "sha256": "188f6c66d044825253e4fd53bdf812e7b226af199d3e9bdf5d9c7866cb3d6fbb",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=7",
-      "sha256": "e8400224b6d11f28227cdb767ae649e6000582a83e33c54039be7634c6756828",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=7",
+      "sha256": "dc682e208e1da2ae455a505621e61c3a9ef5aaec8b8470287235b44c0e39c27f",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=8",
-      "sha256": "88c937afe8355b423d367be742795cbcb209771183f4bbc1d27e660940dbf032",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=8",
+      "sha256": "56d6172b95fbebe106f5cd6da3dbbc28d3533eff4bd61828ee60e903ced1181a",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=9",
-      "sha256": "e26559de922dcf7637eeb377add8cd6d1e4b78ef1a343afde0afb0ecf2c11fcb",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=9",
+      "sha256": "4b3a82db9d6fa41d44a11db70d9a4ee81fbc9d0783132ea976bb6e101fd865de",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=10",
-      "sha256": "acfef10f7db743fa9efbe5ef5d170030f3a78f873f837a09eb34aa9b9bfa3446",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=10",
+      "sha256": "cbb52b3d0707dbd28b528c71642def48b5ba0abace2bbc443d4754dce95886ae",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=11",
-      "sha256": "84f1f4a3c1893b64369a64eb3c90ca62c5a45794d7718dad5e6d3d333bf6446b",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=11",
+      "sha256": "508e9d60c3172e0a348e4e731b832f12d9b03eeefa9407521ab18a9459f3d5ba",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=12",
-      "sha256": "45cc081621b80d49d5c5728dee634e24dc82f28b4927695193518d2108676a9d",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=12",
+      "sha256": "204d4c9cac422156b17c814b8807a3226cb3399d7ae746bd02760772886c94d5",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=13",
-      "sha256": "8c5cda7c53ee8f37f600d8f256c26721a7e807eff0bf03fc43465c5fa73ddf73",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=13",
+      "sha256": "a6e45bd75112c1b792bd16b9d94850c8b1ac2e9ca2f526bfdca1b708f7ab0b07",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=14",
-      "sha256": "8c77721b98ebfd8692eddcefeb35501ee324b14ac0ef74e44f6e4b576edaf9dd",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=14",
+      "sha256": "032b465db4bf9dc1d638bbcafba9674d58de26e5797cbc3437ff1acb8b72b0a1",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=15",
-      "sha256": "72279def79be27ba1680649a1eafcb73b6f979e5cf839765fed209679fc323bc",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=15",
+      "sha256": "14fe7175ea50253956716b05394f110884590146b53637c4e2ded1e4bf1c4ae7",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=16",
-      "sha256": "1eef6908e93344e7ca1cd8221c6075528a9afe2ab05041031af9b26b81951da9",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=16",
+      "sha256": "43455448796687fd7028ab9b8600658218dcf09c502e4aab7e2939297cfdbb68",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=17",
-      "sha256": "85cf5671d3527fe5485aa24b18e0c7c121f24fc7e9ab61366b515eca4512f1dc",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=17",
+      "sha256": "a88910b13bd977388115d5bba27b7a946bfdce7947b923f32ef9e26b11ecc378",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=18",
-      "sha256": "c8650cf9e87e4560696e4f632eb4455da58adf4894fc9fd19e1aa690c55e72dc",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=18",
+      "sha256": "68bb905bb2de6d25f1e4fa0c80e815d34eb3ec248e2c7bee4b7e864848f02b0d",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=19",
-      "sha256": "102b7f79e280b37038c8f123b259fdaf2550fd160af95ee5233eded890f97e27",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=19",
+      "sha256": "e67a97c502d0e0250891818fe88e47a8dfc77d36f4324b88f96ebc89e797b3f2",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=20",
-      "sha256": "0362c567e8a31197b060ff4d800abc6c9a9feeb751731980c6da132a882ddf1c",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=20",
+      "sha256": "e365b441dce5c446fab0a582ff5fa10d67df3beaf933df4e2611710633199847",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=21",
-      "sha256": "7a96ee6c917741be7becc2cc6f1f529193361a1a532eb78eefcddbfae128d599",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=21",
+      "sha256": "8ee4dd77961c12917bf5910ae0a8319d7b446fc32e56a7f2ee7ff4162988fb3a",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=22",
-      "sha256": "94302be740c02a6973221edd1f5e1005ddccfaa59e3fb063978af2f313374a64",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=22",
+      "sha256": "caf397b3a920328e5f7590e32c70e72bd3570069ecf41564239e884b7b6f4b84",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=23",
-      "sha256": "fa74c6357b5a5a02fef23a882d4b28c526cd7af5d6ff43491af460cf4126a29d",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=23",
+      "sha256": "fd91aec65a9f68a1ee61eed4949013ea0176212c412328f2ec38cdc0ec182246",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=24",
-      "sha256": "9df39b7a24e1f96122fbbfe132c1eaab8cc2425741f762e5c025118304cb2e53",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=24",
+      "sha256": "b3f7566a858f6a3799ab3f5355995603f6b5ac72a11c6a1c4fd4caf1c68e91e9",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=25",
-      "sha256": "2fb97d1f3507eab02a01db475183f994cb2a98c4d7b09453aa6008f9b1a124e3",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=25",
+      "sha256": "19bac7388b27fc7113c932989df51d75fc7fee2633c54df7ed331338324766b4",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=26",
-      "sha256": "41a61a896c11c9ebab04c4b6c527b75d189f7860fdddf44ec49ed383b61a95a9",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=26",
+      "sha256": "6d7e3ae7ec45ec3808da981246602da0d3287bb8bd9c0480c5ad51ba2b3db50b",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=27",
-      "sha256": "dbcaa9e5fe105c9f4867c094ecb4eb4d69274ba359bccd17633e8e72c928f081",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=27",
+      "sha256": "f36ae322005bbf2ec30e94dacb017540e3cc574704b5941a7f0db748ad5f1232",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=28",
-      "sha256": "59df6ae2141bf7cfdca593131b7205f34101fe9f43408272cb315e953386c2cb",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=28",
+      "sha256": "8ee1ba5b2d212762937dc3e8fb256af8e2300d203718cc2f69647221714ec94d",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=29",
-      "sha256": "5a55a8a2b5c83a6d5c811c05df14af055b5009ffccc2c3ec3210f6fa1a232d4b",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=29",
+      "sha256": "db70b8206e98c94e03c52902d8101418efc33f7b1ec74ce3e06e835b728a6e76",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=30",
-      "sha256": "aa4d470e0527f0830dc445debe1941130d1100a450db1fb1cd47237afa11125a",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=30",
+      "sha256": "6bf0cbde35f5260851e3337711d62f006ef7fa1a7c4fcba218cbe569576a3d22",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=31",
-      "sha256": "6250ca505a6cc12f58cbc5e71329028be444027e42d6ab436848b9aaa5e3057f",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=31",
+      "sha256": "8756d7366f2f01642b914e3587860decb4b78a8966dcf89d6842542fb3d430ae",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=32",
-      "sha256": "71d12277b7a0a2c7f53ce57ead374e2ca0dca9d2a7febc2e8e95ee20fb0b4087",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=32",
+      "sha256": "6104562de7a118569b75d9cc2416a6617d585f1c53a3bdc9187d42cd49418cec",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=33",
-      "sha256": "8246cd49c9aba9aaffedd2c1805a70c23ed546549990b2fedd5aefb66802e93b",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=33",
+      "sha256": "09c60eed21934b147bc442095dabc9e58cf600171f122ab0a023c20466c1843e",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=34",
-      "sha256": "61b4c799503acbb78f99f4af749640d96510fcd54e08ce4897a3a30ea4469d9b",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=34",
+      "sha256": "febeff0494e7857dd378486fabdd647f1aebc1f4e859713923b3fb8b7679f9dc",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=35",
-      "sha256": "b949ee23cf07761ea5ce94ddc6af28778b92eb675c7713e1978e2e9a8174e589",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=35",
+      "sha256": "bcb20ba67884cac8b478234f0ebc86b60d2736917ef47fc74dfd7ec137e4a97c",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-04&to=2027-12-31&page=36",
-      "sha256": "47ed29ab3f17f507bbb279b3f2dc3562e6027725f5d073db3c02bb0c605a1a89",
-      "checked_at": "2026-12-04T23:19:05.294151+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=36",
+      "sha256": "7137d92ac69aeba9841d98853907ccc058e297a802c7d18d932217d8319dbbd1",
+      "checked_at": "2026-12-07T12:02:46.287699+02:00"
     },
     {
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
@@ -35557,9 +36284,139 @@
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
       "sha256": "68473c27b24c468cbe3c1dde65f1f1e94c4141ac094f544c4008567d4ba85b8a",
       "local_evidence": "issuer-1.html"
+    },
+    {
+      "url": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/10/bank-of-america-declares-fourth-quarter-2026-stock-dividends",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://news.chubb.com/2026-11-19-Chubb-Limited-Board-Declares-Quarterly-Dividend",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://investors.thewaltdisneycompany.com/news/news-details/2026/The-Walt-Disney-Company-Declares-Cash-Dividend-of-2-00-Per-Share/default.aspx",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://news.duke-energy.com/releases/duke-energy-announces-dividend-payments-to-shareholders-6928288",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Quarterly-Dividend-for-Fourth-Quarter-2026/default.aspx",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://news.kraftheinzcompany.com/press-releases-details/2026/The-Kraft-Heinz-Company-Declares-Regular-Quarterly-Dividend-of-0-40-Per-Share-d4cc51dc0/default.aspx",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.coca-colacompany.com/media-center/coca-cola-declares-quarterly-dividend",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-declares-fourth-quarter-2026-dividend",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://newsroom.lamresearch.com/2026-11-05-Lam-Research-Corporation-Announces-25-Billion-Share-Repurchase-Authorization-and-Declares-Quarterly-Dividend",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://ir.marathonpetroleum.com/investor/news-releases/news-details/2026/Marathon-Petroleum-Corp--Increases-Quarterly-Dividend/default.aspx",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/10-22-2026-195230923",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.newmont.com/investors/news-release/news-details/2026/Newmont-Reports-Third-Quarter-2026-Results-with-Record-Third-Quarter-Adjusted-Net-Income-Positioned-to-Achieve-Full-Year-Guidance-Provides-Update-on-Red-Chris-Block-Cave-Project/default.aspx",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.oxy.com/news/news-releases/occidental-announces-dividend5/",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://ir.prologis.com/news-events/press-releases/detail/1057/prologis-declares-quarterly-dividend",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://southerncompany.mediaroom.com/2026-10-20-Southern-Company-announces-quarterly-dividend",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000174/0000104169-26-000174.pdf",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.pginvestor.com/events-and-presentations/",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://www.shell.com/investors/dividend-information/dividend-announcements/third-quarter-2026-interim-dividend.html",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
+    },
+    {
+      "url": "https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2026/coca-cola-femsa-results-1q26-vf.pdf",
+      "checked_on": "2026-12-07",
+      "local_evidence": "data/asset_event_calendar/issuer-extra-20261207.json"
     }
   ],
   "scope": "Display calendar only. Dates are known no earlier than the documented publication or this collection snapshot; frozen models and OOS inputs are unchanged.",
-  "coverage_note": "Nasdaq Baltic calendar: all reported profile tickers through 2027-12-31. Issuer-specific validation: Ignitis, Tallinna Sadam, NVIDIA, Pfizer, Alphabet common Class A. Other US issuers have no completed future-event check in this revision; empty does not mean no events. Nasdaq US dividend API denied access (403), so no provider-derived dates are treated as verified.",
+  "coverage_note": "Nasdaq Baltic schedules and dated issuer/SEC announcements are included where verified. Missing events do not prove absence; issuer-anticipated dates are explicitly provisional. Exact security classes and original currencies are retained.",
   "legal_source_checked_at": "2026-12-07T14:41:34.283581+00:00"
 }
