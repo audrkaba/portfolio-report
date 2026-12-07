@@ -38,3 +38,9 @@ html body #current-portfolio-overview #co-composition #co-holdings{max-width:100
 html body #current-portfolio-overview #co-composition table.co-composition-table{table-layout:auto!important;width:max-content!important;min-width:0!important;max-width:none!important}
 html body #current-portfolio-overview #co-composition table.co-composition-table :is(th,td){width:auto!important;min-width:0!important;max-width:none!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;font-size:.82rem!important;padding:.3rem .3rem!important}
 @media(max-width:500px){html body #current-portfolio-overview #co-composition table.co-composition-table :is(th,td){font-size:.78rem!important;padding:.3rem .2rem!important}}
+
+#co-performance .co-performance-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;max-width:620px;margin:.6rem 0}
+#co-performance .co-performance-tabs button{min-width:0;padding:.45rem .25rem;border:1px solid #9db4c2;border-radius:.3rem;background:#f4f7fa;color:#243f50;font:inherit;font-size:.85rem;cursor:pointer}
+#co-performance .co-performance-tabs button[aria-selected="true"]{background:#075b78;color:#fff;border-color:#075b78}
+#co-performance .co-performance-tabs button:focus-visible{outline:2px solid #d17a22;outline-offset:2px}
+#co-performance #co-performance-sample{margin:.35rem 0;font-size:.8rem}
