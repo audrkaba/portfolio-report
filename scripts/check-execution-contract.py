@@ -9,6 +9,11 @@ def check(site):
  assert meta['execution_constraints']['no_sale_initial_purchase_cap_EUR']==2000
  assert meta['execution_constraints']['minimum_US_trade_EUR']==1 and meta['execution_constraints']['US_trade_comparison']=='strictly_greater'
  pools=meta['execution_constraints'].get('funding_pools')
+ methodology=site/'portfolio-execution-methodology.json'
+ if methodology.exists():
+  declared=json.loads(methodology.read_bytes())
+  assert pools and declared['model_input_hash']==meta['input_hash'],'Funding methodology is missing from this model revision'
+  assert declared['constraint_policy']==meta['execution_constraints'],'Published methodology differs from actual model constraints'
  total=float(meta['execution_constraints'].get('total_initial_model_wealth_EUR',15000))
  pool_minima=[]
  if pools:
