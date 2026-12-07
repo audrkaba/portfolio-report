@@ -8,6 +8,23 @@ def check(site):
  site=Path(site);manifest=site/'interactive/corrected-tree/manifest.json';meta=json.loads(manifest.read_text(encoding='utf8'));assets=meta['assets'];us=np.array([a.startswith(('US_','US:')) for a in assets]);cur=np.asarray(meta['current']);p0=np.asarray(meta['p0']);E=np.asarray(meta['sector_exposure_upper']);step=np.asarray(meta['unit']);upper=np.asarray(meta['upper']);fund=np.asarray(meta['fund'],bool);reference=np.asarray(meta['reference_only'],bool);hashes={'interactive/corrected-tree/manifest.json':hashlib.sha256(manifest.read_bytes()).hexdigest()};rows=[]
  assert meta['execution_constraints']['no_sale_initial_purchase_cap_EUR']==2000
  assert meta['execution_constraints']['minimum_US_trade_EUR']==1 and meta['execution_constraints']['US_trade_comparison']=='strictly_greater'
+ pools=meta['execution_constraints'].get('funding_pools')
+ total=float(meta['execution_constraints'].get('total_initial_model_wealth_EUR',15000))
+ pool_minima=[]
+ if pools:
+  assert pools['cross_pool_transfers_allowed'] is False
+  assert float(pools['US']['opening_cash_EUR'])==264.98
+  assert float(pools['BALTIC_ROBUR']['model_capital_EUR'])==15000
+  us_cash=float(pools['US']['opening_cash_EUR']);nonus_cash=15000-float(cur[~us]@p0[~us])
+  assert abs(total-(float(cur[us]@p0[us])+us_cash+15000))<1e-7
+ def funding(q,before,price,prior_us,prior_nonus,cash):
+  uc=prior_us-np.sum((q-before)[...,us]*price[...,us],axis=-1)
+  bc=prior_nonus-np.sum((q-before)[...,~us]*price[...,~us],axis=-1)
+  assert np.min(uc)>=-1e-7,'US purchase funded from another pool'
+  assert np.min(bc)>=-1e-7,'Baltic/Robur purchase funded from another pool'
+  assert np.allclose(uc+bc,cash,atol=1e-7,rtol=0),'Separate cash ledgers do not reconcile'
+  pool_minima.append((float(np.min(uc)),float(np.min(bc))))
+  return uc,bc
  def read(path):
   p=site/path;raw=p.read_bytes();hashes[path]=hashlib.sha256(raw).hexdigest();return json.loads(raw)
  def node(q,before,price,cash,cap,assetcap,non_us_no_sale):
@@ -28,15 +45,23 @@ def check(site):
     prefix='interactive/corrected-tree/'+model+'/'+policy+'/';root=read(prefix+'root.json');summary=root['summary'];assert summary['input_hash']==meta['input_hash'] and summary['US_trade_minimum_policy']=='US_TRADE_STRICT_GT_EUR1_V2'
     q0=np.asarray(root['q0']);uncapped=model.endswith('A');cap=np.inf if uncapped else (1000 if policy=='SALE' else 2000);assetcap=np.inf if uncapped else 750;futurecap=np.inf if uncapped else 1000
     assert summary['initial_stage_cap_EUR']==(None if uncapped else cap)
-    trades=list(node(q0,cur,p0,summary['root_cash_EUR'],cap,assetcap,policy!='SALE'));assert abs(summary['root_cash_EUR']-(15000-p0@q0))<1e-7;count=1
+    trades=list(node(q0,cur,p0,summary['root_cash_EUR'],cap,assetcap,policy!='SALE'));assert abs(summary['root_cash_EUR']-(total-p0@q0))<1e-7;count=1
+    if pools:root_us,root_nonus=funding(q0,cur,p0,us_cash,nonus_cash,summary['root_cash_EUR'])
     for branch,pr in enumerate(prices):
      dec=read(prefix+'branch-'+str(branch)+'.json');q=np.asarray(dec['q']);price=np.asarray(pr['prices']);parents=pr['parents'];lookup={global_id:i for i,global_id in enumerate(pr['indices'])};before=np.asarray([q0 if parent<0 else q[lookup[parent]] for parent in parents]);prior=np.asarray([summary['root_cash_EUR'] if parent<0 else dec['cash'][lookup[parent]] for parent in parents]);cash=np.asarray(dec['cash']);expected_cash=prior-np.sum((q-before)*price,axis=1);assert np.allclose(cash,expected_cash,atol=1e-7,rtol=0),'Self-financing cash mismatch'
      trades.extend(node(q,before,price,cash,futurecap,assetcap,policy=='NO_SALE'));count+=len(q)
+     if pools:
+      uc=np.empty(len(q));bc=np.empty(len(q))
+      for i,parent in enumerate(parents):
+       previous=lookup[parent] if parent>=0 else None
+       assert previous is None or previous<i,'Funding replay requires topological node order'
+       uc[i],bc[i]=funding(q[i],before[i],price[i],root_us if previous is None else uc[previous],root_nonus if previous is None else bc[previous],cash[i])
     rows.append(dict(model=model,policy=policy,decision_nodes=count,US_trades=len(trades),minimum_US_trade_EUR=float(min(trades)) if trades else None,passed=True))
  index=(site/'index.html').read_text(encoding='utf8');doc=html.fromstring(index,parser=html.HTMLParser(huge_tree=True));baskets=json.loads(doc.get_element_by_id('current-portfolio-baskets').text);regimes=json.loads(doc.get_element_by_id('regime-netsd-data').text)
  def one(model,policy,basket):
   assert basket['US_trade_minimum_policy']=='US_TRADE_STRICT_GT_EUR1_V2'
-  q=np.array([next((r['units'] for r in basket['rows'] if r['asset']==a),0.) for a in assets]);cap=2000 if policy=='NO_SALE' else 1000;trades=node(q,cur,p0,15000-q@p0,cap,750,policy=='NO_SALE');rows.append(dict(model=model,policy=policy,decision_nodes=1,US_trades=len(trades),minimum_US_trade_EUR=float(min(trades)) if len(trades) else None,passed=True))
+  q=np.array([next((r['units'] for r in basket['rows'] if r['asset']==a),0.) for a in assets]);cap=2000 if policy=='NO_SALE' else 1000;trades=node(q,cur,p0,total-q@p0,cap,750,policy=='NO_SALE');rows.append(dict(model=model,policy=policy,decision_nodes=1,US_trades=len(trades),minimum_US_trade_EUR=float(min(trades)) if len(trades) else None,passed=True))
+  if pools:funding(q,cur,p0,us_cash,nonus_cash,total-q@p0)
  for model,cases in baskets.items():
   if model in ['STOCHASTIC','STOCHASTIC2','stochA','stoch2A','NETSD']:continue
   for policy,basket in cases.items():one(model,policy,basket)
@@ -58,7 +83,9 @@ def check(site):
   trade=np.abs(q-cur)*latest;assert not np.any((trade[us]>0)&(trade[us]<=1.+1e-8))
  # Bind non-tree active plan data semantically; presentation-only HTML edits remain allowed.
  embedded={k:hashlib.sha256(doc.get_element_by_id(k).text.encode()).hexdigest() for k in ['current-portfolio-baskets','regime-netsd-data','selected-model-contracts']}
- return dict(passed=True,checker_source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),rule='Each nonzero US BUY and SELL is strictly above EUR1 at its own decision-node EUR price, including A variants',active_portfolio_variants=len(rows),decision_nodes_checked=sum(r['decision_nodes'] for r in rows),invalid_US_trades=0,minimum_US_trade_EUR=minimum,model_input_hash=meta['input_hash'],model_input_observation_dates=meta['market'],current_holding_positions=int((cur>0).sum()),no_sale_initial_cap_EUR=2000,later_standard_cap_EUR=1000,per_asset_standard_cap_EUR=750,sector_and_US_cap_fraction=.3,concentration_denominator='invested shares/funds excluding cash and fixed income',rows=rows,source_sha256=hashes,embedded_source_sha256=embedded)
+ proof=dict(passed=True,checker_source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),rule='Each nonzero US BUY and SELL is strictly above EUR1 at its own decision-node EUR price, including A variants',active_portfolio_variants=len(rows),decision_nodes_checked=sum(r['decision_nodes'] for r in rows),invalid_US_trades=0,minimum_US_trade_EUR=minimum,model_input_hash=meta['input_hash'],model_input_observation_dates=meta['market'],current_holding_positions=int((cur>0).sum()),no_sale_initial_cap_EUR=2000,later_standard_cap_EUR=1000,per_asset_standard_cap_EUR=750,sector_and_US_cap_fraction=.3,concentration_denominator='invested shares/funds excluding cash and fixed income',rows=rows,source_sha256=hashes,embedded_source_sha256=embedded)
+ if pools:proof['separate_funding_pools']=dict(passed=True,policy=pools,total_initial_model_wealth_EUR=total,minimum_US_cash_EUR=min(v[0] for v in pool_minima),minimum_BALTIC_ROBUR_cash_EUR=min(v[1] for v in pool_minima))
+ return proof
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--site',required=True);p.add_argument('--write',action='store_true');a=p.parse_args();data=check(a.site);out=Path(a.site)/'execution-validation.json'
