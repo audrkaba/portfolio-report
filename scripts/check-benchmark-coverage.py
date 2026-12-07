@@ -35,3 +35,17 @@ for key in benchmark_series:
   block=scope['BENCHMARKS']
   assert all(len(row)==4 for row in block['methods']['pearson']['matrix'])
 print(json.dumps(dict(passed=True,periods=len(d['periods']),native_Berkshire_values=72*len(d['periods']),native_total_values=len(n['rows']),dominance_benchmarks=3)))
+
+# All three user-facing tabs must belong to this exact published overview.
+w=read('current-performance-windows.json')
+assert w['source_current_sha256']==hashlib.sha256((s/'current-overview.json').read_bytes()).hexdigest(),'Stale IS/OOS performance windows'
+assert w['model_input_hash']==d['model_input_hash'] and w['full_replay_passed']
+assert set(w['windows'])=={'IS','OOS'}
+assert w['windows']['OOS']['observations']==126
+assert w['windows']['IS']['observations']+126==len(d['dates'])-1
+assert w['windows']['IS']['last']<w['windows']['OOS']['return_first']
+for key,window in w['windows'].items():
+ assert entities<=set(window['metrics']),('Missing IS/OOS benchmarks',key)
+ assert {r['id'] for r in d['portfolio_comparison']['portfolios']}==set(window['portfolio_metrics']),('Missing IS/OOS portfolio',key)
+ assert window['metrics']['CURRENT']['observations']==window['observations']
+print(json.dumps(dict(IS_OOS_passed=True,IS_returns=w['windows']['IS']['observations'],OOS_returns=126)))
