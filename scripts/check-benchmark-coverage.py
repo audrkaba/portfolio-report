@@ -49,3 +49,9 @@ for key,window in w['windows'].items():
  assert {r['id'] for r in d['portfolio_comparison']['portfolios']}==set(window['portfolio_metrics']),('Missing IS/OOS portfolio',key)
  assert window['metrics']['CURRENT']['observations']==window['observations']
 print(json.dumps(dict(IS_OOS_passed=True,IS_returns=w['windows']['IS']['observations'],OOS_returns=126)))
+
+dist=read('portfolio-allocation-distances.json')
+assert dist['source_sha256']==w['source_current_sha256'],'Stale Current allocation distances'
+assert dist['Current_holdings']==d['holdings'],'Allocation distances use different Current quantities'
+assert dist['basis_EUR']==15000,'Unexpected allocation-distance basis'
+print(json.dumps(dict(Current_allocation_distances_passed=True,basis_EUR=15000)))

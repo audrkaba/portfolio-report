@@ -51,3 +51,12 @@ html body #current-portfolio-overview #co-composition table.co-composition-table
 #co-saved-composition[hidden]{display:none}
 #co-saved-composition table{width:100%;table-layout:auto}
 #co-saved-composition th,#co-saved-composition td{white-space:normal;overflow-wrap:anywhere}
+
+/* A pair includes Current-only holdings; keep numeric quantities readable. */
+#co-saved-composition .co-saved-composition-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+#co-saved-composition table.co-saved-composition-table{width:max-content!important;min-width:100%;max-width:none!important;table-layout:auto!important}
+#co-saved-composition table.co-saved-composition-table :is(th,td){width:auto!important;max-width:none!important;white-space:nowrap!important;overflow-wrap:normal!important;font-variant-numeric:tabular-nums;padding:.35rem .45rem!important}
+#co-saved-composition table.co-saved-composition-table :is(th,td):nth-child(2){white-space:normal!important;min-width:10rem;max-width:18rem!important;overflow-wrap:anywhere!important}
+#co-saved-composition .co-composition-distance{margin:.65rem 0;font-variant-numeric:tabular-nums}
+
+html body #current-portfolio-overview #co-saved-composition .co-saved-composition-scroll{max-width:100%!important;min-width:0!important;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain}

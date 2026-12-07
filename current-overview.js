@@ -105,14 +105,39 @@ function setupPortfolioPicker(){
   groups.get(p.group).append(option);
  }
 }
+function savedCompositionComparison(portfolio){
+ const current=data.acquisition_basis?.positions?Object.fromEntries(Object.entries(data.acquisition_basis.positions).map(([a,r])=>[a,Number(r.units)])):data.holdings;
+ const snapshot=JSON.parse($('current-market-quotes-data').textContent).quotes,marks={};
+ for(const [a,r] of Object.entries(snapshot))if(Number.isFinite(r.price)&&r.price>0)marks[a.replace('US:','US_')]={price_EUR:r.price,date:r.date};
+ Object.assign(marks,data.quotes);
+ const excluded=new Set(['CASH_EUR',...(data.fixed_income_details||[]).map(r=>r.asset)]);
+ const assets=[...new Set([...Object.keys(current),...Object.keys(portfolio.units)])].filter(a=>!excluded.has(a)&&(current[a]||portfolio.units[a])).sort();
+ const basis=15000,missing=[];
+ const rows=assets.map(asset=>{
+  const held=Number(current[asset]||0),target=Number(portfolio.units[asset]||0),mark=marks[asset];
+  if(!(mark?.price_EUR>0))missing.push(asset);
+  const wc=mark?.price_EUR>0?held*mark.price_EUR/basis:null,wp=mark?.price_EUR>0?target*mark.price_EUR/basis:null;
+  return {asset,held,target,delta:target-held,currentWeight:wc,targetWeight:wp,weightDelta:wc==null?null:wp-wc,priceDate:mark?.date};
+ });
+ const L1=missing.length?null:rows.reduce((sum,r)=>sum+Math.abs(r.weightDelta),0);
+ const L2=missing.length?null:Math.hypot(...rows.map(r=>r.weightDelta));
+ return {rows,L1,L2,basis,missing};
+}
 function showSavedComposition(id){
  const portfolio=data.portfolio_comparison.portfolios.find(p=>p.id===id);
  if(!portfolio)return;
  let panel=$('co-saved-composition');
  if(!panel){panel=document.createElement('section');panel.id='co-saved-composition';panel.setAttribute('aria-live','polite');$('co-best-methods').after(panel)}
  const names=new Map(data.composition.map(row=>[row.asset,row.name]));
- const rows=Object.entries(portfolio.units).sort((a,b)=>a[0].localeCompare(b[0])).map(([asset,units])=>[esc(asset),esc(data.names?.[asset]||names.get(asset)||asset),esc(new Intl.NumberFormat('en',{useGrouping:false,maximumFractionDigits:10}).format(units))]);
- panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' — saved initial composition</h4><p>Saved model allocation; '+rows.length+' invested positions. Quantities are the original saved targets, including small residual holdings. Cash and later conditional scenario trades are excluded. History through '+esc(data.asof)+'. Use the declared model input snapshot; these are saved model targets, not a live order list.</p>'+table(['Asset','Name','Target units'],rows).replace('<table>','<table class="horizontal-summary-group co-saved-composition-table">');
+ const comparison=savedCompositionComparison(portfolio);
+ const qty=x=>String(x),signed=x=>(x>0?'+':'')+qty(x);
+ const places=x=>{const [mantissa,exponent='0']=String(x).toLowerCase().split('e');return Math.max(0,(mantissa.split('.')[1]||'').length-Number(exponent))};
+ const difference=(a,b)=>{const value=Number((a-b).toFixed(Math.min(20,Math.max(places(a),places(b)))));return value===0&&a!==b?a-b:value};
+ const weight=x=>x==null?'\u2014':(100*x).toFixed(4)+'%';
+ const rows=comparison.rows.map(r=>[esc(r.asset),esc(data.names?.[r.asset]||names.get(r.asset)||r.asset),esc(qty(r.held)),esc(qty(r.target)),esc(signed(difference(r.target,r.held))),weight(r.currentWeight),weight(r.targetWeight),r.weightDelta==null?'\u2014':(r.weightDelta>0?'+':'')+(100*r.weightDelta).toFixed(4)]);
+ panel.dataset.portfolioId=id;panel.dataset.l1=comparison.L1??'';panel.dataset.l2=comparison.L2??'';panel.dataset.basisEur=comparison.basis;
+ const metrics=comparison.missing.length?'<p class="co-composition-distance">L1 / L2 unavailable: missing dated EUR prices for '+esc(comparison.missing.join(', '))+'.</p>':'<p class="co-composition-distance"><strong>L1: '+comparison.L1.toFixed(6)+'</strong> ('+(100*comparison.L1).toFixed(4)+' pp) &nbsp; <strong>L2: '+comparison.L2.toFixed(6)+'</strong> ('+(100*comparison.L2).toFixed(4)+' pp).</p>';
+ panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' \u2014 initial composition versus Current</h4><p>Confirmed Current quantities versus the saved initial model targets. Positive change means an addition; negative means a reduction. Positions held only in Current have target zero. These differences are a comparison with an earlier model snapshot, not a newly optimised order list.</p><div class="co-saved-composition-scroll" tabindex="0" role="region" aria-label="Current and target composition">'+table(['Asset','Name','Current units','Target units','Change, units','Current weight %','Target weight %','Change, pp'],rows).replace('<table>','<table class="horizontal-summary-group co-saved-composition-table">')+'</div>'+metrics+'<p class="co-note">Common basis: EUR 15,000. For each share/fund, both quantities use the same dated EUR mark from the report snapshot through '+esc(data.asof)+', not live watch quotes. Weights = units \u00d7 mark / 15,000. L1 = sum of absolute weight differences; L2 = square root of the sum of squared weight differences. Cash, direct fixed income and later conditional trades are excluded; weights are not renormalised. L1/2 is not automatically one-way turnover. <a href="#portfolio-allocation-distance-method">Methodology</a>.</p>';
  panel.hidden=false;panel.querySelector('h4').focus();panel.scrollIntoView({block:'nearest'});
 }
 function renderPerformance(selectedPortfolios,baltic){
