@@ -14,7 +14,7 @@ def check(site):
   declared=json.loads(methodology.read_bytes())
   assert pools and declared['model_input_hash']==meta['input_hash'],'Funding methodology is missing from this model revision'
   assert declared['constraint_policy']==meta['execution_constraints'],'Published methodology differs from actual model constraints'
- total=float(meta['execution_constraints'].get('total_initial_model_wealth_EUR',15000))
+ total=float(meta['execution_constraints'].get('total_initial_model_wealth_EUR',meta['wealth_EUR']))
  pool_minima=[]
  if pools:
   assert pools['cross_pool_transfers_allowed'] is False
