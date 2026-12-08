@@ -28,6 +28,9 @@ def check(site):
   assert np.min(uc)>=-1e-7,'US purchase funded from another pool'
   assert np.min(bc)>=-1e-7,'Baltic/Robur purchase funded from another pool'
   assert np.allclose(uc+bc,cash,atol=1e-7,rtol=0),'Separate cash ledgers do not reconcile'
+  if pools.get('sales_reinvestment_required'):
+   assert np.all(uc<=np.asarray(prior_us)+1e-7),'US sale proceeds left uninvested'
+   assert np.all(bc<=np.asarray(prior_nonus)+1e-7),'Baltic/Robur sale proceeds left uninvested'
   pool_minima.append((float(np.min(uc)),float(np.min(bc))))
   return uc,bc
  def read(path):
@@ -89,6 +92,7 @@ def check(site):
  # Bind non-tree active plan data semantically; presentation-only HTML edits remain allowed.
  embedded={k:hashlib.sha256(doc.get_element_by_id(k).text.encode()).hexdigest() for k in ['current-portfolio-baskets','regime-netsd-data','selected-model-contracts']}
  proof=dict(passed=True,checker_source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),rule='Each nonzero US BUY and SELL is strictly above EUR1 at its own decision-node EUR price, including A variants',active_portfolio_variants=len(rows),decision_nodes_checked=sum(r['decision_nodes'] for r in rows),invalid_US_trades=0,minimum_US_trade_EUR=minimum,model_input_hash=meta['input_hash'],model_input_observation_dates=meta['market'],current_holding_positions=int((cur>0).sum()),no_sale_initial_cap_EUR=2000,later_standard_cap_EUR=1000,per_asset_standard_cap_EUR=750,sector_and_US_cap_fraction=.3,concentration_denominator='invested shares/funds excluding cash and fixed income',rows=rows,source_sha256=hashes,embedded_source_sha256=embedded)
+ if pools and pools.get('sales_reinvestment_required'):proof['mandatory_sales_reinvestment']=dict(passed=True,scope='Every decision node and each separate funding pool; opening cash may remain unspent; node purchases cover node sale proceeds')
  if pools:proof['separate_funding_pools']=dict(passed=True,policy=pools,total_initial_model_wealth_EUR=total,minimum_US_cash_EUR=min(v[0] for v in pool_minima),minimum_BALTIC_ROBUR_cash_EUR=min(v[1] for v in pool_minima))
  return proof
 

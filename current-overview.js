@@ -2,7 +2,7 @@
 'use strict';
 const root=document.getElementById('current-portfolio-overview');if(!root)return;
 const $=id=>document.getElementById(id);
-let data,loaded,rendering=false,pending=false,performanceWindow="FULL",performanceWindows;
+let data,loaded,rendering=false,pending=false,performanceWindow="FULL",performanceWindows,modelManifest;
 const regimeColors=['#e5eaef','#86b8d3','#e6bd77','#b8a0d3','#dd8f8d'];
 const regimeNames=['Unclassified','R1: Baltic calm; world calm','R2: Baltic stress; world calm','R3: Baltic calm; world stress','R4: Baltic stress; world stress'];
 const pct=x=>x==null?'—':(100*x).toFixed(2)+'%';
@@ -112,7 +112,8 @@ function savedCompositionComparison(portfolio){
  Object.assign(marks,data.quotes);
  const excluded=new Set(['CASH_EUR',...(data.fixed_income_details||[]).map(r=>r.asset)]);
  const assets=[...new Set([...Object.keys(current),...Object.keys(portfolio.units)])].filter(a=>!excluded.has(a)&&(current[a]||portfolio.units[a])).sort();
- const basis=15000,missing=[];
+ const basis=Number(modelManifest?.execution_constraints?.total_initial_model_wealth_EUR??modelManifest?.wealth_EUR);if(!(basis>0))throw Error('Missing sealed model capital');const missing=[];
+ for(const [i,asset] of modelManifest.assets.entries())marks[asset]={price_EUR:modelManifest.p0[i],date:modelManifest.quote_dates?.[asset]||modelManifest.market?.share_last};
  const rows=assets.map(asset=>{
   const held=Number(current[asset]||0),target=Number(portfolio.units[asset]||0),mark=marks[asset];
   if(!(mark?.price_EUR>0))missing.push(asset);
@@ -121,7 +122,17 @@ function savedCompositionComparison(portfolio){
  });
  const L1=missing.length?null:rows.reduce((sum,r)=>sum+Math.abs(r.weightDelta),0);
  const L2=missing.length?null:Math.hypot(...rows.map(r=>r.weightDelta));
- return {rows,L1,L2,basis,missing};
+ const cashRows=[];const pools=modelManifest.execution_constraints?.funding_pools;
+ if(pools&&!portfolio.analytical_benchmark){
+  for(const us of [false,true]){
+   let currentInvested=0,targetInvested=0;
+   for(const [i,asset] of modelManifest.assets.entries())if(asset.startsWith('US_')===us){currentInvested+=Number(current[asset]||0)*modelManifest.p0[i];targetInvested+=Number(portfolio.units[asset]||0)*modelManifest.p0[i]}
+   const opening=us?Number(pools.US.opening_cash_EUR):Number(pools.BALTIC_ROBUR.model_capital_EUR)-currentInvested;
+   const remaining=opening+currentInvested-targetInvested;
+   cashRows.push({asset:us?'CASH_US_EUR':'CASH_BALTIC_ROBUR_EUR',name:us?'US model-budget cash, EUR':'Baltic / Robur model-budget cash, EUR',held:opening,target:remaining,delta:remaining-opening,currentWeight:opening/basis,targetWeight:remaining/basis,weightDelta:(remaining-opening)/basis});
+  }
+ }
+ return {rows,L1,L2,basis,missing,cashRows};
 }
 function showSavedComposition(id){
  const portfolio=data.portfolio_comparison.portfolios.find(p=>p.id===id);
@@ -135,9 +146,11 @@ function showSavedComposition(id){
  const difference=(a,b)=>{const value=Number((a-b).toFixed(Math.min(20,Math.max(places(a),places(b)))));return value===0&&a!==b?a-b:value};
  const weight=x=>x==null?'\u2014':(100*x).toFixed(4)+'%';
  const rows=comparison.rows.map(r=>[esc(r.asset),esc(data.names?.[r.asset]||names.get(r.asset)||r.asset),esc(qty(r.held)),esc(qty(r.target)),esc(signed(difference(r.target,r.held))),weight(r.currentWeight),weight(r.targetWeight),r.weightDelta==null?'\u2014':(r.weightDelta>0?'+':'')+(100*r.weightDelta).toFixed(4)]);
+ const cashRows=comparison.cashRows.map(r=>[esc(r.asset),esc(r.name),esc(eur(r.held)),esc(eur(r.target)),esc(eur(r.delta)),weight(r.currentWeight),weight(r.targetWeight),(r.weightDelta>0?'+':'')+(100*r.weightDelta).toFixed(4)]);
+ const footer=cashRows.length?'<tfoot>'+cashRows.map(r=>'<tr class="co-model-budget-cash">'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'<tr class="co-model-budget-total"><td colspan="5"><strong>Total including model-budget cash</strong></td><td>'+weight([...comparison.rows,...comparison.cashRows].reduce((v,r)=>v+r.currentWeight,0))+'</td><td>'+weight([...comparison.rows,...comparison.cashRows].reduce((v,r)=>v+r.targetWeight,0))+'</td><td>0.0000</td></tr></tfoot>':'';
  panel.dataset.portfolioId=id;panel.dataset.l1=comparison.L1??'';panel.dataset.l2=comparison.L2??'';panel.dataset.basisEur=comparison.basis;
  const metrics=comparison.missing.length?'<p class="co-composition-distance">L1 / L2 unavailable: missing dated EUR prices for '+esc(comparison.missing.join(', '))+'.</p>':'<p class="co-composition-distance"><strong>L1: '+comparison.L1.toFixed(6)+'</strong> ('+(100*comparison.L1).toFixed(4)+' pp) &nbsp; <strong>L2: '+comparison.L2.toFixed(6)+'</strong> ('+(100*comparison.L2).toFixed(4)+' pp).</p>';
- panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' \u2014 initial composition versus Current</h4><p>Confirmed Current quantities versus the saved initial model targets. Positive change means an addition; negative means a reduction. Positions held only in Current have target zero. These differences are a comparison with an earlier model snapshot, not a newly optimised order list.</p><div class="co-saved-composition-scroll" tabindex="0" role="region" aria-label="Current and target composition">'+table(['Asset','Name','Current units','Target units','Change, units','Current weight %','Target weight %','Change, pp'],rows).replace('<table>','<table class="horizontal-summary-group co-saved-composition-table">')+'</div>'+metrics+'<p class="co-note">Common basis: EUR 15,000. For each share/fund, both quantities use the same dated EUR mark from the report snapshot through '+esc(data.asof)+', not live watch quotes. Weights = units \u00d7 mark / 15,000. L1 = sum of absolute weight differences; L2 = square root of the sum of squared weight differences. Cash, direct fixed income and later conditional trades are excluded; weights are not renormalised. L1/2 is not automatically one-way turnover. <a href="#portfolio-allocation-distance-method">Methodology</a>.</p>';
+ panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' \u2014 initial composition versus Current</h4><p>Confirmed Current quantities versus the saved initial model targets. Positive change means an addition; negative means a reduction. Positions held only in Current have target zero. These differences are a comparison with an earlier model snapshot, not a newly optimised order list.</p><div class="co-saved-composition-scroll" tabindex="0" role="region" aria-label="Current and target composition">'+table(['Asset','Name','Current units','Target units','Change, units','Current weight %','Target weight %','Change, pp'],rows).replace('<table>','<table class="horizontal-summary-group co-saved-composition-table">').replace('</table>',footer+'</table>')+'</div>'+metrics+'<p class="co-note">Common model-capital basis: '+eur(comparison.basis)+'. For each share/fund, both quantities use the same dated EUR mark from the report snapshot through '+esc(data.asof)+', not live watch quotes. Weights = units \u00d7 sealed model mark / '+eur(comparison.basis)+'. L1 = sum of absolute weight differences; L2 = square root of the sum of squared weight differences. Cash rows show the model-budget balances in each separate pool, not the reported broker cash balance. They complete the allocation to 100% and are excluded from L1/L2. Direct fixed income and later conditional trades are excluded; weights are not renormalised. L1/2 is not automatically one-way turnover. <a href="#portfolio-allocation-distance-method">Methodology</a>.</p>';
  panel.hidden=false;panel.querySelector('h4').focus();panel.scrollIntoView({block:'nearest'});
 }
 function renderPerformance(selectedPortfolios,baltic){
@@ -259,7 +272,7 @@ function acquisitionCell(row){
  const average=row.average_acquisition_price_EUR;
  return '<span class="co-acquisition-percent" title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+'</span>';
 }
-async function load(){if(loaded)return loaded;loaded=(async()=>{const response=await fetch('current-overview.json',{cache:'no-store'});if(!response.ok)throw Error('Portfolio data HTTP'+response.status);const raw=await response.text();data=JSON.parse(raw);try{const windows=await fetch('current-performance-windows.json',{cache:'no-store'});if(windows.ok){const candidate=await windows.json();const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw)))).map(x=>x.toString(16).padStart(2,'0')).join('');if(candidate.source_current_sha256===digest)performanceWindows=candidate;else console.warn('Performance windows belong to another overview')}}catch(error){console.warn('Performance windows unavailable',error)}const correlations=await fetch('current-correlations.json',{cache:'no-store'});if(correlations.ok)data.current_correlation_snapshot=await correlations.json();await loadAcquisitionBasis();setupPortfolioPicker();$('co-period').value=data.default_period||'1Y';await plotly();$('current-overview-price').replaceChildren();await render();})();return loaded;}
+async function load(){if(loaded)return loaded;loaded=(async()=>{const response=await fetch('current-overview.json',{cache:'no-store'});if(!response.ok)throw Error('Portfolio data HTTP'+response.status);const raw=await response.text();data=JSON.parse(raw);const modelResponse=await fetch('interactive/corrected-tree/manifest.json',{cache:'no-store'});if(!modelResponse.ok)throw Error('Model capital metadata unavailable');modelManifest=await modelResponse.json();if(modelManifest.input_hash!==data.model_input_hash)throw Error('Model metadata and Current data have different revisions');try{const windows=await fetch('current-performance-windows.json',{cache:'no-store'});if(windows.ok){const candidate=await windows.json();const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw)))).map(x=>x.toString(16).padStart(2,'0')).join('');if(candidate.source_current_sha256===digest)performanceWindows=candidate;else console.warn('Performance windows belong to another overview')}}catch(error){console.warn('Performance windows unavailable',error)}const correlations=await fetch('current-correlations.json',{cache:'no-store'});if(correlations.ok)data.current_correlation_snapshot=await correlations.json();await loadAcquisitionBasis();setupPortfolioPicker();$('co-period').value=data.default_period||'1Y';await plotly();$('current-overview-price').replaceChildren();await render();})();return loaded;}
 function selectPerformanceWindow(key,focus=false){
  performanceWindow=key;
  root.querySelectorAll('[data-performance-window]').forEach(button=>{const selected=button.dataset.performanceWindow===key;button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;if(selected){$('co-performance-panel').setAttribute('aria-labelledby',button.id);if(focus)button.focus()}});
