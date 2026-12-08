@@ -53,5 +53,8 @@ print(json.dumps(dict(IS_OOS_passed=True,IS_returns=w['windows']['IS']['observat
 dist=read('portfolio-allocation-distances.json')
 assert dist['source_sha256']==w['source_current_sha256'],'Stale Current allocation distances'
 assert dist['Current_holdings']==d['holdings'],'Allocation distances use different Current quantities'
-assert dist['basis_EUR']==15000,'Unexpected allocation-distance basis'
-print(json.dumps(dict(Current_allocation_distances_passed=True,basis_EUR=15000)))
+meta=read('interactive/corrected-tree/manifest.json')
+assert meta['input_hash']==d['model_input_hash'],'Allocation distances use another model revision'
+model_capital=float(meta['execution_constraints'].get('total_initial_model_wealth_EUR',meta['wealth_EUR']))
+assert dist['basis_EUR']==model_capital,'Unexpected allocation-distance basis'
+print(json.dumps(dict(Current_allocation_distances_passed=True,basis_EUR=model_capital)))
