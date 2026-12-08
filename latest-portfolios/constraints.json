@@ -1,6 +1,6 @@
 {
   "funding_pools": {
-    "version": "SEPARATE_US_NONUS_CASH_POOLS_V1",
+    "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
     "currency": "EUR",
     "US": {
       "capital_contributed_EUR": "1000.00",
@@ -13,7 +13,9 @@
     },
     "cross_pool_transfers_allowed": false,
     "applies_to": "All models, all policies, all decision nodes, including A variants",
-    "confirmed_on": "2026-12-07"
+    "confirmed_on": "2026-12-08",
+    "sales_reinvestment_required": true,
+    "reinvestment_scope": "Each decision node and each separate pool; purchases at that node must cover all sale proceeds. Existing opening cash may remain unspent."
   },
   "constraint_policy": {
     "version": "US_TRADE_STRICT_GT_EUR1_V2__STRICT_SECTOR_INVESTED_30_V2__NOSALE_INITIAL_2000_V3",
@@ -41,7 +43,7 @@
     "minimum_new_Baltic_share_units": 1,
     "Baltic_entry_rule": "Whole-share physical unit only; no ten-share entry threshold",
     "funding_pools": {
-      "version": "SEPARATE_US_NONUS_CASH_POOLS_V1",
+      "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
       "currency": "EUR",
       "US": {
         "capital_contributed_EUR": "1000.00",
@@ -54,7 +56,9 @@
       },
       "cross_pool_transfers_allowed": false,
       "applies_to": "All models, all policies, all decision nodes, including A variants",
-      "confirmed_on": "2026-12-07"
+      "confirmed_on": "2026-12-08",
+      "sales_reinvestment_required": true,
+      "reinvestment_scope": "Each decision node and each separate pool; purchases at that node must cover all sale proceeds. Existing opening cash may remain unspent."
     },
     "Robur_NAV_policy": "Latest genuinely published known NAV per asset; no same-day-date wait or invented date"
   },

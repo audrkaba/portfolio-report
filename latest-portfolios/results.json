@@ -1,5 +1,5 @@
 {
-  "model_input_hash": "df69bfb6a690aab4faa8b71761ff224cbb82939358beeb971f26291b6fff1c0f",
+  "model_input_hash": "49c92ee4de3d766585cb83f9f0989a0e30bd90a4fee099ccb0cadbc0a55524cf",
   "market": {
     "as_of": "2026-12-07T21:15:22.803777+00:00",
     "requested_end": "2026-12-07",
@@ -191,7 +191,7 @@
     "US_PFE": 5.883
   },
   "opening_funding_policy": {
-    "version": "SEPARATE_US_NONUS_CASH_POOLS_V1",
+    "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
     "currency": "EUR",
     "US": {
       "capital_contributed_EUR": "1000.00",
@@ -204,7 +204,9 @@
     },
     "cross_pool_transfers_allowed": false,
     "applies_to": "All models, all policies, all decision nodes, including A variants",
-    "confirmed_on": "2026-12-07"
+    "confirmed_on": "2026-12-08",
+    "sales_reinvestment_required": true,
+    "reinvestment_scope": "Each decision node and each separate pool; purchases at that node must cover all sale proceeds. Existing opening cash may remain unspent."
   },
   "total_initial_model_wealth_EUR": 15923.12396657755,
   "models": [
@@ -369,11 +371,11 @@
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.0020269999999999997,
-          "change_units": -0.016966,
+          "target_units": 0.014437,
+          "change_units": -0.004555999999999999,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 1.0753267921697032,
-          "initial_trade_EUR": -9.000490555476658
+          "target_value_EUR": 7.658851947979283,
+          "initial_trade_EUR": -2.4169653996670784
         },
         {
           "asset": "US_GOOGL",
@@ -389,33 +391,33 @@
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.626581,
-          "change_units": -0.043547000000000224,
+          "target_units": 3.7013469999999997,
+          "change_units": 0.031218999999999664,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 436.8252533475241,
-          "initial_trade_EUR": -5.245279040375696
+          "target_value_EUR": 445.8308916861634,
+          "initial_trade_EUR": 3.7603592982636287
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 5.832522,
-          "change_units": -0.05047800000000002,
+          "target_units": 5.832529999999999,
+          "change_units": -0.05047000000000068,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 155.24761774964207,
-          "initial_trade_EUR": -1.343602175656849
+          "target_value_EUR": 155.24783069027768,
+          "initial_trade_EUR": -1.343389235021238
         }
       ],
-      "original_objective": 0.41558783977306435,
+      "original_objective": 0.41557642363957814,
       "objective_direction": "maximise",
       "model_netSD": 0.4561933534743202,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
-        "original_upper_bound": 0.9952033011104,
-        "original_gap_absolute": 0.5796154613373357,
+        "original_upper_bound": 0.9905512692312,
+        "original_gap_absolute": 0.5749748455916218,
         "global_optimality_proved": false,
-        "source_policy_sha256": "c069fbbed421449fdbc438ee6dd0450a2cff82cc217d8e3587051d22eed2dfc4"
+        "source_policy_sha256": "8ac11b5810a5969820207fde74a6fd60ca2a791733e386bc1b173ae23c6fb531"
       }
     },
     {
@@ -469,11 +471,11 @@
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 1010.0,
-          "change_units": 10.0,
+          "target_units": 1622.0,
+          "change_units": 622.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 456.52000000000004,
-          "initial_trade_EUR": 4.5200000000000005
+          "target_value_EUR": 733.144,
+          "initial_trade_EUR": 281.144
         },
         {
           "asset": "MRK1T",
@@ -489,11 +491,11 @@
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 701.0,
-          "change_units": 1.0,
+          "target_units": 700.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 575.521,
-          "initial_trade_EUR": 0.821
+          "target_value_EUR": 574.6999999999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "RSU1L",
@@ -549,71 +551,71 @@
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 147.0,
-          "change_units": 7.0,
+          "target_units": 154.0,
+          "change_units": 14.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 2256.45,
-          "initial_trade_EUR": 107.45
+          "target_value_EUR": 2363.9,
+          "initial_trade_EUR": 214.9
         },
         {
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 2.6129,
-          "change_units": 0.0,
+          "target_units": 2.6139,
+          "change_units": 0.001000000000000334,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 51.22355288999999,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 51.24315699,
+          "initial_trade_EUR": 0.019604100000006546
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 15.4759,
-          "change_units": 0.0,
+          "target_units": 15.4774,
+          "change_units": 0.0015000000000000568,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 374.16392948,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 374.20019527999995,
+          "initial_trade_EUR": 0.036265800000001375
         },
         {
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.018993,
-          "change_units": 0.0,
+          "target_units": 0.016204,
+          "change_units": -0.002789,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 10.075817347646362,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 8.596248317867722,
+          "initial_trade_EUR": -1.4795690297786395
         },
         {
           "asset": "US_FCX",
           "name": "FREEPORT-MCMORAN INC",
           "held_units": 0.0,
-          "target_units": 1.14561,
-          "change_units": 1.14561,
+          "target_units": 1.131649,
+          "change_units": 1.131649,
           "model_price_EUR": 48.357110828833264,
-          "target_value_EUR": 55.39838973661968,
-          "initial_trade_EUR": 55.39838973661968
+          "target_value_EUR": 54.72327611233833,
+          "initial_trade_EUR": 54.72327611233833
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 2.18462,
-          "change_units": 1.9980689999999999,
+          "target_units": 0.186551,
+          "change_units": 0.0,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 578.5774551311551,
-          "initial_trade_EUR": 529.1710582144501
+          "target_value_EUR": 49.40639691670503,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_NEM",
           "name": "NEWMONT Corp /DE/",
           "held_units": 0.0,
-          "target_units": 1.342904,
-          "change_units": 1.342904,
+          "target_units": 2.11562,
+          "change_units": 2.11562,
           "model_price_EUR": 103.56189290664187,
-          "target_value_EUR": 139.073680231901,
-          "initial_trade_EUR": 139.073680231901
+          "target_value_EUR": 219.09761187114967,
+          "initial_trade_EUR": 219.09761187114967
         },
         {
           "asset": "US_NVDA",
@@ -626,46 +628,36 @@
           "initial_trade_EUR": -442.0705323878998
         },
         {
-          "asset": "US_OXY",
-          "name": "Occidental Petroleum Corporation",
-          "held_units": 0.0,
-          "target_units": 1.939854,
-          "change_units": 1.939854,
-          "model_price_EUR": 50.2162921061123,
-          "target_value_EUR": 97.41227510721036,
-          "initial_trade_EUR": 97.41227510721036
-        },
-        {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 0.082355,
-          "change_units": -5.800645,
+          "target_units": 10.319698,
+          "change_units": 4.436698000000001,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 2.19209075589801,
-          "initial_trade_EUR": -154.3991291694009
+          "target_value_EUR": 274.6853814517538,
+          "initial_trade_EUR": 118.09416152645487
         },
         {
           "asset": "US_TSLA",
           "name": "Tesla, Inc.",
           "held_units": 0.0,
-          "target_units": 0.017129,
-          "change_units": 0.017129,
+          "target_units": 0.1524,
+          "change_units": 0.1524,
           "model_price_EUR": 338.8126968404855,
-          "target_value_EUR": 5.803522684180676,
-          "initial_trade_EUR": 5.803522684180676
+          "target_value_EUR": 51.63505499848999,
+          "initial_trade_EUR": 51.63505499848999
         }
       ],
-      "original_objective": 0.4227387403516279,
+      "original_objective": 0.40116041418440906,
       "objective_direction": "maximise",
-      "model_netSD": 0.44410876132930516,
+      "model_netSD": 0.4229607250755287,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
-        "original_upper_bound": 0.9908027282212001,
-        "original_gap_absolute": 0.5680639878695721,
+        "original_upper_bound": 0.9907438047485,
+        "original_gap_absolute": 0.5895833905640909,
         "global_optimality_proved": false,
-        "source_policy_sha256": "763c2c3bc09bb3878c27e7c910570ec03cc355a3c2ba6187768778ddcdac4038"
+        "source_policy_sha256": "82a70662fd39169dc63961c728408f245fa2f19b9554dd7ec08b3d20db55bd07"
       }
     },
     {
@@ -679,11 +671,11 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 343.0,
-          "change_units": 193.0,
+          "target_units": 294.0,
+          "change_units": 144.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 583.1,
-          "initial_trade_EUR": 328.09999999999997
+          "target_value_EUR": 499.8,
+          "initial_trade_EUR": 244.79999999999998
         },
         {
           "asset": "APG1L",
@@ -719,11 +711,11 @@
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 1010.0,
-          "change_units": 10.0,
+          "target_units": 1620.0,
+          "change_units": 620.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 456.52000000000004,
-          "initial_trade_EUR": 4.5200000000000005
+          "target_value_EUR": 732.24,
+          "initial_trade_EUR": 280.24
         },
         {
           "asset": "MRK1T",
@@ -739,11 +731,11 @@
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 701.0,
-          "change_units": 1.0,
+          "target_units": 700.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 575.521,
-          "initial_trade_EUR": 0.821
+          "target_value_EUR": 574.6999999999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "RSU1L",
@@ -799,11 +791,11 @@
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 147.0,
-          "change_units": 7.0,
+          "target_units": 159.0,
+          "change_units": 19.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 2256.45,
-          "initial_trade_EUR": 107.45
+          "target_value_EUR": 2440.65,
+          "initial_trade_EUR": 291.65
         },
         {
           "asset": "SE0014261756",
@@ -829,41 +821,41 @@
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.018993,
-          "change_units": 0.0,
+          "target_units": 0.002048,
+          "change_units": -0.016944999999999998,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 10.075817347646362,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 1.0864673262770361,
+          "initial_trade_EUR": -8.989350021369324
         },
         {
           "asset": "US_FCX",
           "name": "FREEPORT-MCMORAN INC",
           "held_units": 0.0,
-          "target_units": 1.14561,
-          "change_units": 1.14561,
+          "target_units": 1.13166,
+          "change_units": 1.13166,
           "model_price_EUR": 48.357110828833264,
-          "target_value_EUR": 55.39838973661968,
-          "initial_trade_EUR": 55.39838973661968
+          "target_value_EUR": 54.72380804055746,
+          "initial_trade_EUR": 54.72380804055746
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 2.18462,
-          "change_units": 1.9980689999999999,
+          "target_units": 0.206025,
+          "change_units": 0.01947400000000002,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 578.5774551311551,
-          "initial_trade_EUR": 529.1710582144501
+          "target_value_EUR": 54.563915094339634,
+          "initial_trade_EUR": 5.157518177634612
         },
         {
           "asset": "US_NEM",
           "name": "NEWMONT Corp /DE/",
           "held_units": 0.0,
-          "target_units": 1.342904,
-          "change_units": 1.342904,
+          "target_units": 2.639018,
+          "change_units": 2.639018,
           "model_price_EUR": 103.56189290664187,
-          "target_value_EUR": 139.073680231901,
-          "initial_trade_EUR": 139.073680231901
+          "target_value_EUR": 273.30169949470024,
+          "initial_trade_EUR": 273.30169949470024
         },
         {
           "asset": "US_NVDA",
@@ -876,46 +868,26 @@
           "initial_trade_EUR": -442.0705323878998
         },
         {
-          "asset": "US_OXY",
-          "name": "Occidental Petroleum Corporation",
-          "held_units": 0.0,
-          "target_units": 1.939854,
-          "change_units": 1.939854,
-          "model_price_EUR": 50.2162921061123,
-          "target_value_EUR": 97.41227510721036,
-          "initial_trade_EUR": 97.41227510721036
-        },
-        {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 0.082355,
-          "change_units": -5.800645,
+          "target_units": 10.311536,
+          "change_units": 4.428536,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 2.19209075589801,
-          "initial_trade_EUR": -154.3991291694009
-        },
-        {
-          "asset": "US_TSLA",
-          "name": "Tesla, Inc.",
-          "held_units": 0.0,
-          "target_units": 0.017129,
-          "change_units": 0.017129,
-          "model_price_EUR": 338.8126968404855,
-          "target_value_EUR": 5.803522684180676,
-          "initial_trade_EUR": 5.803522684180676
+          "target_value_EUR": 274.4681287682538,
+          "initial_trade_EUR": 117.87690884295489
         }
       ],
-      "original_objective": 0.4227387403516279,
+      "original_objective": 0.4014123656674201,
       "objective_direction": "maximise",
-      "model_netSD": 0.44410876132930516,
+      "model_netSD": 0.4229607250755287,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
-        "original_upper_bound": 0.9967622769572,
-        "original_gap_absolute": 0.5740235366055721,
+        "original_upper_bound": 0.9907327894029,
+        "original_gap_absolute": 0.5893204237354799,
         "global_optimality_proved": false,
-        "source_policy_sha256": "763c2c3bc09bb3878c27e7c910570ec03cc355a3c2ba6187768778ddcdac4038"
+        "source_policy_sha256": "540fe4effc4e9fd5dff3945eea66074387af0bdd3c44674cb3efc70a373fe6ac"
       }
     },
     {
@@ -1079,11 +1051,11 @@
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.0020269999999999997,
-          "change_units": -0.016966,
+          "target_units": 0.014437,
+          "change_units": -0.004555999999999999,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 1.0753267921697032,
-          "initial_trade_EUR": -9.000490555476658
+          "target_value_EUR": 7.658851947979283,
+          "initial_trade_EUR": -2.4169653996670784
         },
         {
           "asset": "US_GOOGL",
@@ -1099,33 +1071,33 @@
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.626581,
-          "change_units": -0.043547000000000224,
+          "target_units": 3.7013469999999997,
+          "change_units": 0.031218999999999664,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 436.8252533475241,
-          "initial_trade_EUR": -5.245279040375696
+          "target_value_EUR": 445.8308916861634,
+          "initial_trade_EUR": 3.7603592982636287
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 5.832522,
-          "change_units": -0.05047800000000002,
+          "target_units": 5.832529999999999,
+          "change_units": -0.05047000000000068,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 155.24761774964207,
-          "initial_trade_EUR": -1.343602175656849
+          "target_value_EUR": 155.24783069027768,
+          "initial_trade_EUR": -1.343389235021238
         }
       ],
-      "original_objective": 0.41558783977306435,
+      "original_objective": 0.41557642363957814,
       "objective_direction": "maximise",
       "model_netSD": 0.4561933534743202,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
-        "original_upper_bound": 0.9155411248263999,
-        "original_gap_absolute": 0.4999532850533356,
+        "original_upper_bound": 0.9200813112385,
+        "original_gap_absolute": 0.5045048875989219,
         "global_optimality_proved": false,
-        "source_policy_sha256": "c069fbbed421449fdbc438ee6dd0450a2cff82cc217d8e3587051d22eed2dfc4"
+        "source_policy_sha256": "8ac11b5810a5969820207fde74a6fd60ca2a791733e386bc1b173ae23c6fb531"
       }
     },
     {
@@ -1156,16 +1128,6 @@
           "initial_trade_EUR": 0.0
         },
         {
-          "asset": "BERCM",
-          "name": "Bercman Technologies",
-          "held_units": 0.0,
-          "target_units": 82.0,
-          "change_units": 82.0,
-          "model_price_EUR": 0.42,
-          "target_value_EUR": 34.44,
-          "initial_trade_EUR": 34.44
-        },
-        {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
@@ -1189,11 +1151,11 @@
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 1248.0,
-          "change_units": 248.0,
+          "target_units": 1010.0,
+          "change_units": 10.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 564.096,
-          "initial_trade_EUR": 112.096
+          "target_value_EUR": 456.52000000000004,
+          "initial_trade_EUR": 4.5200000000000005
         },
         {
           "asset": "MRK1T",
@@ -1206,14 +1168,34 @@
           "initial_trade_EUR": 732.25
         },
         {
+          "asset": "NCN1T",
+          "name": "Nordecon",
+          "held_units": 0.0,
+          "target_units": 3.0,
+          "change_units": 3.0,
+          "model_price_EUR": 0.54,
+          "target_value_EUR": 1.62,
+          "initial_trade_EUR": 1.62
+        },
+        {
+          "asset": "PZV1L",
+          "name": "Pieno žvaigždės",
+          "held_units": 0.0,
+          "target_units": 55.0,
+          "change_units": 55.0,
+          "model_price_EUR": 2.03,
+          "target_value_EUR": 111.64999999999999,
+          "initial_trade_EUR": 111.64999999999999
+        },
+        {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 700.0,
-          "change_units": 0.0,
+          "target_units": 701.0,
+          "change_units": 1.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 574.6999999999999,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 575.521,
+          "initial_trade_EUR": 0.821
         },
         {
           "asset": "RSU1L",
@@ -1269,11 +1251,11 @@
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 146.0,
-          "change_units": 6.0,
+          "target_units": 147.0,
+          "change_units": 7.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 2241.1,
-          "initial_trade_EUR": 92.1
+          "target_value_EUR": 2256.45,
+          "initial_trade_EUR": 107.45
         },
         {
           "asset": "SE0014261756",
@@ -1299,93 +1281,83 @@
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.010419999999999999,
-          "change_units": -0.008573,
+          "target_units": 0.018993,
+          "change_units": 0.0,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 5.527826923733748,
-          "initial_trade_EUR": -4.547990423912614
+          "target_value_EUR": 10.075817347646362,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_FCX",
           "name": "FREEPORT-MCMORAN INC",
           "held_units": 0.0,
-          "target_units": 0.861733,
-          "change_units": 0.861733,
+          "target_units": 1.145597,
+          "change_units": 1.145597,
           "model_price_EUR": 48.357110828833264,
-          "target_value_EUR": 41.67091818586297,
-          "initial_trade_EUR": 41.67091818586297
+          "target_value_EUR": 55.3977610941789,
+          "initial_trade_EUR": 55.3977610941789
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.186551,
-          "change_units": 0.0,
+          "target_units": 1.872139,
+          "change_units": 1.685588,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 49.40639691670503,
-          "initial_trade_EUR": 0.0
-        },
-        {
-          "asset": "US_META",
-          "name": "Meta Platforms, Inc.",
-          "held_units": 0.0,
-          "target_units": 0.757315,
-          "change_units": 0.757315,
-          "model_price_EUR": 598.8034749985619,
-          "target_value_EUR": 453.4828536685359,
-          "initial_trade_EUR": 453.4828536685359
+          "target_value_EUR": 495.81960170271526,
+          "initial_trade_EUR": 446.4132047860102
         },
         {
           "asset": "US_NEM",
           "name": "NEWMONT Corp /DE/",
           "held_units": 0.0,
-          "target_units": 0.5313939999999999,
-          "change_units": 0.5313939999999999,
+          "target_units": 1.3429039999999999,
+          "change_units": 1.3429039999999999,
           "model_price_EUR": 103.56189290664187,
-          "target_value_EUR": 55.032168519232044,
-          "initial_trade_EUR": 55.032168519232044
+          "target_value_EUR": 139.073680231901,
+          "initial_trade_EUR": 139.073680231901
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 0.27075299999999997,
-          "change_units": -3.399375,
+          "target_units": 0.5543009999999999,
+          "change_units": -3.1158270000000003,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 32.61246552044534,
-          "initial_trade_EUR": -409.4580668674544
+          "target_value_EUR": 66.766101392961,
+          "initial_trade_EUR": -375.3044309949388
         },
         {
           "asset": "US_OXY",
           "name": "Occidental Petroleum Corporation",
           "held_units": 0.0,
-          "target_units": 3.003568,
-          "change_units": 3.003568,
+          "target_units": 1.447824,
+          "change_units": 1.447824,
           "model_price_EUR": 50.2162921061123,
-          "target_value_EUR": 150.8280480485715,
-          "initial_trade_EUR": 150.8280480485715
+          "target_value_EUR": 72.70435290223993,
+          "initial_trade_EUR": 72.70435290223993
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 5.055429,
-          "change_units": -0.8275709999999998,
+          "target_units": 3.128485,
+          "change_units": -2.754515,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 134.56328307933606,
-          "initial_trade_EUR": -22.027936845962863
+          "target_value_EUR": 83.27269805677355,
+          "initial_trade_EUR": -73.31852186852537
         }
       ],
-      "original_objective": 0.3558557339887152,
+      "original_objective": 0.37707203204438894,
       "objective_direction": "maximise",
-      "model_netSD": 0.4350453172205438,
+      "model_netSD": 0.4561933534743202,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
-        "original_upper_bound": 0.9090281289116999,
-        "original_gap_absolute": 0.5531723949229848,
+        "original_upper_bound": 0.9142496802615,
+        "original_gap_absolute": 0.5371776482171111,
         "global_optimality_proved": false,
-        "source_policy_sha256": "0ffbe416ac73aefc394285ff7311b18fec87bfe1787610980d22e114159b1d1b"
+        "source_policy_sha256": "d908aebbef02c54b17e32749054f5d89e9f8ebe42df4007b694821e08098ea3e"
       }
     },
     {
@@ -1416,16 +1388,6 @@
           "initial_trade_EUR": 0.0
         },
         {
-          "asset": "BERCM",
-          "name": "Bercman Technologies",
-          "held_units": 0.0,
-          "target_units": 82.0,
-          "change_units": 82.0,
-          "model_price_EUR": 0.42,
-          "target_value_EUR": 34.44,
-          "initial_trade_EUR": 34.44
-        },
-        {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
@@ -1449,11 +1411,11 @@
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 1248.0,
-          "change_units": 248.0,
+          "target_units": 1010.0,
+          "change_units": 10.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 564.096,
-          "initial_trade_EUR": 112.096
+          "target_value_EUR": 456.52000000000004,
+          "initial_trade_EUR": 4.5200000000000005
         },
         {
           "asset": "MRK1T",
@@ -1466,14 +1428,34 @@
           "initial_trade_EUR": 732.25
         },
         {
+          "asset": "NCN1T",
+          "name": "Nordecon",
+          "held_units": 0.0,
+          "target_units": 3.0,
+          "change_units": 3.0,
+          "model_price_EUR": 0.54,
+          "target_value_EUR": 1.62,
+          "initial_trade_EUR": 1.62
+        },
+        {
+          "asset": "PZV1L",
+          "name": "Pieno žvaigždės",
+          "held_units": 0.0,
+          "target_units": 55.0,
+          "change_units": 55.0,
+          "model_price_EUR": 2.03,
+          "target_value_EUR": 111.64999999999999,
+          "initial_trade_EUR": 111.64999999999999
+        },
+        {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 700.0,
-          "change_units": 0.0,
+          "target_units": 701.0,
+          "change_units": 1.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 574.6999999999999,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 575.521,
+          "initial_trade_EUR": 0.821
         },
         {
           "asset": "RSU1L",
@@ -1529,11 +1511,11 @@
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 146.0,
-          "change_units": 6.0,
+          "target_units": 147.0,
+          "change_units": 7.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 2241.1,
-          "initial_trade_EUR": 92.1
+          "target_value_EUR": 2256.45,
+          "initial_trade_EUR": 107.45
         },
         {
           "asset": "SE0014261756",
@@ -1559,93 +1541,83 @@
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.010419999999999999,
-          "change_units": -0.008573,
+          "target_units": 0.018993,
+          "change_units": 0.0,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 5.527826923733748,
-          "initial_trade_EUR": -4.547990423912614
+          "target_value_EUR": 10.075817347646362,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_FCX",
           "name": "FREEPORT-MCMORAN INC",
           "held_units": 0.0,
-          "target_units": 0.861733,
-          "change_units": 0.861733,
+          "target_units": 1.145597,
+          "change_units": 1.145597,
           "model_price_EUR": 48.357110828833264,
-          "target_value_EUR": 41.67091818586297,
-          "initial_trade_EUR": 41.67091818586297
+          "target_value_EUR": 55.3977610941789,
+          "initial_trade_EUR": 55.3977610941789
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.186551,
-          "change_units": 0.0,
+          "target_units": 1.872139,
+          "change_units": 1.685588,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 49.40639691670503,
-          "initial_trade_EUR": 0.0
-        },
-        {
-          "asset": "US_META",
-          "name": "Meta Platforms, Inc.",
-          "held_units": 0.0,
-          "target_units": 0.757315,
-          "change_units": 0.757315,
-          "model_price_EUR": 598.8034749985619,
-          "target_value_EUR": 453.4828536685359,
-          "initial_trade_EUR": 453.4828536685359
+          "target_value_EUR": 495.81960170271526,
+          "initial_trade_EUR": 446.4132047860102
         },
         {
           "asset": "US_NEM",
           "name": "NEWMONT Corp /DE/",
           "held_units": 0.0,
-          "target_units": 0.5313939999999999,
-          "change_units": 0.5313939999999999,
+          "target_units": 1.3429039999999999,
+          "change_units": 1.3429039999999999,
           "model_price_EUR": 103.56189290664187,
-          "target_value_EUR": 55.032168519232044,
-          "initial_trade_EUR": 55.032168519232044
+          "target_value_EUR": 139.073680231901,
+          "initial_trade_EUR": 139.073680231901
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 0.27075299999999997,
-          "change_units": -3.399375,
+          "target_units": 0.5543009999999999,
+          "change_units": -3.1158270000000003,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 32.61246552044534,
-          "initial_trade_EUR": -409.4580668674544
+          "target_value_EUR": 66.766101392961,
+          "initial_trade_EUR": -375.3044309949388
         },
         {
           "asset": "US_OXY",
           "name": "Occidental Petroleum Corporation",
           "held_units": 0.0,
-          "target_units": 3.003568,
-          "change_units": 3.003568,
+          "target_units": 1.447824,
+          "change_units": 1.447824,
           "model_price_EUR": 50.2162921061123,
-          "target_value_EUR": 150.8280480485715,
-          "initial_trade_EUR": 150.8280480485715
+          "target_value_EUR": 72.70435290223993,
+          "initial_trade_EUR": 72.70435290223993
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 5.055429,
-          "change_units": -0.8275709999999998,
+          "target_units": 3.128485,
+          "change_units": -2.754515,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 134.56328307933606,
-          "initial_trade_EUR": -22.027936845962863
+          "target_value_EUR": 83.27269805677355,
+          "initial_trade_EUR": -73.31852186852537
         }
       ],
-      "original_objective": 0.3558557339887152,
+      "original_objective": 0.37707203204438894,
       "objective_direction": "maximise",
-      "model_netSD": 0.4350453172205438,
+      "model_netSD": 0.4561933534743202,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
-        "original_upper_bound": 0.9119955013949,
-        "original_gap_absolute": 0.5561397674061849,
+        "original_upper_bound": 0.9103939525291,
+        "original_gap_absolute": 0.533321920484711,
         "global_optimality_proved": false,
-        "source_policy_sha256": "0ffbe416ac73aefc394285ff7311b18fec87bfe1787610980d22e114159b1d1b"
+        "source_policy_sha256": "d908aebbef02c54b17e32749054f5d89e9f8ebe42df4007b694821e08098ea3e"
       }
     },
     {
@@ -1696,24 +1668,44 @@
           "initial_trade_EUR": 0.0
         },
         {
+          "asset": "HPR1T",
+          "name": "Hepsor",
+          "held_units": 0.0,
+          "target_units": 14.0,
+          "change_units": 14.0,
+          "model_price_EUR": 4.29,
+          "target_value_EUR": 60.06,
+          "initial_trade_EUR": 60.06
+        },
+        {
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 1000.0,
-          "change_units": 0.0,
+          "target_units": 1003.0,
+          "change_units": 3.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 452.0,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 453.356,
+          "initial_trade_EUR": 1.356
         },
         {
           "asset": "MRK1T",
           "name": "Merko Ehitus",
           "held_units": 36.0,
-          "target_units": 30.0,
-          "change_units": -6.0,
+          "target_units": 36.0,
+          "change_units": 0.0,
           "model_price_EUR": 25.25,
-          "target_value_EUR": 757.5,
-          "initial_trade_EUR": -151.5
+          "target_value_EUR": 909.0,
+          "initial_trade_EUR": 0.0
+        },
+        {
+          "asset": "PZV1L",
+          "name": "Pieno žvaigždės",
+          "held_units": 0.0,
+          "target_units": 205.0,
+          "change_units": 205.0,
+          "model_price_EUR": 2.03,
+          "target_value_EUR": 416.15,
+          "initial_trade_EUR": 416.15
         },
         {
           "asset": "ROE1L",
@@ -1759,21 +1751,21 @@
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": 155.0,
-          "change_units": -133.0,
+          "target_units": 235.0,
+          "change_units": -53.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": 1377.95,
-          "initial_trade_EUR": -1182.3700000000001
+          "target_value_EUR": 2089.15,
+          "initial_trade_EUR": -471.17
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": 330.0,
-          "change_units": 0.0,
+          "target_units": 331.0,
+          "change_units": 1.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": 406.56,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 407.792,
+          "initial_trade_EUR": 1.232
         },
         {
           "asset": "VLP1L",
@@ -1789,93 +1781,93 @@
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 2.613,
-          "change_units": 0.00010000000000021103,
+          "target_units": 2.6145,
+          "change_units": 0.0016000000000002679,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 51.225513299999996,
-          "initial_trade_EUR": 0.001960410000004137
+          "target_value_EUR": 51.254919449999996,
+          "initial_trade_EUR": 0.03136656000000525
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 0.4272,
-          "change_units": -15.0487,
+          "target_units": 15.1591,
+          "change_units": -0.31679999999999886,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 10.328499840000001,
-          "initial_trade_EUR": -363.83542964
+          "target_value_EUR": 366.50459252,
+          "initial_trade_EUR": -7.6593369599999725
         },
         {
           "asset": "US_APP",
           "name": "AppLovin Corporation",
           "held_units": 0.0,
-          "target_units": 0.840278,
-          "change_units": 0.840278,
+          "target_units": 0.220267,
+          "change_units": 0.220267,
           "model_price_EUR": 358.06719608368326,
-          "target_value_EUR": 300.87598739080516,
-          "initial_trade_EUR": 300.87598739080516
+          "target_value_EUR": 78.87038707976465,
+          "initial_trade_EUR": 78.87038707976465
         },
         {
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.0,
-          "change_units": -0.018993,
+          "target_units": 3e-06,
+          "change_units": -0.01899,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -10.075817347646362
+          "target_value_EUR": 0.0015915048724761272,
+          "initial_trade_EUR": -10.074225842773886
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.0,
-          "change_units": -0.186551,
+          "target_units": 0.186551,
+          "change_units": 0.0,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -49.40639691670503
+          "target_value_EUR": 49.40639691670503,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_LLY",
           "name": "ELI LILLY & Co",
           "held_units": 0.0,
-          "target_units": 0.47343999999999997,
-          "change_units": 0.47343999999999997,
+          "target_units": 0.336526,
+          "change_units": 0.336526,
           "model_price_EUR": 1314.312011044639,
-          "target_value_EUR": 622.2478785089738,
-          "initial_trade_EUR": 622.2478785089738
+          "target_value_EUR": 442.30016382880814,
+          "initial_trade_EUR": 442.30016382880814
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 0.0,
-          "change_units": -3.670128,
+          "target_units": 0.7270479999999999,
+          "change_units": -2.94308,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -442.0705323878998
+          "target_value_EUR": 87.57364768519183,
+          "initial_trade_EUR": -354.496884702708
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 0.0,
-          "change_units": -5.883,
+          "target_units": 1e-06,
+          "change_units": -5.882999,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -156.59121992529893
+          "target_value_EUR": 2.6617579453560925e-05,
+          "initial_trade_EUR": -156.59119330771946
         }
       ],
-      "original_objective": 0.31224528961723225,
+      "original_objective": 0.34146688320186525,
       "objective_direction": "maximise",
-      "model_netSD": 0.3462897526501767,
+      "model_netSD": 0.4098939929328622,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.6877547103827677,
+        "original_gap_absolute": 0.6585331167981348,
         "global_optimality_proved": false,
-        "source_policy_sha256": "44f98d122beaf1f12f034110ff09597e1cfce48d0ccb1da73322064b1ed28e9a"
+        "source_policy_sha256": "f339878a482af130a80d4a337881d45a25a8a0b35cadbf5237b7899492c4c4f2"
       }
     },
     {
@@ -2079,43 +2071,43 @@
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.074601,
-          "change_units": -0.11195,
+          "target_units": 0.23215,
+          "change_units": 0.045599,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 19.757420846755643,
-          "initial_trade_EUR": -29.648976069949384
+          "target_value_EUR": 61.482892314772215,
+          "initial_trade_EUR": 12.076495398067191
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.4637409999999997,
-          "change_units": -0.20638700000000032,
+          "target_units": 3.661822,
+          "change_units": -0.008306000000000147,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 417.2110149629103,
-          "initial_trade_EUR": -24.85951742498943
+          "target_value_EUR": 441.070066507142,
+          "initial_trade_EUR": -1.0004658807578266
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 6e-06,
-          "change_units": -5.882994,
+          "target_units": 5.845428999999999,
+          "change_units": -0.03757100000000069,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 0.00015970547672136557,
-          "initial_trade_EUR": -156.5910602198222
+          "target_value_EUR": 155.59117084764915,
+          "initial_trade_EUR": -1.0000490776497557
         }
       ],
-      "original_objective": 0.37490457572260805,
+      "original_objective": 0.3693249656474183,
       "objective_direction": "maximise",
-      "model_netSD": 0.4275618374558304,
+      "model_netSD": 0.4169611307420495,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.625095424277392,
+        "original_gap_absolute": 0.6306750343525818,
         "global_optimality_proved": false,
-        "source_policy_sha256": "299c2c233565e4efef9e76e023c6df0c7ad9a1442cd81137d20b964439a29ad9"
+        "source_policy_sha256": "1e822c671551d933f7957a804b60cb91295b57b509dbc0fa0d5d463c20417784"
       }
     },
     {
@@ -2319,43 +2311,43 @@
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.074601,
-          "change_units": -0.11195,
+          "target_units": 0.23215,
+          "change_units": 0.045599,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 19.757420846755643,
-          "initial_trade_EUR": -29.648976069949384
+          "target_value_EUR": 61.482892314772215,
+          "initial_trade_EUR": 12.076495398067191
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.4637409999999997,
-          "change_units": -0.20638700000000032,
+          "target_units": 3.661822,
+          "change_units": -0.008306000000000147,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 417.2110149629103,
-          "initial_trade_EUR": -24.85951742498943
+          "target_value_EUR": 441.070066507142,
+          "initial_trade_EUR": -1.0004658807578266
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 6e-06,
-          "change_units": -5.882994,
+          "target_units": 5.845428999999999,
+          "change_units": -0.03757100000000069,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 0.00015970547672136557,
-          "initial_trade_EUR": -156.5910602198222
+          "target_value_EUR": 155.59117084764915,
+          "initial_trade_EUR": -1.0000490776497557
         }
       ],
-      "original_objective": 0.37490457572260805,
+      "original_objective": 0.3693249656474183,
       "objective_direction": "maximise",
-      "model_netSD": 0.4275618374558304,
+      "model_netSD": 0.4169611307420495,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.625095424277392,
+        "original_gap_absolute": 0.6306750343525818,
         "global_optimality_proved": false,
-        "source_policy_sha256": "299c2c233565e4efef9e76e023c6df0c7ad9a1442cd81137d20b964439a29ad9"
+        "source_policy_sha256": "1e822c671551d933f7957a804b60cb91295b57b509dbc0fa0d5d463c20417784"
       }
     },
     {
@@ -2559,43 +2551,43 @@
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.074601,
-          "change_units": -0.11195,
+          "target_units": 0.23215,
+          "change_units": 0.045599,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 19.757420846755643,
-          "initial_trade_EUR": -29.648976069949384
+          "target_value_EUR": 61.482892314772215,
+          "initial_trade_EUR": 12.076495398067191
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.4637409999999997,
-          "change_units": -0.20638700000000032,
+          "target_units": 3.661822,
+          "change_units": -0.008306000000000147,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 417.2110149629103,
-          "initial_trade_EUR": -24.85951742498943
+          "target_value_EUR": 441.070066507142,
+          "initial_trade_EUR": -1.0004658807578266
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 6e-06,
-          "change_units": -5.882994,
+          "target_units": 5.845428999999999,
+          "change_units": -0.03757100000000069,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 0.00015970547672136557,
-          "initial_trade_EUR": -156.5910602198222
+          "target_value_EUR": 155.59117084764915,
+          "initial_trade_EUR": -1.0000490776497557
         }
       ],
-      "original_objective": 0.37490457572260805,
+      "original_objective": 0.3693249656474183,
       "objective_direction": "maximise",
-      "model_netSD": 0.4275618374558304,
+      "model_netSD": 0.4169611307420495,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.625095424277392,
+        "original_gap_absolute": 0.6306750343525818,
         "global_optimality_proved": false,
-        "source_policy_sha256": "299c2c233565e4efef9e76e023c6df0c7ad9a1442cd81137d20b964439a29ad9"
+        "source_policy_sha256": "1e822c671551d933f7957a804b60cb91295b57b509dbc0fa0d5d463c20417784"
       }
     },
     {
@@ -2799,43 +2791,43 @@
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.074601,
-          "change_units": -0.11195,
+          "target_units": 0.23215,
+          "change_units": 0.045599,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 19.757420846755643,
-          "initial_trade_EUR": -29.648976069949384
+          "target_value_EUR": 61.482892314772215,
+          "initial_trade_EUR": 12.076495398067191
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.4637409999999997,
-          "change_units": -0.20638700000000032,
+          "target_units": 3.661822,
+          "change_units": -0.008306000000000147,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 417.2110149629103,
-          "initial_trade_EUR": -24.85951742498943
+          "target_value_EUR": 441.070066507142,
+          "initial_trade_EUR": -1.0004658807578266
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 6e-06,
-          "change_units": -5.882994,
+          "target_units": 5.845428999999999,
+          "change_units": -0.03757100000000069,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 0.00015970547672136557,
-          "initial_trade_EUR": -156.5910602198222
+          "target_value_EUR": 155.59117084764915,
+          "initial_trade_EUR": -1.0000490776497557
         }
       ],
-      "original_objective": 0.37490457572260805,
+      "original_objective": 0.3693249656474183,
       "objective_direction": "maximise",
-      "model_netSD": 0.4275618374558304,
+      "model_netSD": 0.4169611307420495,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.625095424277392,
+        "original_gap_absolute": 0.6306750343525818,
         "global_optimality_proved": false,
-        "source_policy_sha256": "299c2c233565e4efef9e76e023c6df0c7ad9a1442cd81137d20b964439a29ad9"
+        "source_policy_sha256": "1e822c671551d933f7957a804b60cb91295b57b509dbc0fa0d5d463c20417784"
       }
     },
     {
@@ -3039,43 +3031,43 @@
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.074601,
-          "change_units": -0.11195,
+          "target_units": 0.23215,
+          "change_units": 0.045599,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 19.757420846755643,
-          "initial_trade_EUR": -29.648976069949384
+          "target_value_EUR": 61.482892314772215,
+          "initial_trade_EUR": 12.076495398067191
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.4637409999999997,
-          "change_units": -0.20638700000000032,
+          "target_units": 3.661822,
+          "change_units": -0.008306000000000147,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 417.2110149629103,
-          "initial_trade_EUR": -24.85951742498943
+          "target_value_EUR": 441.070066507142,
+          "initial_trade_EUR": -1.0004658807578266
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 6e-06,
-          "change_units": -5.882994,
+          "target_units": 5.845428999999999,
+          "change_units": -0.03757100000000069,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 0.00015970547672136557,
-          "initial_trade_EUR": -156.5910602198222
+          "target_value_EUR": 155.59117084764915,
+          "initial_trade_EUR": -1.0000490776497557
         }
       ],
-      "original_objective": 0.37490457572260805,
+      "original_objective": 0.3693249656474183,
       "objective_direction": "maximise",
-      "model_netSD": 0.4275618374558304,
+      "model_netSD": 0.4169611307420495,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.625095424277392,
+        "original_gap_absolute": 0.6306750343525818,
         "global_optimality_proved": false,
-        "source_policy_sha256": "299c2c233565e4efef9e76e023c6df0c7ad9a1442cd81137d20b964439a29ad9"
+        "source_policy_sha256": "1e822c671551d933f7957a804b60cb91295b57b509dbc0fa0d5d463c20417784"
       }
     },
     {
@@ -3089,41 +3081,51 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 94.0,
-          "change_units": -56.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 159.79999999999998,
-          "initial_trade_EUR": -95.2
+          "target_value_EUR": 255.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "APG1L",
           "name": "Apranga",
           "held_units": 200.0,
-          "target_units": 252.0,
-          "change_units": 52.0,
+          "target_units": 200.0,
+          "change_units": 0.0,
           "model_price_EUR": 3.91,
-          "target_value_EUR": 985.32,
-          "initial_trade_EUR": 203.32
+          "target_value_EUR": 782.0,
+          "initial_trade_EUR": 0.0
+        },
+        {
+          "asset": "EFT1T",
+          "name": "EfTEN Real Estate Fund",
+          "held_units": 0.0,
+          "target_units": 14.0,
+          "change_units": 14.0,
+          "model_price_EUR": 19.4,
+          "target_value_EUR": 271.59999999999997,
+          "initial_trade_EUR": 271.59999999999997
         },
         {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 521.0,
-          "change_units": -22.0,
+          "target_units": 543.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 492.866,
-          "initial_trade_EUR": -20.811999999999998
+          "target_value_EUR": 513.678,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": -0.0,
-          "change_units": -100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -497.0
+          "target_value_EUR": 497.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "KNE1L",
@@ -3139,11 +3141,11 @@
           "asset": "MODE",
           "name": "Modera",
           "held_units": 0.0,
-          "target_units": 25.0,
-          "change_units": 25.0,
+          "target_units": 47.0,
+          "change_units": 47.0,
           "model_price_EUR": 4.88,
-          "target_value_EUR": 122.0,
-          "initial_trade_EUR": 122.0
+          "target_value_EUR": 229.35999999999999,
+          "initial_trade_EUR": 229.35999999999999
         },
         {
           "asset": "MRK1T",
@@ -3156,167 +3158,167 @@
           "initial_trade_EUR": 0.0
         },
         {
+          "asset": "PKG1T",
+          "name": "Pro Kapital Grupp",
+          "held_units": 0.0,
+          "target_units": 242.0,
+          "change_units": 242.0,
+          "model_price_EUR": 0.52,
+          "target_value_EUR": 125.84,
+          "initial_trade_EUR": 125.84
+        },
+        {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 638.0,
-          "change_units": -62.0,
+          "target_units": 700.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 523.798,
-          "initial_trade_EUR": -50.901999999999994
+          "target_value_EUR": 574.6999999999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": 37.0,
-          "change_units": -113.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": 160.57999999999998,
-          "initial_trade_EUR": -490.41999999999996
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": 2.0,
-          "change_units": -98.0,
+          "target_units": 65.0,
+          "change_units": -35.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": 32.8,
-          "initial_trade_EUR": -1607.1999999999998
+          "target_value_EUR": 1066.0,
+          "initial_trade_EUR": -574.0
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": 148.0,
-          "change_units": -852.0,
+          "target_units": 381.0,
+          "change_units": -619.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": 89.096,
-          "initial_trade_EUR": -512.904
+          "target_value_EUR": 229.362,
+          "initial_trade_EUR": -372.638
+        },
+        {
+          "asset": "TEL1L",
+          "name": "Telia Lietuva",
+          "held_units": 0.0,
+          "target_units": 164.0,
+          "change_units": 164.0,
+          "model_price_EUR": 2.21,
+          "target_value_EUR": 362.44,
+          "initial_trade_EUR": 362.44
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": -0.0,
-          "change_units": -288.0,
+          "target_units": 284.0,
+          "change_units": -4.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -2560.32
+          "target_value_EUR": 2524.76,
+          "initial_trade_EUR": -35.56
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": -0.0,
-          "change_units": -330.0,
+          "target_units": 330.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 406.56,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 90.0,
-          "change_units": -50.0,
+          "target_units": 140.0,
+          "change_units": 0.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 1381.5,
-          "initial_trade_EUR": -767.5
+          "target_value_EUR": 2149.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 2.6129,
-          "change_units": 0.0,
+          "target_units": 2.6142,
+          "change_units": 0.0013000000000000789,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 51.22355288999999,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 51.249038219999996,
+          "initial_trade_EUR": 0.025485330000001544
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 10.4827,
-          "change_units": -4.9932,
+          "target_units": 15.1836,
+          "change_units": -0.2922999999999991,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 253.44233443999997,
-          "initial_trade_EUR": -120.72159504
+          "target_value_EUR": 367.09693391999997,
+          "initial_trade_EUR": -7.066995559999978
         },
         {
           "asset": "US_APP",
           "name": "AppLovin Corporation",
           "held_units": 0.0,
-          "target_units": 0.417389,
-          "change_units": 0.417389,
+          "target_units": 0.029979,
+          "change_units": 0.029979,
           "model_price_EUR": 358.06719608368326,
-          "target_value_EUR": 149.45330890617248,
-          "initial_trade_EUR": 149.45330890617248
+          "target_value_EUR": 10.73449647139274,
+          "initial_trade_EUR": 10.73449647139274
         },
         {
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": -0.0,
-          "change_units": -0.018993,
+          "target_units": 0.018993,
+          "change_units": 0.0,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -10.075817347646362
-        },
-        {
-          "asset": "US_GE",
-          "name": "GENERAL ELECTRIC CO",
-          "held_units": 0.0,
-          "target_units": 1.09753,
-          "change_units": 1.09753,
-          "model_price_EUR": 306.1297610230672,
-          "target_value_EUR": 335.98659661564693,
-          "initial_trade_EUR": 335.98659661564693
+          "target_value_EUR": 10.075817347646362,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": -0.0,
-          "change_units": -0.186551,
+          "target_units": 0.186551,
+          "change_units": 0.0,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -49.40639691670503
-        },
-        {
-          "asset": "US_MU",
-          "name": "MICRON TECHNOLOGY INC",
-          "held_units": 0.0,
-          "target_units": 0.303201,
-          "change_units": 0.303201,
-          "model_price_EUR": 624.1325311709043,
-          "target_value_EUR": 189.23760758354933,
-          "initial_trade_EUR": 189.23760758354933
+          "target_value_EUR": 49.40639691670503,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 2.062635,
-          "change_units": -1.6074929999999998,
+          "target_units": 3.581009,
+          "change_units": -0.08911900000000017,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 248.44641728351593,
-          "initial_trade_EUR": -193.62411510438386
+          "target_value_EUR": 431.3360610626824,
+          "initial_trade_EUR": -10.734471325217353
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": -0.0,
-          "change_units": -5.883,
+          "target_units": 5.883,
+          "change_units": 0.0,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -156.59121992529893
+          "target_value_EUR": 156.59121992529893,
+          "initial_trade_EUR": 0.0
         }
       ],
-      "original_objective": 6.108674899396585e-06,
+      "original_objective": 1.2732618372447365e-05,
       "objective_direction": "minimise",
       "model_netSD": null,
       "scope": "Model/context score, not a common realised performance ranking",
@@ -3637,10 +3639,10 @@
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": -0.0,
+          "target_units": 0.0,
           "change_units": -5.883,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": -0.0,
+          "target_value_EUR": 0.0,
           "initial_trade_EUR": -156.59121992529893
         },
         {
@@ -3675,41 +3677,71 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 52.0,
-          "change_units": -98.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 88.39999999999999,
-          "initial_trade_EUR": -166.6
+          "target_value_EUR": 255.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "APG1L",
           "name": "Apranga",
           "held_units": 200.0,
-          "target_units": 272.0,
-          "change_units": 72.0,
+          "target_units": 200.0,
+          "change_units": 0.0,
           "model_price_EUR": 3.91,
-          "target_value_EUR": 1063.52,
-          "initial_trade_EUR": 281.52
+          "target_value_EUR": 782.0,
+          "initial_trade_EUR": 0.0
+        },
+        {
+          "asset": "BERCM",
+          "name": "Bercman Technologies",
+          "held_units": 0.0,
+          "target_units": 272.0,
+          "change_units": 272.0,
+          "model_price_EUR": 0.42,
+          "target_value_EUR": 114.24,
+          "initial_trade_EUR": 114.24
+        },
+        {
+          "asset": "EFT1T",
+          "name": "EfTEN Real Estate Fund",
+          "held_units": 0.0,
+          "target_units": 3.0,
+          "change_units": 3.0,
+          "model_price_EUR": 19.4,
+          "target_value_EUR": 58.199999999999996,
+          "initial_trade_EUR": 58.199999999999996
         },
         {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": -0.0,
-          "change_units": -543.0,
+          "target_units": 547.0,
+          "change_units": 4.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -513.678
+          "target_value_EUR": 517.462,
+          "initial_trade_EUR": 3.784
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": -0.0,
-          "change_units": -100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -497.0
+          "target_value_EUR": 497.0,
+          "initial_trade_EUR": 0.0
+        },
+        {
+          "asset": "IDX1R",
+          "name": "INDEXO",
+          "held_units": 0.0,
+          "target_units": 102.0,
+          "change_units": 102.0,
+          "model_price_EUR": 2.63,
+          "target_value_EUR": 268.26,
+          "initial_trade_EUR": 268.26
         },
         {
           "asset": "KNE1L",
@@ -3735,184 +3767,164 @@
           "asset": "PKG1T",
           "name": "Pro Kapital Grupp",
           "held_units": 0.0,
-          "target_units": 412.0,
-          "change_units": 412.0,
+          "target_units": 543.0,
+          "change_units": 543.0,
           "model_price_EUR": 0.52,
-          "target_value_EUR": 214.24,
-          "initial_trade_EUR": 214.24
+          "target_value_EUR": 282.36,
+          "initial_trade_EUR": 282.36
         },
         {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": -0.0,
-          "change_units": -700.0,
+          "target_units": 700.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -574.6999999999999
+          "target_value_EUR": 574.6999999999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": -0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -651.0
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": -0.0,
-          "change_units": -100.0,
+          "target_units": 81.0,
+          "change_units": -19.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -1639.9999999999998
+          "target_value_EUR": 1328.3999999999999,
+          "initial_trade_EUR": -311.59999999999997
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": 792.0,
-          "change_units": -208.0,
+          "target_units": 311.0,
+          "change_units": -689.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": 476.784,
-          "initial_trade_EUR": -125.216
+          "target_value_EUR": 187.22199999999998,
+          "initial_trade_EUR": -414.77799999999996
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": -0.0,
-          "change_units": -288.0,
+          "target_units": 288.0,
+          "change_units": 0.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -2560.32
+          "target_value_EUR": 2560.32,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": -0.0,
-          "change_units": -330.0,
+          "target_units": 330.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 406.56,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 107.0,
-          "change_units": -33.0,
+          "target_units": 140.0,
+          "change_units": 0.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 1642.45,
-          "initial_trade_EUR": -506.55
+          "target_value_EUR": 2149.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": -0.0,
-          "change_units": -2.6129,
+          "target_units": 2.6138,
+          "change_units": 0.0009000000000001229,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -51.22355288999999
+          "target_value_EUR": 51.24119657999999,
+          "initial_trade_EUR": 0.017643690000002408
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": -0.0,
-          "change_units": -15.4759,
+          "target_units": 15.4559,
+          "change_units": -0.019999999999999574,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -374.16392948
-        },
-        {
-          "asset": "US_AMAT",
-          "name": "Applied Materials, Inc.",
-          "held_units": 0.0,
-          "target_units": 0.003631,
-          "change_units": 0.003631,
-          "model_price_EUR": 287.21582840183504,
-          "target_value_EUR": 1.042880672927063,
-          "initial_trade_EUR": 1.042880672927063
+          "target_value_EUR": 373.68038548,
+          "initial_trade_EUR": -0.48354399999998965
         },
         {
           "asset": "US_AMD",
           "name": "ADVANCED MICRO DEVICES INC",
           "held_units": 0.0,
-          "target_units": 0.002632,
-          "change_units": 0.002632,
+          "target_units": 0.232132,
+          "change_units": 0.232132,
           "model_price_EUR": 394.5605176635124,
-          "target_value_EUR": 1.0384832824903647,
-          "initial_trade_EUR": 1.0384832824903647
+          "target_value_EUR": 91.59012208626648,
+          "initial_trade_EUR": 91.59012208626648
         },
         {
           "asset": "US_APP",
           "name": "AppLovin Corporation",
           "held_units": 0.0,
-          "target_units": 1.397206,
-          "change_units": 1.397206,
+          "target_units": 0.507022,
+          "change_units": 0.507022,
           "model_price_EUR": 358.06719608368326,
-          "target_value_EUR": 500.29363477129874,
-          "initial_trade_EUR": 500.29363477129874
+          "target_value_EUR": 181.54794589274124,
+          "initial_trade_EUR": 181.54794589274124
         },
         {
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": -0.0,
-          "change_units": -0.018993,
+          "target_units": 0.018993,
+          "change_units": 0.0,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -10.075817347646362
+          "target_value_EUR": 10.075817347646362,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.033578,
-          "change_units": -0.152973,
+          "target_units": 0.186551,
+          "change_units": 0.0,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 8.892838932351589,
-          "initial_trade_EUR": -40.51355798435343
-        },
-        {
-          "asset": "US_LRCX",
-          "name": "Lam Research Corporation",
-          "held_units": 0.0,
-          "target_units": 0.010639,
-          "change_units": 0.010639,
-          "model_price_EUR": 175.26000751858749,
-          "target_value_EUR": 1.8645912199902521,
-          "initial_trade_EUR": 1.8645912199902521
+          "target_value_EUR": 49.40639691670503,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.403659,
-          "change_units": -0.26646899999999984,
+          "target_units": 1.986266,
+          "change_units": -1.683862,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 409.9740788868581,
-          "initial_trade_EUR": -32.09645350104171
+          "target_value_EUR": 239.24769601604746,
+          "initial_trade_EUR": -202.82283637185233
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 1e-06,
-          "change_units": -5.882999,
+          "target_units": 3.241387,
+          "change_units": -2.641613,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 2.6617579453560925e-05,
-          "initial_trade_EUR": -156.59119330771946
+          "target_value_EUR": 86.27787601223949,
+          "initial_trade_EUR": -70.31334391305944
         }
       ],
-      "original_objective": 0.009117838903816044,
+      "original_objective": 0.016717036939754334,
       "objective_direction": "minimise",
       "model_netSD": null,
       "scope": "Model/context score, not a common realised performance ranking",
@@ -4211,11 +4223,11 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": -0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -255.0
+          "target_value_EUR": 255.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "APG1L",
@@ -4228,24 +4240,34 @@
           "initial_trade_EUR": 0.0
         },
         {
+          "asset": "EFT1T",
+          "name": "EfTEN Real Estate Fund",
+          "held_units": 0.0,
+          "target_units": 25.0,
+          "change_units": 25.0,
+          "model_price_EUR": 19.4,
+          "target_value_EUR": 484.99999999999994,
+          "initial_trade_EUR": 484.99999999999994
+        },
+        {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 170.0,
-          "change_units": -373.0,
+          "target_units": 543.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 160.82,
-          "initial_trade_EUR": -352.858
+          "target_value_EUR": 513.678,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": -0.0,
-          "change_units": -100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -497.0
+          "target_value_EUR": 497.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "KNE1L",
@@ -4261,11 +4283,11 @@
           "asset": "MODE",
           "name": "Modera",
           "held_units": 0.0,
-          "target_units": 14.0,
-          "change_units": 14.0,
+          "target_units": 7.0,
+          "change_units": 7.0,
           "model_price_EUR": 4.88,
-          "target_value_EUR": 68.32,
-          "initial_trade_EUR": 68.32
+          "target_value_EUR": 34.16,
+          "initial_trade_EUR": 34.16
         },
         {
           "asset": "MRK1T",
@@ -4281,194 +4303,164 @@
           "asset": "PKG1T",
           "name": "Pro Kapital Grupp",
           "held_units": 0.0,
-          "target_units": 289.0,
-          "change_units": 289.0,
+          "target_units": 537.0,
+          "change_units": 537.0,
           "model_price_EUR": 0.52,
-          "target_value_EUR": 150.28,
-          "initial_trade_EUR": 150.28
+          "target_value_EUR": 279.24,
+          "initial_trade_EUR": 279.24
         },
         {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 45.0,
-          "change_units": -655.0,
+          "target_units": 700.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 36.945,
-          "initial_trade_EUR": -537.755
+          "target_value_EUR": 574.6999999999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": -0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -651.0
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": 10.0,
-          "change_units": -90.0,
+          "target_units": 66.0,
+          "change_units": -34.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": 164.0,
-          "initial_trade_EUR": -1475.9999999999998
+          "target_value_EUR": 1082.3999999999999,
+          "initial_trade_EUR": -557.5999999999999
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": 490.0,
-          "change_units": -510.0,
+          "target_units": 576.0,
+          "change_units": -424.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": 294.98,
-          "initial_trade_EUR": -307.02
+          "target_value_EUR": 346.752,
+          "initial_trade_EUR": -255.248
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": -0.0,
-          "change_units": -288.0,
+          "target_units": 270.0,
+          "change_units": -18.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -2560.32
+          "target_value_EUR": 2400.3,
+          "initial_trade_EUR": -160.02
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": 0.0,
-          "change_units": -330.0,
+          "target_units": 330.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 406.56,
+          "initial_trade_EUR": 0.0
+        },
+        {
+          "asset": "TVE1T",
+          "name": "Tallinna Vesi",
+          "held_units": 0.0,
+          "target_units": 16.0,
+          "change_units": 16.0,
+          "model_price_EUR": 10.9,
+          "target_value_EUR": 174.4,
+          "initial_trade_EUR": 174.4
         },
         {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 114.0,
-          "change_units": -26.0,
+          "target_units": 140.0,
+          "change_units": 0.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 1749.8999999999999,
-          "initial_trade_EUR": -399.09999999999997
-        },
-        {
-          "asset": "SE0013876968",
-          "name": "Swedbank Robur Access Asien C",
-          "held_units": 0.0,
-          "target_units": 22.968,
-          "change_units": 22.968,
-          "model_price_EUR": 13.0765,
-          "target_value_EUR": 300.341052,
-          "initial_trade_EUR": 300.341052
+          "target_value_EUR": 2149.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 2.6131,
-          "change_units": 0.00020000000000042206,
+          "target_units": 2.6202,
+          "change_units": 0.007300000000000306,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 51.22747371,
-          "initial_trade_EUR": 0.003920820000008274
+          "target_value_EUR": 51.36666282,
+          "initial_trade_EUR": 0.143109930000006
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 2.7548,
-          "change_units": -12.7211,
+          "target_units": 15.4728,
+          "change_units": -0.0030999999999998806,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 66.60335056,
-          "initial_trade_EUR": -307.56057892
+          "target_value_EUR": 374.08898015999995,
+          "initial_trade_EUR": -0.07494931999999711
         },
         {
           "asset": "US_APP",
           "name": "AppLovin Corporation",
           "held_units": 0.0,
-          "target_units": 0.722838,
-          "change_units": 0.722838,
+          "target_units": 0.075563,
+          "change_units": 0.075563,
           "model_price_EUR": 358.06719608368326,
-          "target_value_EUR": 258.8245758827374,
-          "initial_trade_EUR": 258.8245758827374
+          "target_value_EUR": 27.05663153767136,
+          "initial_trade_EUR": 27.05663153767136
         },
         {
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": -0.0,
-          "change_units": -0.018993,
+          "target_units": 0.018993,
+          "change_units": 0.0,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -10.075817347646362
-        },
-        {
-          "asset": "US_GE",
-          "name": "GENERAL ELECTRIC CO",
-          "held_units": 0.0,
-          "target_units": 0.133854,
-          "change_units": 0.133854,
-          "model_price_EUR": 306.1297610230672,
-          "target_value_EUR": 40.97669303198164,
-          "initial_trade_EUR": 40.97669303198164
+          "target_value_EUR": 10.075817347646362,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.0,
-          "change_units": -0.186551,
+          "target_units": 0.186551,
+          "change_units": 0.0,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -49.40639691670503
-        },
-        {
-          "asset": "US_LLY",
-          "name": "ELI LILLY & Co",
-          "held_units": 0.0,
-          "target_units": 0.01968,
-          "change_units": 0.01968,
-          "model_price_EUR": 1314.312011044639,
-          "target_value_EUR": 25.86566037735849,
-          "initial_trade_EUR": 25.86566037735849
-        },
-        {
-          "asset": "US_MU",
-          "name": "MICRON TECHNOLOGY INC",
-          "held_units": 0.0,
-          "target_units": 0.19233,
-          "change_units": 0.19233,
-          "model_price_EUR": 624.1325311709043,
-          "target_value_EUR": 120.03940972010001,
-          "initial_trade_EUR": 120.03940972010001
+          "target_value_EUR": 49.40639691670503,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.963584,
-          "change_units": 0.29345599999999994,
+          "target_units": 3.670128,
+          "change_units": 0.0,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 477.41759661901744,
-          "initial_trade_EUR": 35.347064231117685
+          "target_value_EUR": 442.0705323878998,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": -0.0,
-          "change_units": -5.883,
+          "target_units": 4.866506,
+          "change_units": -1.0164939999999998,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -156.59121992529893
+          "target_value_EUR": 129.53461011623097,
+          "initial_trade_EUR": -27.056609809067954
         }
       ],
-      "original_objective": 0.005976598629531781,
+      "original_objective": 0.009666169820161174,
       "objective_direction": "minimise",
       "model_netSD": null,
       "scope": "Model/context score, not a common realised performance ranking",
@@ -4719,10 +4711,10 @@
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": -0.0,
+          "target_units": 0.0,
           "change_units": -3.670128,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": -0.0,
+          "target_value_EUR": 0.0,
           "initial_trade_EUR": -442.0705323878998
         },
         {
@@ -4767,51 +4759,51 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -255.0
+          "target_value_EUR": 255.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "APG1L",
           "name": "Apranga",
           "held_units": 200.0,
-          "target_units": 316.0,
-          "change_units": 116.0,
+          "target_units": 208.0,
+          "change_units": 8.0,
           "model_price_EUR": 3.91,
-          "target_value_EUR": 1235.56,
-          "initial_trade_EUR": 453.56
+          "target_value_EUR": 813.28,
+          "initial_trade_EUR": 31.28
         },
         {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": -0.0,
-          "change_units": -543.0,
+          "target_units": 543.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -513.678
+          "target_value_EUR": 513.678,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": -0.0,
-          "change_units": -100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -497.0
+          "target_value_EUR": 497.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 972.0,
-          "change_units": -28.0,
+          "target_units": 1024.0,
+          "change_units": 24.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 439.344,
-          "initial_trade_EUR": -12.656
+          "target_value_EUR": 462.848,
+          "initial_trade_EUR": 10.848
         },
         {
           "asset": "MRK1T",
@@ -4824,154 +4816,154 @@
           "initial_trade_EUR": 0.0
         },
         {
+          "asset": "NCN1T",
+          "name": "Nordecon",
+          "held_units": 0.0,
+          "target_units": 256.0,
+          "change_units": 256.0,
+          "model_price_EUR": 0.54,
+          "target_value_EUR": 138.24,
+          "initial_trade_EUR": 138.24
+        },
+        {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 256.0,
-          "change_units": -444.0,
+          "target_units": 808.0,
+          "change_units": 108.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 210.176,
-          "initial_trade_EUR": -364.524
+          "target_value_EUR": 663.3679999999999,
+          "initial_trade_EUR": 88.66799999999999
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": -0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -651.0
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": -0.0,
-          "change_units": -100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -1639.9999999999998
+          "target_value_EUR": 1639.9999999999998,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": -0.0,
-          "change_units": -1000.0,
+          "target_units": 1056.0,
+          "change_units": 56.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -602.0
+          "target_value_EUR": 635.712,
+          "initial_trade_EUR": 33.711999999999996
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": -0.0,
-          "change_units": -288.0,
+          "target_units": 280.0,
+          "change_units": -8.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -2560.32
+          "target_value_EUR": 2489.2000000000003,
+          "initial_trade_EUR": -71.12
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": 0.0,
-          "change_units": -330.0,
+          "target_units": 512.0,
+          "change_units": 182.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 630.784,
+          "initial_trade_EUR": 224.224
         },
         {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 103.0,
-          "change_units": -37.0,
+          "target_units": 135.0,
+          "change_units": -5.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 1581.05,
-          "initial_trade_EUR": -567.9499999999999
+          "target_value_EUR": 2072.25,
+          "initial_trade_EUR": -76.75
         },
         {
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": -0.0,
-          "change_units": -2.6129,
+          "target_units": 2.4576,
+          "change_units": -0.1553,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -51.22355288999999
+          "target_value_EUR": 48.179036159999995,
+          "initial_trade_EUR": -3.04451673
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": -0.0,
+          "target_units": 0.0,
           "change_units": -15.4759,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": -0.0,
+          "target_value_EUR": 0.0,
           "initial_trade_EUR": -374.16392948
-        },
-        {
-          "asset": "US_APP",
-          "name": "AppLovin Corporation",
-          "held_units": 0.0,
-          "target_units": 1.519874,
-          "change_units": 1.519874,
-          "model_price_EUR": 358.06719608368326,
-          "target_value_EUR": 544.217021580492,
-          "initial_trade_EUR": 544.217021580492
         },
         {
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": -0.0,
+          "target_units": 0.0,
           "change_units": -0.018993,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": -0.0,
+          "target_value_EUR": 0.0,
           "initial_trade_EUR": -10.075817347646362
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": -0.0,
+          "target_units": 0.0,
           "change_units": -0.186551,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": -0.0,
+          "target_value_EUR": 0.0,
           "initial_trade_EUR": -49.40639691670503
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.145732,
-          "change_units": -0.5243959999999999,
+          "target_units": 7.340032,
+          "change_units": 3.669904,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 378.90651769901564,
-          "initial_trade_EUR": -63.16401468888416
+          "target_value_EUR": 884.1140837551771,
+          "initial_trade_EUR": 442.04355136727736
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": -0.0,
-          "change_units": -5.883,
+          "target_units": 0.026752,
+          "change_units": -5.856248,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -156.59121992529893
+          "target_value_EUR": 0.7120734855416619,
+          "initial_trade_EUR": -155.87914643975725
         }
       ],
-      "original_objective": 0.9694683040683686,
+      "original_objective": 0.795902173267002,
       "objective_direction": "maximise",
-      "model_netSD": 0.986784140969163,
+      "model_netSD": 0.8325991189427313,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.03053169593163141,
+        "original_gap_absolute": 0.20409782673299803,
         "global_optimality_proved": false
       }
     },
@@ -5006,11 +4998,11 @@
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 1024.0,
-          "change_units": 481.0,
+          "target_units": 544.0,
+          "change_units": 1.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 968.704,
-          "initial_trade_EUR": 455.02599999999995
+          "target_value_EUR": 514.624,
+          "initial_trade_EUR": 0.946
         },
         {
           "asset": "HAE1T",
@@ -5136,51 +5128,61 @@
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -0.018993,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -10.075817347646362
+        },
+        {
+          "asset": "US_DUK",
+          "name": "Duke Energy CORP",
+          "held_units": 0.0,
+          "target_units": 2.097152,
+          "change_units": 2.097152,
+          "model_price_EUR": 121.57385765107284,
+          "target_value_EUR": 254.9588587206627,
+          "initial_trade_EUR": 254.9588587206627
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -0.186551,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -49.40639691670503
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 4.194304,
-          "change_units": 0.5241759999999998,
+          "target_units": 4.33385,
+          "change_units": 0.6637219999999999,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 505.2080478601012,
-          "initial_trade_EUR": 63.137515472201414
+          "target_value_EUR": 522.016501001954,
+          "initial_trade_EUR": 79.94596861405422
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -5.883,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -156.59121992529893
         }
       ],
-      "original_objective": 0.816913345416989,
+      "original_objective": 0.8199088317560759,
       "objective_direction": "maximise",
-      "model_netSD": 0.8414096916299559,
+      "model_netSD": 0.8458149779735683,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.183086654583011,
+        "original_gap_absolute": 0.18009116824392413,
         "global_optimality_proved": false
       }
     },
@@ -5195,41 +5197,61 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 0.0,
-          "change_units": -150.0,
+          "target_units": 164.0,
+          "change_units": 14.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -255.0
+          "target_value_EUR": 278.8,
+          "initial_trade_EUR": 23.8
         },
         {
           "asset": "APG1L",
           "name": "Apranga",
           "held_units": 200.0,
-          "target_units": 264.0,
-          "change_units": 64.0,
+          "target_units": 152.0,
+          "change_units": -48.0,
           "model_price_EUR": 3.91,
-          "target_value_EUR": 1032.24,
-          "initial_trade_EUR": 250.24
+          "target_value_EUR": 594.32,
+          "initial_trade_EUR": -187.68
+        },
+        {
+          "asset": "ARC1T",
+          "name": "Arco Vara",
+          "held_units": 0.0,
+          "target_units": 1.0,
+          "change_units": 1.0,
+          "model_price_EUR": 0.93,
+          "target_value_EUR": 0.93,
+          "initial_trade_EUR": 0.93
+        },
+        {
+          "asset": "DGR1R",
+          "name": "DelfinGroup",
+          "held_units": 0.0,
+          "target_units": 66.0,
+          "change_units": 66.0,
+          "model_price_EUR": 1.905,
+          "target_value_EUR": 125.73,
+          "initial_trade_EUR": 125.73
         },
         {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 0.0,
-          "change_units": -543.0,
+          "target_units": 557.0,
+          "change_units": 14.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -513.678
+          "target_value_EUR": 526.922,
+          "initial_trade_EUR": 13.244
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": 0.0,
-          "change_units": -100.0,
+          "target_units": 96.0,
+          "change_units": -4.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -497.0
+          "target_value_EUR": 477.12,
+          "initial_trade_EUR": -19.88
         },
         {
           "asset": "IGN1L",
@@ -5245,121 +5267,111 @@
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 832.0,
-          "change_units": -168.0,
+          "target_units": 1021.0,
+          "change_units": 21.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 376.064,
-          "initial_trade_EUR": -75.936
+          "target_value_EUR": 461.492,
+          "initial_trade_EUR": 9.492
         },
         {
           "asset": "MRK1T",
           "name": "Merko Ehitus",
           "held_units": 36.0,
-          "target_units": 37.0,
-          "change_units": 1.0,
+          "target_units": 36.0,
+          "change_units": 0.0,
           "model_price_EUR": 25.25,
-          "target_value_EUR": 934.25,
-          "initial_trade_EUR": 25.25
+          "target_value_EUR": 909.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 144.0,
-          "change_units": -556.0,
+          "target_units": 764.0,
+          "change_units": 64.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 118.22399999999999,
-          "initial_trade_EUR": -456.476
+          "target_value_EUR": 627.2439999999999,
+          "initial_trade_EUR": 52.544
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": 0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -651.0
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": 0.0,
-          "change_units": -100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -1639.9999999999998
+          "target_value_EUR": 1639.9999999999998,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": 0.0,
-          "change_units": -1000.0,
+          "target_units": 974.0,
+          "change_units": -26.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -602.0
+          "target_value_EUR": 586.348,
+          "initial_trade_EUR": -15.652
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": 96.0,
-          "change_units": -192.0,
+          "target_units": 305.0,
+          "change_units": 17.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": 853.44,
-          "initial_trade_EUR": -1706.88
+          "target_value_EUR": 2711.4500000000003,
+          "initial_trade_EUR": 151.13
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": 0.0,
-          "change_units": -330.0,
+          "target_units": 330.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 406.56,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 123.0,
-          "change_units": -17.0,
+          "target_units": 143.0,
+          "change_units": 3.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 1888.05,
-          "initial_trade_EUR": -260.95
+          "target_value_EUR": 2195.0499999999997,
+          "initial_trade_EUR": 46.05
         },
         {
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 0.0,
-          "change_units": -2.6129,
+          "target_units": 2.4785,
+          "change_units": -0.13439999999999985,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -51.22355288999999
+          "target_value_EUR": 48.58876185,
+          "initial_trade_EUR": -2.634791039999997
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 0.1235,
-          "change_units": -15.3524,
+          "target_units": 0.0352,
+          "change_units": -15.4407,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 2.9858841999999997,
-          "initial_trade_EUR": -371.17804528
-        },
-        {
-          "asset": "US_APP",
-          "name": "AppLovin Corporation",
-          "held_units": 0.0,
-          "target_units": 1.16852,
-          "change_units": 1.16852,
-          "model_price_EUR": 358.06719608368326,
-          "target_value_EUR": 418.40867996770555,
-          "initial_trade_EUR": 418.40867996770555
+          "target_value_EUR": 0.85103744,
+          "initial_trade_EUR": -373.31289203999995
         },
         {
           "asset": "US_BRK_B",
@@ -5382,24 +5394,14 @@
           "initial_trade_EUR": -49.40639691670503
         },
         {
-          "asset": "US_LLY",
-          "name": "ELI LILLY & Co",
-          "held_units": 0.0,
-          "target_units": 0.097728,
-          "change_units": 0.097728,
-          "model_price_EUR": 1314.312011044639,
-          "target_value_EUR": 128.44508421537046,
-          "initial_trade_EUR": 128.44508421537046
-        },
-        {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.112449,
-          "change_units": -0.5576790000000003,
+          "target_units": 6.913875,
+          "change_units": 3.243747,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 374.89754756787397,
-          "initial_trade_EUR": -67.1729848200258
+          "target_value_EUR": 832.7830533739942,
+          "initial_trade_EUR": 390.71252098609443
         },
         {
           "asset": "US_PFE",
@@ -5412,14 +5414,14 @@
           "initial_trade_EUR": -156.59121992529893
         }
       ],
-      "original_objective": 0.9482280243836113,
+      "original_objective": 0.7899083656560075,
       "objective_direction": "maximise",
-      "model_netSD": 0.9779735682819384,
+      "model_netSD": 0.8325991189427313,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.05177197561638869,
+        "original_gap_absolute": 0.21009163434399247,
         "global_optimality_proved": false
       }
     },
@@ -5474,11 +5476,11 @@
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 1889.0,
-          "change_units": 889.0,
+          "target_units": 2025.0,
+          "change_units": 1025.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 853.828,
-          "initial_trade_EUR": 401.82800000000003
+          "target_value_EUR": 915.3000000000001,
+          "initial_trade_EUR": 463.3
         },
         {
           "asset": "MRK1T",
@@ -5494,11 +5496,11 @@
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 1280.0,
-          "change_units": 580.0,
+          "target_units": 1024.0,
+          "change_units": 324.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 1050.8799999999999,
-          "initial_trade_EUR": 476.17999999999995
+          "target_value_EUR": 840.704,
+          "initial_trade_EUR": 266.00399999999996
         },
         {
           "asset": "RSU1L",
@@ -5544,11 +5546,11 @@
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": 360.0,
-          "change_units": 30.0,
+          "target_units": 608.0,
+          "change_units": 278.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": 443.52,
-          "initial_trade_EUR": 36.96
+          "target_value_EUR": 749.056,
+          "initial_trade_EUR": 342.496
         },
         {
           "asset": "VLP1L",
@@ -5564,21 +5566,21 @@
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 2.6256,
-          "change_units": 0.012700000000000156,
+          "target_units": 2.6129,
+          "change_units": 0.0,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 51.472524959999994,
-          "initial_trade_EUR": 0.24897207000000304
+          "target_value_EUR": 51.22355288999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 15.5264,
-          "change_units": 0.05050000000000132,
+          "target_units": 15.4784,
+          "change_units": 0.002500000000001279,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 375.38487808,
-          "initial_trade_EUR": 1.2209486000000318
+          "target_value_EUR": 374.22437248,
+          "initial_trade_EUR": 0.06044300000003092
         },
         {
           "asset": "US_BRK_B",
@@ -5604,11 +5606,11 @@
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 5.255552,
-          "change_units": 1.5854239999999997,
+          "target_units": 5.576518,
+          "change_units": 1.90639,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 633.0364147060515,
-          "initial_trade_EUR": 190.9658823181517
+          "target_value_EUR": 671.6970855323591,
+          "initial_trade_EUR": 229.62655314445934
         },
         {
           "asset": "US_PFE",
@@ -5621,14 +5623,14 @@
           "initial_trade_EUR": -156.59121992529893
         }
       ],
-      "original_objective": 0.81228843882583,
+      "original_objective": 0.8121101650652858,
       "objective_direction": "maximise",
       "model_netSD": 0.8370044052863436,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.18771156117416998,
+        "original_gap_absolute": 0.18788983493471423,
         "global_optimality_proved": false
       }
     },
@@ -5643,51 +5645,91 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 132.0,
-          "change_units": -18.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 224.4,
-          "initial_trade_EUR": -30.599999999999998
+          "target_value_EUR": 255.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "APG1L",
           "name": "Apranga",
           "held_units": 200.0,
-          "target_units": 298.0,
-          "change_units": 98.0,
+          "target_units": 191.0,
+          "change_units": -9.0,
           "model_price_EUR": 3.91,
-          "target_value_EUR": 1165.18,
-          "initial_trade_EUR": 383.18
+          "target_value_EUR": 746.8100000000001,
+          "initial_trade_EUR": -35.19
+        },
+        {
+          "asset": "BERCM",
+          "name": "Bercman Technologies",
+          "held_units": 0.0,
+          "target_units": 6.0,
+          "change_units": 6.0,
+          "model_price_EUR": 0.42,
+          "target_value_EUR": 2.52,
+          "initial_trade_EUR": 2.52
+        },
+        {
+          "asset": "DGR1R",
+          "name": "DelfinGroup",
+          "held_units": 0.0,
+          "target_units": 3.0,
+          "change_units": 3.0,
+          "model_price_EUR": 1.905,
+          "target_value_EUR": 5.715,
+          "initial_trade_EUR": 5.715
         },
         {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 460.0,
-          "change_units": -83.0,
+          "target_units": 543.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 435.15999999999997,
-          "initial_trade_EUR": -78.518
+          "target_value_EUR": 513.678,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": 0.0,
-          "change_units": -100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -497.0
+          "target_value_EUR": 497.0,
+          "initial_trade_EUR": 0.0
+        },
+        {
+          "asset": "IGN1L",
+          "name": "Ignitis grupė",
+          "held_units": 0.0,
+          "target_units": 3.0,
+          "change_units": 3.0,
+          "model_price_EUR": 22.2,
+          "target_value_EUR": 66.6,
+          "initial_trade_EUR": 66.6
         },
         {
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 1003.0,
-          "change_units": 3.0,
+          "target_units": 1675.0,
+          "change_units": 675.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 453.356,
-          "initial_trade_EUR": 1.356
+          "target_value_EUR": 757.1,
+          "initial_trade_EUR": 305.1
+        },
+        {
+          "asset": "MODE",
+          "name": "Modera",
+          "held_units": 0.0,
+          "target_units": 3.0,
+          "change_units": 3.0,
+          "model_price_EUR": 4.88,
+          "target_value_EUR": 14.64,
+          "initial_trade_EUR": 14.64
         },
         {
           "asset": "MRK1T",
@@ -5703,71 +5745,71 @@
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 701.0,
-          "change_units": 1.0,
+          "target_units": 1024.0,
+          "change_units": 324.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 575.521,
-          "initial_trade_EUR": 0.821
+          "target_value_EUR": 840.704,
+          "initial_trade_EUR": 266.00399999999996
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": 38.0,
-          "change_units": -112.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": 164.92,
-          "initial_trade_EUR": -486.08
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": 3.0,
-          "change_units": -97.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": 49.199999999999996,
-          "initial_trade_EUR": -1590.8
+          "target_value_EUR": 1639.9999999999998,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": 177.0,
-          "change_units": -823.0,
+          "target_units": 1023.0,
+          "change_units": 23.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": 106.554,
-          "initial_trade_EUR": -495.44599999999997
+          "target_value_EUR": 615.846,
+          "initial_trade_EUR": 13.846
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": 0.0,
-          "change_units": -288.0,
+          "target_units": 233.0,
+          "change_units": -55.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -2560.32
+          "target_value_EUR": 2071.3700000000003,
+          "initial_trade_EUR": -488.95000000000005
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": 0.0,
-          "change_units": -330.0,
+          "target_units": 330.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 406.56,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 97.0,
-          "change_units": -43.0,
+          "target_units": 140.0,
+          "change_units": 0.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 1488.95,
-          "initial_trade_EUR": -660.05
+          "target_value_EUR": 2149.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261756",
@@ -5783,21 +5825,11 @@
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 3.4964,
-          "change_units": -11.9795,
+          "target_units": 13.1074,
+          "change_units": -2.368499999999999,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 84.53316208,
-          "initial_trade_EUR": -289.63076739999997
-        },
-        {
-          "asset": "US_APP",
-          "name": "AppLovin Corporation",
-          "held_units": 0.0,
-          "target_units": 0.4323789999999999,
-          "change_units": 0.4323789999999999,
-          "model_price_EUR": 358.06719608368326,
-          "target_value_EUR": 154.82073617546683,
-          "initial_trade_EUR": 154.82073617546683
+          "target_value_EUR": 316.90023128,
+          "initial_trade_EUR": -57.26369819999998
         },
         {
           "asset": "US_BRK_B",
@@ -5810,44 +5842,34 @@
           "initial_trade_EUR": -10.075817347646362
         },
         {
-          "asset": "US_GE",
-          "name": "GENERAL ELECTRIC CO",
-          "held_units": 0.0,
-          "target_units": 0.983356,
-          "change_units": 0.983356,
-          "model_price_EUR": 306.1297610230672,
-          "target_value_EUR": 301.0345372805993,
-          "initial_trade_EUR": 301.0345372805993
-        },
-        {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -0.186551,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -49.40639691670503
         },
         {
-          "asset": "US_MU",
-          "name": "MICRON TECHNOLOGY INC",
+          "asset": "US_NFLX",
+          "name": "NETFLIX INC",
           "held_units": 0.0,
-          "target_units": 0.2258919999999999,
-          "change_units": 0.2258919999999999,
-          "model_price_EUR": 624.1325311709043,
-          "target_value_EUR": 140.98654573125785,
-          "initial_trade_EUR": 140.98654573125785
+          "target_units": 4.207872,
+          "change_units": 4.207872,
+          "model_price_EUR": 54.284399026448526,
+          "target_value_EUR": 228.42180270022,
+          "initial_trade_EUR": 228.42180270022
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 2.638644,
-          "change_units": -1.0314839999999998,
+          "target_units": 3.661824,
+          "change_units": -0.008303999999999867,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 317.82726865715244,
-          "initial_trade_EUR": -124.24326373074736
+          "target_value_EUR": 441.0703074091118,
+          "initial_trade_EUR": -1.0002249787879498
         },
         {
           "asset": "US_PFE",
@@ -5860,14 +5882,14 @@
           "initial_trade_EUR": -156.59121992529893
         }
       ],
-      "original_objective": 0.986784140969163,
+      "original_objective": 0.8370044052863436,
       "objective_direction": "maximise",
-      "model_netSD": 0.986784140969163,
+      "model_netSD": 0.8370044052863436,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.013215859030836996,
+        "original_gap_absolute": 0.16299559471365643,
         "global_optimality_proved": false
       }
     },
@@ -5912,11 +5934,11 @@
           "asset": "DGR1R",
           "name": "DelfinGroup",
           "held_units": 0.0,
-          "target_units": 25.0,
-          "change_units": 25.0,
+          "target_units": 1.0,
+          "change_units": 1.0,
           "model_price_EUR": 1.905,
-          "target_value_EUR": 47.625,
-          "initial_trade_EUR": 47.625
+          "target_value_EUR": 1.905,
+          "initial_trade_EUR": 1.905
         },
         {
           "asset": "EFT1T",
@@ -5947,6 +5969,16 @@
           "model_price_EUR": 4.97,
           "target_value_EUR": 497.0,
           "initial_trade_EUR": 0.0
+        },
+        {
+          "asset": "IGN1L",
+          "name": "Ignitis grupė",
+          "held_units": 0.0,
+          "target_units": 2.0,
+          "change_units": 2.0,
+          "model_price_EUR": 22.2,
+          "target_value_EUR": 44.4,
+          "initial_trade_EUR": 44.4
         },
         {
           "asset": "KNE1L",
@@ -6082,11 +6114,11 @@
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 6.369699,
-          "change_units": 2.6995709999999997,
+          "target_units": 6.369698,
+          "change_units": 2.6995699999999996,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 767.2365182033632,
-          "initial_trade_EUR": 325.16598581546333
+          "target_value_EUR": 767.2363977523781,
+          "initial_trade_EUR": 325.1658653644784
         },
         {
           "asset": "US_PFE",
@@ -6121,41 +6153,71 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 32.0,
-          "change_units": -118.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 54.4,
-          "initial_trade_EUR": -200.6
+          "target_value_EUR": 255.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "APG1L",
           "name": "Apranga",
           "held_units": 200.0,
-          "target_units": 193.0,
-          "change_units": -7.0,
+          "target_units": 164.0,
+          "change_units": -36.0,
           "model_price_EUR": 3.91,
-          "target_value_EUR": 754.63,
-          "initial_trade_EUR": -27.37
+          "target_value_EUR": 641.24,
+          "initial_trade_EUR": -140.76
+        },
+        {
+          "asset": "ARC1T",
+          "name": "Arco Vara",
+          "held_units": 0.0,
+          "target_units": 16.0,
+          "change_units": 16.0,
+          "model_price_EUR": 0.93,
+          "target_value_EUR": 14.88,
+          "initial_trade_EUR": 14.88
+        },
+        {
+          "asset": "BERCM",
+          "name": "Bercman Technologies",
+          "held_units": 0.0,
+          "target_units": 272.0,
+          "change_units": 272.0,
+          "model_price_EUR": 0.42,
+          "target_value_EUR": 114.24,
+          "initial_trade_EUR": 114.24
+        },
+        {
+          "asset": "EWA1L",
+          "name": "East West Agro",
+          "held_units": 0.0,
+          "target_units": 6.0,
+          "change_units": 6.0,
+          "model_price_EUR": 10.5,
+          "target_value_EUR": 63.0,
+          "initial_trade_EUR": 63.0
         },
         {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 169.0,
-          "change_units": -374.0,
+          "target_units": 505.0,
+          "change_units": -38.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 159.874,
-          "initial_trade_EUR": -353.804
+          "target_value_EUR": 477.72999999999996,
+          "initial_trade_EUR": -35.948
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": -0.0,
-          "change_units": -100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -497.0
+          "target_value_EUR": 497.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "KNE1L",
@@ -6166,6 +6228,16 @@
           "model_price_EUR": 0.452,
           "target_value_EUR": 455.616,
           "initial_trade_EUR": 3.616
+        },
+        {
+          "asset": "MODE",
+          "name": "Modera",
+          "held_units": 0.0,
+          "target_units": 2.0,
+          "change_units": 2.0,
+          "model_price_EUR": 4.88,
+          "target_value_EUR": 9.76,
+          "initial_trade_EUR": 9.76
         },
         {
           "asset": "MRK1T",
@@ -6181,71 +6253,71 @@
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 848.0,
-          "change_units": 148.0,
+          "target_units": 704.0,
+          "change_units": 4.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 696.208,
-          "initial_trade_EUR": 121.508
+          "target_value_EUR": 577.9839999999999,
+          "initial_trade_EUR": 3.284
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": 2.0,
-          "change_units": -148.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": 8.68,
-          "initial_trade_EUR": -642.3199999999999
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": 4.0,
-          "change_units": -96.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": 65.6,
-          "initial_trade_EUR": -1574.3999999999999
+          "target_value_EUR": 1639.9999999999998,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": 1008.0,
-          "change_units": 8.0,
+          "target_units": 960.0,
+          "change_units": -40.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": 606.816,
-          "initial_trade_EUR": 4.816
+          "target_value_EUR": 577.92,
+          "initial_trade_EUR": -24.08
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": 1.0,
-          "change_units": -287.0,
+          "target_units": 284.0,
+          "change_units": -4.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": 8.89,
-          "initial_trade_EUR": -2551.4300000000003
+          "target_value_EUR": 2524.76,
+          "initial_trade_EUR": -35.56
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": -0.0,
-          "change_units": -330.0,
+          "target_units": 337.0,
+          "change_units": 7.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 415.18399999999997,
+          "initial_trade_EUR": 8.624
         },
         {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 57.0,
-          "change_units": -83.0,
+          "target_units": 140.0,
+          "change_units": 0.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 874.9499999999999,
-          "initial_trade_EUR": -1274.05
+          "target_value_EUR": 2149.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0013876968",
@@ -6261,21 +6333,21 @@
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 0.0016,
-          "change_units": -2.6113,
+          "target_units": 2.4568,
+          "change_units": -0.1560999999999999,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 0.03136656,
-          "initial_trade_EUR": -51.19218633
+          "target_value_EUR": 48.16335288,
+          "initial_trade_EUR": -3.060200009999998
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 0.2049,
-          "change_units": -15.270999999999999,
+          "target_units": 6.8546,
+          "change_units": -8.6213,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 4.953908279999999,
-          "initial_trade_EUR": -369.21002119999997
+          "target_value_EUR": 165.72503511999997,
+          "initial_trade_EUR": -208.43889435999998
         },
         {
           "asset": "US_APP",
@@ -6321,11 +6393,11 @@
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 3.653024,
-          "change_units": -0.01710400000000023,
+          "target_units": 3.398048,
+          "change_units": -0.2720799999999999,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 440.01033874180274,
-          "initial_trade_EUR": -2.060193646097013
+          "target_value_EUR": 409.29822841046365,
+          "initial_trade_EUR": -32.77230397743613
         },
         {
           "asset": "US_PFE",
@@ -6338,14 +6410,14 @@
           "initial_trade_EUR": -156.59121992529893
         }
       ],
-      "original_objective": 0.8524590163934426,
+      "original_objective": 0.6188524590163934,
       "objective_direction": "maximise",
-      "model_netSD": 0.8524590163934426,
+      "model_netSD": 0.6188524590163934,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.14754098360655743,
+        "original_gap_absolute": 0.3811475409836066,
         "global_optimality_proved": false
       }
     },
@@ -6360,11 +6432,11 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 150.0,
-          "change_units": 0.0,
+          "target_units": 163.0,
+          "change_units": 13.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 255.0,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 277.09999999999997,
+          "initial_trade_EUR": 22.099999999999998
         },
         {
           "asset": "APG1L",
@@ -6380,11 +6452,11 @@
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 543.0,
-          "change_units": 0.0,
+          "target_units": 559.0,
+          "change_units": 16.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 513.678,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 528.814,
+          "initial_trade_EUR": 15.136
         },
         {
           "asset": "HAE1T",
@@ -6410,21 +6482,31 @@
           "asset": "MRK1T",
           "name": "Merko Ehitus",
           "held_units": 36.0,
-          "target_units": 59.0,
-          "change_units": 23.0,
+          "target_units": 43.0,
+          "change_units": 7.0,
           "model_price_EUR": 25.25,
-          "target_value_EUR": 1489.75,
-          "initial_trade_EUR": 580.75
+          "target_value_EUR": 1085.75,
+          "initial_trade_EUR": 176.75
+        },
+        {
+          "asset": "PZV1L",
+          "name": "Pieno žvaigždės",
+          "held_units": 0.0,
+          "target_units": 127.0,
+          "change_units": 127.0,
+          "model_price_EUR": 2.03,
+          "target_value_EUR": 257.81,
+          "initial_trade_EUR": 257.81
         },
         {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 704.0,
-          "change_units": 4.0,
+          "target_units": 767.0,
+          "change_units": 67.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 577.9839999999999,
-          "initial_trade_EUR": 3.284
+          "target_value_EUR": 629.707,
+          "initial_trade_EUR": 55.007
         },
         {
           "asset": "RSU1L",
@@ -6477,6 +6559,16 @@
           "initial_trade_EUR": 0.0
         },
         {
+          "asset": "VIRSI",
+          "name": "VIRŠI-A",
+          "held_units": 0.0,
+          "target_units": 1.0,
+          "change_units": 1.0,
+          "model_price_EUR": 4.4,
+          "target_value_EUR": 4.4,
+          "initial_trade_EUR": 4.4
+        },
+        {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
@@ -6490,11 +6582,11 @@
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 2.8800000000000003,
-          "change_units": 0.26710000000000056,
+          "target_units": 2.8672,
+          "change_units": 0.2543000000000002,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 56.459808,
-          "initial_trade_EUR": 5.236255110000011
+          "target_value_EUR": 56.20887552,
+          "initial_trade_EUR": 4.985322630000003
         },
         {
           "asset": "SE0014261764",
@@ -6527,6 +6619,26 @@
           "initial_trade_EUR": -10.075817347646362
         },
         {
+          "asset": "US_EQIX",
+          "name": "EQUINIX INC",
+          "held_units": 0.0,
+          "target_units": 0.041326,
+          "change_units": 0.041326,
+          "model_price_EUR": 927.6115744003106,
+          "target_value_EUR": 38.334475923667235,
+          "initial_trade_EUR": 38.334475923667235
+        },
+        {
+          "asset": "US_GE",
+          "name": "GENERAL ELECTRIC CO",
+          "held_units": 0.0,
+          "target_units": 0.003267,
+          "change_units": 0.003267,
+          "model_price_EUR": 306.1297610230672,
+          "target_value_EUR": 1.0001259292623605,
+          "initial_trade_EUR": 1.0001259292623605
+        },
+        {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
@@ -6550,21 +6662,21 @@
           "asset": "US_META",
           "name": "Meta Platforms, Inc.",
           "held_units": 0.0,
-          "target_units": 0.018496,
-          "change_units": 0.018496,
+          "target_units": 0.00224,
+          "change_units": 0.00224,
           "model_price_EUR": 598.8034749985619,
-          "target_value_EUR": 11.0754690735734,
-          "initial_trade_EUR": 11.0754690735734
+          "target_value_EUR": 1.3413197839967785,
+          "initial_trade_EUR": 1.3413197839967785
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 0.7479169999999999,
-          "change_units": -2.922211,
+          "target_units": 1.082335,
+          "change_units": -2.587793,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 90.08733928951818,
-          "initial_trade_EUR": -351.98319309838155
+          "target_value_EUR": 130.36831676498954,
+          "initial_trade_EUR": -311.7022156229102
         },
         {
           "asset": "US_PFE",
@@ -6580,31 +6692,31 @@
           "asset": "US_WCN",
           "name": "Waste Connections, Inc.",
           "held_units": 0.0,
-          "target_units": 0.0060199999999999,
-          "change_units": 0.0060199999999999,
+          "target_units": 0.00602,
+          "change_units": 0.00602,
           "model_price_EUR": 166.1389733150814,
-          "target_value_EUR": 1.0001566193567735,
-          "initial_trade_EUR": 1.0001566193567735
+          "target_value_EUR": 1.00015661935679,
+          "initial_trade_EUR": 1.00015661935679
         },
         {
           "asset": "US_XOM",
           "name": "ExxonMobil Holdings Corp",
           "held_units": 0.0,
-          "target_units": 0.0232959999999999,
-          "change_units": 0.0232959999999999,
+          "target_units": 0.008956,
+          "change_units": 0.008956,
           "model_price_EUR": 149.24067546846237,
-          "target_value_EUR": 3.4767107757132845,
-          "initial_trade_EUR": 3.4767107757132845
+          "target_value_EUR": 1.336599489495549,
+          "initial_trade_EUR": 1.336599489495549
         }
       ],
-      "original_objective": 0.6311475409836066,
+      "original_objective": 0.6516393442622951,
       "objective_direction": "maximise",
-      "model_netSD": 0.6311475409836066,
+      "model_netSD": 0.6516393442622951,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.3688524590163934,
+        "original_gap_absolute": 0.3483606557377049,
         "global_optimality_proved": false
       }
     },
@@ -6619,31 +6731,41 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 186.0,
-          "change_units": 36.0,
+          "target_units": 316.0,
+          "change_units": 166.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 316.2,
-          "initial_trade_EUR": 61.199999999999996
+          "target_value_EUR": 537.1999999999999,
+          "initial_trade_EUR": 282.2
         },
         {
           "asset": "APG1L",
           "name": "Apranga",
           "held_units": 200.0,
-          "target_units": 4.0,
-          "change_units": -196.0,
+          "target_units": 204.0,
+          "change_units": 4.0,
           "model_price_EUR": 3.91,
-          "target_value_EUR": 15.64,
-          "initial_trade_EUR": -766.36
+          "target_value_EUR": 797.64,
+          "initial_trade_EUR": 15.64
+        },
+        {
+          "asset": "ARC1T",
+          "name": "Arco Vara",
+          "held_units": 0.0,
+          "target_units": 21.0,
+          "change_units": 21.0,
+          "model_price_EUR": 0.93,
+          "target_value_EUR": 19.53,
+          "initial_trade_EUR": 19.53
         },
         {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": -0.0,
-          "change_units": -543.0,
+          "target_units": 543.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -513.678
+          "target_value_EUR": 513.678,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "HAE1T",
@@ -6679,11 +6801,11 @@
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 700.0,
-          "change_units": 0.0,
+          "target_units": 764.0,
+          "change_units": 64.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 574.6999999999999,
-          "initial_trade_EUR": 0.0
+          "target_value_EUR": 627.2439999999999,
+          "initial_trade_EUR": 52.544
         },
         {
           "asset": "RSU1L",
@@ -6699,31 +6821,31 @@
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": 21.0,
-          "change_units": -79.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": 344.4,
-          "initial_trade_EUR": -1295.6
+          "target_value_EUR": 1639.9999999999998,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": -0.0,
-          "change_units": -1000.0,
+          "target_units": 952.0,
+          "change_units": -48.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -602.0
+          "target_value_EUR": 573.1039999999999,
+          "initial_trade_EUR": -28.896
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": 264.0,
-          "change_units": -24.0,
+          "target_units": 287.0,
+          "change_units": -1.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": 2346.96,
-          "initial_trade_EUR": -213.36
+          "target_value_EUR": 2551.4300000000003,
+          "initial_trade_EUR": -8.89
         },
         {
           "asset": "TSM1T",
@@ -6739,11 +6861,11 @@
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 31.0,
-          "change_units": -109.0,
+          "target_units": 140.0,
+          "change_units": 0.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 475.84999999999997,
-          "initial_trade_EUR": -1673.1499999999999
+          "target_value_EUR": 2149.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261756",
@@ -6759,10 +6881,10 @@
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": -0.0,
+          "target_units": 0.0,
           "change_units": -15.4759,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": -0.0,
+          "target_value_EUR": 0.0,
           "initial_trade_EUR": -374.16392948
         },
         {
@@ -6779,71 +6901,51 @@
           "asset": "US_CEG",
           "name": "Constellation Energy Corp",
           "held_units": 0.0,
-          "target_units": 3.027041,
-          "change_units": 3.027041,
+          "target_units": 2.586477,
+          "change_units": 2.586477,
           "model_price_EUR": 223.86561962958035,
-          "target_value_EUR": 677.6504091091446,
-          "initial_trade_EUR": 677.6504091091446
+          "target_value_EUR": 579.0232762626581,
+          "initial_trade_EUR": 579.0232762626581
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": -0.0,
-          "change_units": -0.186551,
+          "target_units": 0.186551,
+          "change_units": 0.0,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -49.40639691670503
-        },
-        {
-          "asset": "US_MPC",
-          "name": "Marathon Petroleum Corp",
-          "held_units": 0.0,
-          "target_units": 0.589824,
-          "change_units": 0.589824,
-          "model_price_EUR": 340.8191328053095,
-          "target_value_EUR": 201.02330418775887,
-          "initial_trade_EUR": 201.02330418775887
-        },
-        {
-          "asset": "US_MU",
-          "name": "MICRON TECHNOLOGY INC",
-          "held_units": 0.0,
-          "target_units": 0.016448,
-          "change_units": 0.016448,
-          "model_price_EUR": 624.1325311709043,
-          "target_value_EUR": 10.265731872699034,
-          "initial_trade_EUR": 10.265731872699034
+          "target_value_EUR": 49.40639691670503,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": -0.0,
-          "change_units": -3.670128,
+          "target_units": 0.229376,
+          "change_units": -3.4407520000000003,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -442.0705323878998
+          "target_value_EUR": 27.628565117349286,
+          "initial_trade_EUR": -414.44196727055055
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": -0.0,
-          "change_units": -5.883,
+          "target_units": 3.211264,
+          "change_units": -2.671736,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -156.59121992529893
+          "target_value_EUR": 85.47607466635986,
+          "initial_trade_EUR": -71.11514525893905
         }
       ],
-      "original_objective": 0.7311827956989247,
+      "original_objective": 0.6236559139784946,
       "objective_direction": "maximise",
-      "model_netSD": 0.7311827956989247,
+      "model_netSD": 0.6236559139784946,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.26881720430107525,
+        "original_gap_absolute": 0.3763440860215054,
         "global_optimality_proved": false
       }
     },
@@ -7048,11 +7150,11 @@
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 2.6359,
-          "change_units": 0.02300000000000013,
+          "target_units": 2.6129,
+          "change_units": 0.0,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 51.674447189999995,
-          "initial_trade_EUR": 0.4508943000000026
+          "target_value_EUR": 51.22355288999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261764",
@@ -7108,10 +7210,10 @@
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": -0.0,
+          "target_units": 0.0,
           "change_units": -3.670128,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": -0.0,
+          "target_value_EUR": 0.0,
           "initial_trade_EUR": -442.0705323878998
         },
         {
@@ -7147,11 +7249,11 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": -0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -255.0
+          "target_value_EUR": 255.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "APG1L",
@@ -7164,74 +7266,94 @@
           "initial_trade_EUR": 31.28
         },
         {
+          "asset": "ARC1T",
+          "name": "Arco Vara",
+          "held_units": 0.0,
+          "target_units": 386.0,
+          "change_units": 386.0,
+          "model_price_EUR": 0.93,
+          "target_value_EUR": 358.98,
+          "initial_trade_EUR": 358.98
+        },
+        {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 352.0,
-          "change_units": -191.0,
+          "target_units": 546.0,
+          "change_units": 3.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 332.99199999999996,
-          "initial_trade_EUR": -180.68599999999998
+          "target_value_EUR": 516.516,
+          "initial_trade_EUR": 2.838
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": 94.0,
-          "change_units": -6.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": 467.17999999999995,
-          "initial_trade_EUR": -29.82
+          "target_value_EUR": 497.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 136.0,
-          "change_units": -864.0,
+          "target_units": 1000.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 61.472,
-          "initial_trade_EUR": -390.528
+          "target_value_EUR": 452.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "MRK1T",
           "name": "Merko Ehitus",
           "held_units": 36.0,
-          "target_units": 3.0,
-          "change_units": -33.0,
+          "target_units": 37.0,
+          "change_units": 1.0,
           "model_price_EUR": 25.25,
-          "target_value_EUR": 75.75,
-          "initial_trade_EUR": -833.25
+          "target_value_EUR": 934.25,
+          "initial_trade_EUR": 25.25
+        },
+        {
+          "asset": "NCN1T",
+          "name": "Nordecon",
+          "held_units": 0.0,
+          "target_units": 37.0,
+          "change_units": 37.0,
+          "model_price_EUR": 0.54,
+          "target_value_EUR": 19.98,
+          "initial_trade_EUR": 19.98
         },
         {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 72.0,
-          "change_units": -628.0,
+          "target_units": 710.0,
+          "change_units": 10.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 59.111999999999995,
-          "initial_trade_EUR": -515.588
+          "target_value_EUR": 582.91,
+          "initial_trade_EUR": 8.209999999999999
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": -0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -651.0
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": 25.0,
-          "change_units": -75.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": 409.99999999999994,
-          "initial_trade_EUR": -1230.0
+          "target_value_EUR": 1639.9999999999998,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAUNA",
@@ -7247,71 +7369,71 @@
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": -0.0,
-          "change_units": -1000.0,
+          "target_units": 872.0,
+          "change_units": -128.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -602.0
+          "target_value_EUR": 524.944,
+          "initial_trade_EUR": -77.056
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": 3.0,
-          "change_units": -285.0,
+          "target_units": 288.0,
+          "change_units": 0.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": 26.67,
-          "initial_trade_EUR": -2533.65
+          "target_value_EUR": 2560.32,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": -0.0,
-          "change_units": -330.0,
+          "target_units": 330.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 406.56,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 75.0,
-          "change_units": -65.0,
+          "target_units": 140.0,
+          "change_units": 0.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 1151.25,
-          "initial_trade_EUR": -997.75
+          "target_value_EUR": 2149.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": -0.0,
-          "change_units": -2.6129,
+          "target_units": 2.6129,
+          "change_units": 0.0,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -51.22355288999999
+          "target_value_EUR": 51.22355288999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": -0.0,
-          "change_units": -15.4759,
+          "target_units": 0.0137,
+          "change_units": -15.4622,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": -0.0,
-          "initial_trade_EUR": -374.16392948
+          "target_value_EUR": 0.33122764,
+          "initial_trade_EUR": -373.83270183999997
         },
         {
           "asset": "US_ABBV",
           "name": "AbbVie Inc.",
           "held_units": 0.0,
-          "target_units": 1.574912,
-          "change_units": 1.574912,
+          "target_units": 0.006656,
+          "change_units": 0.006656,
           "model_price_EUR": 266.41508647499137,
-          "target_value_EUR": 419.58031667050165,
-          "initial_trade_EUR": 419.58031667050165
+          "target_value_EUR": 1.7732588155775424,
+          "initial_trade_EUR": 1.7732588155775424
         },
         {
           "asset": "US_BRK_B",
@@ -7337,21 +7459,11 @@
           "asset": "US_MPC",
           "name": "Marathon Petroleum Corp",
           "held_units": 0.0,
-          "target_units": 0.98304,
-          "change_units": 0.98304,
+          "target_units": 1.599488,
+          "change_units": 1.599488,
           "model_price_EUR": 340.8191328053095,
-          "target_value_EUR": 335.0388403129314,
-          "initial_trade_EUR": 335.0388403129314
-        },
-        {
-          "asset": "US_NFLX",
-          "name": "NETFLIX INC",
-          "held_units": 0.0,
-          "target_units": 2.113536,
-          "change_units": 2.113536,
-          "model_price_EUR": 54.284399026448526,
-          "target_value_EUR": 114.7320315807639,
-          "initial_trade_EUR": 114.7320315807639
+          "target_value_EUR": 545.1361130924989,
+          "initial_trade_EUR": 545.1361130924989
         },
         {
           "asset": "US_NVDA",
@@ -7367,31 +7479,21 @@
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 1e-06,
-          "change_units": -5.882999,
+          "target_units": 4.182016,
+          "change_units": -1.700984,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 2.6617579453560925e-05,
-          "initial_trade_EUR": -156.59119330771946
-        },
-        {
-          "asset": "US_XOM",
-          "name": "ExxonMobil Holdings Corp",
-          "held_units": 0.0,
-          "target_units": 0.131072,
-          "change_units": 0.131072,
-          "model_price_EUR": 149.24067546846237,
-          "target_value_EUR": 19.5612738150023,
-          "initial_trade_EUR": 19.5612738150023
+          "target_value_EUR": 111.31514315606304,
+          "initial_trade_EUR": -45.27607676923588
         }
       ],
-      "original_objective": 0.9253731343283582,
+      "original_objective": 0.7761194029850746,
       "objective_direction": "maximise",
-      "model_netSD": 0.9253731343283582,
+      "model_netSD": 0.7761194029850746,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.07462686567164178,
+        "original_gap_absolute": 0.22388059701492535,
         "global_optimality_proved": false
       }
     },
@@ -7456,11 +7558,11 @@
           "asset": "MODE",
           "name": "Modera",
           "held_units": 0.0,
-          "target_units": 138.0,
-          "change_units": 138.0,
+          "target_units": 128.0,
+          "change_units": 128.0,
           "model_price_EUR": 4.88,
-          "target_value_EUR": 673.4399999999999,
-          "initial_trade_EUR": 673.4399999999999
+          "target_value_EUR": 624.64,
+          "initial_trade_EUR": 624.64
         },
         {
           "asset": "MRK1T",
@@ -7566,51 +7668,51 @@
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -0.018993,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -10.075817347646362
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.074033,
-          "change_units": -0.11251799999999999,
+          "target_units": 0.008449,
+          "change_units": -0.17810199999999998,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 19.60699102623102,
-          "initial_trade_EUR": -29.799405890474002
+          "target_value_EUR": 2.237643580303728,
+          "initial_trade_EUR": -47.168753336401295
         },
         {
           "asset": "US_NFLX",
           "name": "NETFLIX INC",
           "held_units": 0.0,
-          "target_units": 9.319575,
-          "change_units": 9.319575,
+          "target_units": 9.053206,
+          "change_units": 9.053206,
           "model_price_EUR": 54.284399026448526,
-          "target_value_EUR": 505.90752805691403,
-          "initial_trade_EUR": 505.90752805691403
+          "target_value_EUR": 491.44784697263793,
+          "initial_trade_EUR": 491.44784697263793
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 2.663914,
-          "change_units": -1.006214,
+          "target_units": 2.662408,
+          "change_units": -1.00772,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 320.8710650461182,
-          "initial_trade_EUR": -121.19946734178158
+          "target_value_EUR": 320.6896658628265,
+          "initial_trade_EUR": -121.38086652507333
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 2.882996,
-          "change_units": -3.000004,
+          "target_units": 2.817076,
+          "change_units": -3.065924,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 76.73837509429833,
-          "initial_trade_EUR": -79.8528448310006
+          "target_value_EUR": 74.9837442567196,
+          "initial_trade_EUR": -81.60747566857933
         }
       ],
       "original_objective": 0.8208955223880597,
@@ -7635,51 +7737,41 @@
           "asset": "AKO1L",
           "name": "Akola Group",
           "held_units": 150.0,
-          "target_units": 0.0,
-          "change_units": -150.0,
+          "target_units": 160.0,
+          "change_units": 10.0,
           "model_price_EUR": 1.7,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -255.0
+          "target_value_EUR": 272.0,
+          "initial_trade_EUR": 17.0
         },
         {
           "asset": "APG1L",
           "name": "Apranga",
           "held_units": 200.0,
-          "target_units": 0.0,
-          "change_units": -200.0,
+          "target_units": 200.0,
+          "change_units": 0.0,
           "model_price_EUR": 3.91,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -782.0
-        },
-        {
-          "asset": "EFT1T",
-          "name": "EfTEN Real Estate Fund",
-          "held_units": 0.0,
-          "target_units": 8.0,
-          "change_units": 8.0,
-          "model_price_EUR": 19.4,
-          "target_value_EUR": 155.2,
-          "initial_trade_EUR": 155.2
+          "target_value_EUR": 782.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "GRG1L",
           "name": "Grigeo Group",
           "held_units": 543.0,
-          "target_units": 0.0,
-          "change_units": -543.0,
+          "target_units": 542.0,
+          "change_units": -1.0,
           "model_price_EUR": 0.946,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -513.678
+          "target_value_EUR": 512.732,
+          "initial_trade_EUR": -0.946
         },
         {
           "asset": "HAE1T",
           "name": "Harju Elekter Group",
           "held_units": 100.0,
-          "target_units": 28.0,
-          "change_units": -72.0,
+          "target_units": 128.0,
+          "change_units": 28.0,
           "model_price_EUR": 4.97,
-          "target_value_EUR": 139.16,
-          "initial_trade_EUR": -357.84
+          "target_value_EUR": 636.16,
+          "initial_trade_EUR": 139.16
         },
         {
           "asset": "HPR1T",
@@ -7695,81 +7787,81 @@
           "asset": "KNE1L",
           "name": "KN Energies",
           "held_units": 1000.0,
-          "target_units": 0.0,
-          "change_units": -1000.0,
+          "target_units": 999.0,
+          "change_units": -1.0,
           "model_price_EUR": 0.452,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -452.0
+          "target_value_EUR": 451.548,
+          "initial_trade_EUR": -0.452
         },
         {
           "asset": "MRK1T",
           "name": "Merko Ehitus",
           "held_units": 36.0,
-          "target_units": 0.0,
-          "change_units": -36.0,
+          "target_units": 36.0,
+          "change_units": 0.0,
           "model_price_EUR": 25.25,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -909.0
+          "target_value_EUR": 909.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "ROE1L",
           "name": "Artea Bankas",
           "held_units": 700.0,
-          "target_units": 0.0,
-          "change_units": -700.0,
+          "target_units": 700.0,
+          "change_units": 0.0,
           "model_price_EUR": 0.821,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -574.6999999999999
+          "target_value_EUR": 574.6999999999999,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "RSU1L",
           "name": "Rokiškio sūris",
           "held_units": 150.0,
-          "target_units": 0.0,
-          "change_units": -150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
           "model_price_EUR": 4.34,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -651.0
+          "target_value_EUR": 651.0,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "SAF1R",
           "name": "SAF Tehnika",
           "held_units": 100.0,
-          "target_units": 0.0,
-          "change_units": -100.0,
+          "target_units": 104.0,
+          "change_units": 4.0,
           "model_price_EUR": 16.4,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -1639.9999999999998
+          "target_value_EUR": 1705.6,
+          "initial_trade_EUR": 65.6
         },
         {
           "asset": "TAL1T",
           "name": "Tallink Grupp",
           "held_units": 1000.0,
-          "target_units": 0.0,
-          "change_units": -1000.0,
+          "target_units": 999.0,
+          "change_units": -1.0,
           "model_price_EUR": 0.602,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -602.0
+          "target_value_EUR": 601.398,
+          "initial_trade_EUR": -0.602
         },
         {
           "asset": "TKM1T",
           "name": "TKM Grupp",
           "held_units": 288.0,
-          "target_units": 8.0,
-          "change_units": -280.0,
+          "target_units": 285.0,
+          "change_units": -3.0,
           "model_price_EUR": 8.89,
-          "target_value_EUR": 71.12,
-          "initial_trade_EUR": -2489.2000000000003
+          "target_value_EUR": 2533.65,
+          "initial_trade_EUR": -26.67
         },
         {
           "asset": "TSM1T",
           "name": "Tallinna Sadam",
           "held_units": 330.0,
-          "target_units": 0.0,
-          "change_units": -330.0,
+          "target_units": 330.0,
+          "change_units": 0.0,
           "model_price_EUR": 1.232,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -406.56
+          "target_value_EUR": 406.56,
+          "initial_trade_EUR": 0.0
         },
         {
           "asset": "TVE1T",
@@ -7785,81 +7877,91 @@
           "asset": "VLP1L",
           "name": "Vilkyškių pieninė",
           "held_units": 140.0,
-          "target_units": 0.0,
-          "change_units": -140.0,
+          "target_units": 144.0,
+          "change_units": 4.0,
           "model_price_EUR": 15.35,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -2149.0
+          "target_value_EUR": 2210.4,
+          "initial_trade_EUR": 61.4
         },
         {
           "asset": "SE0014261756",
           "name": "Swedbank Robur Global High Dividend C",
           "held_units": 2.6129,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -2.6129,
           "model_price_EUR": 19.6041,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -51.22355288999999
         },
         {
           "asset": "SE0014261764",
           "name": "Swedbank Robur Technology C",
           "held_units": 15.4759,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -15.4759,
           "model_price_EUR": 24.1772,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -374.16392948
         },
         {
           "asset": "US_BRK_B",
           "name": "BERKSHIRE HATHAWAY INC",
           "held_units": 0.018993,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -0.018993,
           "model_price_EUR": 530.5016241587091,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -10.075817347646362
+        },
+        {
+          "asset": "US_DUK",
+          "name": "Duke Energy CORP",
+          "held_units": 0.0,
+          "target_units": 4.18558,
+          "change_units": 4.18558,
+          "model_price_EUR": 121.57385765107284,
+          "target_value_EUR": 508.85710710717746,
+          "initial_trade_EUR": 508.85710710717746
         },
         {
           "asset": "US_GOOGL",
           "name": "Alphabet Inc.",
           "held_units": 0.186551,
-          "target_units": 0.0,
-          "change_units": -0.186551,
+          "target_units": 0.262146,
+          "change_units": 0.075595,
           "model_price_EUR": 264.8412333179936,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -49.40639691670503
+          "target_value_EUR": 69.42706994937875,
+          "initial_trade_EUR": 20.020673032673727
         },
         {
           "asset": "US_NVDA",
           "name": "NVIDIA CORP",
           "held_units": 3.670128,
-          "target_units": 0.0,
-          "change_units": -3.670128,
+          "target_units": 1.048571,
+          "change_units": -2.621557,
           "model_price_EUR": 120.45098492147952,
-          "target_value_EUR": 0.0,
-          "initial_trade_EUR": -442.0705323878998
+          "target_value_EUR": 126.30140971010069,
+          "initial_trade_EUR": -315.7691226777991
         },
         {
           "asset": "US_PFE",
           "name": "Pfizer Inc.",
           "held_units": 5.883,
-          "target_units": 0.0,
+          "target_units": -0.0,
           "change_units": -5.883,
           "model_price_EUR": 26.617579453560925,
-          "target_value_EUR": 0.0,
+          "target_value_EUR": -0.0,
           "initial_trade_EUR": -156.59121992529893
         }
       ],
-      "original_objective": 0.9135338345864662,
+      "original_objective": 0.7706766917293233,
       "objective_direction": "maximise",
-      "model_netSD": 0.9135338345864662,
+      "model_netSD": 0.7706766917293233,
       "scope": "Model/context score, not a common realised performance ranking",
       "global_optimality_proved": false,
       "solver_provenance": {
         "original_upper_bound": 1.0,
-        "original_gap_absolute": 0.0864661654135338,
+        "original_gap_absolute": 0.2293233082706767,
         "global_optimality_proved": false
       }
     },
@@ -8154,11 +8256,11 @@
           "asset": "US_SO",
           "name": "SOUTHERN CO",
           "held_units": 0.0,
-          "target_units": 0.0113739999999999,
-          "change_units": 0.0113739999999999,
+          "target_units": 0.3547559999999999,
+          "change_units": 0.3547559999999999,
           "model_price_EUR": 87.92452717836804,
-          "target_value_EUR": 1.0000535721267492,
-          "initial_trade_EUR": 1.0000535721267492
+          "target_value_EUR": 31.191753563689122,
+          "initial_trade_EUR": 31.191753563689122
         }
       ],
       "original_objective": 0.7894736842105263,
@@ -8175,5 +8277,5 @@
   ],
   "performance_scope": "Initial allocations and declared model/context objectives. Common full/IS/OOS historical performance belongs to the separately dated main report; no old metrics relabelled as Dec7.",
   "Robur_NAV_policy": "Use last genuinely published NAV, with its actual date; never wait for equal dates",
-  "optimised_revision_UTC": "2026-12-08T07:45:31.910625+00:00"
+  "optimised_revision_UTC": "2026-12-08T13:54:04.350556+00:00"
 }
