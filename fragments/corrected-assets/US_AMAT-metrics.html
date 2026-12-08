@@ -1,4 +1,4 @@
-<p>Native metrics:1007 training and126 diagnostic returns; common source history through2026-12-03. Regime columns use training dates only; retrospective subsets are not executable strategies.</p><table class="dataframe research-table long-history-table">
+<p>Native metrics: 1008 training and 126 diagnostic returns; common source history through 2026-12-04. Regime columns use training dates only. Retrospective regime subsets are not an executable regime-switching backtest.</p><table class="dataframe research-table long-history-table">
   <thead>
     <tr style="text-align: right;">
       <th>period</th>
@@ -16,10 +16,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="ActiveReturn" data-meaning="Return above the benchmark." data-calculation="Rₚ − Rᵦ." data-interpretation="Higher is better.">ActiveReturn</button></td>
-      <td>0.332202</td>
-      <td>-0.635324</td>
-      <td>0.174456</td>
-      <td>0.374545</td>
+      <td>0.366214</td>
+      <td>-0.724748</td>
+      <td>0.158553</td>
+      <td>0.423903</td>
       <td>1.775917</td>
       <td>0.173121</td>
       <td>0.206619</td>
@@ -38,10 +38,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="AdjustedSharpe" data-meaning="Sharpe ratio adjusted for skewness and kurtosis." data-calculation="Sharpe corrected with the third and fourth moments." data-interpretation="Higher is better; negative is poor.">AdjustedSharpe</button></td>
-      <td>0.898616</td>
-      <td>-0.381326</td>
-      <td>0.736401</td>
-      <td>1.082020</td>
+      <td>0.931169</td>
+      <td>-0.783743</td>
+      <td>0.713272</td>
+      <td>1.103274</td>
       <td>2.192067</td>
       <td>0.268293</td>
       <td>-0.785459</td>
@@ -60,10 +60,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="AnnualizedReturn_Arithmetic" data-meaning="Annual return obtained from the average daily return." data-calculation="252 × mean(R)." data-interpretation="Higher is better, but ignores compounding.">AnnualizedReturn_Arithmetic</button></td>
-      <td>0.474679</td>
-      <td>-0.307567</td>
-      <td>0.387686</td>
-      <td>0.581568</td>
+      <td>0.502239</td>
+      <td>-0.657978</td>
+      <td>0.373326</td>
+      <td>0.616731</td>
       <td>1.305098</td>
       <td>0.141942</td>
       <td>-0.852241</td>
@@ -71,10 +71,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="AnnualizedReturn_Geometric" data-meaning="Compounded annual return." data-calculation="[∏(1+Rₜ)]^(252/n) − 1." data-interpretation="Higher is better.">AnnualizedReturn_Geometric</button></td>
-      <td>0.463958</td>
-      <td>-0.455612</td>
-      <td>0.311448</td>
-      <td>0.654148</td>
+      <td>0.502805</td>
+      <td>-0.613628</td>
+      <td>0.292285</td>
+      <td>0.710310</td>
       <td>2.199154</td>
       <td>0.000529</td>
       <td>-0.692945</td>
@@ -82,10 +82,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Appraisal" data-meaning="Alpha per unit of asset-specific risk." data-calculation="CAPM alpha / specific risk." data-interpretation="Higher is better.">Appraisal</button></td>
-      <td>0.757195</td>
-      <td>-1.739839</td>
-      <td>0.172899</td>
-      <td>0.479529</td>
+      <td>0.840895</td>
+      <td>-1.653851</td>
+      <td>0.135493</td>
+      <td>0.588183</td>
       <td>0.545647</td>
       <td>0.917779</td>
       <td>2.047479</td>
@@ -93,10 +93,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="ArithmeticReturn" data-meaning="Average one-period return." data-calculation="mean(Rₜ)." data-interpretation="Higher is better.">ArithmeticReturn</button></td>
-      <td>0.001884</td>
-      <td>-0.001221</td>
-      <td>0.001538</td>
-      <td>0.002308</td>
+      <td>0.001993</td>
+      <td>-0.002611</td>
+      <td>0.001481</td>
+      <td>0.002447</td>
       <td>0.005179</td>
       <td>0.000563</td>
       <td>-0.003382</td>
@@ -116,8 +116,8 @@
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="AverageDrawdownLength" data-meaning="Average duration of drawdown episodes." data-calculation="Mean number of periods from peak to recovery/end." data-interpretation="Lower is better.">AverageDrawdownLength</button></td>
       <td>20.891304</td>
-      <td>30.000000</td>
-      <td>21.620000</td>
+      <td>30.250000</td>
+      <td>21.640000</td>
       <td>13.363636</td>
       <td>6.666667</td>
       <td>40.666667</td>
@@ -127,8 +127,8 @@
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="AverageRecoveryTime" data-meaning="Average time needed to recover from a trough." data-calculation="Mean periods from trough back to the prior peak." data-interpretation="Lower is better.">AverageRecoveryTime</button></td>
       <td>10.543478</td>
-      <td>3.500000</td>
-      <td>9.980000</td>
+      <td>3.750000</td>
+      <td>10.000000</td>
       <td>6.090909</td>
       <td>2.333333</td>
       <td>28.666667</td>
@@ -137,10 +137,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="BernardoLedoit" data-meaning="Gain-loss ratio based on positive and negative returns." data-calculation="E[max(R,0)] / E[max(−R,0)]." data-interpretation="Higher is better; above 1 means gains dominate losses.">BernardoLedoit</button></td>
-      <td>1.216185</td>
-      <td>0.936534</td>
-      <td>1.155668</td>
-      <td>1.297813</td>
+      <td>1.228963</td>
+      <td>0.867672</td>
+      <td>1.149194</td>
+      <td>1.316222</td>
       <td>1.472443</td>
       <td>1.044865</td>
       <td>0.821911</td>
@@ -148,10 +148,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="BetaCoKurtosis" data-meaning="Sensitivity to joint extreme movements with the benchmark." data-calculation="Fourth-order co-moment scaled by benchmark co-kurtosis." data-interpretation="Lower absolute exposure is usually safer.">BetaCoKurtosis</button></td>
-      <td>1.580879</td>
-      <td>3.020475</td>
-      <td>1.694590</td>
-      <td>1.790448</td>
+      <td>1.583322</td>
+      <td>3.004509</td>
+      <td>1.695236</td>
+      <td>1.820530</td>
       <td>2.313286</td>
       <td>1.586178</td>
       <td>1.596211</td>
@@ -159,10 +159,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="BetaCoSkewness" data-meaning="Sensitivity to asymmetric joint movements with the benchmark." data-calculation="Third-order co-moment scaled by benchmark co-skewness." data-interpretation="Positive is generally preferable.">BetaCoSkewness</button></td>
-      <td>6.307223</td>
-      <td>5.284711</td>
-      <td>6.183704</td>
-      <td>2.844694</td>
+      <td>6.531575</td>
+      <td>4.511589</td>
+      <td>6.070481</td>
+      <td>2.289671</td>
       <td>2.607832</td>
       <td>1.795229</td>
       <td>1.808913</td>
@@ -170,10 +170,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Burke" data-meaning="Return relative to several largest drawdowns." data-calculation="Excess return / root-sum-square of drawdowns." data-interpretation="Higher is better.">Burke</button></td>
-      <td>0.611922</td>
-      <td>-0.779483</td>
-      <td>0.325324</td>
-      <td>1.091383</td>
+      <td>0.663158</td>
+      <td>-1.043764</td>
+      <td>0.304647</td>
+      <td>1.185084</td>
       <td>2.484448</td>
       <td>0.001493</td>
       <td>-3.486343</td>
@@ -181,10 +181,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="CAPMAlpha" data-meaning="Return unexplained by market exposure." data-calculation="mean(Rₚ−R𝒻) − β mean(Rᵦ−R𝒻)." data-interpretation="Higher is better.">CAPMAlpha</button></td>
-      <td>0.000975</td>
-      <td>-0.003414</td>
-      <td>0.000513</td>
-      <td>0.000497</td>
+      <td>0.001050</td>
+      <td>-0.004044</td>
+      <td>0.000475</td>
+      <td>0.000572</td>
       <td>0.001719</td>
       <td>0.001508</td>
       <td>0.009657</td>
@@ -192,10 +192,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="CAPMBeta" data-meaning="Sensitivity to benchmark movements." data-calculation="Cov(Rₚ,Rᵦ) / Var(Rᵦ)." data-interpretation="Above 1 means greater market sensitivity; below 1 means lower.">CAPMBeta</button></td>
-      <td>1.653017</td>
-      <td>3.081326</td>
-      <td>1.805700</td>
-      <td>1.790201</td>
+      <td>1.664929</td>
+      <td>3.026027</td>
+      <td>1.809743</td>
+      <td>1.816171</td>
       <td>2.383858</td>
       <td>1.582278</td>
       <td>1.516114</td>
@@ -203,10 +203,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="CDD" data-meaning="Conditional drawdown at risk." data-calculation="Mean of drawdowns beyond the selected drawdown quantile." data-interpretation="Closer to zero is better.">CDD</button></td>
-      <td>0.127638</td>
+      <td>0.126597</td>
       <td>0.395812</td>
       <td>0.138303</td>
-      <td>0.110788</td>
+      <td>0.110213</td>
       <td>0.088166</td>
       <td>0.238712</td>
       <td>0.157240</td>
@@ -214,10 +214,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Calmar" data-meaning="Annual return per unit of maximum drawdown." data-calculation="Annualised return / |maximum drawdown|." data-interpretation="Higher is better.">Calmar</button></td>
-      <td>0.905204</td>
-      <td>-0.804915</td>
-      <td>0.550225</td>
-      <td>1.809536</td>
+      <td>0.980996</td>
+      <td>-1.084077</td>
+      <td>0.516371</td>
+      <td>1.964894</td>
       <td>24.180302</td>
       <td>0.001805</td>
       <td>-3.243227</td>
@@ -247,10 +247,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="CumulativeReturn" data-meaning="Total compounded return over the displayed period." data-calculation="∏(1+Rₜ) − 1." data-interpretation="Higher is better.">CumulativeReturn</button></td>
-      <td>3.586251</td>
-      <td>-0.262173</td>
-      <td>2.383858</td>
-      <td>3.805562</td>
+      <td>4.100471</td>
+      <td>-0.378412</td>
+      <td>2.170392</td>
+      <td>4.344372</td>
       <td>0.106854</td>
       <td>0.000256</td>
       <td>-0.093708</td>
@@ -258,10 +258,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="DRatio" data-meaning="Balance between cumulative losses and gains." data-calculation="Downside return contribution / upside return contribution." data-interpretation="Lower is better.">DRatio</button></td>
-      <td>0.746911</td>
-      <td>1.178226</td>
-      <td>0.803168</td>
-      <td>0.664768</td>
+      <td>0.737707</td>
+      <td>1.314265</td>
+      <td>0.809217</td>
+      <td>0.653868</td>
       <td>0.679143</td>
       <td>1.039566</td>
       <td>1.622236</td>
@@ -270,8 +270,8 @@
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="DownCapture" data-meaning="Performance when the benchmark declines." data-calculation="Portfolio compound return / benchmark compound return on down-market days." data-interpretation="Lower is normally better when both returns are negative.">DownCapture</button></td>
       <td>1.589068</td>
-      <td>3.640021</td>
-      <td>1.804426</td>
+      <td>3.683197</td>
+      <td>1.814876</td>
       <td>1.701612</td>
       <td>2.602373</td>
       <td>1.387142</td>
@@ -281,8 +281,8 @@
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="DownNumber" data-meaning="Number of negative-return observations." data-calculation="Count(Rₜ &lt; 0)." data-interpretation="Lower is better, conditional on similar return.">DownNumber</button></td>
       <td>0.712054</td>
-      <td>0.745763</td>
-      <td>0.715976</td>
+      <td>0.750000</td>
+      <td>0.716535</td>
       <td>0.690691</td>
       <td>0.900000</td>
       <td>0.769231</td>
@@ -292,8 +292,8 @@
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="DownPercent" data-meaning="Fraction of observations with negative return." data-calculation="Count(Rₜ&lt;0)/n." data-interpretation="Lower is better.">DownPercent</button></td>
       <td>0.435268</td>
-      <td>0.305085</td>
-      <td>0.420118</td>
+      <td>0.300000</td>
+      <td>0.419291</td>
       <td>0.459459</td>
       <td>0.200000</td>
       <td>0.369231</td>
@@ -302,10 +302,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="DownsideDeviation" data-meaning="Volatility below the minimum acceptable return." data-calculation="Root mean squared shortfall below MAR." data-interpretation="Lower is better.">DownsideDeviation</button></td>
-      <td>0.018462</td>
-      <td>0.033753</td>
-      <td>0.020728</td>
-      <td>0.016692</td>
+      <td>0.018453</td>
+      <td>0.034217</td>
+      <td>0.020803</td>
+      <td>0.016682</td>
       <td>0.020812</td>
       <td>0.022591</td>
       <td>0.034882</td>
@@ -313,10 +313,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="DrawdownDeviation" data-meaning="Variability of drawdowns." data-calculation="Standard deviation of the drawdown series." data-interpretation="Lower is better.">DrawdownDeviation</button></td>
-      <td>0.023370</td>
+      <td>0.023358</td>
       <td>0.051331</td>
-      <td>0.027900</td>
-      <td>0.021036</td>
+      <td>0.027888</td>
+      <td>0.021023</td>
       <td>0.026466</td>
       <td>0.026610</td>
       <td>0.047025</td>
@@ -326,7 +326,7 @@
       <td><button type="button" class="metric-help-button" data-metric="ES_Loss" data-meaning="Average loss in the worst 5% of observations." data-calculation="Mean loss conditional on loss ≥ 95% VaR." data-interpretation="Lower is better.">ES_Loss</button></td>
       <td>0.063035</td>
       <td>0.094354</td>
-      <td>0.071190</td>
+      <td>0.071444</td>
       <td>0.056934</td>
       <td>0.055166</td>
       <td>0.065705</td>
@@ -335,10 +335,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="FamaBeta" data-meaning="Beta estimated using Fama decomposition." data-calculation="Systematic risk divided by benchmark risk under the decomposition." data-interpretation="Lower means less systematic exposure.">FamaBeta</button></td>
-      <td>2.515506</td>
-      <td>4.628445</td>
-      <td>2.820344</td>
-      <td>3.078641</td>
+      <td>2.532801</td>
+      <td>4.577353</td>
+      <td>2.824176</td>
+      <td>3.108290</td>
       <td>3.321678</td>
       <td>1.907968</td>
       <td>1.655984</td>
@@ -346,10 +346,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="GeometricReturn" data-meaning="Average compounded one-period return." data-calculation="[∏(1+Rₜ)]^(1/n) − 1." data-interpretation="Higher is better.">GeometricReturn</button></td>
-      <td>0.001514</td>
-      <td>-0.002410</td>
-      <td>0.001076</td>
-      <td>0.001999</td>
+      <td>0.001618</td>
+      <td>-0.003767</td>
+      <td>0.001018</td>
+      <td>0.002132</td>
       <td>0.004625</td>
       <td>0.000002</td>
       <td>-0.004674</td>
@@ -357,10 +357,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Hurst" data-meaning="Persistence of the return process." data-calculation="Hurst exponent estimated from rescaled behaviour." data-interpretation="Near 0.5 suggests no persistence; above 0.5 persistence; below 0.5 mean reversion.">Hurst</button></td>
-      <td>0.343151</td>
-      <td>0.362586</td>
-      <td>0.321681</td>
-      <td>0.315452</td>
+      <td>0.342003</td>
+      <td>0.365804</td>
+      <td>0.321421</td>
+      <td>0.325184</td>
       <td>0.461130</td>
       <td>0.367815</td>
       <td>0.522702</td>
@@ -368,10 +368,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Information_Annualized" data-meaning="Annualised active return per unit of tracking error." data-calculation="Annualised active return / annualised tracking error." data-interpretation="Higher is better.">Information_Annualized</button></td>
-      <td>0.965679</td>
-      <td>-0.934224</td>
-      <td>0.440985</td>
-      <td>1.114393</td>
+      <td>1.055452</td>
+      <td>-1.082529</td>
+      <td>0.400204</td>
+      <td>1.246799</td>
       <td>4.050716</td>
       <td>0.507546</td>
       <td>0.486440</td>
@@ -379,10 +379,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Information_Daily" data-meaning="Daily active return per unit of tracking error." data-calculation="mean(Rₚ−Rᵦ) / sd(Rₚ−Rᵦ)." data-interpretation="Higher is better.">Information_Daily</button></td>
-      <td>0.047177</td>
-      <td>-0.071574</td>
-      <td>0.022748</td>
-      <td>0.048191</td>
+      <td>0.050762</td>
+      <td>-0.099225</td>
+      <td>0.020829</td>
+      <td>0.052854</td>
       <td>0.116728</td>
       <td>0.035074</td>
       <td>0.164593</td>
@@ -390,10 +390,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="JensenAlpha" data-meaning="CAPM risk-adjusted excess return." data-calculation="Rₚ − [R𝒻 + β(Rᵦ−R𝒻)]." data-interpretation="Higher is better.">JensenAlpha</button></td>
-      <td>0.246163</td>
-      <td>-1.009363</td>
-      <td>0.064082</td>
-      <td>0.153603</td>
+      <td>0.275391</td>
+      <td>-0.949879</td>
+      <td>0.050265</td>
+      <td>0.190146</td>
       <td>0.091110</td>
       <td>0.273617</td>
       <td>0.670897</td>
@@ -401,10 +401,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Kappa" data-meaning="Return above MAR per unit of lower partial moment risk." data-calculation="[mean(R)−MAR] / LPMₙ^(1/n)." data-interpretation="Higher is better.">Kappa</button></td>
-      <td>0.068579</td>
-      <td>-0.027705</td>
-      <td>0.050708</td>
-      <td>0.092811</td>
+      <td>0.072584</td>
+      <td>-0.058815</td>
+      <td>0.048716</td>
+      <td>0.098464</td>
       <td>0.175207</td>
       <td>0.018968</td>
       <td>-0.073057</td>
@@ -412,10 +412,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Kelly" data-meaning="Approximate growth-optimal risky allocation." data-calculation="Expected excess return / variance under the quadratic approximation." data-interpretation="Higher implies a larger theoretical allocation; unstable extreme values require caution.">Kelly</button></td>
-      <td>2.549322</td>
-      <td>-0.504774</td>
-      <td>1.663916</td>
-      <td>3.746712</td>
+      <td>2.656626</td>
+      <td>-1.114007</td>
+      <td>1.597330</td>
+      <td>3.881622</td>
       <td>4.471277</td>
       <td>0.494591</td>
       <td>-1.223095</td>
@@ -423,10 +423,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Kurtosis" data-meaning="Tail thickness relative to a normal distribution." data-calculation="Standardised fourth central moment." data-interpretation="Higher means more extreme-tail risk.">Kurtosis</button></td>
-      <td>6.156286</td>
-      <td>3.878095</td>
-      <td>6.344386</td>
-      <td>5.239085</td>
+      <td>6.227868</td>
+      <td>3.946453</td>
+      <td>6.317903</td>
+      <td>5.463261</td>
       <td>2.980653</td>
       <td>3.835395</td>
       <td>5.181025</td>
@@ -434,10 +434,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="M2Sortino" data-meaning="Sortino ratio translated into return units." data-calculation="Risk-free return plus Sortino × benchmark downside deviation." data-interpretation="Higher is better.">M2Sortino</button></td>
-      <td>0.446138</td>
-      <td>-0.440343</td>
-      <td>0.295776</td>
-      <td>0.628952</td>
+      <td>0.483950</td>
+      <td>-0.580945</td>
+      <td>0.277170</td>
+      <td>0.683590</td>
       <td>0.244297</td>
       <td>-0.003629</td>
       <td>-0.678731</td>
@@ -445,10 +445,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="MSquaredExcess" data-meaning="M² return advantage over the benchmark." data-calculation="Modigliani measure − benchmark return." data-interpretation="Higher is better.">MSquaredExcess</button></td>
-      <td>0.046550</td>
-      <td>-0.235777</td>
-      <td>-0.023362</td>
-      <td>-0.052456</td>
+      <td>0.054485</td>
+      <td>-0.220658</td>
+      <td>-0.026671</td>
+      <td>-0.044998</td>
       <td>0.005672</td>
       <td>0.208928</td>
       <td>4.790249</td>
@@ -456,10 +456,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Martin" data-meaning="Return per unit of ulcer-index risk." data-calculation="Excess return / Ulcer Index." data-interpretation="Higher is better.">Martin</button></td>
-      <td>2.409631</td>
-      <td>-1.129257</td>
-      <td>1.378400</td>
-      <td>4.421344</td>
+      <td>2.612683</td>
+      <td>-1.506236</td>
+      <td>1.289694</td>
+      <td>4.803991</td>
       <td>6.208456</td>
       <td>0.002945</td>
       <td>-6.929935</td>
@@ -478,10 +478,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="MeanDailyTurnoverEUR" data-meaning="Average daily traded value." data-calculation="Mean(price × volume) in EUR." data-interpretation="Higher is better, but is sensitive to exceptional days.">MeanDailyTurnoverEUR</button></td>
-      <td>1142915669.167940</td>
-      <td>3609044162.729770</td>
-      <td>1416183313.322840</td>
-      <td>1180732077.887500</td>
+      <td>1147823978.814570</td>
+      <td>3577179600.733680</td>
+      <td>1416772604.834650</td>
+      <td>1187003204.096410</td>
       <td>986630069.205929</td>
       <td>919013318.865134</td>
       <td>1274555488.967050</td>
@@ -489,10 +489,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="MeanDailyVolume" data-meaning="Average number of shares traded per day." data-calculation="Mean daily official volume." data-interpretation="Higher is better, but can be inflated by a few large trades.">MeanDailyVolume</button></td>
-      <td>6784689.581205</td>
-      <td>8398332.786885</td>
-      <td>6963494.732062</td>
-      <td>6539228.947368</td>
+      <td>6790447.755102</td>
+      <td>8353329.508197</td>
+      <td>6963470.961887</td>
+      <td>6546966.754271</td>
       <td>6960777.272727</td>
       <td>7745026.446281</td>
       <td>10040142.857143</td>
@@ -500,10 +500,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="MedianDailyTurnoverEUR" data-meaning="Typical daily traded value." data-calculation="Median(price × volume) in EUR." data-interpretation="Higher is better for execution liquidity.">MedianDailyTurnoverEUR</button></td>
-      <td>930112082.434903</td>
-      <td>2937089689.496700</td>
-      <td>1002538980.912390</td>
-      <td>953999750.657128</td>
+      <td>930127045.113311</td>
+      <td>2885351615.456050</td>
+      <td>1002741897.937890</td>
+      <td>955479951.895486</td>
       <td>856009121.539981</td>
       <td>790481161.841254</td>
       <td>974725510.609549</td>
@@ -511,10 +511,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="MedianDailyVolume" data-meaning="Typical number of shares traded per day." data-calculation="Median daily official volume." data-interpretation="Higher is better for execution liquidity.">MedianDailyVolume</button></td>
-      <td>6122100.000000</td>
-      <td>7157500.000000</td>
-      <td>6245800.000000</td>
-      <td>5954950.000000</td>
+      <td>6127650.000000</td>
+      <td>7148150.000000</td>
+      <td>6254000.000000</td>
+      <td>5955400.000000</td>
       <td>6188100.000000</td>
       <td>7273600.000000</td>
       <td>8322400.000000</td>
@@ -522,10 +522,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Modigliani" data-meaning="Sharpe performance translated to benchmark volatility." data-calculation="R𝒻 + Sharpeₚ × volatilityᵦ." data-interpretation="Higher is better.">Modigliani</button></td>
-      <td>0.000749</td>
-      <td>-0.000264</td>
-      <td>0.000545</td>
-      <td>0.000750</td>
+      <td>0.000787</td>
+      <td>-0.000570</td>
+      <td>0.000525</td>
+      <td>0.000787</td>
       <td>0.001559</td>
       <td>0.000295</td>
       <td>-0.002042</td>
@@ -533,10 +533,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="NetSelectivity" data-meaning="Selection return after diversification adjustment." data-calculation="Selectivity minus diversification contribution." data-interpretation="Higher is better.">NetSelectivity</button></td>
-      <td>0.132524</td>
-      <td>-1.287399</td>
-      <td>-0.074916</td>
-      <td>-0.206649</td>
+      <td>0.156848</td>
+      <td>-1.122261</td>
+      <td>-0.085397</td>
+      <td>-0.179926</td>
       <td>0.020263</td>
       <td>0.329829</td>
       <td>0.796719</td>
@@ -544,10 +544,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Omega" data-meaning="Probability-weighted gains relative to losses at a threshold." data-calculation="Integral above threshold / integral below threshold." data-interpretation="Higher is better; above 1 is favourable.">Omega</button></td>
-      <td>1.216185</td>
-      <td>0.936534</td>
-      <td>1.155668</td>
-      <td>1.297813</td>
+      <td>1.228963</td>
+      <td>0.867672</td>
+      <td>1.149194</td>
+      <td>1.316222</td>
       <td>1.472443</td>
       <td>1.044865</td>
       <td>0.821911</td>
@@ -555,10 +555,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="OmegaExcessReturn" data-meaning="Excess return adjusted by Omega downside structure." data-calculation="Excess return expressed through the Omega function." data-interpretation="Higher is better.">OmegaExcessReturn</button></td>
-      <td>0.359839</td>
-      <td>-0.638120</td>
-      <td>0.195077</td>
-      <td>0.588378</td>
+      <td>0.398789</td>
+      <td>-0.800820</td>
+      <td>0.175401</td>
+      <td>0.644623</td>
       <td>0.252302</td>
       <td>-0.205868</td>
       <td>-1.369255</td>
@@ -566,10 +566,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="PainIndex" data-meaning="Average depth of all drawdowns." data-calculation="Mean absolute percentage drawdown." data-interpretation="Lower is better.">PainIndex</button></td>
-      <td>0.133776</td>
-      <td>0.359837</td>
-      <td>0.158916</td>
-      <td>0.101475</td>
+      <td>0.133643</td>
+      <td>0.364867</td>
+      <td>0.159334</td>
+      <td>0.101346</td>
       <td>0.033258</td>
       <td>0.159065</td>
       <td>0.072859</td>
@@ -577,10 +577,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="PainRatio" data-meaning="Return earned per unit of average drawdown pain." data-calculation="Excess return / Pain Index." data-interpretation="Higher is better.">PainRatio</button></td>
-      <td>3.468183</td>
-      <td>-1.266160</td>
-      <td>1.959829</td>
-      <td>6.446424</td>
+      <td>3.762302</td>
+      <td>-1.681788</td>
+      <td>1.834415</td>
+      <td>7.008787</td>
       <td>8.154356</td>
       <td>0.003327</td>
       <td>-9.510786</td>
@@ -588,10 +588,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Prospect" data-meaning="Behavioural value of gains and losses." data-calculation="Probability-weighted prospect utility with losses penalised more strongly." data-interpretation="Higher is better.">Prospect</button></td>
-      <td>-0.487904</td>
-      <td>-0.748352</td>
-      <td>-0.521766</td>
-      <td>-0.442042</td>
+      <td>-0.481634</td>
+      <td>-0.797117</td>
+      <td>-0.525433</td>
+      <td>-0.433221</td>
       <td>-0.409547</td>
       <td>-0.669744</td>
       <td>-0.777468</td>
@@ -599,10 +599,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Rachev" data-meaning="Extreme gains relative to extreme losses." data-calculation="Upper-tail expected return / lower-tail expected loss." data-interpretation="Higher is better; above 1 means the selected upper tail exceeds the lower tail.">Rachev</button></td>
-      <td>1.055152</td>
-      <td>1.060452</td>
-      <td>1.032030</td>
-      <td>1.068375</td>
+      <td>1.071217</td>
+      <td>1.005155</td>
+      <td>1.026865</td>
+      <td>1.091297</td>
       <td>1.181858</td>
       <td>1.060371</td>
       <td>0.886793</td>
@@ -610,10 +610,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Selectivity" data-meaning="Return attributed to security selection." data-calculation="Portfolio return minus return implied by systematic risk." data-interpretation="Higher is better.">Selectivity</button></td>
-      <td>0.246163</td>
-      <td>-1.009363</td>
-      <td>0.064082</td>
-      <td>0.153603</td>
+      <td>0.275391</td>
+      <td>-0.949879</td>
+      <td>0.050265</td>
+      <td>0.190146</td>
       <td>0.091110</td>
       <td>0.273617</td>
       <td>0.670897</td>
@@ -621,10 +621,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Sharpe_Annualized" data-meaning="Annual excess return per unit of annual volatility." data-calculation="Annualised excess return / annualised SD." data-interpretation="Higher is better.">Sharpe_Annualized</button></td>
-      <td>1.100050</td>
-      <td>-0.394020</td>
-      <td>0.803167</td>
-      <td>1.476133</td>
+      <td>1.155102</td>
+      <td>-0.856150</td>
+      <td>0.772220</td>
+      <td>1.547229</td>
       <td>2.415669</td>
       <td>0.264959</td>
       <td>-1.020966</td>
@@ -632,10 +632,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Sharpe_Daily" data-meaning="Daily excess return per unit of daily volatility." data-calculation="mean(R−R𝒻) / sd(R−R𝒻)." data-interpretation="Higher is better.">Sharpe_Daily</button></td>
-      <td>0.069297</td>
-      <td>-0.024821</td>
-      <td>0.050595</td>
-      <td>0.092988</td>
+      <td>0.072765</td>
+      <td>-0.053932</td>
+      <td>0.048645</td>
+      <td>0.097466</td>
       <td>0.152173</td>
       <td>0.016691</td>
       <td>-0.064315</td>
@@ -643,10 +643,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Sharpe_ES" data-meaning="Excess return per unit of expected shortfall." data-calculation="Mean excess return / ES loss." data-interpretation="Higher is better.">Sharpe_ES</button></td>
-      <td>0.029882</td>
-      <td>-0.012935</td>
-      <td>0.021610</td>
-      <td>0.040535</td>
+      <td>0.031617</td>
+      <td>-0.027673</td>
+      <td>0.020736</td>
+      <td>0.042986</td>
       <td>0.093880</td>
       <td>0.008573</td>
       <td>-0.036177</td>
@@ -654,10 +654,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Sharpe_VaR" data-meaning="Excess return per unit of value at risk." data-calculation="Mean excess return / VaR loss." data-interpretation="Higher is better.">Sharpe_VaR</button></td>
-      <td>0.046191</td>
-      <td>-0.015674</td>
-      <td>0.032749</td>
-      <td>0.063284</td>
+      <td>0.048928</td>
+      <td>-0.033531</td>
+      <td>0.030409</td>
+      <td>0.067114</td>
       <td>0.166314</td>
       <td>0.009956</td>
       <td>-0.042369</td>
@@ -665,10 +665,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Skewness" data-meaning="Asymmetry of returns." data-calculation="Standardised third central moment." data-interpretation="More positive is generally preferable.">Skewness</button></td>
-      <td>-0.130736</td>
-      <td>0.404096</td>
-      <td>0.050521</td>
-      <td>-0.258930</td>
+      <td>-0.074869</td>
+      <td>0.390122</td>
+      <td>0.047422</td>
+      <td>-0.159900</td>
       <td>-0.241591</td>
       <td>0.340270</td>
       <td>0.798919</td>
@@ -676,10 +676,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Sortino" data-meaning="Excess return per unit of downside risk." data-calculation="Mean(R−MAR) / downside deviation." data-interpretation="Higher is better.">Sortino</button></td>
-      <td>0.102027</td>
-      <td>-0.036160</td>
-      <td>0.074221</td>
-      <td>0.138257</td>
+      <td>0.108004</td>
+      <td>-0.076307</td>
+      <td>0.071213</td>
+      <td>0.146709</td>
       <td>0.248841</td>
       <td>0.024934</td>
       <td>-0.096954</td>
@@ -687,10 +687,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="SpecificRisk" data-meaning="Risk not explained by the benchmark." data-calculation="Residual volatility from the market regression." data-interpretation="Lower is safer, although it may reflect diversifiable opportunity.">SpecificRisk</button></td>
-      <td>0.325098</td>
-      <td>0.580147</td>
-      <td>0.370632</td>
-      <td>0.320321</td>
+      <td>0.327498</td>
+      <td>0.574344</td>
+      <td>0.370979</td>
+      <td>0.323277</td>
       <td>0.166977</td>
       <td>0.298130</td>
       <td>0.327670</td>
@@ -698,10 +698,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Sterling" data-meaning="Return relative to drawdown risk." data-calculation="Annualised excess return / average or adjusted maximum drawdown." data-interpretation="Higher is better.">Sterling</button></td>
-      <td>0.757427</td>
-      <td>-0.684063</td>
-      <td>0.467613</td>
-      <td>1.417438</td>
+      <td>0.820845</td>
+      <td>-0.921312</td>
+      <td>0.438842</td>
+      <td>1.539132</td>
       <td>11.517021</td>
       <td>0.001346</td>
       <td>-2.209229</td>
@@ -709,10 +709,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="SystematicRisk" data-meaning="Risk explained by benchmark exposure." data-calculation="β² Var(Rᵦ), or its square-root form under the implementation." data-interpretation="Lower is safer; higher means more market-driven risk.">SystematicRisk</button></td>
-      <td>0.283557</td>
-      <td>0.519665</td>
-      <td>0.309042</td>
-      <td>0.229096</td>
+      <td>0.285815</td>
+      <td>0.508066</td>
+      <td>0.309793</td>
+      <td>0.232904</td>
       <td>0.387729</td>
       <td>0.444268</td>
       <td>0.764235</td>
@@ -720,10 +720,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="TotalRisk" data-meaning="Total return variability." data-calculation="Standard deviation or variance-based total risk used by the decomposition." data-interpretation="Lower is safer.">TotalRisk</button></td>
-      <td>0.431385</td>
-      <td>0.778860</td>
-      <td>0.482571</td>
-      <td>0.393815</td>
+      <td>0.434678</td>
+      <td>0.766813</td>
+      <td>0.483319</td>
+      <td>0.398437</td>
       <td>0.242698</td>
       <td>0.535028</td>
       <td>0.831518</td>
@@ -731,10 +731,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="TrackingError_Annualized" data-meaning="Annualised volatility of returns relative to the benchmark." data-calculation="sd(Rₚ−Rᵦ) × √252." data-interpretation="Lower means closer benchmark tracking.">TrackingError_Annualized</button></td>
-      <td>0.344008</td>
-      <td>0.680055</td>
-      <td>0.395606</td>
-      <td>0.336098</td>
+      <td>0.346974</td>
+      <td>0.669495</td>
+      <td>0.396182</td>
+      <td>0.339993</td>
       <td>0.438420</td>
       <td>0.341094</td>
       <td>0.424758</td>
@@ -742,10 +742,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="TrackingError_Daily" data-meaning="Daily volatility of active returns." data-calculation="sd(Rₚ−Rᵦ)." data-interpretation="Lower means closer benchmark tracking.">TrackingError_Daily</button></td>
-      <td>0.021670</td>
-      <td>0.042839</td>
-      <td>0.024921</td>
-      <td>0.021172</td>
+      <td>0.021857</td>
+      <td>0.042174</td>
+      <td>0.024957</td>
+      <td>0.021418</td>
       <td>0.027618</td>
       <td>0.021487</td>
       <td>0.026757</td>
@@ -753,10 +753,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Treynor_Annualized" data-meaning="Annual excess return per unit of beta." data-calculation="Annualised excess return / β." data-interpretation="Higher is better when beta is meaningful.">Treynor_Annualized</button></td>
-      <td>0.280674</td>
-      <td>-0.147862</td>
-      <td>0.172480</td>
-      <td>0.365405</td>
+      <td>0.301998</td>
+      <td>-0.202783</td>
+      <td>0.161507</td>
+      <td>0.391103</td>
       <td>0.922519</td>
       <td>0.000334</td>
       <td>-0.457053</td>
@@ -764,10 +764,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Treynor_Daily" data-meaning="Daily excess return per unit of beta." data-calculation="Mean daily excess return / β." data-interpretation="Higher is better.">Treynor_Daily</button></td>
-      <td>0.000916</td>
-      <td>-0.000782</td>
-      <td>0.000596</td>
-      <td>0.001117</td>
+      <td>0.000972</td>
+      <td>-0.001245</td>
+      <td>0.000563</td>
+      <td>0.001174</td>
       <td>0.001940</td>
       <td>0.000001</td>
       <td>-0.003083</td>
@@ -775,10 +775,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="TurnoverCoefficientVariation" data-meaning="Instability of daily traded value." data-calculation="SD(turnover) / mean(turnover)." data-interpretation="Lower is more stable; high values mean liquidity is episodic.">TurnoverCoefficientVariation</button></td>
-      <td>0.633751</td>
-      <td>0.577828</td>
-      <td>0.877590</td>
-      <td>0.633059</td>
+      <td>0.644768</td>
+      <td>0.581179</td>
+      <td>0.876935</td>
+      <td>0.645956</td>
       <td>0.493343</td>
       <td>0.465574</td>
       <td>0.469563</td>
@@ -786,10 +786,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="UlcerIndex" data-meaning="Depth and duration of drawdowns." data-calculation="Root mean square percentage drawdown." data-interpretation="Lower is better.">UlcerIndex</button></td>
-      <td>0.192543</td>
-      <td>0.403462</td>
-      <td>0.225949</td>
-      <td>0.147952</td>
+      <td>0.192448</td>
+      <td>0.407392</td>
+      <td>0.226632</td>
+      <td>0.147858</td>
       <td>0.043682</td>
       <td>0.179673</td>
       <td>0.099993</td>
@@ -797,10 +797,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="UpCapture" data-meaning="Performance when the benchmark rises." data-calculation="Portfolio compound return / benchmark compound return on up-market days." data-interpretation="Higher is better.">UpCapture</button></td>
-      <td>1.840970</td>
-      <td>2.676743</td>
+      <td>1.860579</td>
+      <td>2.542097</td>
       <td>1.932814</td>
-      <td>1.864534</td>
+      <td>1.892302</td>
       <td>2.894437</td>
       <td>1.604237</td>
       <td>2.258068</td>
@@ -808,10 +808,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="UpNumber" data-meaning="Number of positive-return observations." data-calculation="Count(Rₜ &gt; 0)." data-interpretation="Higher is generally better.">UpNumber</button></td>
-      <td>0.723164</td>
-      <td>0.682540</td>
+      <td>0.723684</td>
+      <td>0.677419</td>
       <td>0.718855</td>
-      <td>0.714286</td>
+      <td>0.714953</td>
       <td>0.833333</td>
       <td>0.767857</td>
       <td>0.777778</td>
@@ -819,10 +819,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="UpPercent" data-meaning="Fraction of observations with positive return." data-calculation="Count(Rₜ&gt;0)/n." data-interpretation="Higher is generally better.">UpPercent</button></td>
-      <td>0.595104</td>
-      <td>0.603175</td>
+      <td>0.595865</td>
+      <td>0.596774</td>
       <td>0.595960</td>
-      <td>0.592506</td>
+      <td>0.593458</td>
       <td>0.750000</td>
       <td>0.589286</td>
       <td>0.555556</td>
@@ -830,10 +830,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="UpsidePotential" data-meaning="Average return above the minimum acceptable return." data-calculation="Mean[max(R−MAR,0)]." data-interpretation="Higher is better.">UpsidePotential</button></td>
-      <td>0.573972</td>
-      <td>0.533593</td>
-      <td>0.551010</td>
-      <td>0.602495</td>
+      <td>0.579715</td>
+      <td>0.500341</td>
+      <td>0.548530</td>
+      <td>0.610653</td>
       <td>0.775551</td>
       <td>0.580675</td>
       <td>0.447458</td>
@@ -841,10 +841,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="UpsideRisk" data-meaning="Magnitude of returns above the target." data-calculation="Root upper partial moment relative to MAR." data-interpretation="Higher means more upside dispersion, not conventional risk.">UpsideRisk</button></td>
-      <td>0.020021</td>
-      <td>0.035510</td>
-      <td>0.022282</td>
-      <td>0.018490</td>
+      <td>0.020320</td>
+      <td>0.034076</td>
+      <td>0.022272</td>
+      <td>0.018905</td>
       <td>0.026444</td>
       <td>0.024890</td>
       <td>0.037790</td>
@@ -852,10 +852,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="VaR_Loss" data-meaning="Loss threshold exceeded by the worst 5% of observations." data-calculation="95th percentile of loss −R." data-interpretation="Lower is better.">VaR_Loss</button></td>
-      <td>0.040780</td>
+      <td>0.040734</td>
       <td>0.077870</td>
-      <td>0.046977</td>
-      <td>0.036468</td>
+      <td>0.048717</td>
+      <td>0.036465</td>
       <td>0.031140</td>
       <td>0.056573</td>
       <td>0.079821</td>
@@ -863,10 +863,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Volatility" data-meaning="Daily standard deviation of returns." data-calculation="sd(Rₜ)." data-interpretation="Lower means more stable returns.">Volatility</button></td>
-      <td>0.027182</td>
-      <td>0.049172</td>
-      <td>0.030407</td>
-      <td>0.024818</td>
+      <td>0.027390</td>
+      <td>0.048413</td>
+      <td>0.030454</td>
+      <td>0.025110</td>
       <td>0.034033</td>
       <td>0.033747</td>
       <td>0.052584</td>
@@ -874,10 +874,10 @@
     <tr>
       <th></th>
       <td><button type="button" class="metric-help-button" data-metric="Volatility_Annualized" data-meaning="Annualised standard deviation." data-calculation="sd(Rₜ) × √252." data-interpretation="Lower means more stable returns.">Volatility_Annualized</button></td>
-      <td>0.431507</td>
-      <td>0.780586</td>
-      <td>0.482697</td>
-      <td>0.393981</td>
+      <td>0.434800</td>
+      <td>0.768532</td>
+      <td>0.483444</td>
+      <td>0.398604</td>
       <td>0.540264</td>
       <td>0.535714</td>
       <td>0.834740</td>

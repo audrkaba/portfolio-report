@@ -1,16 +1,11 @@
 {
-  "as_of": "2026-12-07",
-  "checked_at": "2026-12-07T12:02:46.287699+02:00",
+  "as_of": "2026-12-08",
+  "checked_at": "2026-12-08T10:10:57.175910+02:00",
   "assets_in_scope": [
     "AKO1L",
-    "AMG1L",
     "APG1L",
-    "ARC1T",
-    "AUG1L",
-    "BAL1R",
     "BERCM",
     "CPA1T",
-    "CTS1L",
     "DGR1R",
     "EFT1T",
     "EWA1L",
@@ -19,104 +14,47 @@
     "HPR1T",
     "IDX1R",
     "IGN1L",
-    "INC1L",
-    "INL1L",
-    "INR1L",
-    "IVL1L",
     "KNE1L",
-    "KNR1L",
-    "LGD1L",
-    "LHV1T",
-    "LINDA",
-    "MDARA",
     "MODE",
     "MRK1T",
     "NCN1T",
-    "NEOFI",
-    "NTU1L",
     "PKG1T",
-    "PRF1T",
     "PZV1L",
-    "RKB1R",
     "ROE1L",
     "RSU1L",
     "SAF1R",
     "SAUNA",
-    "SCM1R",
-    "SE0013876927",
-    "SE0013876950",
     "SE0013876968",
     "SE0014261756",
     "SE0014261764",
-    "SE0014261871",
-    "SE0014261889",
-    "SE0014261897",
-    "SE0014263273",
-    "SE0014263281",
-    "SE0014263299",
-    "SE0015192315",
-    "SE0015192323",
-    "SE0015192331",
-    "SE0015192349",
-    "SE0015948609",
-    "SE0015948617",
-    "SE0017072416",
-    "SFG1T",
-    "SKN1T",
     "TAL1T",
     "TEL1L",
     "TKM1T",
-    "TPD1T",
     "TSM1T",
     "TVE1T",
-    "US_AAPL",
     "US_ABBV",
     "US_AMAT",
     "US_AMD",
-    "US_AMT",
-    "US_AMZN",
     "US_APP",
-    "US_AVGO",
-    "US_AXP",
     "US_BAC",
     "US_BRK_B",
-    "US_CAT",
     "US_CB",
     "US_CEG",
-    "US_CNI",
     "US_COP",
-    "US_COST",
-    "US_CVS",
     "US_CVX",
-    "US_DE",
     "US_DIS",
-    "US_DUK",
-    "US_ECL",
-    "US_EQIX",
     "US_FCX",
-    "US_FDX",
     "US_GE",
     "US_GOOGL",
-    "US_HD",
-    "US_HUM",
-    "US_JCI",
     "US_JNJ",
-    "US_JPM",
     "US_KHC",
-    "US_KO",
     "US_KOF",
-    "US_LIN",
     "US_LLY",
     "US_LRCX",
-    "US_MA",
-    "US_MCD",
-    "US_MCO",
     "US_META",
     "US_MPC",
     "US_MRK",
-    "US_MSFT",
     "US_MU",
-    "US_NEE",
     "US_NEM",
     "US_NFLX",
     "US_NVDA",
@@ -124,23 +62,13 @@
     "US_PFE",
     "US_PG",
     "US_PLD",
-    "US_RTX",
-    "US_SCHW",
     "US_SHEL",
-    "US_SHW",
     "US_SO",
     "US_TSLA",
-    "US_V",
     "US_WCN",
-    "US_WELL",
-    "US_WM",
     "US_WMT",
     "US_XOM",
-    "UTR1L",
-    "VBL1L",
-    "VIRSI",
-    "VLP1L",
-    "ZMP1L"
+    "VLP1L"
   ],
   "events": [
     {
@@ -152,7 +80,7 @@
       "title": "Takeover offer period",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bb4766732155e0d391fb954d3ec9915fc&lang=en&src=notices",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -167,87 +95,11 @@
       "title": "Extraordinary General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bdd14217830a779ce0cca90246e76a028&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
-    },
-    {
-      "asset": "US_GOOGL",
-      "date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "type": "Record date",
-      "title": "Record date ? declared common-share cash dividend",
-      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
-      "known_at": "2026-10-28",
-      "status": "Declared (issuer)",
-      "amount": 0.22,
-      "currency": "USD",
-      "date_precision": "day",
-      "verification": "Date and security verified in issuer publication",
-      "note": "Common shares; Alphabet Class A is eligible. Payment date is not the ex-dividend date.",
-      "source": "Issuer publication",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "id": "a725f92e4019f556"
-    },
-    {
-      "asset": "US_PFE",
-      "date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "type": "Dividend payment",
-      "title": "Dividend payment ? declared common-share cash dividend",
-      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-declares-fourth-quarter-2026-dividend",
-      "known_at": "2026-10-06",
-      "status": "Declared (issuer)",
-      "amount": 0.43,
-      "currency": "USD",
-      "date_precision": "day",
-      "verification": "Date and security verified in issuer publication",
-      "note": "Declared common-share dividend; record and payment dates are separate. No ex-date is inferred.",
-      "source": "Issuer publication",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "id": "6bfe2a1943e0b586"
-    },
-    {
-      "asset": "US_SHEL",
-      "date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "date_precision": "day",
-      "type": "Dividend currency announcement",
-      "title": "Q3 GBP/EUR conversion announcement; US ADS dividends remain payable in USD",
-      "url": "https://www.shell.com/investors/dividend-information/dividend-announcements/third-quarter-2026-interim-dividend.html",
-      "known_at": "2026-10-29",
-      "status": "Scheduled (issuer)",
-      "amount": null,
-      "currency": null,
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "c11f776b65590e69"
-    },
-    {
-      "asset": "US_SO",
-      "date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "date_precision": "day",
-      "type": "Dividend payment",
-      "title": "Declared common-share cash dividend payment",
-      "url": "https://southerncompany.mediaroom.com/2026-10-20-Southern-Company-announces-quarterly-dividend",
-      "known_at": "2026-10-20",
-      "status": "Declared (issuer)",
-      "amount": 0.76,
-      "currency": "USD",
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "d7d2b01e9dff0d74"
     },
     {
       "asset": "US_JNJ",
@@ -288,25 +140,6 @@
       "id": "0d9d78eecdce1666"
     },
     {
-      "asset": "US_AVGO",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "date_precision": "day",
-      "type": "Earnings",
-      "title": "Fiscal Q4 and full-year results; earnings conference call",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-      "known_at": "2026-11-09",
-      "status": "Scheduled (issuer)",
-      "amount": null,
-      "currency": null,
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "f0192c4a0c033dc3"
-    },
-    {
       "asset": "IGN1L",
       "date": "2026-12-10",
       "end_date": "2026-12-10",
@@ -315,7 +148,7 @@
       "title": "Extraordinary General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -400,7 +233,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "14:00",
       "venue_timezone": "America/New_York",
-      "id": "a289c96472e7da04"
+      "id": "bccd93284b38da97"
     },
     {
       "asset": "US_OXY",
@@ -430,7 +263,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b337d586c83f536b3ac25a5a9f73359a3&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -492,7 +325,7 @@
       "windows": {},
       "note": "",
       "case_number": "1795/7/7/26; 1773/7/7/26",
-      "id": "b3586816c540bc4f"
+      "id": "8e8612770840eb6d"
     },
     {
       "asset": "US_GOOGL",
@@ -550,26 +383,7 @@
       "windows": {},
       "note": "",
       "case_number": "1773/7/7/26; 1795/7/7/26",
-      "id": "4f0d66edd2ca6f06"
-    },
-    {
-      "asset": "US_KO",
-      "date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "date_precision": "day",
-      "type": "Dividend payment",
-      "title": "Declared common-share cash dividend payment",
-      "url": "https://www.coca-colacompany.com/media-center/coca-cola-declares-quarterly-dividend",
-      "known_at": "2026-10-15",
-      "status": "Declared (issuer)",
-      "amount": 0.53,
-      "currency": "USD",
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "cdbfc27131b9c919"
+      "id": "3db0ca2fd61c2330"
     },
     {
       "asset": "US_MRK",
@@ -591,25 +405,6 @@
       "id": "24a71b987c326336"
     },
     {
-      "asset": "US_NEE",
-      "date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "date_precision": "day",
-      "type": "Dividend payment",
-      "title": "Declared common-share cash dividend payment",
-      "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/10-22-2026-195230923",
-      "known_at": "2026-10-22",
-      "status": "Declared (issuer)",
-      "amount": 0.6232,
-      "currency": "USD",
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "453402e2a450d2ba"
-    },
-    {
       "asset": "US_DIS",
       "date": "2026-12-16",
       "end_date": "2026-12-16",
@@ -627,25 +422,6 @@
       "windows": {},
       "note": "",
       "id": "656d3bb764a38734"
-    },
-    {
-      "asset": "US_DUK",
-      "date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "date_precision": "day",
-      "type": "Dividend payment",
-      "title": "Declared common-share cash dividend payment",
-      "url": "https://news.duke-energy.com/releases/duke-energy-announces-dividend-payments-to-shareholders-6928288",
-      "known_at": "2026-10-01",
-      "status": "Declared (issuer)",
-      "amount": 1.085,
-      "currency": "USD",
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "4458718a1cd5642d"
     },
     {
       "asset": "US_PLD",
@@ -703,7 +479,7 @@
       "windows": {},
       "note": "",
       "case_number": null,
-      "id": "6d0be08536c869fe"
+      "id": "fe12fabca4f6ce4c"
     },
     {
       "asset": "US_NEM",
@@ -752,7 +528,7 @@
       "title": "Dividend ex-date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -824,7 +600,7 @@
       "title": "Dividend record date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -877,7 +653,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -949,7 +725,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -996,7 +772,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:00",
       "venue_timezone": "America/Los_Angeles",
-      "id": "10569bf8246836b0"
+      "id": "f9025b4a06aa321b"
     },
     {
       "asset": "US_ABBV",
@@ -1096,7 +872,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "10:00",
       "venue_timezone": "America/Toronto",
-      "id": "c45404c8345e2ca0"
+      "id": "622ebb1b55553d60"
     },
     {
       "asset": "US_GOOGL",
@@ -1120,7 +896,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "f731a68efac52c40"
+      "id": "e1257e33fe072340"
     },
     {
       "asset": "US_GOOGL",
@@ -1144,7 +920,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "34dea6ac63557dbc"
+      "id": "312b9d1cceb51539"
     },
     {
       "asset": "TAL1T",
@@ -1155,7 +931,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1183,7 +959,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "f2859ad23c7fd0d6"
+      "id": "096d02aa0440342b"
     },
     {
       "asset": "SAF1R",
@@ -1194,7 +970,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1222,7 +998,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "10:30",
       "venue_timezone": "Europe/London",
-      "id": "7c07c566b33569fc"
+      "id": "53827ab024e0b10f"
     },
     {
       "asset": "NCN1T",
@@ -1233,7 +1009,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf26681be7d3fc1e7775c0f61319b8115&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1261,7 +1037,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "be4db82e0729fe9f"
+      "id": "476601209f2763bb"
     },
     {
       "asset": "US_ABBV",
@@ -1291,7 +1067,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1306,7 +1082,7 @@
       "title": "Investors’ event",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1321,7 +1097,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1349,7 +1125,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "7407b16f8dccc9cb"
+      "id": "0816fc303445a618"
     },
     {
       "asset": "IGN1L",
@@ -1360,7 +1136,7 @@
       "title": "Audited annual report",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1394,7 +1170,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1428,7 +1204,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1456,7 +1232,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "546c1ff9a24b5a7b"
+      "id": "64a5b13e6b88aa71"
     },
     {
       "asset": "TAL1T",
@@ -1467,7 +1243,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1495,7 +1271,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "2ee896f53ee35ea8"
+      "id": "f191bde3c9f97cbe"
     },
     {
       "asset": "US_GOOGL",
@@ -1519,7 +1295,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "1bac459d6455c685"
+      "id": "2f3e1fbd4530a46a"
     },
     {
       "asset": "IGN1L",
@@ -1549,22 +1325,7 @@
       "title": "Annual General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
-      "amount": null,
-      "currency": null,
-      "source": "Nasdaq Baltic investor calendar",
-      "verification": "Current official calendar snapshot; publication time not backdated"
-    },
-    {
-      "asset": "LHV1T",
-      "date": "2027-03-31",
-      "end_date": "2027-03-31",
-      "date_precision": "day",
-      "type": "Annual General Meeting",
-      "title": "Annual General Meeting",
-      "status": "Scheduled (official calendar)",
-      "url": "https://view.news.eu.nasdaq.com/view?id=b70f4940cb222c178395206ac01351c24&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1579,7 +1340,7 @@
       "title": "Audited annual report",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1613,7 +1374,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1628,7 +1389,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1662,7 +1423,7 @@
       "title": "Dividend ex-date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1696,7 +1457,7 @@
       "title": "Dividend record date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1722,25 +1483,6 @@
       "id": "93d1a52136b78815"
     },
     {
-      "asset": "US_JPM",
-      "date": "2027-04-13",
-      "end_date": "2027-04-13",
-      "date_precision": "day",
-      "type": "Earnings",
-      "title": "Q1 results and earnings conference call",
-      "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
-      "known_at": "2026-10-27",
-      "status": "Scheduled (issuer)",
-      "amount": null,
-      "currency": null,
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "9f4e94e29678b730"
-    },
-    {
       "asset": "CPA1T",
       "date": "2027-04-14",
       "end_date": "2027-04-14",
@@ -1749,7 +1491,7 @@
       "title": "Annual General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b7fa095d602c1a29f4abde237540019f8&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1777,7 +1519,7 @@
       "timezone": "Europe/Vilnius",
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
-      "id": "53e4dd778d291c2f"
+      "id": "327f3d91437ec28e"
     },
     {
       "asset": "TSM1T",
@@ -1807,7 +1549,7 @@
       "title": "Annual General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1822,7 +1564,7 @@
       "title": "Interim report, 3 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1837,7 +1579,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1871,7 +1613,7 @@
       "title": "Interim report, 3 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1905,7 +1647,7 @@
       "title": "Interim report, 3 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1920,7 +1662,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1935,7 +1677,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1950,7 +1692,7 @@
       "title": "Investors’ event",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1965,7 +1707,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1999,7 +1741,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2014,7 +1756,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2059,25 +1801,6 @@
       "id": "196eec4b7f984ce1"
     },
     {
-      "asset": "US_JPM",
-      "date": "2027-07-13",
-      "end_date": "2027-07-13",
-      "date_precision": "day",
-      "type": "Earnings",
-      "title": "Q2 results and earnings conference call",
-      "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
-      "known_at": "2026-10-27",
-      "status": "Scheduled (issuer)",
-      "amount": null,
-      "currency": null,
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "e3adb6decf83a518"
-    },
-    {
       "asset": "TAL1T",
       "date": "2027-07-29",
       "end_date": "2027-07-29",
@@ -2086,7 +1809,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2101,7 +1824,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2135,7 +1858,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2169,7 +1892,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2184,7 +1907,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2199,7 +1922,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2214,7 +1937,7 @@
       "title": "Investors’ event",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2229,7 +1952,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2263,7 +1986,7 @@
       "title": "Extraordinary General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2278,7 +2001,7 @@
       "title": "Dividend ex-date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2312,7 +2035,7 @@
       "title": "Dividend record date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2346,7 +2069,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2380,30 +2103,11 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
-    },
-    {
-      "asset": "US_JPM",
-      "date": "2027-10-12",
-      "end_date": "2027-10-12",
-      "date_precision": "day",
-      "type": "Earnings",
-      "title": "Q3 results and earnings conference call",
-      "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
-      "known_at": "2026-10-27",
-      "status": "Scheduled (issuer)",
-      "amount": null,
-      "currency": null,
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "e447e4bc0f050aa1"
     },
     {
       "asset": "TAL1T",
@@ -2414,7 +2118,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2429,7 +2133,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2463,7 +2167,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2497,7 +2201,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2512,7 +2216,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-07T12:02:46.287699+02:00",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2536,291 +2240,227 @@
       "windows": {},
       "note": "",
       "case_number": "1433/7/7/22",
-      "id": "a4a80a4b5beb7960"
+      "id": "420c3204149ad766"
     }
   ],
   "assets_without_verified_upcoming_event": [
-    "AMG1L",
     "APG1L",
-    "ARC1T",
-    "AUG1L",
-    "BAL1R",
-    "CTS1L",
     "EFT1T",
     "EWA1L",
     "GRG1L",
     "HAE1T",
     "HPR1T",
     "IDX1R",
-    "INC1L",
-    "INL1L",
-    "INR1L",
-    "IVL1L",
     "KNE1L",
-    "KNR1L",
-    "LGD1L",
-    "LINDA",
-    "MDARA",
     "MODE",
     "MRK1T",
-    "NEOFI",
-    "NTU1L",
     "PKG1T",
-    "PRF1T",
     "PZV1L",
-    "RKB1R",
     "ROE1L",
     "RSU1L",
     "SAUNA",
-    "SCM1R",
-    "SE0013876927",
-    "SE0013876950",
     "SE0013876968",
     "SE0014261756",
     "SE0014261764",
-    "SE0014261871",
-    "SE0014261889",
-    "SE0014261897",
-    "SE0014263273",
-    "SE0014263281",
-    "SE0014263299",
-    "SE0015192315",
-    "SE0015192323",
-    "SE0015192331",
-    "SE0015192349",
-    "SE0015948609",
-    "SE0015948617",
-    "SE0017072416",
-    "SFG1T",
-    "SKN1T",
     "TEL1L",
     "TKM1T",
-    "TPD1T",
     "TVE1T",
-    "US_AAPL",
     "US_AMAT",
     "US_AMD",
-    "US_AMT",
-    "US_AMZN",
     "US_APP",
-    "US_AXP",
     "US_BRK_B",
-    "US_CAT",
     "US_CEG",
-    "US_CNI",
     "US_COP",
-    "US_COST",
-    "US_CVS",
-    "US_DE",
-    "US_ECL",
-    "US_EQIX",
     "US_FCX",
-    "US_FDX",
     "US_GE",
-    "US_HD",
-    "US_HUM",
-    "US_JCI",
-    "US_LIN",
-    "US_MA",
-    "US_MCD",
-    "US_MCO",
-    "US_MSFT",
     "US_NFLX",
-    "US_RTX",
-    "US_SCHW",
-    "US_SHW",
+    "US_PFE",
+    "US_SHEL",
+    "US_SO",
     "US_TSLA",
-    "US_V",
     "US_WCN",
-    "US_WELL",
-    "US_WM",
-    "US_XOM",
-    "UTR1L",
-    "VBL1L",
-    "VIRSI",
-    "ZMP1L"
+    "US_XOM"
   ],
   "source_snapshots": [
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31",
-      "sha256": "58912258750e96c90365fb86b17cb2eefa64bcda3371acbae7958bc3ddd4be99",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31",
+      "sha256": "d7162748e9b664a6e274f59ab2b95ec6c4869085e6e044e2f5927076344ace84",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=2",
-      "sha256": "b2e4257c94bfce514ec73ab93675d0dc62e33f8ba53b3a7819230505df245795",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=2",
+      "sha256": "81ec5233f09162269e15cf9fb5ba539ff5e696fbb13e9bae71152c289bb0662b",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=3",
-      "sha256": "33169fb18923e5c77bec864068cb4f7db2c45cd7deb4afa4a9af9c75f555edd5",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=3",
+      "sha256": "33294b4796eb6a44b9279c3eb29b506c84e99f0396763a0e4a633e6bed92c520",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=4",
-      "sha256": "cece6b67b1b0d09ef02efc887a993f93a9ec3d2874cb9a5489e6c94906e5c841",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=4",
+      "sha256": "91cea9f9e096600280ed3080dd69c4474819855a6fe510bba300ff278d4e509e",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=5",
-      "sha256": "9ca1465b1e868e5b908e29e2d2d775500a877377c1ef2fe78279324008983f1b",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=5",
+      "sha256": "0b3b9af0edf1b95b3e9edaaf6b004536ca50081c74f5111592c8e2f594707a28",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=6",
-      "sha256": "188f6c66d044825253e4fd53bdf812e7b226af199d3e9bdf5d9c7866cb3d6fbb",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=6",
+      "sha256": "993d024b5501961bc406eea97c29e047dc3e59704c68f5c5fd569965d3b55424",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=7",
-      "sha256": "dc682e208e1da2ae455a505621e61c3a9ef5aaec8b8470287235b44c0e39c27f",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=7",
+      "sha256": "8eb3cf88627dadcb2e134e4045f9a4c64ea458bad0d5d9967dc602a671774b49",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=8",
-      "sha256": "56d6172b95fbebe106f5cd6da3dbbc28d3533eff4bd61828ee60e903ced1181a",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=8",
+      "sha256": "d38e4a364c00297820b86e7e64dbf58f99b23b5489499aed0b44368a855473b6",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=9",
-      "sha256": "4b3a82db9d6fa41d44a11db70d9a4ee81fbc9d0783132ea976bb6e101fd865de",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=9",
+      "sha256": "043ed88ce9801f02e2f930c738a6e299cfe308d53d347da2731eb7128d945e0a",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=10",
-      "sha256": "cbb52b3d0707dbd28b528c71642def48b5ba0abace2bbc443d4754dce95886ae",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=10",
+      "sha256": "97b8a4f0124bdb07b7151d33d3c2cdb7c26f8503676a941ede6b99b40c4286f7",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=11",
-      "sha256": "508e9d60c3172e0a348e4e731b832f12d9b03eeefa9407521ab18a9459f3d5ba",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=11",
+      "sha256": "5dc208b14931246d7db4ad3d2482a200e2aab5357b80c11fd78a3a4ed13ba020",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=12",
-      "sha256": "204d4c9cac422156b17c814b8807a3226cb3399d7ae746bd02760772886c94d5",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=12",
+      "sha256": "27336e0a76a3ff1bec79995be2382f47161b0eba15c2bea3abea09d12cd521c7",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=13",
-      "sha256": "a6e45bd75112c1b792bd16b9d94850c8b1ac2e9ca2f526bfdca1b708f7ab0b07",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=13",
+      "sha256": "f8a6eb4fe2ad4100964e906abb9d1fd64b83629c0a988dc612467f2bc0c919c8",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=14",
-      "sha256": "032b465db4bf9dc1d638bbcafba9674d58de26e5797cbc3437ff1acb8b72b0a1",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=14",
+      "sha256": "f2b82b53e40282b5e9b2ba51a267137ca67737c465ef4e5d566ef235c9c0545c",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=15",
-      "sha256": "14fe7175ea50253956716b05394f110884590146b53637c4e2ded1e4bf1c4ae7",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=15",
+      "sha256": "e23510591c162f67aa7d5a4a99370cebc58bb01ef0f99ef0faecf813ae9916df",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=16",
-      "sha256": "43455448796687fd7028ab9b8600658218dcf09c502e4aab7e2939297cfdbb68",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=16",
+      "sha256": "45d5237af144d98042a5dae31333dc7f13b2b5aa22ee4698900406359b28d0af",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=17",
-      "sha256": "a88910b13bd977388115d5bba27b7a946bfdce7947b923f32ef9e26b11ecc378",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=17",
+      "sha256": "00d59a9cfd1896b374864886d07b5dccc7dd67dc3041676349004911a1f604e6",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=18",
-      "sha256": "68bb905bb2de6d25f1e4fa0c80e815d34eb3ec248e2c7bee4b7e864848f02b0d",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=18",
+      "sha256": "528a32e4b07efad7bcaf8d2aa1276b856d2ce8d50931684f6df6d5f014a02114",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=19",
-      "sha256": "e67a97c502d0e0250891818fe88e47a8dfc77d36f4324b88f96ebc89e797b3f2",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=19",
+      "sha256": "049d67db598a3d601755cf78197edc5f9ffdf332ba5e29dde0d260bfe1c154a0",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=20",
-      "sha256": "e365b441dce5c446fab0a582ff5fa10d67df3beaf933df4e2611710633199847",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=20",
+      "sha256": "c208fb095905298290c6504526ee293ffa958113ac43bafb6ea5ac43037c3e26",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=21",
-      "sha256": "8ee4dd77961c12917bf5910ae0a8319d7b446fc32e56a7f2ee7ff4162988fb3a",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=21",
+      "sha256": "7fd5e384c538ce661b68d4c9ddda87f5b6f15ec7d8b45e86af2171beab72fd57",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=22",
-      "sha256": "caf397b3a920328e5f7590e32c70e72bd3570069ecf41564239e884b7b6f4b84",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=22",
+      "sha256": "e3ca6b8e3352f715045915774484c92a691f4c1b32008e77f6f5ebe86791f4c4",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=23",
-      "sha256": "fd91aec65a9f68a1ee61eed4949013ea0176212c412328f2ec38cdc0ec182246",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=23",
+      "sha256": "50b42d42e8f5c83cf0c64ac5084d6a18daa5e14476e07dd0f934a601c72220f5",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=24",
-      "sha256": "b3f7566a858f6a3799ab3f5355995603f6b5ac72a11c6a1c4fd4caf1c68e91e9",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=24",
+      "sha256": "ccd753c72587eebfc933ff0a5369187f01bc75e15c8d9eead678778979d2fbfd",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=25",
-      "sha256": "19bac7388b27fc7113c932989df51d75fc7fee2633c54df7ed331338324766b4",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=25",
+      "sha256": "4f61ac01adabe61da99c3c6b4a2a137f5a31e9bea5bc4afea45e79fab367d844",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=26",
-      "sha256": "6d7e3ae7ec45ec3808da981246602da0d3287bb8bd9c0480c5ad51ba2b3db50b",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=26",
+      "sha256": "b07bd29b6d3c68223326e20b7420e67bbab4628886789749f89c91348f8e4c74",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=27",
-      "sha256": "f36ae322005bbf2ec30e94dacb017540e3cc574704b5941a7f0db748ad5f1232",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=27",
+      "sha256": "56877e26b0a815c292031570af20fd4d3f946ac0ec498147ae2f8b4037963785",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=28",
-      "sha256": "8ee1ba5b2d212762937dc3e8fb256af8e2300d203718cc2f69647221714ec94d",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=28",
+      "sha256": "439b76bc2142e49752a45da9e2f93889fcb3e3fd69ecd514168b8b4f1c3218c0",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=29",
-      "sha256": "db70b8206e98c94e03c52902d8101418efc33f7b1ec74ce3e06e835b728a6e76",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=29",
+      "sha256": "86893b2ffd72115ed3cc613e5d4e844cdcf8be93f17112209c3a4e7209321796",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=30",
-      "sha256": "6bf0cbde35f5260851e3337711d62f006ef7fa1a7c4fcba218cbe569576a3d22",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=30",
+      "sha256": "a8e0114108c15f9f5904b341343bf06e7ba874c83566e274bf51f6ffdbb5ebe2",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=31",
-      "sha256": "8756d7366f2f01642b914e3587860decb4b78a8966dcf89d6842542fb3d430ae",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=31",
+      "sha256": "797c4706e26c2ac30d42c719f17fa97105917286b7ff863b5c28c0fc8e033ea9",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=32",
-      "sha256": "6104562de7a118569b75d9cc2416a6617d585f1c53a3bdc9187d42cd49418cec",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=32",
+      "sha256": "e2788cb522ec7f800c00d5fe2e00a8fe9f8898b3f57187dda0ff164587544da7",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=33",
-      "sha256": "09c60eed21934b147bc442095dabc9e58cf600171f122ab0a023c20466c1843e",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=33",
+      "sha256": "bedd5832a93fc27e65a65f2bfe7c7a6c4b3d7d0888560b3e3a19bd3b3302da1d",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=34",
-      "sha256": "febeff0494e7857dd378486fabdd647f1aebc1f4e859713923b3fb8b7679f9dc",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=34",
+      "sha256": "d69105f5b2e691d0ec544b8f7155c91749fd47a387d3dddcc9fc19923d1e41a7",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=35",
-      "sha256": "bcb20ba67884cac8b478234f0ebc86b60d2736917ef47fc74dfd7ec137e4a97c",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=35",
+      "sha256": "cdb59f082d0b1aa78dc64f1e615da8741fd2d5ed41c2e11bcbf5862bcafc4734",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-07&to=2027-12-31&page=36",
-      "sha256": "7137d92ac69aeba9841d98853907ccc058e297a802c7d18d932217d8319dbbd1",
-      "checked_at": "2026-12-07T12:02:46.287699+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-08&to=2027-12-31&page=36",
+      "sha256": "3385c4460f1c103484f584d8092f97d47362ae2fb729dd949a54c0b60a0cad5f",
+      "checked_at": "2026-12-08T10:10:57.175910+02:00"
     }
-  ],
-  "legal_source_checked_at": "2026-12-07T14:41:34.283581+00:00"
+  ]
 }
