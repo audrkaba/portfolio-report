@@ -1,11 +1,16 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "checked_at": "2026-12-08T10:10:57.175910+02:00",
   "assets_in_scope": [
     "AKO1L",
+    "AMG1L",
     "APG1L",
+    "ARC1T",
+    "AUG1L",
+    "BAL1R",
     "BERCM",
     "CPA1T",
+    "CTS1L",
     "DGR1R",
     "EFT1T",
     "EWA1L",
@@ -14,47 +19,104 @@
     "HPR1T",
     "IDX1R",
     "IGN1L",
+    "INC1L",
+    "INL1L",
+    "INR1L",
+    "IVL1L",
     "KNE1L",
+    "KNR1L",
+    "LGD1L",
+    "LHV1T",
+    "LINDA",
+    "MDARA",
     "MODE",
     "MRK1T",
     "NCN1T",
+    "NEOFI",
+    "NTU1L",
     "PKG1T",
+    "PRF1T",
     "PZV1L",
+    "RKB1R",
     "ROE1L",
     "RSU1L",
     "SAF1R",
     "SAUNA",
+    "SCM1R",
+    "SE0013876927",
+    "SE0013876950",
     "SE0013876968",
     "SE0014261756",
     "SE0014261764",
+    "SE0014261871",
+    "SE0014261889",
+    "SE0014261897",
+    "SE0014263273",
+    "SE0014263281",
+    "SE0014263299",
+    "SE0015192315",
+    "SE0015192323",
+    "SE0015192331",
+    "SE0015192349",
+    "SE0015948609",
+    "SE0015948617",
+    "SE0017072416",
+    "SFG1T",
+    "SKN1T",
     "TAL1T",
     "TEL1L",
     "TKM1T",
+    "TPD1T",
     "TSM1T",
     "TVE1T",
+    "US_AAPL",
     "US_ABBV",
     "US_AMAT",
     "US_AMD",
+    "US_AMT",
+    "US_AMZN",
     "US_APP",
+    "US_AVGO",
+    "US_AXP",
     "US_BAC",
     "US_BRK_B",
+    "US_CAT",
     "US_CB",
     "US_CEG",
+    "US_CNI",
     "US_COP",
+    "US_COST",
+    "US_CVS",
     "US_CVX",
+    "US_DE",
     "US_DIS",
+    "US_DUK",
+    "US_ECL",
+    "US_EQIX",
     "US_FCX",
+    "US_FDX",
     "US_GE",
     "US_GOOGL",
+    "US_HD",
+    "US_HUM",
+    "US_JCI",
     "US_JNJ",
+    "US_JPM",
     "US_KHC",
+    "US_KO",
     "US_KOF",
+    "US_LIN",
     "US_LLY",
     "US_LRCX",
+    "US_MA",
+    "US_MCD",
+    "US_MCO",
     "US_META",
     "US_MPC",
     "US_MRK",
+    "US_MSFT",
     "US_MU",
+    "US_NEE",
     "US_NEM",
     "US_NFLX",
     "US_NVDA",
@@ -62,13 +124,23 @@
     "US_PFE",
     "US_PG",
     "US_PLD",
+    "US_RTX",
+    "US_SCHW",
     "US_SHEL",
+    "US_SHW",
     "US_SO",
     "US_TSLA",
+    "US_V",
     "US_WCN",
+    "US_WELL",
+    "US_WM",
     "US_WMT",
     "US_XOM",
-    "VLP1L"
+    "UTR1L",
+    "VBL1L",
+    "VIRSI",
+    "VLP1L",
+    "ZMP1L"
   ],
   "events": [
     {
@@ -87,6 +159,44 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "DGR1R",
+      "date": "2026-11-27",
+      "end_date": "2026-12-22",
+      "date_precision": "range",
+      "type": "Takeover offer period",
+      "title": "Takeover offer period",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bb4766732155e0d391fb954d3ec9915fc&lang=en&src=notices",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "bfb4dc06d84fbc17"
+    },
+    {
+      "asset": "BERCM",
+      "date": "2026-12-07",
+      "end_date": "2026-12-14",
+      "date_precision": "range",
+      "type": "EGM",
+      "title": "Extraordinary General Meeting",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bdd14217830a779ce0cca90246e76a028&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "20819c95c63a477f"
+    },
+    {
       "asset": "BERCM",
       "date": "2026-12-07",
       "end_date": "2026-12-14",
@@ -102,34 +212,15 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
-      "asset": "US_JNJ",
-      "date": "2026-12-08",
-      "end_date": "2026-12-08",
+      "asset": "US_AVGO",
+      "date": "2026-12-09",
+      "end_date": "2026-12-09",
       "date_precision": "day",
-      "type": "Dividend payment",
-      "title": "Declared common-share cash dividend payment",
-      "url": "https://investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Quarterly-Dividend-for-Fourth-Quarter-2026/default.aspx",
-      "known_at": "2026-10-13",
-      "status": "Declared (issuer)",
-      "amount": 1.34,
-      "currency": "USD",
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "5d1888bb3d09cc96"
-    },
-    {
-      "asset": "US_KOF",
-      "date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "date_precision": "day",
-      "type": "Underlying issuer dividend",
-      "title": "Local Mexican UBL dividend payment; US ADS receipt date, FX and fees are not verified",
-      "url": "https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2026/coca-cola-femsa-results-1q26-vf.pdf",
-      "known_at": "2026-12-07",
-      "status": "Scheduled underlying-share event; not US ADS payment date",
+      "type": "Earnings",
+      "title": "Fiscal Q4 and full-year results; earnings conference call",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+      "known_at": "2026-11-09",
+      "status": "Scheduled (issuer)",
       "amount": null,
       "currency": null,
       "source": "Issuer publication",
@@ -137,7 +228,26 @@
       "date_basis": "Scheduled event",
       "windows": {},
       "note": "",
-      "id": "0d9d78eecdce1666"
+      "id": "f0192c4a0c033dc3"
+    },
+    {
+      "asset": "IGN1L",
+      "date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "date_precision": "day",
+      "type": "EGM",
+      "title": "Extraordinary General Meeting",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "3f607f2945ad25f3"
     },
     {
       "asset": "IGN1L",
@@ -270,6 +380,25 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "VLP1L",
+      "date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b337d586c83f536b3ac25a5a9f73359a3&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "ea89f3eee98a7e35"
+    },
+    {
       "asset": "US_CB",
       "date": "2026-12-11",
       "end_date": "2026-12-11",
@@ -306,6 +435,25 @@
       "windows": {},
       "note": "",
       "id": "a933dc7d1e56c98a"
+    },
+    {
+      "asset": "IVL1L",
+      "date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "date_precision": "day",
+      "type": "Ex-dividend",
+      "title": "Dividend ex-date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b557599a414885a1797124b253a00a04f&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "0279d94a77cc4a48"
     },
     {
       "asset": "US_GOOGL",
@@ -366,6 +514,25 @@
       "id": "45c9002318827f02"
     },
     {
+      "asset": "IVL1L",
+      "date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "date_precision": "day",
+      "type": "Record date",
+      "title": "Dividend record date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b557599a414885a1797124b253a00a04f&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "cc0a534d63aec9ab"
+    },
+    {
       "asset": "US_GOOGL",
       "date": "2026-12-15",
       "end_date": "2026-12-15",
@@ -384,6 +551,25 @@
       "note": "",
       "case_number": "1773/7/7/26; 1795/7/7/26",
       "id": "3db0ca2fd61c2330"
+    },
+    {
+      "asset": "US_KO",
+      "date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "date_precision": "day",
+      "type": "Dividend payment",
+      "title": "Declared common-share cash dividend payment",
+      "url": "https://www.coca-colacompany.com/media-center/coca-cola-declares-quarterly-dividend",
+      "known_at": "2026-10-15",
+      "status": "Declared (issuer)",
+      "amount": 0.53,
+      "currency": "USD",
+      "source": "Issuer publication",
+      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "cdbfc27131b9c919"
     },
     {
       "asset": "US_MRK",
@@ -405,6 +591,25 @@
       "id": "24a71b987c326336"
     },
     {
+      "asset": "US_NEE",
+      "date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "date_precision": "day",
+      "type": "Dividend payment",
+      "title": "Declared common-share cash dividend payment",
+      "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/10-22-2026-195230923",
+      "known_at": "2026-10-22",
+      "status": "Declared (issuer)",
+      "amount": 0.6232,
+      "currency": "USD",
+      "source": "Issuer publication",
+      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "453402e2a450d2ba"
+    },
+    {
       "asset": "US_DIS",
       "date": "2026-12-16",
       "end_date": "2026-12-16",
@@ -424,6 +629,25 @@
       "id": "656d3bb764a38734"
     },
     {
+      "asset": "US_DUK",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "date_precision": "day",
+      "type": "Dividend payment",
+      "title": "Declared common-share cash dividend payment",
+      "url": "https://news.duke-energy.com/releases/duke-energy-announces-dividend-payments-to-shareholders-6928288",
+      "known_at": "2026-10-01",
+      "status": "Declared (issuer)",
+      "amount": 1.085,
+      "currency": "USD",
+      "source": "Issuer publication",
+      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "4458718a1cd5642d"
+    },
+    {
       "asset": "US_PLD",
       "date": "2026-12-16",
       "end_date": "2026-12-16",
@@ -441,6 +665,25 @@
       "windows": {},
       "note": "",
       "id": "b1626f1313f6f9f3"
+    },
+    {
+      "asset": "NEOFI",
+      "date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "date_precision": "day",
+      "type": "EGM",
+      "title": "Extraordinary General Meeting",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b451100fc3f5fe42d409a1cc47450e809&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "ec22eb6924e20142"
     },
     {
       "asset": "US_MU",
@@ -535,6 +778,25 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "IGN1L",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_precision": "day",
+      "type": "Ex-dividend",
+      "title": "Dividend ex-date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "12a530bc9678890c"
+    },
+    {
       "asset": "US_KHC",
       "date": "2026-12-23",
       "end_date": "2026-12-23",
@@ -607,6 +869,25 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "IGN1L",
+      "date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "date_precision": "day",
+      "type": "Record date",
+      "title": "Dividend record date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b4138cf517ecd9d3a2fc6319b6749e629&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "7b8c36de90980a0f"
+    },
+    {
       "asset": "US_PLD",
       "date": "2026-12-31",
       "end_date": "2026-12-31",
@@ -658,6 +939,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "51bdadd3036b4a8a"
     },
     {
       "asset": "US_CB",
@@ -938,6 +1238,25 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "TAL1T",
+      "date": "2027-02-03",
+      "end_date": "2027-02-03",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "6ca3e173ab542b6d"
+    },
+    {
       "asset": "US_GOOGL",
       "date": "2027-02-08",
       "end_date": "2027-02-11",
@@ -960,6 +1279,25 @@
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
       "id": "096d02aa0440342b"
+    },
+    {
+      "asset": "SAF1R",
+      "date": "2027-02-10",
+      "end_date": "2027-02-10",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 6 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "5f9ce61ce671f9d6"
     },
     {
       "asset": "SAF1R",
@@ -999,6 +1337,25 @@
       "venue_time": "10:30",
       "venue_timezone": "Europe/London",
       "id": "53827ab024e0b10f"
+    },
+    {
+      "asset": "NCN1T",
+      "date": "2027-02-11",
+      "end_date": "2027-02-11",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 12 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bf26681be7d3fc1e7775c0f61319b8115&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "6f6c7babef9cafe7"
     },
     {
       "asset": "NCN1T",
@@ -1063,6 +1420,25 @@
       "date": "2027-02-17",
       "end_date": "2027-02-17",
       "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 6 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "2d89c45188f0ba73"
+    },
+    {
+      "asset": "AKO1L",
+      "date": "2027-02-17",
+      "end_date": "2027-02-17",
+      "date_precision": "day",
       "type": "Interim report, 6 months",
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
@@ -1087,6 +1463,44 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "AKO1L",
+      "date": "2027-02-18",
+      "end_date": "2027-02-18",
+      "date_precision": "day",
+      "type": "Investors’ event",
+      "title": "Investors’ event",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "20c5983969cc1c02"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-02-18",
+      "end_date": "2027-02-18",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 12 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "3c3bb7771f7ae1cc"
     },
     {
       "asset": "TAL1T",
@@ -1177,6 +1591,26 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "GRG1L",
+      "date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "2026 full-year results: provider-estimated date, not yet confirmed in the issuer calendar",
+      "url": "https://www.gurufocus.com/stock/STU%3AWM8/summary",
+      "known_at": "2026-12-09T06:47:24.812780+00:00",
+      "status": "Estimated ? issuer confirmation not found",
+      "source": "Provider estimate",
+      "verification": "Source checked 2026-12-09T06:47:24.812780+00:00; provider estimates are not issuer announcements.",
+      "date_basis": "Estimated event date",
+      "date_certainty": "estimated",
+      "amount": null,
+      "currency": null,
+      "windows": {},
+      "note": "",
+      "id": "03ff3623a6316cb7"
+    },
+    {
       "asset": "TSM1T",
       "date": "2027-02-26",
       "end_date": "2027-02-26",
@@ -1209,6 +1643,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "VIRSI",
+      "date": "2027-02-26",
+      "end_date": "2027-02-26",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 12 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "709d0a332ce9eb4a"
     },
     {
       "asset": "US_GOOGL",
@@ -1248,6 +1701,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-03-03",
+      "end_date": "2027-03-03",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "3f646191fb651476"
     },
     {
       "asset": "US_GOOGL",
@@ -1332,6 +1804,25 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "LHV1T",
+      "date": "2027-03-31",
+      "end_date": "2027-03-31",
+      "date_precision": "day",
+      "type": "AGM",
+      "title": "Annual General Meeting",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b70f4940cb222c178395206ac01351c24&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "a7e759e835e91c8b"
+    },
+    {
       "asset": "TSM1T",
       "date": "2027-04-02",
       "end_date": "2027-04-02",
@@ -1379,6 +1870,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-04-05",
+      "end_date": "2027-04-05",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "a704888841728b82"
     },
     {
       "asset": "TSM1T",
@@ -1483,6 +1993,44 @@
       "id": "93d1a52136b78815"
     },
     {
+      "asset": "US_JPM",
+      "date": "2027-04-13",
+      "end_date": "2027-04-13",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Q1 results and earnings conference call",
+      "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
+      "known_at": "2026-10-27",
+      "status": "Scheduled (issuer)",
+      "amount": null,
+      "currency": null,
+      "source": "Issuer publication",
+      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "9f4e94e29678b730"
+    },
+    {
+      "asset": "CPA1T",
+      "date": "2027-04-14",
+      "end_date": "2027-04-14",
+      "date_precision": "day",
+      "type": "AGM",
+      "title": "Annual General Meeting",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b7fa095d602c1a29f4abde237540019f8&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "7706882e7f2f5dfb"
+    },
+    {
       "asset": "CPA1T",
       "date": "2027-04-14",
       "end_date": "2027-04-14",
@@ -1496,6 +2044,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "VIRSI",
+      "date": "2027-04-15",
+      "end_date": "2027-04-15",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 3 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "3b13254904b30df2"
     },
     {
       "asset": "US_GOOGL",
@@ -1520,6 +2087,44 @@
       "venue_time": "09:30",
       "venue_timezone": "America/Toronto",
       "id": "327f3d91437ec28e"
+    },
+    {
+      "asset": "VIRSI",
+      "date": "2027-04-21",
+      "end_date": "2027-04-21",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Audited annual report",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "657c10a082727ef7"
+    },
+    {
+      "asset": "RKB1R",
+      "date": "2027-04-26",
+      "end_date": "2027-04-30",
+      "date_precision": "range",
+      "type": "Earnings",
+      "title": "Audited annual report",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b3032e627daba5e2aec464d3926032174&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "3c6915b31022da4b"
     },
     {
       "asset": "TSM1T",
@@ -1560,6 +2165,25 @@
       "date": "2027-04-29",
       "end_date": "2027-04-29",
       "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 3 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "055bc670597e966e"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-04-29",
+      "end_date": "2027-04-29",
+      "date_precision": "day",
       "type": "Interim report, 3 months",
       "title": "Interim report, 3 months",
       "status": "Scheduled (official calendar)",
@@ -1584,6 +2208,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-05-04",
+      "end_date": "2027-05-04",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "45d955560acc13d7"
     },
     {
       "asset": "TSM1T",
@@ -1658,6 +2301,25 @@
       "date": "2027-05-12",
       "end_date": "2027-05-12",
       "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 9 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "4d658510c7c5fc0a"
+    },
+    {
+      "asset": "SAF1R",
+      "date": "2027-05-12",
+      "end_date": "2027-05-12",
+      "date_precision": "day",
       "type": "Interim report, 9 months",
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
@@ -1667,6 +2329,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "AKO1L",
+      "date": "2027-05-19",
+      "end_date": "2027-05-19",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 9 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "08f16aebd2232e05"
     },
     {
       "asset": "AKO1L",
@@ -1699,6 +2380,25 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "AKO1L",
+      "date": "2027-05-20",
+      "end_date": "2027-05-20",
+      "date_precision": "day",
+      "type": "Investors’ event",
+      "title": "Investors’ event",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "43b03b18ae70226a"
+    },
+    {
       "asset": "TAL1T",
       "date": "2027-06-03",
       "end_date": "2027-06-03",
@@ -1712,6 +2412,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-06-03",
+      "end_date": "2027-06-03",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "9e2194cf1c83ae6b"
     },
     {
       "asset": "US_DIS",
@@ -1746,6 +2465,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-07-05",
+      "end_date": "2027-07-05",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "788fb5600fd7b779"
     },
     {
       "asset": "TSM1T",
@@ -1801,6 +2539,44 @@
       "id": "196eec4b7f984ce1"
     },
     {
+      "asset": "US_JPM",
+      "date": "2027-07-13",
+      "end_date": "2027-07-13",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Q2 results and earnings conference call",
+      "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
+      "known_at": "2026-10-27",
+      "status": "Scheduled (issuer)",
+      "amount": null,
+      "currency": null,
+      "source": "Issuer publication",
+      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "e3adb6decf83a518"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-07-29",
+      "end_date": "2027-07-29",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 6 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "e9efc0b0998af004"
+    },
+    {
       "asset": "TAL1T",
       "date": "2027-07-29",
       "end_date": "2027-07-29",
@@ -1829,6 +2605,44 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-08-03",
+      "end_date": "2027-08-03",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "b10eb350560ea9e4"
+    },
+    {
+      "asset": "VIRSI",
+      "date": "2027-08-06",
+      "end_date": "2027-08-06",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 6 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "2c4960a5171b74ac"
     },
     {
       "asset": "TSM1T",
@@ -1903,6 +2717,25 @@
       "date": "2027-08-18",
       "end_date": "2027-08-18",
       "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 12 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "d6b8cd5ff519691f"
+    },
+    {
+      "asset": "AKO1L",
+      "date": "2027-08-18",
+      "end_date": "2027-08-18",
+      "date_precision": "day",
       "type": "Interim report, 12 months",
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
@@ -1912,6 +2745,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "SAF1R",
+      "date": "2027-08-18",
+      "end_date": "2027-08-18",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 12 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "1d02567834884ca4"
     },
     {
       "asset": "SAF1R",
@@ -1944,6 +2796,25 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "AKO1L",
+      "date": "2027-08-19",
+      "end_date": "2027-08-19",
+      "date_precision": "day",
+      "type": "Investors’ event",
+      "title": "Investors’ event",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "07bad6896021f867"
+    },
+    {
       "asset": "TAL1T",
       "date": "2027-09-03",
       "end_date": "2027-09-03",
@@ -1957,6 +2828,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-09-03",
+      "end_date": "2027-09-03",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "b577e318a7520015"
     },
     {
       "asset": "IGN1L",
@@ -2111,6 +3001,82 @@
     },
     {
       "asset": "TAL1T",
+      "date": "2027-10-05",
+      "end_date": "2027-10-05",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "48ea439945f67e36"
+    },
+    {
+      "asset": "US_JPM",
+      "date": "2027-10-12",
+      "end_date": "2027-10-12",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Q3 results and earnings conference call",
+      "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-updates-2027-earnings-release-date-info",
+      "known_at": "2026-10-27",
+      "status": "Scheduled (issuer)",
+      "amount": null,
+      "currency": null,
+      "source": "Issuer publication",
+      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "e447e4bc0f050aa1"
+    },
+    {
+      "asset": "VIRSI",
+      "date": "2027-10-15",
+      "end_date": "2027-10-15",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 9 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "5a99bc1e495db3a1"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-10-28",
+      "end_date": "2027-10-28",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 9 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "5bca324dee5b5284"
+    },
+    {
+      "asset": "TAL1T",
       "date": "2027-10-28",
       "end_date": "2027-10-28",
       "date_precision": "day",
@@ -2138,6 +3104,25 @@
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated"
+    },
+    {
+      "asset": "TAL1T",
+      "date": "2027-11-03",
+      "end_date": "2027-11-03",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "e6b9df4d1a23e332"
     },
     {
       "asset": "IGN1L",
@@ -2223,6 +3208,25 @@
       "verification": "Current official calendar snapshot; publication time not backdated"
     },
     {
+      "asset": "TAL1T",
+      "date": "2027-12-03",
+      "end_date": "2027-12-03",
+      "date_precision": "day",
+      "type": "Operating results",
+      "title": "Activity results",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
+      "known_at": "2026-12-08T10:10:57.175910+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "285960c98908721e"
+    },
+    {
       "asset": "US_META",
       "date": "2028-10-02",
       "end_date": "2028-10-02",
@@ -2244,42 +3248,105 @@
     }
   ],
   "assets_without_verified_upcoming_event": [
+    "AMG1L",
     "APG1L",
+    "ARC1T",
+    "AUG1L",
+    "BAL1R",
+    "CTS1L",
     "EFT1T",
     "EWA1L",
-    "GRG1L",
     "HAE1T",
     "HPR1T",
     "IDX1R",
+    "INC1L",
+    "INL1L",
+    "INR1L",
     "KNE1L",
+    "KNR1L",
+    "LGD1L",
+    "LINDA",
+    "MDARA",
     "MODE",
     "MRK1T",
+    "NTU1L",
     "PKG1T",
+    "PRF1T",
     "PZV1L",
     "ROE1L",
     "RSU1L",
     "SAUNA",
+    "SCM1R",
+    "SE0013876927",
+    "SE0013876950",
     "SE0013876968",
     "SE0014261756",
     "SE0014261764",
+    "SE0014261871",
+    "SE0014261889",
+    "SE0014261897",
+    "SE0014263273",
+    "SE0014263281",
+    "SE0014263299",
+    "SE0015192315",
+    "SE0015192323",
+    "SE0015192331",
+    "SE0015192349",
+    "SE0015948609",
+    "SE0015948617",
+    "SE0017072416",
+    "SFG1T",
+    "SKN1T",
     "TEL1L",
     "TKM1T",
+    "TPD1T",
     "TVE1T",
+    "US_AAPL",
     "US_AMAT",
     "US_AMD",
+    "US_AMT",
+    "US_AMZN",
     "US_APP",
+    "US_AXP",
     "US_BRK_B",
+    "US_CAT",
     "US_CEG",
+    "US_CNI",
     "US_COP",
+    "US_COST",
+    "US_CVS",
+    "US_DE",
+    "US_ECL",
+    "US_EQIX",
     "US_FCX",
+    "US_FDX",
     "US_GE",
+    "US_HD",
+    "US_HUM",
+    "US_JCI",
+    "US_JNJ",
+    "US_KOF",
+    "US_LIN",
+    "US_MA",
+    "US_MCD",
+    "US_MCO",
+    "US_MSFT",
     "US_NFLX",
     "US_PFE",
+    "US_RTX",
+    "US_SCHW",
     "US_SHEL",
+    "US_SHW",
     "US_SO",
     "US_TSLA",
+    "US_V",
     "US_WCN",
-    "US_XOM"
+    "US_WELL",
+    "US_WM",
+    "US_XOM",
+    "UTR1L",
+    "VBL1L",
+    "ZMP1L"
   ],
   "source_snapshots": [
     {
@@ -2462,5 +3529,1458 @@
       "sha256": "3385c4460f1c103484f584d8092f97d47362ae2fb729dd949a54c0b60a0cad5f",
       "checked_at": "2026-12-08T10:10:57.175910+02:00"
     }
-  ]
+  ],
+  "additional_evidence_checked_at": "2026-12-09T06:47:24.812780+00:00",
+  "recent_legal_developments": [
+    {
+      "asset": "GRG1L",
+      "date": "2026-11-06",
+      "end_date": "2026-11-06",
+      "date_precision": "day",
+      "type": "Court judgment",
+      "title": "First-instance judgment concerning subsidiary Grigeo Klaipeda: EUR2m fine and EUR48m environmental damages; subsequently appealed.",
+      "url": "https://prokuraturos.lt/lt/vienoje-garsiausiu-aplinkosaugos-bylu-teismo-verdiktas-grigeo-klaipeda-ir-jos-darbuotojai-pripazinti-kaltais/12986",
+      "known_at": "2026-11-06",
+      "status": "First instance; subsequently appealed",
+      "source": "Official legal development",
+      "verification": "Source checked 2026-12-09T06:47:24.812780+00:00; provider estimates are not issuer announcements.",
+      "date_basis": "Event date",
+      "date_certainty": "confirmed",
+      "amount": null,
+      "currency": null,
+      "windows": {},
+      "note": "",
+      "id": "1f644add54519d06"
+    },
+    {
+      "asset": "GRG1L",
+      "date": "2026-11-27",
+      "end_date": "2026-11-27",
+      "date_precision": "day",
+      "type": "Appeal reported",
+      "title": "Subsidiary reported an appeal against the pollution judgment; requests for referrals do not mean that constitutional or EU proceedings have been opened.",
+      "url": "https://www.lrt.lt/naujienos/verslas/4/3127266/grigeo-klaipeda-apskunde-teismo-sprendima-kursiu-mariu-tarsos-byloje",
+      "known_at": "2026-11-27",
+      "status": "Appeal reported",
+      "source": "Reported legal development",
+      "verification": "Source checked 2026-12-09T06:47:24.812780+00:00; provider estimates are not issuer announcements.",
+      "date_basis": "Publication date",
+      "date_certainty": "confirmed",
+      "amount": null,
+      "currency": null,
+      "windows": {},
+      "note": "",
+      "id": "4e41891ae8352a9d"
+    },
+    {
+      "asset": "GRG1L",
+      "date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_precision": "day",
+      "type": "Appeal update",
+      "title": "Court information reported by BNS/LRT: all convicted parties appealed. No next appeal hearing date verified in this source.",
+      "url": "https://archyvai.lrt.lt/naujienos/verslas/4/3133173/teismas-nuosprendi-grigeo-byloje-apskunde-visi-nuteistieji",
+      "known_at": "2026-12-03",
+      "status": "Appeals reported; next hearing date unverified",
+      "source": "Reported legal development",
+      "verification": "Source checked 2026-12-09T06:47:24.812780+00:00; provider estimates are not issuer announcements.",
+      "date_basis": "Publication date",
+      "date_certainty": "confirmed",
+      "amount": null,
+      "currency": null,
+      "windows": {},
+      "note": "",
+      "id": "08b07b4abe39548e"
+    }
+  ],
+  "pending_legal_matters": [
+    {
+      "asset": "GRG1L",
+      "case_number": "1-3-882/2026",
+      "status": "Appealed first-instance pollution judgment concerning subsidiary Grigeo Klaipeda",
+      "next_event_date": null,
+      "summary": "No next appeal hearing date has been verified. This is not a finding that no hearing has been scheduled.",
+      "url": "https://archyvai.lrt.lt/naujienos/verslas/4/3133173/teismas-nuosprendi-grigeo-byloje-apskunde-visi-nuteistieji",
+      "checked_at": "2026-12-09T06:47:24.812780+00:00"
+    }
+  ],
+  "coverage": [
+    {
+      "asset": "AKO1L",
+      "upcoming_events": 12,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record",
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "AMG1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "APG1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "ARC1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "AUG1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "BAL1R",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "BERCM",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "CPA1T",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record",
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "CTS1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "DGR1R",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record",
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "EFT1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "EWA1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "GRG1L",
+      "upcoming_events": 1,
+      "estimated_events": 1,
+      "sources": [
+        "Issuer publication",
+        "Official legal development",
+        "Provider estimate",
+        "Reported legal development"
+      ],
+      "individual_issuer_calendar": {
+        "asset": "GRG1L",
+        "url": "https://www.grigeo.com/en/for-investors/investors-calendar",
+        "checked_at": "2026-12-09T06:47:24.812780+00:00",
+        "calendar_year": 2026
+      },
+      "legal_developments": 3,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "HAE1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "HPR1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "IDX1R",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "IGN1L",
+      "upcoming_events": 27,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication",
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "INC1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "INL1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "INR1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "IVL1L",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "KNE1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "KNR1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "LGD1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "LHV1T",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "LINDA",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "MDARA",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "MODE",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "MRK1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "NCN1T",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "NEOFI",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "NTU1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "PKG1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "PRF1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "PZV1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "RKB1R",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "ROE1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "RSU1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SAF1R",
+      "upcoming_events": 6,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record",
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SAUNA",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SCM1R",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0013876927",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0013876950",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0013876968",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0014261756",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0014261764",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0014261871",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0014261889",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0014261897",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0014263273",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0014263281",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0014263299",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0015192315",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0015192323",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0015192331",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0015192349",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0015948609",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0015948617",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SE0017072416",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SFG1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "SKN1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "TAL1T",
+      "upcoming_events": 32,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record",
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "TEL1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "TKM1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "TPD1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "TSM1T",
+      "upcoming_events": 20,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record",
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "TVE1T",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_AAPL",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_ABBV",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_AMAT",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_AMD",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_AMT",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_AMZN",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_APP",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_AVGO",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_AXP",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_BAC",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_BRK_B",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_CAT",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_CB",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_CEG",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_CNI",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_COP",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_COST",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_CVS",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_CVX",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_DE",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_DIS",
+      "upcoming_events": 5,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication",
+        "Official legal/government calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_DUK",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_ECL",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_EQIX",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_FCX",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_FDX",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_GE",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_GOOGL",
+      "upcoming_events": 14,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication",
+        "Official legal/government calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_HD",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_HUM",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_JCI",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_JNJ",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_JPM",
+      "upcoming_events": 3,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_KHC",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_KO",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_KOF",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_LIN",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_LLY",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_LRCX",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_MA",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_MCD",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_MCO",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_META",
+      "upcoming_events": 3,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication",
+        "Official legal/government calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_MPC",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_MRK",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_MSFT",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_MU",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_NEE",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_NEM",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_NFLX",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_NVDA",
+      "upcoming_events": 3,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication",
+        "Official legal/government calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_OXY",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_PFE",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_PG",
+      "upcoming_events": 1,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_PLD",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_RTX",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_SCHW",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_SHEL",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_SHW",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_SO",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_TSLA",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_V",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_WCN",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_WELL",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_WM",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_WMT",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Issuer publication"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "US_XOM",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "UTR1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "VBL1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "VIRSI",
+      "upcoming_events": 5,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record",
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "VLP1L",
+      "upcoming_events": 2,
+      "estimated_events": 0,
+      "sources": [
+        "Historical calendar record",
+        "Nasdaq Baltic investor calendar"
+      ],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    },
+    {
+      "asset": "ZMP1L",
+      "upcoming_events": 0,
+      "estimated_events": 0,
+      "sources": [],
+      "individual_issuer_calendar": null,
+      "legal_developments": 0,
+      "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
+    }
+  ],
+  "coverage_scope": "Snapshot records, not an exhaustive independent issuer/legal review of every asset. Estimated dates are not issuer commitments."
 }
