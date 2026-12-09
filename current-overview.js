@@ -134,7 +134,7 @@ function savedCompositionComparison(portfolio){
  }
  return {rows,L1,L2,basis,missing,cashRows};
 }
-function showSavedComposition(id){
+function showHistoricalSavedComposition(id){
  const portfolio=data.portfolio_comparison.portfolios.find(p=>p.id===id);
  if(!portfolio)return;
  let panel=$('co-saved-composition');
@@ -152,6 +152,42 @@ function showSavedComposition(id){
  const metrics=comparison.missing.length?'<p class="co-composition-distance">L1 / L2 unavailable: missing dated EUR prices for '+esc(comparison.missing.join(', '))+'.</p>':'<p class="co-composition-distance"><strong>L1: '+comparison.L1.toFixed(6)+'</strong> ('+(100*comparison.L1).toFixed(4)+' pp) &nbsp; <strong>L2: '+comparison.L2.toFixed(6)+'</strong> ('+(100*comparison.L2).toFixed(4)+' pp).</p>';
  panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' \u2014 initial composition versus Current</h4><p>Confirmed Current quantities versus the saved initial model targets. Positive change means an addition; negative means a reduction. Positions held only in Current have target zero. These differences are a comparison with an earlier model snapshot, not a newly optimised order list.</p><div class="co-saved-composition-scroll" tabindex="0" role="region" aria-label="Current and target composition">'+table(['Asset','Name','Current units','Target units','Change, units','Current weight %','Target weight %','Change, pp'],rows).replace('<table>','<table class="horizontal-summary-group co-saved-composition-table">').replace('</table>',footer+'</table>')+'</div>'+metrics+'<p class="co-note">Common model-capital basis: '+eur(comparison.basis)+'. For each share/fund, both quantities use the same dated EUR mark from the report snapshot through '+esc(data.asof)+', not live watch quotes. Weights = units \u00d7 sealed model mark / '+eur(comparison.basis)+'. L1 = sum of absolute weight differences; L2 = square root of the sum of squared weight differences. Cash rows show the model-budget balances in each separate pool, not the reported broker cash balance. They complete the allocation to 100% and are excluded from L1/L2. Direct fixed income and later conditional trades are excluded; weights are not renormalised. L1/2 is not automatically one-way turnover. <a href="#portfolio-allocation-distance-method">Methodology</a>.</p>';
  panel.hidden=false;panel.querySelector('h4').focus();panel.scrollIntoView({block:'nearest'});
+}
+async function showSavedComposition(id){
+ showHistoricalSavedComposition(id);
+ const portfolio=data.portfolio_comparison.portfolios.find(p=>p.id===id);
+ if(!portfolio||portfolio.policy!=='SALE'||portfolio.analytical_benchmark)return;
+ const panel=$('co-saved-composition'),historical=panel.innerHTML;delete panel.dataset.reinvestmentVerified;delete panel.dataset.allocationInputHash;
+ panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4>Latest verified allocation</h4><p>Loading dated allocation and same-pool cash reconciliation...</p>';
+ const archive='<details class="co-historical-composition"><summary>Historical composition underlying the older performance figures</summary><p>This earlier allocation predates mandatory sale-proceeds reinvestment. It is retained only to explain the historical performance figures and is superseded as an allocation plan.</p>'+historical+'</details>';
+ try{
+  const response=await fetch('portfolios-2026-12-08.json',{cache:'no-store'});if(!response.ok)throw Error('Allocation data unavailable');const latest=await response.json();
+  if(panel.hidden||panel.dataset.portfolioId!==id)return;
+  if(!latest.funding_policy?.sales_reinvestment_required)throw Error('Missing reinvestment policy');
+  for(const [asset,units] of Object.entries(data.holdings))if(Number(latest.current_holdings[asset]||0)!==Number(units))throw Error('Confirmed inventory differs');
+  let model=portfolio.model;
+  if(id.startsWith('REGIME:'))model='NETSD_'+id.split(':')[2];else if(model==='NETSD')model='NETSD_FULL';
+  const item=latest.cases.find(c=>c.model===model&&c.policy===portfolio.policy);
+  const heading='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' - latest verified initial composition versus Current</h4>';
+  if(!item){panel.innerHTML=heading+'<p>No completed allocation under mandatory reinvestment is available for this model in this dated release. The older composition is not a current allocation plan. <a href="portfolios-2026-12-08.html">Verified allocations</a>.</p>'+archive;return;}
+  if(!item.independent_root_validation||!item.original_independent_validation?.passed)throw Error('Independent validation missing');
+  const basis=Number(latest.model_wealth_EUR),ledger=[];
+  for(const us of [false,true]){
+   const rows=item.allocations.filter(r=>r.asset.startsWith('US_')===us);
+   const current=rows.reduce((v,r)=>v+r.current_units*r.price_EUR,0),buy=rows.reduce((v,r)=>v+Math.max(r.change_units,0)*r.price_EUR,0),sell=rows.reduce((v,r)=>v+Math.max(-r.change_units,0)*r.price_EUR,0);
+   const opening=us?Number(latest.funding_policy.US.opening_cash_EUR):Number(latest.funding_policy.BALTIC_ROBUR.model_capital_EUR)-current;
+   const closing=us?item.US_cash_EUR:item.NONUS_cash_EUR;
+   if(buy+1e-5<sell||Math.abs(opening+sell-buy-closing)>1e-5)throw Error('Sale proceeds are not fully reconciled');
+   ledger.push({name:us?'US':'Baltic / Robur',opening,buy,sell,closing});
+  }
+  const weight=x=>(100*x/basis).toFixed(4)+'%',signed=x=>(x>0?'+':'')+String(x);
+  const rows=item.allocations.map(r=>[esc(r.asset),String(r.current_units),String(r.target_units),esc(signed(r.change_units)),eur(r.price_EUR),eur(r.target_value_EUR),weight(r.target_value_EUR)]);
+  for(const r of ledger)rows.push([esc(r.name)+' cash',eur(r.opening),eur(r.closing),eur(r.closing-r.opening),'',eur(r.closing),weight(r.closing)]);
+  rows.push(['<strong>Total</strong>','','','','',eur(basis),'100.0000%']);
+  const L1=item.allocations.reduce((v,r)=>v+Math.abs(r.change_units*r.price_EUR/basis),0),L2=Math.hypot(...item.allocations.map(r=>r.change_units*r.price_EUR/basis));
+  panel.dataset.basisEur=basis;panel.dataset.l1=L1;panel.dataset.l2=L2;panel.dataset.allocationInputHash=latest.model_input_hash;panel.dataset.reinvestmentVerified='true';
+  panel.innerHTML=heading+'<p>Share closes '+esc(latest.share_close)+'; latest published fund NAV '+esc(latest.fund_NAV)+'. All sale proceeds are reinvested in the same fund. Remaining cash comes from the opening balance. The performance figures above retain their earlier model snapshot and do not describe this revised allocation.</p><div class="co-saved-composition-scroll">'+table(['Asset','Current units / cash EUR','Target units / cash EUR','Change','Price EUR','Target value EUR','Weight including cash'],rows)+'</div><p><strong>L1: '+L1.toFixed(6)+'; L2: '+L2.toFixed(6)+'</strong>. Dated common model capital '+eur(basis)+'.</p><div class="co-saved-composition-scroll">'+table(['Fund','Opening cash EUR','Sale proceeds EUR','Purchases EUR','Closing cash EUR'],ledger.map(r=>[esc(r.name),eur(r.opening),eur(r.sell),eur(r.buy),eur(r.closing)]))+'</div>'+archive;
+ }catch(error){if(!panel.hidden&&panel.dataset.portfolioId===id)panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4>Latest verified allocation unavailable</h4><p>'+esc(error.message)+'. <a href="portfolios-2026-12-08.html">Open dated verified allocations</a>.</p>'+archive;}
 }
 function renderPerformance(selectedPortfolios,baltic){
   const fullPerformance=performanceWindow==='FULL'?data.periods.ALL:performanceWindows?.windows[performanceWindow];
