@@ -156,7 +156,7 @@ function showHistoricalSavedComposition(id){
 async function showSavedComposition(id){
  showHistoricalSavedComposition(id);
  const portfolio=data.portfolio_comparison.portfolios.find(p=>p.id===id);
- if(!portfolio||portfolio.policy!=='SALE'||portfolio.analytical_benchmark)return;
+ if(!portfolio||portfolio.policy!=='SALE'||portfolio.analytical_benchmark||modelManifest?.execution_constraints?.funding_pools?.sales_reinvestment_required)return;
  const panel=$('co-saved-composition'),historical=panel.innerHTML;delete panel.dataset.reinvestmentVerified;delete panel.dataset.allocationInputHash;
  panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4>Latest verified allocation</h4><p>Loading dated allocation and same-pool cash reconciliation...</p>';
  const archive='<details class="co-historical-composition"><summary>Historical composition underlying the older performance figures</summary><p>This earlier allocation predates mandatory sale-proceeds reinvestment. It is retained only to explain the historical performance figures and is superseded as an allocation plan.</p>'+historical+'</details>';
