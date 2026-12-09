@@ -1,0 +1,62 @@
+.current-overview{margin:1rem 0;border:1px solid #cbd9df;border-radius:9px;padding:.75rem;background:#fafcfd;color:#172b39;min-width:0;max-width:100%;box-sizing:border-box}.current-overview>summary{cursor:pointer;font-size:1.1rem}.co-chart{width:100%;min-width:0;max-width:100%;height:235px;box-sizing:border-box}.co-price{height:440px}.co-regimes{height:145px}.co-correlation{height:470px}.co-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:8px 0}.co-controls label,.co-correlation-heading label{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.co-controls select,.co-correlation-heading select{max-width:100%;font:inherit;font-size:.9rem;padding:5px}.co-note{font-size:.88rem;line-height:1.5;color:#405765;margin:.4rem 0}.co-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}.co-grid>section{min-width:0}.co-grid h3{font-size:1rem;font-weight:600}.co-correlation-heading{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}.current-overview table{width:100%;border-collapse:collapse;table-layout:fixed;box-sizing:border-box}.current-overview th,.current-overview td{padding:7px 5px;border-bottom:1px solid #d4dfe5;overflow-wrap:anywhere;text-align:right;font-size:.82rem}.current-overview th:first-child,.current-overview td:first-child{text-align:left;width:35%}.current-overview details{margin-top:.7rem}.current-overview .js-plotly-plot,.current-overview .plot-container,.current-overview .svg-container{max-width:100%}.current-overview .modebar{max-width:100%}.current-overview details:not([open])>.co-chart{display:none}@media(max-width:900px){.co-grid{grid-template-columns:minmax(0,1fr)}}@media(max-width:500px){.current-overview{padding:.45rem}.co-price{height:360px}.co-correlation{height:390px}.co-controls{gap:8px}.co-controls label{width:100%;min-width:0}.co-controls select{width:100%}.current-overview th,.current-overview td{font-size:.78rem;padding:6px 3px}}
+
+.current-overview .co-price{height:730px}.co-best-case{display:block;font-size:.75rem;font-weight:normal;line-height:1.35;overflow-wrap:anywhere}.co-positive{color:#126048}.co-negative{color:#a32e3f}#co-performance th:first-child,#co-performance td:first-child{width:28%}@media(max-width:500px){.current-overview .co-price{height:650px}}
+
+.current-overview .co-correlation{width:100%;max-width:100%;height:auto;aspect-ratio:1 / 1;margin-inline:auto}
+html body #co-composition .co-fixed-income-row :is(th,td){background:#fff3d6!important}
+html body #co-composition .co-cash-row :is(th,td){background:#e3f3e9!important}
+
+.co-main-grid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:16px;align-items:start}.co-main-grid>*{min-width:0}.co-portfolio-picker{padding:12px;border:1px solid #d4dfe5;border-radius:6px;box-sizing:border-box;max-width:100%}.co-portfolio-picker>label{display:block;font-weight:600;font-size:.92rem;margin-bottom:8px}.co-portfolio-picker select{height:340px;display:block;box-sizing:border-box;width:100%;max-width:100%;font:inherit;font-size:.82rem;padding:4px}.co-portfolio-picker option{padding:4px;white-space:normal;overflow-wrap:anywhere}.co-portfolio-picker button{margin-top:8px;max-width:100%;font:inherit;font-size:.85rem;padding:5px 9px}.co-selected-line{display:flex;gap:7px;align-items:baseline;font-size:.78rem;overflow-wrap:anywhere;margin:5px 0}.co-selected-line span:first-child{flex:0 0 20px;border-top:3px solid;margin-top:5px}@media(max-width:850px){.co-main-grid{grid-template-columns:minmax(0,1fr)}.co-portfolio-picker select{height:220px}}
+
+.co-portfolio-picker option:checked{color:#162e40!important;background:#dceaf4}
+
+html body #co-composition table.co-composition-table :is(td,th){padding:.3rem .18rem!important;font-variant-numeric:tabular-nums}
+html body #co-composition table.co-composition-table thead th{line-height:1!important;writing-mode:vertical-rl!important;text-orientation:mixed;transform:rotate(180deg)!important;height:9rem!important;white-space:normal!important;vertical-align:middle;text-align:left!important}
+html body #co-composition table.co-composition-table tbody th{writing-mode:horizontal-tb!important;transform:none!important;height:auto!important;font-weight:normal}
+
+html body #co-composition table.co-composition-table time{font-variant-numeric:tabular-nums}
+@media(max-width:500px){html body #co-composition table.co-composition-table :is(td,th){padding:.3rem .1rem!important}}
+
+.co-correlation-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}.co-correlation-columns>*{min-width:0}.current-overview .co-correlation{margin-inline:0}@media(max-width:900px){.co-correlation-columns{grid-template-columns:minmax(0,1fr)}.co-correlation-reserved{display:none}}
+
+#co-metrics{width:100%;max-width:960px;min-width:0}
+html body #co-performance table.co-performance-table :is(th,td){padding:.3rem .18rem!important;font-variant-numeric:tabular-nums}
+html body #co-performance table.co-performance-table thead th{writing-mode:vertical-rl!important;text-orientation:mixed;transform:rotate(180deg)!important;height:10rem!important;line-height:1!important;text-align:left!important;vertical-align:middle}
+html body #co-performance table.co-performance-table tbody th{writing-mode:horizontal-tb!important;transform:none!important;height:auto!important}
+@media(max-width:500px){html body #co-performance table.co-performance-table :is(th,td){padding:.3rem .1rem!important}}
+
+.co-correlation-heading{flex-direction:column;align-items:flex-start;justify-content:flex-start}.co-correlation-heading h3{margin-bottom:0}.co-correlation-heading>label{margin-bottom:8px}
+
+html body #co-composition .co-subtotal>*{border-top:1px solid #b3c2cc!important;font-weight:600;background:#f0f4f7} html body #co-composition .co-invested-total>*{background:#e4eff4!important;font-weight:700;border-top:2px solid #7895a5!important} html body #co-composition .co-grand-total>*{background:#dcece6!important;font-weight:700;border-top:3px double #527969!important} html body #co-composition .co-fixed-income-row>*{background:#fff5df!important} html body #co-composition .co-cash-row>*{background:#edf7ee!important}
+
+html body #current-portfolio-overview :is(.co-composition-table,.co-performance-table){display:table!important;table-layout:fixed!important;width:100%!important;max-width:100%!important;min-width:0!important;overflow:visible!important} html body #current-portfolio-overview :is(.co-composition-table,.co-performance-table) :is(th,td){display:table-cell!important;min-width:0!important;max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important} html body #current-portfolio-overview :is(.co-composition-table,.co-performance-table) tbody{display:table-row-group!important} html body #current-portfolio-overview :is(.co-composition-table,.co-performance-table) thead{display:table-header-group!important} html body #current-portfolio-overview :is(.co-composition-table,.co-performance-table) tr{display:table-row!important}
+
+
+
+/* Composition column sizes follow their widest displayed value, including totals. */
+html body #current-portfolio-overview #co-composition #co-holdings{max-width:100%;min-width:0;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain}
+html body #current-portfolio-overview #co-composition table.co-composition-table{table-layout:auto!important;width:max-content!important;min-width:0!important;max-width:none!important}
+html body #current-portfolio-overview #co-composition table.co-composition-table :is(th,td){width:auto!important;min-width:0!important;max-width:none!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;font-size:.82rem!important;padding:.3rem .3rem!important}
+@media(max-width:500px){html body #current-portfolio-overview #co-composition table.co-composition-table :is(th,td){font-size:.78rem!important;padding:.3rem .2rem!important}}
+
+#co-performance .co-performance-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;max-width:620px;margin:.6rem 0}
+#co-performance .co-performance-tabs button{min-width:0;padding:.45rem .25rem;border:1px solid #9db4c2;border-radius:.3rem;background:#f4f7fa;color:#243f50;font:inherit;font-size:.85rem;cursor:pointer}
+#co-performance .co-performance-tabs button[aria-selected="true"]{background:#075b78;color:#fff;border-color:#075b78}
+#co-performance .co-performance-tabs button:focus-visible{outline:2px solid #d17a22;outline-offset:2px}
+#co-performance #co-performance-sample{margin:.35rem 0;font-size:.8rem}
+
+/* Best metric cells expose the exact saved candidate, including regimes. */
+#current-portfolio-overview button.co-best-value{font:inherit;color:inherit;background:transparent;border:0;border-bottom:1px dotted currentColor;padding:2px;cursor:pointer}
+#co-saved-composition{margin:12px 0;padding:12px;border:1px solid #b9c9d4;background:#fff;overflow:visible}
+#co-saved-composition[hidden]{display:none}
+#co-saved-composition table{width:100%;table-layout:auto}
+#co-saved-composition th,#co-saved-composition td{white-space:normal;overflow-wrap:anywhere}
+
+/* A pair includes Current-only holdings; keep numeric quantities readable. */
+#co-saved-composition .co-saved-composition-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+#co-saved-composition table.co-saved-composition-table{width:max-content!important;min-width:100%;max-width:none!important;table-layout:auto!important}
+#co-saved-composition table.co-saved-composition-table :is(th,td){width:auto!important;max-width:none!important;white-space:nowrap!important;overflow-wrap:normal!important;font-variant-numeric:tabular-nums;padding:.35rem .45rem!important}
+#co-saved-composition table.co-saved-composition-table :is(th,td):nth-child(2){white-space:normal!important;min-width:10rem;max-width:18rem!important;overflow-wrap:anywhere!important}
+#co-saved-composition .co-composition-distance{margin:.65rem 0;font-variant-numeric:tabular-nums}
+
+html body #current-portfolio-overview #co-saved-composition .co-saved-composition-scroll{max-width:100%!important;min-width:0!important;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain}

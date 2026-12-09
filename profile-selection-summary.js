@@ -23,29 +23,27 @@
   if(model==='NETSD')plans=plans.filter(p=>history==='FULL'?!p.regime:p.regime===history);
   const baseline=d.portfolios.find(p=>p.id==='CURRENT')?.metrics[history];
   if(!plans.length){box.append(node('p','No saved allocation is available for this portfolio, policy and history.'));return}
-  const wrap=node('div',null,'pss-table-wrap');wrap.tabIndex=0;wrap.setAttribute('aria-label','Portfolio comparison; scroll horizontally if needed');
+  const wrap=node('div',null,'pss-table-wrap');wrap.tabIndex=0;wrap.setAttribute('aria-label','Portfolio comparison');
   const table=node('table',null,'pss-table');
   const caption=node('caption','Selected portfolio versus Current · '+(plans.length===1?plans[0].label+' · ':'')+context.label+' · '+context.first+'–'+context.last+' · n='+context.observations);
   caption.title='Change = selected minus Current; percentage differences are percentage points (pp). Daily Sharpe and Sortino use a zero return threshold. Fixed initial shares/funds on matched historical observations; excludes cash, fixed income and future conditional trades. Sample compounded return uses the selected observations. Historical diagnostics are separate from terminal scenario-tree netSD and rolling IS/OOS.';
   table.append(caption);const head=node('thead'),header=node('tr');
-  if(plans.length>1){
-   const groups=node('tr'),blank=node('th');blank.rowSpan=2;blank.scope='col';groups.append(blank);
-   for(const plan of plans){const cell=node('th',plan.label);cell.colSpan=definitions.length;cell.scope='colgroup';groups.append(cell)}
-   head.append(groups);
-  }else{const blank=node('th');blank.scope='col';header.append(blank)}
-  for(const plan of plans)for(const [key,label] of definitions){const cell=node('th',label);cell.scope='col';cell.dataset.metric=key;header.append(cell)}
+  header.append(node('th','Portfolio / comparison'));
+  for(const [key,label] of definitions){const cell=node('th',label);cell.scope='col';cell.dataset.metric=key;header.append(cell)}
   head.append(header);table.append(head);const body=node('tbody');
-  for(const name of ['Current','Selected','Change']){
-   const row=node('tr');row.dataset.row=name;const label=node('th',name);label.scope='row';row.append(label);
-   for(const plan of plans){
-    const metrics=plan.metrics[history],matched=plan.status==='computed'&&metrics?.status==='computed'&&baseline?.status==='computed'&&metrics.observations===baseline.observations&&metrics.observations===context.observations;
-    for(const [key,,percent,direction] of definitions){
-     const a=matched?metrics[key]:null,b=baseline?.status==='computed'&&baseline.observations===context.observations?baseline[key]:null,delta=finite(a)&&finite(b)?a-b:null;
-     const value=name==='Current'?b:name==='Selected'?a:delta,cell=node('td',format(value,percent,name==='Change'));
-     cell.dataset.metric=key;cell.dataset.portfolio=plan.id;
-     if(name==='Change'&&finite(delta)&&Math.abs(delta)>1e-12)cell.className=delta*direction>0?'pss-better':'pss-worse';
-     row.append(cell);
-    }
+  const rows=[{name:'Current',plan:plans[0]}];
+  for(const plan of plans)for(const name of ['Selected','Change'])rows.push({name,plan});
+  for(const {name,plan} of rows){
+   const row=node('tr');row.dataset.row=name;row.dataset.portfolio=plan.id;
+   const label=node('th',name+(plans.length>1&&name!=='Current'?' - '+plan.label:''));label.scope='row';row.append(label);
+   const metrics=plan.metrics[history],matched=plan.status==='computed'&&metrics?.status==='computed'&&baseline?.status==='computed'&&metrics.observations===baseline.observations&&metrics.observations===context.observations;
+   for(const [key,title,percent,direction] of definitions){
+    const a=matched?metrics[key]:null,b=baseline?.status==='computed'&&baseline.observations===context.observations?baseline[key]:null,delta=finite(a)&&finite(b)?a-b:null;
+    const value=name==='Current'?b:name==='Selected'?a:delta,cell=node('td',format(value,percent,name==='Change'));
+    cell.dataset.metric=key;cell.dataset.portfolio=plan.id;cell.dataset.label=title;
+    if(finite(value)&&Math.abs(value)>1e-12)cell.dataset.numericSign=value<0?'negative':'positive';
+    if(name==='Change'&&finite(delta)){cell.dataset.improvement=delta*direction>0?'better':delta*direction<0?'worse':'unchanged';cell.title='Selected minus Current. '+(direction<0?'Lower is better for this risk measure.':'Higher is better for this measure.')+' Text colour indicates the numeric sign.';}
+    row.append(cell);
    }
    body.append(row);
   }

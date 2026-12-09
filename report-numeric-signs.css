@@ -1,0 +1,3 @@
+table td[data-numeric-sign="negative"]{color:#a22626!important}table td[data-numeric-sign="positive"]{color:#176132!important}table td[data-numeric-sign="zero"]{color:inherit!important}
+
+table td[data-numeric-sign] :is(span,a){color:inherit!important}

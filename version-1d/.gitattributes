@@ -1,0 +1,5 @@
+
+.githooks/pre-push text eol=lf
+scripts/check-execution-contract.py text eol=lf
+# Preserve exact scientific artifact bytes and recorded SHA256 values.
+research/solver-benchmark-20261203/** -text

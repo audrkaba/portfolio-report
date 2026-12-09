@@ -1,0 +1,29 @@
+#chapter3-asset-sensitivity{min-width:0;overflow-wrap:anywhere}
+#chapter3-asset-sensitivity .asset-sensitivity-controls{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}
+#chapter3-asset-sensitivity label{display:flex;flex-direction:column;max-width:100%;min-width:0}
+#chapter3-asset-sensitivity select{max-width:100%;box-sizing:border-box}
+#chapter3-asset-sensitivity table{width:100%;table-layout:fixed;border-collapse:collapse;margin:.8rem 0;font-size:.85rem}
+#chapter3-asset-sensitivity th,#chapter3-asset-sensitivity td{padding:.35rem;border:1px solid #dce2e9;text-align:left;vertical-align:top;overflow-wrap:anywhere;white-space:normal}
+#chapter3-asset-sensitivity caption{text-align:left;font-weight:500;padding:.3rem 0}
+#chapter3-asset-sensitivity .sensitivity-value,#chapter3-asset-sensitivity .sensitivity-change{display:block}
+#chapter3-asset-sensitivity .sensitivity-change{color:#526174;font-size:.8em}
+#chapter3-asset-sensitivity details{margin:.65rem 0;min-width:0}
+#chapter3-asset-sensitivity summary{cursor:pointer;overflow-wrap:anywhere}
+#chapter3-asset-sensitivity .asset-sensitivity-row-note{font-size:.72rem;margin:.2rem 0}
+#chapter3-asset-sensitivity .sensitivity-baseline{font-size:.85rem}
+@media(max-width:600px){#chapter3-asset-sensitivity table{font-size:.67rem}#chapter3-asset-sensitivity th,#chapter3-asset-sensitivity td{padding:.18rem}.asset-sensitivity-controls>label{width:100%}}
+
+/* Table groups stay visible inside the single parent disclosure. */
+#chapter3-asset-sensitivity .asset-sensitivity-group{min-width:0;max-width:100%;box-sizing:border-box;border-top:2px solid #9bafbf;margin:1.2rem 0;padding:.65rem;background:#f3f7fb}
+#chapter3-asset-sensitivity #asset-initial-buy-section{border-color:#8cae99;background:#f3f8f4}
+#chapter3-asset-sensitivity #asset-later-buy-section{border-color:#b7a275;background:#fcf8ee}
+#chapter3-asset-sensitivity .asset-sensitivity-group>h4{font-size:1rem;font-weight:600;margin:.2rem 0 .65rem;overflow-wrap:anywhere}
+
+/* Narrow table cells must not inherit the global disclosure padding. */
+#chapter3-asset-sensitivity .asset-sensitivity-row-note>summary{display:block;list-style:none;padding:0!important;min-width:0;max-width:100%;box-sizing:border-box;font:inherit;white-space:normal;overflow-wrap:anywhere}
+#chapter3-asset-sensitivity .asset-sensitivity-row-note>summary::marker{content:""}
+#chapter3-asset-sensitivity .asset-sensitivity-row-note>summary::before{content:"+ ";font-size:.8em}
+#chapter3-asset-sensitivity .asset-sensitivity-row-note[open]>summary::before{content:"- "}
+
+#chapter3-asset-sensitivity details.asset-sensitivity-row-note{padding:0!important;border:0;width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+@media(max-width:600px){#chapter3-asset-sensitivity table.asset-sensitivity-table th,#chapter3-asset-sensitivity table.asset-sensitivity-table td{padding:.18rem!important}}

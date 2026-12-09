@@ -1,6 +1,6 @@
 (()=>{
 'use strict';
-const root=document.getElementById('current-portfolio-overview');if(!root)return;
+const root=document.getElementById('current-portfolio-overview');if(!root||root.dataset.reportState==='under-update')return;
 const $=id=>document.getElementById(id);
 let data,loaded,rendering=false,pending=false,performanceWindow="FULL",performanceWindows,modelManifest;
 const regimeColors=['#e5eaef','#86b8d3','#e6bd77','#b8a0d3','#dd8f8d'];
