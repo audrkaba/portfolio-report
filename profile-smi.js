@@ -11,11 +11,11 @@ async function draw(host,data,count){
  await Plotly.react(host,traces,layout,{responsive:true,displaylogo:false,scrollZoom:true,toImageButtonOptions:{filename:data.asset+'-SMI-10-3-3-10'}});
 }
 async function render(detail){
- const host=detail.querySelector('.smi-plot');if(!host||!detail.open)return;
+ const host=detail.querySelector('.smi-plot');if(!host||!detail.closest('details.technical-indicators')?.open)return;
  try{const data=await load(host.dataset.smiSrc);await draw(host,data,+detail.querySelector('select').value);host.dataset.ready='true'}catch(e){host.textContent='SMI chart unavailable: '+e.message}
 }
 for(const detail of document.querySelectorAll('.smi-indicator')){
- detail.addEventListener('toggle',()=>render(detail));detail.querySelector('select')?.addEventListener('change',()=>render(detail));
+ const block=detail.closest('details.technical-indicators');block?.addEventListener('toggle',()=>render(detail));if(block?.open)render(detail);detail.querySelector('select')?.addEventListener('change',()=>render(detail));
  detail.querySelector('[data-smi-fullscreen]')?.addEventListener('click',async()=>{
   const source=detail.querySelector('.smi-plot'),dialog=document.createElement('dialog');dialog.style.cssText='width:96vw;max-width:none;height:94vh;max-height:none;box-sizing:border-box;padding:12px;background:white';
   const close=document.createElement('button');close.textContent='Close enlarged chart';close.onclick=()=>dialog.close();dialog.append(close);const host=document.createElement('div');host.style.width='100%';dialog.append(host);document.body.append(dialog);dialog.addEventListener('close',()=>{window.Plotly?.purge(host);dialog.remove()},{once:true});dialog.showModal();

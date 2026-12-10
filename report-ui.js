@@ -1004,6 +1004,7 @@ window.renderSelectedPortfolioSensitivity=function(profile,scope,policy){
  function currentHolding(asset,basket){return assetInfo[asset]?.current_units??basket.rows.find(z=>z.asset===asset)?.current_units??0;}
  function effect(delta){return delta>1e-10?'INCREASE':delta< -1e-10?'DECREASE':'UNCHANGED';}
  function drawBasket(){
+  if(!host)return;
   const scope=document.querySelector('input[name="portfolio-scope"]:checked')?.value||'STOCHASTIC2';
   const policy=document.querySelector('input[name="sale-policy"]:checked')?.value||'ALL';
   host.replaceChildren();

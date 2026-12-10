@@ -209,6 +209,19 @@ function renderPerformance(selectedPortfolios,baltic){
   })).replace('<table>','<table class="horizontal-summary-group co-performance-table"><colgroup>'+[24,...Array(columns.length+2+selectedPerformance.length).fill(76/(columns.length+2+selectedPerformance.length))].map(w=>'<col style="width:'+w+'%">').join('')+'</colgroup>')).join('');
   $('co-best-note').textContent=`Same saved portfolios and candidate catalogue as Full; only the date window changes. ${windowNames[performanceWindow]}: ${fullPerformance.first} to ${fullPerformance.last}. Complete-window allocations: ${fullPerformance.hypotheses_evaluated_by_policy.SALE} Sale and ${fullPerformance.hypotheses_evaluated_by_policy.NO_SALE} No-sale. Click any best-result value to open its exact saved initial composition, including the sale policy and regime. Missing history is not backfilled. Fixed initial invested holdings; excludes cash and later scenario trades. These are date-window diagnostics of today's saved allocations, not an independently selected forward OOS strategy. The preceding boundary close anchors the first OOS return; IS and OOS returns do not overlap.`;
 }
+// Fixed-quantity portfolio has a close series, not synchronised intraday OHLC.
+// This explicitly labelled close-range SMI uses the same displayed portfolio values.
+function portfolioSMI(values){
+ const ema=(a,n)=>{let v=null;const alpha=2/(n+1);return a.map(x=>{if(x==null||!Number.isFinite(x))return null;v=v==null?x:alpha*x+(1-alpha)*v;return v})};
+ const offset=[],range=[];
+ for(let i=0;i<values.length;i++){
+  const w=values.slice(Math.max(0,i-9),i+1);
+  if(w.length<10||w.some(x=>x==null||!Number.isFinite(x))){offset.push(null);range.push(null);continue}
+  const h=Math.max(...w),l=Math.min(...w);offset.push(values[i]-(h+l)/2);range.push(h-l);
+ }
+ const num=ema(ema(offset,3),3),den=ema(ema(range,3),3),smi=num.map((x,i)=>x==null||den[i]==null||den[i]<=0?null:200*x/den[i]);
+ return {value:smi,signal:ema(smi,10)};
+}
 async function render(){
  if(!data||!root.open)return;if(rendering){pending=true;return;}rendering=true;root.dataset.rendering='true';
  try{
@@ -237,20 +250,26 @@ async function render(){
   }
   $('co-selected-lines-list').innerHTML=selectedLegend.map(p=>'<div class="co-selected-line"><span style="border-color:'+p.color+';border-top-style:'+(p.dash==='solid'?'solid':p.dash==='dash'?'dashed':'dotted')+'"></span><span>'+esc(p.label)+'</span></div>').join('');
   traces.push(line('Stoch RSI %K',dates,data.stoch_rsi.K,'#096e94',{yaxis:'y2',showlegend:false}),line('Stoch RSI %D',dates,data.stoch_rsi.D,'#c47b29',{yaxis:'y2',showlegend:false}));
+  const smi=portfolioSMI(graphValue);
+  traces.push(line('SMI (close-range)',dates,smi.value,'#087c92',{yaxis:'y4',showlegend:false}),line('SMI EMA(10)',dates,smi.signal,'#c56e00',{yaxis:'y4',showlegend:false,line:{color:'#c56e00',width:1.6,dash:'dash'}}));
   const regimes=data.regimes.map(r=>r==null?0:r);
   traces.push({type:'heatmap',name:'Market regime',showlegend:false,x:dates,y:[0],z:[regimes],yaxis:'y3',zmin:0,zmax:4,colorscale:regimeColors.flatMap((c,i)=>[[Math.max(0,(i-.5)/4),c],[Math.min(1,(i+.5)/4),c]]),showscale:false,text:[regimes.map(r=>regimeNames[r])],hovertemplate:'%{x}<br>%{text}<extra></extra>'});
   const compactMain=$('current-overview-price').getBoundingClientRect().width<750;
-  const main=layout(small?'Current portfolio - linked panels':compactMain?'Portfolio comparison - linked panels':'Current value, Bollinger bands, Stochastic RSI and regime · shared time axis',small?650:730);
-  main.uirevision='co-period-'+key;main.yaxis={domain:[.48,1],tickformat:',.0f',automargin:true,title:{text:'EUR'}};
-  main.yaxis2={domain:[.20,.40],range:[0,100],anchor:'x',fixedrange:true,title:{text:'Stoch RSI'}};
-  main.yaxis3={domain:[.02,.12],range:[-.5,.5],anchor:'x',visible:false,fixedrange:true};
+  const main=layout('',small?800:880);
+  main.uirevision='co-period-'+key;main.yaxis={domain:[.60,1],tickformat:',.0f',automargin:true,title:{text:'EUR'}};
+  main.yaxis2={domain:[.36,.52],range:[0,100],anchor:'x',fixedrange:true,title:{text:'Stoch RSI'}};
+  main.yaxis4={domain:[.14,.28],range:[-105,105],anchor:'x',fixedrange:true,title:{text:'SMI'}};
+  main.yaxis3={domain:[.01,.07],range:[-.5,.5],anchor:'x',visible:false,fixedrange:true};
   main.xaxis={type:'date',anchor:'y3',range:[period.first,period.last],automargin:true,rangeslider:{visible:true,range:[data.first,data.last],thickness:.07}};
   main.legend.traceorder='normal';main.legend.maxheight=90;main.legend.itemdoubleclick=false;main.legend.y=1.10;main.margin.t=90;
-  main.annotations=[{xref:'paper',yref:'paper',x:0,y:.425,text:'Stochastic RSI ·14 /14 /3 /3',showarrow:false,xanchor:'left',font:{size:11}},{xref:'paper',yref:'paper',x:0,y:.145,text:'Market regime',showarrow:false,xanchor:'left',font:{size:11}}];
+  main.annotations=[{xref:'paper',yref:'paper',x:0,y:.55,text:'Stochastic RSI ·14 /14 /3 /3',showarrow:false,xanchor:'left',font:{size:11}},{xref:'paper',yref:'paper',x:0,y:.085,text:'Market regime',showarrow:false,xanchor:'left',font:{size:11}}];
+  main.annotations.push({xref:'paper',yref:'paper',x:0,y:.31,text:'SMI (10,3,3,10) - close-range approximation',showarrow:false,xanchor:'left',font:{size:11}});
   main.shapes=[20,80].map(y=>({type:'line',xref:'paper',yref:'y2',x0:0,x1:1,y0:y,y1:y,line:{color:'#b1bfca',dash:'dot',width:1}}));
+  main.shapes.push(...[-40,40].map(y=>({type:'line',xref:'paper',yref:'y4',x0:0,x1:1,y0:y,y1:y,line:{color:'#b1bfca',dash:'dot',width:1}})));
   await Plotly.react('current-overview-price',traces,main,cfg);
   const valuePlot=$('current-overview-price');if(!valuePlot._coCurrentPinned){valuePlot._coCurrentPinned=true;valuePlot.on('plotly_legendclick',e=>e.data[e.curveNumber].name==='Current'?false:undefined);}bindValueAutoscale(valuePlot);await fitVisibleValueAxis(valuePlot);
-  $('co-context').textContent=(data.total_holdings_value_EUR!=null?`Total holdings ${eur(data.total_holdings_value_EUR)} · ${data.total_holdings_count} positions (bonds at indicative bid; savings notes at nominal; cash ${eur(data.reported_cash_EUR)}). `:'')+(account?'Chart: total-value illustration with constant latest fixed-income marks and reported cash; not historical bond quotes. ':'Chart: shares/fund price history only. ')+`Archived performance covers ${Object.keys(data.holdings).length} shares/fund positions (${eur(data.current_value_EUR)}). The correlation matrix separately uses ${Object.keys(data.current_correlation_snapshot?.holdings||data.holdings).length} confirmed current shares/funds and its displayed observation dates. Drag or zoom the common time axis to move all three panels together. Chart rebasing follows History: ${period.first}–${period.last}. Performance sample uses the separate Full / In-sample / Out-of-sample buttons below. S&P500 last close ${data.benchmark_last.SP500_EUR}; Baltic index last close ${data.benchmark_last[baltic]}. Berkshire Hathaway B (individual share, EUR) last close ${data.benchmark_last.BERKSHIRE_EUR||'unavailable'}.`;
+  $('co-context').textContent=(data.total_holdings_value_EUR!=null?`Total holdings ${eur(data.total_holdings_value_EUR)} · ${data.total_holdings_count} positions (bonds at indicative bid; savings notes at nominal; cash ${eur(data.reported_cash_EUR)}). `:'')+(account?'Chart: total-value illustration with constant latest fixed-income marks and reported cash; not historical bond quotes. ':'Chart: shares/fund price history only. ')+`Archived performance covers ${Object.keys(data.holdings).length} shares/fund positions (${eur(data.current_value_EUR)}). The correlation matrix separately uses ${Object.keys(data.current_correlation_snapshot?.holdings||data.holdings).length} confirmed current shares/funds and its displayed observation dates. Drag or zoom the common time axis to move all four panels together. Chart rebasing follows History: ${period.first}–${period.last}. Performance sample uses the separate Full / In-sample / Out-of-sample buttons below. S&P500 last close ${data.benchmark_last.SP500_EUR}; Baltic index last close ${data.benchmark_last[baltic]}. Berkshire Hathaway B (individual share, EUR) last close ${data.benchmark_last.BERKSHIRE_EUR||'unavailable'}.`;
+  $('co-context').textContent+=' Portfolio SMI uses the 10-observation range of daily closing values, double EMA(3) smoothing and EMA(10) signal; it is a close-range approximation because synchronised portfolio intraday highs/lows are unavailable.';
   if(data.acquisition_basis?.analytics_recalculation_pending)$('co-context').textContent+=' Composition uses '+Object.keys(data.acquisition_basis.holdings).length+' newly confirmed positions; historical charts, performance and model comparisons still use their separately dated '+Object.keys(data.holdings).length+'-position snapshot until recalculation.';
   if(data.model_snapshot_notice)$('co-context').textContent+=' '+data.model_snapshot_notice;
   $('co-regime-note').textContent=`Latest classified session: ${data.latest_classified_regime.date} — ${regimeNames[data.latest_classified_regime.regime]}. R1 blue; R2 amber; R3 purple; R4 red; unclassified grey. Missing regime dates are not filled.`;

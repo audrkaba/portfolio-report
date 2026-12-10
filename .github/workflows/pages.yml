@@ -20,11 +20,18 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/jekyll-build-pages@v1
+      - uses: actions/setup-python@v5
         with:
-          source: ./
-          destination: ./_site
+          python-version: "3.12"
+      - name: Install browser verification tool
+        run: python3 -m pip install --no-cache-dir playwright
+      - uses: actions/configure-pages@v5
+      - name: Build bounded versioned report artifact
+        run: |
+          python3 scripts/materialize-report-versions.py --source . --out _version_source --commit "$GITHUB_SHA" --target 2026-12-09
+          python3 scripts/build-versioned-pages.py --source _version_source --out _site --commit "$GITHUB_SHA"
+      - name: Verify both versions and SMI
+        run: python3 scripts/cloud-ui-check.py
       - uses: actions/upload-pages-artifact@v3
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
