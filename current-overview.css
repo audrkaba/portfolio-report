@@ -6,7 +6,7 @@
 html body #co-composition .co-fixed-income-row :is(th,td){background:#fff3d6!important}
 html body #co-composition .co-cash-row :is(th,td){background:#e3f3e9!important}
 
-.co-main-grid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:16px;align-items:start}.co-main-grid>*{min-width:0}.co-portfolio-picker{padding:12px;border:1px solid #d4dfe5;border-radius:6px;box-sizing:border-box;max-width:100%}.co-portfolio-picker>label{display:block;font-weight:600;font-size:.92rem;margin-bottom:8px}.co-portfolio-picker select{height:340px;display:block;box-sizing:border-box;width:100%;max-width:100%;font:inherit;font-size:.82rem;padding:4px}.co-portfolio-picker option{padding:4px;white-space:normal;overflow-wrap:anywhere}.co-portfolio-picker button{margin-top:8px;max-width:100%;font:inherit;font-size:.85rem;padding:5px 9px}.co-selected-line{display:flex;gap:7px;align-items:baseline;font-size:.78rem;overflow-wrap:anywhere;margin:5px 0}.co-selected-line span:first-child{flex:0 0 20px;border-top:3px solid;margin-top:5px}@media(max-width:850px){.co-main-grid{grid-template-columns:minmax(0,1fr)}.co-portfolio-picker select{height:220px}}
+.co-main-grid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:16px;align-items:start}.co-main-grid>*{min-width:0}.co-portfolio-picker{padding:12px;border:1px solid #d4dfe5;border-radius:6px;box-sizing:border-box;max-width:100%}.co-portfolio-picker>label{display:block;font-weight:600;font-size:.92rem;margin-bottom:8px}.co-portfolio-picker #co-portfolios{height:340px;display:block;box-sizing:border-box;width:100%;max-width:100%;font:inherit;font-size:.82rem;padding:4px}.co-portfolio-picker option{padding:4px;white-space:normal;overflow-wrap:anywhere}.co-portfolio-picker button{margin-top:8px;max-width:100%;font:inherit;font-size:.85rem;padding:5px 9px}.co-selected-line{display:flex;gap:7px;align-items:baseline;font-size:.78rem;overflow-wrap:anywhere;margin:5px 0}.co-selected-line span:first-child{flex:0 0 20px;border-top:3px solid;margin-top:5px}@media(max-width:850px){.co-main-grid{grid-template-columns:minmax(0,1fr)}.co-portfolio-picker #co-portfolios{height:220px}}
 
 .co-portfolio-picker option:checked{color:#162e40!important;background:#dceaf4}
 
@@ -68,3 +68,8 @@ html body #current-portfolio-overview #co-saved-composition .co-saved-compositio
 
 /* Main chart controls share the right column; reserve the full plot height. */
 .co-main-grid .co-price{height:880px}.co-portfolio-picker .co-controls{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:0 0 12px;border-bottom:1px solid #d4dfe5;margin-bottom:12px}.co-portfolio-picker .co-controls label{display:flex;align-items:flex-start;flex-wrap:wrap;width:100%;font-size:.85rem}.co-portfolio-picker .co-controls select{width:100%;box-sizing:border-box}.co-portfolio-picker .co-controls input[type=checkbox]{flex:0 0 auto}@media(max-width:500px){.co-main-grid .co-price{height:800px}}
+
+/* Single-value controls retain their native compact height. */
+.co-portfolio-picker .co-controls select{height:auto;min-height:2rem;width:100%;max-width:100%;padding:5px;font:inherit;font-size:.9rem}
+.co-portfolio-picker .co-controls{align-items:flex-start}
+.co-portfolio-picker .co-controls label{max-width:100%;min-width:0}

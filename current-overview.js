@@ -9,6 +9,7 @@ const chartControls=root.querySelector(':scope > .co-controls');
 if(sidebar&&chartControls)sidebar.prepend(chartControls);
 root.querySelector('#co-comparison-method')?.remove();
 root.querySelector('#co-selected-lines')?.remove();
+root.querySelector('#co-baltic')?.closest('label')?.remove();
 
 let data,loaded,rendering=false,pending=false,performanceWindow="FULL",performanceWindows,modelManifest;
 const regimeColors=['#e5eaef','#86b8d3','#e6bd77','#b8a0d3','#dd8f8d'];
@@ -233,7 +234,7 @@ function portfolioSMI(values){
 async function render(){
  if(!data||!root.open)return;if(rendering){pending=true;return;}rendering=true;root.dataset.rendering='true';
  try{
-  const key=$('co-period').value,period=data.periods[key],begin=data.dates.findIndex(d=>d>=period.first),dates=data.dates,baltic=$('co-baltic').value,bands=$('co-bands').checked,small=innerWidth<500;
+  const key=$('co-period').value,period=data.periods[key],begin=data.dates.findIndex(d=>d>=period.first),dates=data.dates,baltic='OMXBBGI',bands=$('co-bands').checked,small=innerWidth<500;
   const account=false;
   const graphValue=data.value,graphBands=data.bollinger;
   const normalize=a=>{const base=a.slice(begin).find(v=>v!=null);return a.map(v=>v==null||base==null?null:v/base*graphValue[begin]);};
@@ -340,14 +341,14 @@ async function load(){if(loaded)return loaded;loaded=(async()=>{const response=a
 function selectPerformanceWindow(key,focus=false){
  performanceWindow=key;
  root.querySelectorAll('[data-performance-window]').forEach(button=>{const selected=button.dataset.performanceWindow===key;button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;if(selected){$('co-performance-panel').setAttribute('aria-labelledby',button.id);if(focus)button.focus()}});
- if(data)renderPerformance(new Set([...$('co-portfolios').selectedOptions].map(o=>o.value)),$('co-baltic').value);
+ if(data)renderPerformance(new Set([...$('co-portfolios').selectedOptions].map(o=>o.value)),'OMXBBGI');
 }
 root.querySelectorAll('[data-performance-window]').forEach(button=>{
  button.addEventListener('click',()=>selectPerformanceWindow(button.dataset.performanceWindow));
  button.addEventListener('keydown',event=>{const keys=['FULL','IS','OOS'];let i=keys.indexOf(performanceWindow);if(event.key==='ArrowRight')i=(i+1)%3;else if(event.key==='ArrowLeft')i=(i+2)%3;else if(event.key==='Home')i=0;else if(event.key==='End')i=2;else return;event.preventDefault();selectPerformanceWindow(keys[i],true)});
 });
 root.addEventListener('toggle',()=>{if(root.open)load().then(render).catch(e=>{$('current-overview-price').textContent='Unable to load Current analytics: '+e.message;loaded=null;});});
-['co-period','co-baltic','co-bands','co-correlation-method','co-portfolios','co-include-fixed'].forEach(id=>$(id)?.addEventListener('change',()=>render().catch(console.error)));
+['co-period','co-bands','co-correlation-method','co-portfolios','co-include-fixed'].forEach(id=>$(id)?.addEventListener('change',()=>render().catch(console.error)));
 $('co-correlations').addEventListener('toggle',()=>{if($('co-correlations').open)render().catch(console.error)});
 $('co-maturity')?.addEventListener('toggle',()=>{if($('co-maturity').open)render().catch(console.error)});
 $('co-composition').addEventListener('toggle',()=>{if($('co-composition').open)renderComposition()});
