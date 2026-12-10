@@ -50,9 +50,10 @@ document.querySelectorAll('.profile-filters').forEach(function(filterBlock) {
     const saleFilters=[...filterBlock.querySelectorAll('.sale-policy-filters input[type="radio"]')];
     const updateFilters=[...filterBlock.querySelectorAll('.update-filters input[type="radio"]')];
     const filters=[...signalFilters,...netsdFilters,...dividendFilters,...instrumentFilters,...portfolioFilters,...saleFilters,...updateFilters];
-  const profiles=[...section.querySelectorAll('details.stock-profile')];
+
   const counter=filterBlock.querySelector('.profile-filter-count');
   function applyProfileFilters() {
+    const profiles=[...section.querySelectorAll('details.stock-profile')];
       const selectedSignals=new Set(signalFilters.filter(box=>box.checked).map(box=>box.value));
       const selectedNetsdEffects=new Set(netsdFilters.filter(box=>box.checked).map(box=>box.value));
       const selectedDividendStatuses=new Set(dividendFilters.filter(box=>box.checked).map(box=>box.value));
@@ -78,7 +79,8 @@ document.querySelectorAll('.profile-filters').forEach(function(filterBlock) {
     if (counter) counter.textContent=`${visible} / ${profiles.length} shown`;
   }
   filters.forEach(box=>box.addEventListener('change',applyProfileFilters));
-  applyProfileFilters();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',applyProfileFilters,{once:true});
+  else applyProfileFilters();
 });
 document.querySelectorAll('details.portfolio-sensitivity').forEach(function(sensitivity) {
   sensitivity.addEventListener('toggle', function() {
