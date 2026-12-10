@@ -46,7 +46,10 @@ with sync_playwright() as p:
  page.wait_for_function("document.getElementById('current-overview-price')?.data?.some(t=>t.name==='SMI (close-range)')",timeout=120000)
  assert page.evaluate("document.getElementById('current-overview-price').layout.title.text===''")
  for width in [390,768,1440]:
-  page.set_viewport_size(dict(width=width,height=1000));page.wait_for_timeout(300);assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2')
+  page.set_viewport_size(dict(width=width,height=1000))
+  try:page.wait_for_function('document.documentElement.scrollWidth<=innerWidth+2',timeout=15000)
+  except Exception:
+   print(page.evaluate("()=>({width:innerWidth,body:document.documentElement.scrollWidth,overflow:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+3).slice(0,15).map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),width:e.getBoundingClientRect().width,right:e.getBoundingClientRect().right}))})"),flush=True);raise
  assert not errors,errors
  browser.close()
 print(json.dumps(dict(passed=True,two_versions=True,main_target='2026-12-09',previous='2026-12-08',Current_FULL=True,All_policy_rows=True,SMI_inline_and_current=True,page_errors=errors)),flush=True);server.shutdown()
