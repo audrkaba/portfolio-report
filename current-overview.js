@@ -316,7 +316,7 @@ async function render(){
   }
   const compRows=data.composition.map(r=>{
     const name=r.asset==='CURRENT'?'<strong>Current portfolio</strong>':r.cash?'Cash — EUR':r.fixed_income?'<a class="co-fixed-income-link" href="#co-fi-'+esc(r.asset)+'">'+esc(r.asset+' — '+r.name)+'</a>':'<a class="co-asset-link" href="'+esc(data.profile_links[r.asset])+'">'+esc(r.asset+' — '+r.name)+'</a>';
-    return [name,r.units==null?'—':String(r.units),r.price_EUR==null?'—':Number(r.price_EUR).toFixed(4),r.average_acquisition_price_EUR==null?'—':Number(r.average_acquisition_price_EUR).toFixed(5).replace(/0+$/,'').replace(/\.$/,''),...['day','month','YTD','since_last_buy'].map(k=>k==='since_last_buy'?acquisitionCell(r):changeCell(r.changes[k])),eur(r.value_EUR),initialValueCell(r.cost_basis_EUR),pct(r.weight),r.date?'<time datetime="'+esc(r.date)+'" title="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'-'+r.date.slice(5,7))+'</time>':'—'];
+    return [name,r.units==null?'—':String(r.units),r.price_EUR==null?'—':Number(r.price_EUR).toFixed(4),r.average_acquisition_price_EUR==null?'—':Number(r.average_acquisition_price_EUR).toFixed(5).replace(/0+$/,'').replace(/\.$/,''),...['day','month','YTD','since_last_buy'].map(k=>k==='since_last_buy'?acquisitionCell(r):'<span title="'+esc(r.price_change_notes?.[k]||'')+'">'+changeCell(r.changes[k])+'</span>'),eur(r.value_EUR),initialValueCell(r.cost_basis_EUR),pct(r.weight),r.date?'<time datetime="'+esc(r.date)+'" title="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'-'+r.date.slice(5,7))+'</time>':'—'];
   });
   renderComposition(compRows);
   if($('co-maturity')?.open&&data.fixed_income_maturity){const m=data.fixed_income_maturity;await Plotly.react('current-overview-maturity',[line('Fixed-income principal',m.dates,m.principal_outstanding,'#b48328',{stackgroup:'principal',line:{color:'#b48328',shape:'hv'}}),line('Cash',m.dates,m.cash,'#34836c',{stackgroup:'principal',line:{color:'#34836c',shape:'hv'}})],{...layout('Scheduled principal conversion — no reinvestment assumed',310),yaxis:{title:{text:'Nominal principal and cash, EUR'},rangemode:'tozero'}},cfg);}
@@ -331,11 +331,38 @@ async function loadAcquisitionBasis(){
   for(const row of basis.composition){
    if(!basis.positions[row.asset])continue;const quote=watch.prices?.[row.asset];if(!(quote?.price_EUR>0)||quote.date<row.date)continue;
    const oldPrice=row.price_EUR;
-   for(const key of ['day','month','YTD'])row.changes[key]=quote.date===row.date&&Number.isFinite(row.changes[key])?quote.price_EUR/(oldPrice/(1+row.changes[key]))-1:null;
+   // Period changes are recomputed below from dated history, even when the quote advances to a new session.
    row.price_EUR=quote.price_EUR;row.date=quote.date;row.value_EUR=row.units*row.price_EUR;row.unrealised_gain_EUR=row.value_EUR-row.cost_basis_EUR;row.changes.since_last_buy=row.value_EUR/row.cost_basis_EUR-1;
   }
   const invested=basis.composition.filter(r=>basis.positions[r.asset]);const total=invested.reduce((sum,r)=>sum+r.value_EUR,0);for(const row of invested)row.weight=row.value_EUR/total;
   const account=basis.composition.find(r=>r.asset==='CURRENT');if(account)account.value_EUR=basis.composition.filter(r=>r.asset!=='CURRENT').reduce((sum,r)=>sum+r.value_EUR,0);
+ }
+ for(const row of basis.composition){
+  if(!basis.positions[row.asset])continue;
+  const history=basis.price_change_history?.[row.asset]||[];
+  row.baseline_dates={};row.price_change_notes={};
+  const end=row.date?.slice(0,10),date=end?new Date(end+'T00:00:00Z'):null;
+  if(!date||!Number.isFinite(date.getTime()))continue;
+  const y=date.getUTCFullYear(),m=date.getUTCMonth(),d=date.getUTCDate();
+  const monthDate=new Date(Date.UTC(y,m-1,Math.min(d,new Date(Date.UTC(y,m,0)).getUTCDate())));
+  const cutoffs={day:end,month:monthDate.toISOString().slice(0,10),YTD:y+'-01-01'};
+  for(const key of ['day','month','YTD']){
+   const base=history.filter(([day,price])=>(key==='day'?day<cutoffs[key]:day<=cutoffs[key])&&price>0).at(-1);
+   row.changes[key]=base?row.price_EUR/base[1]-1:null;
+   row.baseline_dates[key]=base?.[0]||null;
+   row.price_change_notes[key]=base?'EUR price '+row.price_EUR+' on '+end+' versus close '+base[1]+' on '+base[0]:'Historical baseline unavailable';
+  }
+ }
+ const securities=basis.composition.filter(r=>basis.positions[r.asset]);
+ const account=basis.composition.find(r=>r.asset==='CURRENT');
+ if(account){
+  account.partial_changes=true;account.change_notes={};account.change_amounts_EUR={};
+  for(const key of ['day','month','YTD']){
+   const complete=securities.every(r=>Number.isFinite(r.changes[key])&&r.changes[key]>-1);
+   const delta=complete?securities.reduce((sum,r)=>sum+r.value_EUR-r.value_EUR/(1+r.changes[key]),0):null;
+   account.changes[key]=delta==null?null:delta/(account.value_EUR-delta);account.change_amounts_EUR[key]=delta;
+   account.change_notes[key]='Shares/funds price movement only; fixed-income marks and cash held constant. Fixed current units, not realised account performance.';
+  }
  }
  data.composition=basis.composition;data.acquisition_basis=basis;
 }
