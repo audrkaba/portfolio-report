@@ -81,7 +81,7 @@ with sync_playwright() as p:
  page.locator('#current-portfolio-overview').evaluate('e=>e.open=true')
  page.wait_for_function("document.getElementById('current-overview-price')?.data?.some(t=>t.name==='SMI (close-range)')",timeout=120000)
  assert page.evaluate("document.getElementById('current-overview-price').layout.title.text===''")
- for width in [390,768,1440]:
+ for width in [1440,1920]:
   page.set_viewport_size(dict(width=width,height=1000))
   try:page.wait_for_function('document.documentElement.scrollWidth<=innerWidth+2',timeout=15000)
   except Exception:

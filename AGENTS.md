@@ -37,3 +37,7 @@ Point-in-time rule: use the latest information genuinely available at each decla
 ## Solver comparisons: chapter4 only - 2026-12-06
 
 The latest user instruction supersedes the older request to repeat Gurobi comparisons beside portfolio results and asset profiles. Show heuristic-versus-Gurobi comparisons ONLY in research chapter4. Main portfolio and asset sections show selected validated allocations and their performance versus Current, without solver-comparison panels. Preserve full numerical provenance and independent validation.
+
+
+## Desktop-only website scope — 2026-12-10
+Latest explicit user instruction supersedes all previous mandatory phone/tablet/responsive implementation and viewport checks. Until the user explicitly requests otherwise, develop and validate the website for desktop only. Use desktop widths 1440 and 1920; do not generate additional mobile/tablet variants, screenshots or exports, or spend time adapting them. Existing responsive CSS may remain; do not delete complete historical report versions. The current/previous-date report versions are data revisions, not device variants, and remain required. Preserve desktop table readability, financial validation, mathematical rendering, English-language checks and live verification. Resume other device work only at the user's request.
