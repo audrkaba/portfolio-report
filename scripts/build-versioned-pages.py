@@ -5,6 +5,15 @@ import argparse,json,os,re,hashlib,shutil,posixpath
 BULK=['rolling-validation-folds/','rolling-trade-only-c4-folds/','rolling-full-tree-folds/','netsd-pareto-cases/','archive/','research/']
 CRITICAL={'current-overview.json','execution-validation.json','daily-model-provenance.json','market-data-provenance.json','snapshot.json','report-versions.json'}
 DATA={'.json','.csv','.npz','.gz'}
+def smi_blocks(text):
+ for opening in re.finditer(r'<details\b[^>]*class="smi-indicator"[^>]*>',text):
+  depth=1
+  for tag in re.finditer(r'</?details\b[^>]*>',text[opening.end():]):
+   depth+=-1 if tag[0].startswith('</') else 1
+   if depth==0:
+    end=opening.end()+tag.end();yield opening.start(),end,text[opening.start():end];break
+  else:raise AssertionError('Unclosed SMI details')
+
 def digest(raw):return hashlib.sha256(raw).hexdigest()
 def build(source,dest,commit,repo='audrkaba/portfolio-report',project='/portfolio-report/'):
  source=Path(source).resolve();dest=Path(dest).resolve();assert re.fullmatch('[a-f0-9]{40}',commit);assert repo=='audrkaba/portfolio-report';assert dest!=source and not source.is_relative_to(dest)
@@ -57,11 +66,11 @@ def build(source,dest,commit,repo='audrkaba/portfolio-report',project='/portfoli
    if original=='index.html':
     scientific=re.findall(r'<script\b[^>]*type=[\"\']application/json[\"\'][^>]*>(.*?)</script\s*>',text,re.S|re.I)
     for payload in scientific:json.loads(payload)
-    for m in reversed(list(re.finditer(r'<details\b[^>]*class="smi-indicator"[^>]*>.*?</details>',text,re.S))):
-     start=text.rfind('<details class="technical-indicators"',0,m.start());assert start>=0
-     image=re.search(r'<img\b[^>]*>',text[start:m.start()]);assert image
-     pos=start+image.end();section=m[0].replace('<details','<section',1).replace('</details>','</section>');section=re.sub(r'<summary>.*?</summary>','<h4>Stochastic Momentum Index (10,3,3,10)</h4>',section,count=1,flags=re.S)
-     text=text[:m.start()]+text[m.end():];text=text[:pos]+section+text[pos:]
+    for block_start,block_end,block in reversed(list(smi_blocks(text))):
+     start=text.rfind('<details class="technical-indicators"',0,block_start);assert start>=0
+     image=re.search(r'<img\b[^>]*>',text[start:block_start]);assert image
+     pos=start+image.end();section=block.replace('<details','<section',1);section=section[:-len('</details>')]+'</section>';section=re.sub(r'<summary>.*?</summary>','<h4>Stochastic Momentum Index (10,3,3,10)</h4>',section,count=1,flags=re.S)
+     text=text[:block_start]+text[block_end:];text=text[:pos]+section+text[pos:]
     for name in ['current-overview.js','profile-smi.js','report-ui.js']:
      text=re.sub(r'(?<=src=")'+re.escape(name)+r'[^\"]*',name+'?v='+digest((source/name).read_bytes())[:12],text)
     assert scientific==re.findall(r'<script\b[^>]*type=[\"\']application/json[\"\'][^>]*>(.*?)</script\s*>',text,re.S|re.I),'UI transforms changed scientific JSON'
