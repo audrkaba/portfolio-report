@@ -2,7 +2,42 @@
 from pathlib import Path
 import argparse,hashlib,json
 import numpy as np
-from lxml import html
+from html.parser import HTMLParser
+import re
+
+def embedded_json_text(index):
+ # Read the actual browser script text without a native DOM/XML parser. This
+ # gate needs exactly three JSON scripts, not the surrounding large report.
+ required={'current-portfolio-baskets','regime-netsd-data','selected-model-contracts'}
+ class Scripts(HTMLParser):
+  def __init__(self):super().__init__(convert_charrefs=False);self.active=None;self.parts={}
+  def handle_starttag(self,tag,attrs):
+   if tag!='script':return
+   attrs=dict(attrs);key=attrs.get('id')
+   if key not in required:return
+   assert self.active is None and key not in self.parts,('Duplicate model payload',key)
+   assert attrs.get('type')=='application/json',('Wrong model payload type',key)
+   self.active=key;self.parts[key]=[]
+  def handle_data(self,data):
+   if self.active is not None:self.parts[self.active].append(data)
+  def handle_endtag(self,tag):
+   if tag=='script':self.active=None
+  def handle_entityref(self,name):self.handle_data('&'+name+';')
+  def handle_charref(self,name):self.handle_data('&#'+name+';')
+ reader=Scripts()
+ # Feed only small opening tags to the standard parser. Preserve script bodies
+ # byte-for-byte; no large DOM or native XML reader is needed for JSON.
+ for match in re.finditer(r'<script\b[^>]*>(.*?)</script\s*>',index,re.I|re.S):
+  opening=match.group(0).split('>',1)[0]+'>'
+  reader.feed(opening)
+  if reader.active is not None:reader.handle_data(match.group(1))
+  reader.feed('</script>')
+ reader.close()
+ assert set(reader.parts)==required and reader.active is None,'Missing or incomplete model payload'
+ result={key:''.join(value) for key,value in reader.parts.items()}
+ for value in result.values():json.loads(value)
+ return result
+
 
 def check(site):
  site=Path(site);manifest=site/'interactive/corrected-tree/manifest.json';meta=json.loads(manifest.read_text(encoding='utf8'));assets=meta['assets'];us=np.array([a.startswith(('US_','US:')) for a in assets]);cur=np.asarray(meta['current']);p0=np.asarray(meta['p0']);E=np.asarray(meta['sector_exposure_upper']);step=np.asarray(meta['unit']);upper=np.asarray(meta['upper']);fund=np.asarray(meta['fund'],bool);reference=np.asarray(meta['reference_only'],bool);hashes={'interactive/corrected-tree/manifest.json':hashlib.sha256(manifest.read_bytes()).hexdigest()};rows=[]
@@ -65,7 +100,7 @@ def check(site):
        assert previous is None or previous<i,'Funding replay requires topological node order'
        uc[i],bc[i]=funding(q[i],before[i],price[i],root_us if previous is None else uc[previous],root_nonus if previous is None else bc[previous],cash[i])
     rows.append(dict(model=model,policy=policy,decision_nodes=count,US_trades=len(trades),minimum_US_trade_EUR=float(min(trades)) if trades else None,passed=True))
- index=(site/'index.html').read_text(encoding='utf8');doc=html.fromstring(index,parser=html.HTMLParser(huge_tree=True));baskets=json.loads(doc.get_element_by_id('current-portfolio-baskets').text);regimes=json.loads(doc.get_element_by_id('regime-netsd-data').text)
+ index=(site/'index.html').read_bytes().decode('utf8');embedded_text=embedded_json_text(index);baskets=json.loads(embedded_text['current-portfolio-baskets']);regimes=json.loads(embedded_text['regime-netsd-data'])
  def one(model,policy,basket):
   assert basket['US_trade_minimum_policy']=='US_TRADE_STRICT_GT_EUR1_V2'
   q=np.array([next((r['units'] for r in basket['rows'] if r['asset']==a),0.) for a in assets]);cap=2000 if policy=='NO_SALE' else 1000;trades=node(q,cur,p0,total-q@p0,cap,750,policy=='NO_SALE');rows.append(dict(model=model,policy=policy,decision_nodes=1,US_trades=len(trades),minimum_US_trade_EUR=float(min(trades)) if len(trades) else None,passed=True))
@@ -90,7 +125,7 @@ def check(site):
    if a in overview['quotes']:latest[i]=overview['quotes'][a]['price_EUR']
   trade=np.abs(q-cur)*latest;assert not np.any((trade[us]>0)&(trade[us]<=1.+1e-8))
  # Bind non-tree active plan data semantically; presentation-only HTML edits remain allowed.
- embedded={k:hashlib.sha256(doc.get_element_by_id(k).text.encode()).hexdigest() for k in ['current-portfolio-baskets','regime-netsd-data','selected-model-contracts']}
+ embedded={k:hashlib.sha256(embedded_text[k].encode()).hexdigest() for k in ['current-portfolio-baskets','regime-netsd-data','selected-model-contracts']}
  proof=dict(passed=True,checker_source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),rule='Each nonzero US BUY and SELL is strictly above EUR1 at its own decision-node EUR price, including A variants',active_portfolio_variants=len(rows),decision_nodes_checked=sum(r['decision_nodes'] for r in rows),invalid_US_trades=0,minimum_US_trade_EUR=minimum,model_input_hash=meta['input_hash'],model_input_observation_dates=meta['market'],current_holding_positions=int((cur>0).sum()),no_sale_initial_cap_EUR=2000,later_standard_cap_EUR=1000,per_asset_standard_cap_EUR=750,sector_and_US_cap_fraction=.3,concentration_denominator='invested shares/funds excluding cash and fixed income',rows=rows,source_sha256=hashes,embedded_source_sha256=embedded)
  if pools and pools.get('sales_reinvestment_required'):proof['mandatory_sales_reinvestment']=dict(passed=True,scope='Every decision node and each separate funding pool; opening cash may remain unspent; node purchases cover node sale proceeds')
  if pools:proof['separate_funding_pools']=dict(passed=True,policy=pools,total_initial_model_wealth_EUR=total,minimum_US_cash_EUR=min(v[0] for v in pool_minima),minimum_BALTIC_ROBUR_cash_EUR=min(v[1] for v in pool_minima))

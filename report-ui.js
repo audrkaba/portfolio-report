@@ -67,7 +67,7 @@ document.querySelectorAll('.profile-filters').forEach(function(filterBlock) {
         const type=profile.classList.contains('fund-profile')?'FUND':'SHARE';
         const scopes=(profile.dataset.portfolioScopes??'STOCHASTIC ANY').split(' ');
         const saleMembership=JSON.parse(profile.dataset.saleMembership||'{}');
-        const saleMatch=selectedSale==='ALL'||(saleMembership[selectedScope]||[]).includes(selectedSale);
+        const saleMatch=selectedScope==='CURRENT'||selectedSale==='ALL'||(saleMembership[selectedScope]||[]).includes(selectedSale);
         const updateMatch=selectedUpdate==='ALL'||profile.dataset.hasUpdate==='true';
         const signalMatch=(profile.dataset.signal||'').split(' ').some(signal=>selectedSignals.has(signal));
         const effectMatch=(profile.dataset.netsdEffect||'').split(' ').some(effect=>selectedNetsdEffects.has(effect));
@@ -90,7 +90,7 @@ document.querySelectorAll('details.portfolio-sensitivity').forEach(function(sens
   });
 });
 
-const reportVersion='f398a23f634c';
+const reportVersion='2b5baeab8f89';
 const palette = ['#1b1b1b','#e41a1c','#377eb8','#4daf4a','#984ea3','#ff7f00','#a65628','#f781bf','#008080','#6a3d9a','#b2182b','#2166ac','#1b9e77','#d95f02'];
 const linePatterns = [[],[10,5],[2,4],[10,4,2,4],[14,5],[6,3],[2,3,8,3],[12,3,3,3]];
 function isExplorerVisible(box) {
@@ -1081,8 +1081,8 @@ window.renderSelectedPortfolioSensitivity=function(profile,scope,policy){
   const scope=document.querySelector('input[name="portfolio-scope"]:checked')?.value||'STOCHASTIC2',policy=document.querySelector('input[name="sale-policy"]:checked')?.value||'NO_SALE';
   const history=document.querySelector('select[name="profile-history-regime"]'),label=history?.selectedOptions[0]?.textContent||'Full history';
   const summary=document.querySelector('#selected-model-conditions summary strong');
-  summary.textContent='Model conditions: '+(names[scope]||scope)+' / '+(policy==='NO_SALE'?'No-sale':policy==='SALE'?'Sale':'Both policies')+' · '+(scope==='STOCHASTIC2'||scope==='stoch2A'?'4 decisions at weeks 0, 1, 2, 3; valuation week 4':scope==='STOCHASTIC'||scope==='stochA'?'2 decisions at weeks 0 and 2; valuation week 4':scope==='ALL'||scope==='ANY'?'multiple models':'one initial decision');
-  host.replaceChildren();paragraph((names[scope]||scope)+' · '+(policy==='NO_SALE'?'No-sale':policy==='SALE'?'Sale':'Both sale policies')+' · '+label+'.');
+  summary.textContent='Model conditions: '+(names[scope]||scope)+' / '+(policy==='NO_SALE'?'No-sale':policy==='SALE'?'Sale':policy==='NO_INITIAL_SALES'?'No initial non-US sales':'Both policies')+' · '+(scope==='STOCHASTIC2'||scope==='stoch2A'?'4 decisions at weeks 0, 1, 2, 3; valuation week 4':scope==='STOCHASTIC'||scope==='stochA'?'2 decisions at weeks 0 and 2; valuation week 4':scope==='ALL'||scope==='ANY'?'multiple models':'one initial decision');
+  host.replaceChildren();paragraph((names[scope]||scope)+' · '+(policy==='NO_SALE'?'No-sale':policy==='SALE'?'Sale':policy==='NO_INITIAL_SALES'?'No initial non-US sales':'Both sale policies')+' · '+label+'.');
   if(scope==='ALL'||scope==='ANY'){paragraph('This filter combines models; it does not define one joint investment policy. Select a single portfolio to see its schedule and conditions.');return}
   const weekly=scope==='STOCHASTIC2'||scope==='stoch2A',twoStage=scope==='STOCHASTIC'||scope==='stochA',uncapped=scope==='stochA'||scope==='stoch2A';
   paragraph(objectives[scope]||(weekly?objectives.STOCHASTIC2:objectives.STOCHASTIC));

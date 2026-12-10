@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
+  "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
   "cases": 32,
   "decision_nodes_checked": 26672,
   "native_full_policy_proofs": [
@@ -25,36 +25,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.3259493670886076,
-          "OUT": 103,
-          "IN": 0,
-          "D": 316,
-          "expected_return": 0.00442615652898566
+          "netSD": 0.5665399239543726,
+          "OUT": 153,
+          "IN": 4,
+          "D": 263,
+          "expected_return": 0.004830565487330886
         },
-        "expected_penalty": 0.30195778889811126,
-        "objective": 0.023991578190496354,
-        "expected_penalty_lower_bound": 0.009922779064498463,
+        "expected_penalty": 0.02333442839450587,
+        "objective": 0.5432054955598667,
+        "expected_penalty_lower_bound": 0.008740806517178571,
         "penalty_components": {
-          "effective_positions": 0.009229237003088463,
-          "new_share_count": 0.00039664132114620407,
-          "small_new_positions": 0.00043446271784015433,
-          "dividend": 0.008526137743352258,
-          "liquidity": 0.2833713101126842
+          "effective_positions": 0.008974404496162242,
+          "new_share_count": 0.0003296852169908861,
+          "small_new_positions": 0.00013141548685704439,
+          "dividend": 0.007411121300187684,
+          "liquidity": 0.00648780189430802
         },
         "nodes": 21,
         "outcomes": 20,
-        "minimum_cash_EUR": 2222.811943947148,
+        "minimum_cash_EUR": 1974.0848866737192,
         "objective_replay_error": 0.0,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "STOCHASTIC",
         "policy": "SALE",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T08:32:08.032596+00:00",
-        "policy_sha256": "c34f996a98bd3d91ba46d26d2e00bd357ef004d060b0f826b77b141e9b9dcb97",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T09:51:47.065360+00:00",
+        "policy_sha256": "b354008e1cf11baa4029e0a9eae5ffa5361bb9758f0212b81211cea1d6ee9224",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "a55f2f9dd62ac0148d17eee08507ace113fcdf35028d2ecee3458674ba686e1e"
+      "proof_sha256": "7a799809ebf103bd90330b1ebdddd9599d05c9ce1d5b634c59072bfab538df6d"
     },
     {
       "model": "STOCHASTIC",
@@ -79,36 +79,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.34810126582278483,
-          "OUT": 110,
-          "IN": 0,
-          "D": 316,
-          "expected_return": 0.0058984939724294
+          "netSD": 0.55893536121673,
+          "OUT": 151,
+          "IN": 4,
+          "D": 263,
+          "expected_return": 0.004625925989988891
         },
-        "expected_penalty": 0.3716667135198667,
-        "objective": -0.023565447697081854,
-        "expected_penalty_lower_bound": 0.03630494229472236,
+        "expected_penalty": 0.023995007976782286,
+        "objective": 0.5349403532399477,
+        "expected_penalty_lower_bound": 0.008395497391125337,
         "penalty_components": {
-          "effective_positions": 0.00992631963022888,
-          "new_share_count": 0.00135,
-          "small_new_positions": 0.002855308912259543,
-          "dividend": 0.03395494229472236,
-          "liquidity": 0.3235801426826559
+          "effective_positions": 0.009798318714496443,
+          "new_share_count": 0.00023228064651946916,
+          "small_new_positions": 0.00028930427314916593,
+          "dividend": 0.007163216744605868,
+          "liquidity": 0.006511887598011335
         },
         "nodes": 21,
         "outcomes": 20,
-        "minimum_cash_EUR": 1176.6434752754321,
+        "minimum_cash_EUR": 855.1958821318915,
         "objective_replay_error": 0.0,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "STOCHASTIC",
         "policy": "NO_SALE",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T08:25:19.423457+00:00",
-        "policy_sha256": "802639a00014b1409a64c0e7373125e096608cbfe352d0c561c98a3787ee5ed0",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T09:48:43.658869+00:00",
+        "policy_sha256": "2a943004237052b7cf9893f9f48b1555f53aec6a27abeabfc67d6a09a48675d9",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "4565d01712890670ae22b44cab7187853f44bc7fc2b03617c0cd2b0562d5e94b"
+      "proof_sha256": "33254e43121452283782124edc59157044ac0074b0e36b20bc63ee8bb6a7b4cb"
     },
     {
       "model": "STOCHASTIC",
@@ -132,36 +132,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.31329113924050633,
-          "OUT": 99,
-          "IN": 0,
-          "D": 316,
-          "expected_return": 0.003877731900083671
+          "netSD": 0.5665399239543726,
+          "OUT": 151,
+          "IN": 2,
+          "D": 263,
+          "expected_return": 0.005110025193903197
         },
-        "expected_penalty": 0.33416148764460935,
-        "objective": -0.020870348404103012,
-        "expected_penalty_lower_bound": 0.009200858694691061,
+        "expected_penalty": 0.02387398034837563,
+        "objective": 0.542665943605997,
+        "expected_penalty_lower_bound": 0.008394982068423186,
         "penalty_components": {
-          "effective_positions": 0.01029672162838676,
-          "new_share_count": 0.00026716843213694247,
-          "small_new_positions": 0.00044922948537399484,
-          "dividend": 0.007933690262554121,
-          "liquidity": 0.31521467783615753
+          "effective_positions": 0.009659226706499236,
+          "new_share_count": 0.00023228064651946916,
+          "small_new_positions": 0.0002864569109219818,
+          "dividend": 0.007162701421903717,
+          "liquidity": 0.00653331466253123
         },
         "nodes": 21,
         "outcomes": 20,
-        "minimum_cash_EUR": 715.0093837744375,
+        "minimum_cash_EUR": 863.5041786355243,
         "objective_replay_error": 0.0,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "STOCHASTIC",
         "policy": "NO_INITIAL_SALES",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T08:34:39.339840+00:00",
-        "policy_sha256": "9a2b8144b5dc5c709207a1638a6a2a357a67100b306808944b8a70da22fc98bf",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T09:51:47.125807+00:00",
+        "policy_sha256": "8a9e16721088f0d7dc54d12cdefffb2b24ddbd6aee44bdcbc1862943912dabf4",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "81abf94a89d663a04f6166c08b5ca144b3678f8f607b02392f549682965e5a01"
+      "proof_sha256": "aaa288ec2db653af585dff73d82b368a85f784edff950548bdec1977f8e66b4c"
     },
     {
       "model": "stochA",
@@ -184,36 +184,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.22151898734177214,
-          "OUT": 85,
-          "IN": 15,
-          "D": 316,
-          "expected_return": 0.0029376862173163027
+          "netSD": 0.5209125475285171,
+          "OUT": 143,
+          "IN": 6,
+          "D": 263,
+          "expected_return": 0.003217869516213427
         },
-        "expected_penalty": 0.12415937389143045,
-        "objective": 0.09735961345034169,
-        "expected_penalty_lower_bound": 0.05949413761459165,
+        "expected_penalty": 0.043998951828848235,
+        "objective": 0.4769135956996689,
+        "expected_penalty_lower_bound": 0.028601411221857168,
         "penalty_components": {
-          "effective_positions": 0.003248018655437179,
-          "new_share_count": 0.014609959288800833,
-          "small_new_positions": 0.03795959189490789,
-          "dividend": 0.043884178325790814,
-          "liquidity": 0.02445762572649372
+          "effective_positions": 0.009925162946232198,
+          "new_share_count": 0.0,
+          "small_new_positions": 0.0,
+          "dividend": 0.027601411221857167,
+          "liquidity": 0.006472377660758874
         },
         "nodes": 21,
         "outcomes": 20,
-        "minimum_cash_EUR": 0.00013633950311486842,
+        "minimum_cash_EUR": 2140.2117648099993,
         "objective_replay_error": 0.0,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "stochA",
         "policy": "SALE",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T08:38:41.414243+00:00",
-        "policy_sha256": "f0d546d25144489afea71baf91ef135f79aeb0bcf3638d89d350898b1c84e8ef",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T09:52:21.596599+00:00",
+        "policy_sha256": "0f39978154f8fa49b53add0b3cb0f9f1f9869c36eed82ffdf1d38a2defbf6198",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "68501c66f67efd9ef74a1eda4cb1368372cdb32e9bd222cf8ebd440eea08e143"
+      "proof_sha256": "a19bd9405dc30ebcb7efd0b1dc63535f6e37439d10712db518b66cd5b9ddb0d1"
     },
     {
       "model": "stochA",
@@ -238,36 +238,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.34810126582278483,
-          "OUT": 110,
-          "IN": 0,
-          "D": 316,
-          "expected_return": 0.0058984939724294
+          "netSD": 0.5247148288973384,
+          "OUT": 145,
+          "IN": 7,
+          "D": 263,
+          "expected_return": 0.0035388308163515716
         },
-        "expected_penalty": 0.3716667135198667,
-        "objective": -0.023565447697081854,
-        "expected_penalty_lower_bound": 0.03630494229472236,
+        "expected_penalty": 0.067650659195635,
+        "objective": 0.45706416970170344,
+        "expected_penalty_lower_bound": 0.04841493080715494,
         "penalty_components": {
-          "effective_positions": 0.00992631963022888,
-          "new_share_count": 0.00135,
-          "small_new_positions": 0.002855308912259543,
-          "dividend": 0.03395494229472236,
-          "liquidity": 0.3235801426826559
+          "effective_positions": 0.010442740108761927,
+          "new_share_count": 0.0013499999999999999,
+          "small_new_positions": 0.0032929337131629697,
+          "dividend": 0.046064930807154944,
+          "liquidity": 0.006500054566555142
         },
         "nodes": 21,
         "outcomes": 20,
-        "minimum_cash_EUR": 1176.6434752754321,
+        "minimum_cash_EUR": 1277.579211290591,
         "objective_replay_error": 0.0,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "stochA",
         "policy": "NO_SALE",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T08:37:11.547793+00:00",
-        "policy_sha256": "802639a00014b1409a64c0e7373125e096608cbfe352d0c561c98a3787ee5ed0",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T09:51:47.158331+00:00",
+        "policy_sha256": "3204e91dfbc485747e2e61b41f4cb24072891d4965dd9557dc20c2f08f9e60d0",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "debf85f6533fa353986f9e2e72ae81c55b8a3185e8ffdd42ea81bb53d9e23a01"
+      "proof_sha256": "02befb81fc79412dc83565ee32102e371cba6e1b9d02a2c89eaa7b8310fdceb9"
     },
     {
       "model": "stochA",
@@ -291,36 +291,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.43670886075949367,
+          "netSD": 0.5247148288973384,
           "OUT": 145,
           "IN": 7,
-          "D": 316,
-          "expected_return": 0.011093513245810531
+          "D": 263,
+          "expected_return": 0.0035388308163515716
         },
-        "expected_penalty": 0.12734880977982432,
-        "objective": 0.30936005097966934,
-        "expected_penalty_lower_bound": 0.06543878563543278,
+        "expected_penalty": 0.067650659195635,
+        "objective": 0.45706416970170344,
+        "expected_penalty_lower_bound": 0.04841493080715494,
         "penalty_components": {
-          "effective_positions": 0.0034536764881137696,
-          "new_share_count": 0.01641154537738666,
-          "small_new_positions": 0.04236208263023456,
-          "dividend": 0.04802724025804614,
-          "liquidity": 0.017094265026043172
+          "effective_positions": 0.010442740108761927,
+          "new_share_count": 0.0013499999999999999,
+          "small_new_positions": 0.0032929337131629697,
+          "dividend": 0.046064930807154944,
+          "liquidity": 0.006500054566555142
         },
         "nodes": 21,
         "outcomes": 20,
-        "minimum_cash_EUR": 0.0007246278332146971,
+        "minimum_cash_EUR": 1277.579211290591,
         "objective_replay_error": 0.0,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "stochA",
         "policy": "NO_INITIAL_SALES",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T08:48:44.299115+00:00",
-        "policy_sha256": "85c2ba4d7a0ad1d321733a3f84ce60d8d14e89d54557b6fb7a25f9fae402c8a9",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T09:52:21.658181+00:00",
+        "policy_sha256": "3204e91dfbc485747e2e61b41f4cb24072891d4965dd9557dc20c2f08f9e60d0",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "5562186ab8c1363303bb4605753b3510f5fb4eac8f575ae214970520c71baf72"
+      "proof_sha256": "ebf6bbfb01cbcdec2e6940e4f5706fec78c1c206be0df4993f3acb0f1e5566b1"
     },
     {
       "model": "STOCHASTIC2",
@@ -343,36 +343,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.4681528662420382,
-          "OUT": 154,
-          "IN": 7,
-          "D": 314,
-          "expected_return": 0.005237631478560082
+          "netSD": 0.44313725490196076,
+          "OUT": 130,
+          "IN": 17,
+          "D": 255,
+          "expected_return": 0.005589157056725149
         },
-        "expected_penalty": 0.394073538056005,
-        "objective": 0.07407932818603324,
-        "expected_penalty_lower_bound": 0.04978034339226248,
+        "expected_penalty": 0.07174663423294471,
+        "objective": 0.37139062066901607,
+        "expected_penalty_lower_bound": 0.043816638104178844,
         "penalty_components": {
-          "effective_positions": 0.010644045960050728,
-          "new_share_count": 0.002399999999999999,
-          "small_new_positions": 0.011085671303951656,
-          "dividend": 0.04638034339226246,
-          "liquidity": 0.32356347739974023
+          "effective_positions": 0.010548377926313026,
+          "new_share_count": 0.0023999999999999994,
+          "small_new_positions": 0.011894269244869098,
+          "dividend": 0.04041663810417884,
+          "liquidity": 0.006487348957583751
         },
         "nodes": 4421,
         "outcomes": 16000,
-        "minimum_cash_EUR": 2808.886368216041,
+        "minimum_cash_EUR": 2871.9278095660884,
         "objective_replay_error": 5.551115123125783e-17,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "STOCHASTIC2",
         "policy": "SALE",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T09:16:08.750398+00:00",
-        "policy_sha256": "2c2ad0003650a7fbfdc08b516b285b3eefd768113ae75a747419a29e2cc99d1c",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T10:05:55.791621+00:00",
+        "policy_sha256": "9bb81cca5a97a8c8f78071a0459d15cb6b38718c622dc6385ce67566b31ada78",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "a10e671360ed2ce9ca08b8bd732f2f589460ef53b47121ee6e74f6f28657b985"
+      "proof_sha256": "6b727ed065fea0d47c3a7e881779c9be49b2714b9b35074cc269c3dc3296b1a2"
     },
     {
       "model": "STOCHASTIC2",
@@ -397,36 +397,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.47770700636942676,
-          "OUT": 155,
-          "IN": 5,
-          "D": 314,
-          "expected_return": 0.005835960472782147
+          "netSD": 0.43529411764705883,
+          "OUT": 128,
+          "IN": 17,
+          "D": 255,
+          "expected_return": 0.006145138886467449
         },
-        "expected_penalty": 0.38027613962872414,
-        "objective": 0.09743086674070262,
-        "expected_penalty_lower_bound": 0.03610661053262351,
+        "expected_penalty": 0.06313725867552393,
+        "objective": 0.3721568589715349,
+        "expected_penalty_lower_bound": 0.036106058806951516,
         "penalty_components": {
-          "effective_positions": 0.011247225575031146,
-          "new_share_count": 0.002399999999999999,
-          "small_new_positions": 0.009572521921284993,
-          "dividend": 0.032706610532623526,
-          "liquidity": 0.32434978159978456
+          "effective_positions": 0.011225515458432967,
+          "new_share_count": 0.0023999999999999994,
+          "small_new_positions": 0.009579655957098442,
+          "dividend": 0.03270605880695151,
+          "liquidity": 0.007226028453040992
         },
         "nodes": 4421,
         "outcomes": 16000,
-        "minimum_cash_EUR": 1018.8619646661409,
-        "objective_replay_error": 0.0,
+        "minimum_cash_EUR": 1041.8561342062821,
+        "objective_replay_error": 5.551115123125783e-17,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "STOCHASTIC2",
         "policy": "NO_SALE",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T09:02:37.750650+00:00",
-        "policy_sha256": "7e7a5d8a30b6bbe8f7cd0e51478f5901fe6f374136c30e083964e7dedaa2f2b8",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T10:05:53.253192+00:00",
+        "policy_sha256": "1fae4c7f6bec2f0336876c3f51b409c9c18c73cbd02b3c78b76cdc7c9ee9669c",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "21ca2e6af66ed0710cecb6d200c966dd773ec5059c5966d343f71bb43ffc7928"
+      "proof_sha256": "1b85688bcde32fd9d41c01e0e91c444bf71aa5f29609c60e5023590741aadd5b"
     },
     {
       "model": "STOCHASTIC2",
@@ -450,36 +450,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.47770700636942676,
-          "OUT": 155,
-          "IN": 5,
-          "D": 314,
-          "expected_return": 0.005835960472782147
+          "netSD": 0.43529411764705883,
+          "OUT": 128,
+          "IN": 17,
+          "D": 255,
+          "expected_return": 0.006145138886467449
         },
-        "expected_penalty": 0.38027613962872414,
-        "objective": 0.09743086674070262,
-        "expected_penalty_lower_bound": 0.03610661053262351,
+        "expected_penalty": 0.06313725867552393,
+        "objective": 0.3721568589715349,
+        "expected_penalty_lower_bound": 0.036106058806951516,
         "penalty_components": {
-          "effective_positions": 0.011247225575031146,
-          "new_share_count": 0.002399999999999999,
-          "small_new_positions": 0.009572521921284993,
-          "dividend": 0.032706610532623526,
-          "liquidity": 0.32434978159978456
+          "effective_positions": 0.011225515458432967,
+          "new_share_count": 0.0023999999999999994,
+          "small_new_positions": 0.009579655957098442,
+          "dividend": 0.03270605880695151,
+          "liquidity": 0.007226028453040992
         },
         "nodes": 4421,
         "outcomes": 16000,
-        "minimum_cash_EUR": 1018.8619646661409,
-        "objective_replay_error": 0.0,
+        "minimum_cash_EUR": 1041.8561342062821,
+        "objective_replay_error": 5.551115123125783e-17,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "STOCHASTIC2",
         "policy": "NO_INITIAL_SALES",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T09:29:44.069194+00:00",
-        "policy_sha256": "7e7a5d8a30b6bbe8f7cd0e51478f5901fe6f374136c30e083964e7dedaa2f2b8",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T10:19:18.580104+00:00",
+        "policy_sha256": "1fae4c7f6bec2f0336876c3f51b409c9c18c73cbd02b3c78b76cdc7c9ee9669c",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "0bd9d530bdd235d86c0531471557174606eb5e086b14d974aa5a294bfb20bddf"
+      "proof_sha256": "9f551d09ebf9dc34d28ac06498b3d5400af0253aae19ee53b512a1ac5340d3f3"
     },
     {
       "model": "stoch2A",
@@ -502,36 +502,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.47770700636942676,
-          "OUT": 155,
-          "IN": 5,
-          "D": 314,
-          "expected_return": 0.005835960472782147
+          "netSD": 0.44313725490196076,
+          "OUT": 130,
+          "IN": 17,
+          "D": 255,
+          "expected_return": 0.005589157056725149
         },
-        "expected_penalty": 0.38027613962872414,
-        "objective": 0.09743086674070262,
-        "expected_penalty_lower_bound": 0.03610661053262351,
+        "expected_penalty": 0.07174663423294471,
+        "objective": 0.37139062066901607,
+        "expected_penalty_lower_bound": 0.043816638104178844,
         "penalty_components": {
-          "effective_positions": 0.011247225575031146,
-          "new_share_count": 0.002399999999999999,
-          "small_new_positions": 0.009572521921284993,
-          "dividend": 0.032706610532623526,
-          "liquidity": 0.32434978159978456
+          "effective_positions": 0.010548377926313026,
+          "new_share_count": 0.0023999999999999994,
+          "small_new_positions": 0.011894269244869098,
+          "dividend": 0.04041663810417884,
+          "liquidity": 0.006487348957583751
         },
         "nodes": 4421,
         "outcomes": 16000,
-        "minimum_cash_EUR": 1018.8619646661409,
-        "objective_replay_error": 0.0,
+        "minimum_cash_EUR": 2871.9278095660884,
+        "objective_replay_error": 5.551115123125783e-17,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "stoch2A",
         "policy": "SALE",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T09:56:54.528922+00:00",
-        "policy_sha256": "7e7a5d8a30b6bbe8f7cd0e51478f5901fe6f374136c30e083964e7dedaa2f2b8",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T10:32:48.659388+00:00",
+        "policy_sha256": "9bb81cca5a97a8c8f78071a0459d15cb6b38718c622dc6385ce67566b31ada78",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "a954a30c24c4dd22f9640dd3d3e46b324acc885d981119e8c6f66c48d1851cbc"
+      "proof_sha256": "ce330b337b5d37d78c66e1f739bcc1a839f7c5847e920831b07f541031e4d239"
     },
     {
       "model": "stoch2A",
@@ -556,36 +556,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.47770700636942676,
-          "OUT": 155,
-          "IN": 5,
-          "D": 314,
-          "expected_return": 0.005835960472782147
+          "netSD": 0.43529411764705883,
+          "OUT": 128,
+          "IN": 17,
+          "D": 255,
+          "expected_return": 0.006145138886467449
         },
-        "expected_penalty": 0.38027613962872414,
-        "objective": 0.09743086674070262,
-        "expected_penalty_lower_bound": 0.03610661053262351,
+        "expected_penalty": 0.06313725867552393,
+        "objective": 0.3721568589715349,
+        "expected_penalty_lower_bound": 0.036106058806951516,
         "penalty_components": {
-          "effective_positions": 0.011247225575031146,
-          "new_share_count": 0.002399999999999999,
-          "small_new_positions": 0.009572521921284993,
-          "dividend": 0.032706610532623526,
-          "liquidity": 0.32434978159978456
+          "effective_positions": 0.011225515458432967,
+          "new_share_count": 0.0023999999999999994,
+          "small_new_positions": 0.009579655957098442,
+          "dividend": 0.03270605880695151,
+          "liquidity": 0.007226028453040992
         },
         "nodes": 4421,
         "outcomes": 16000,
-        "minimum_cash_EUR": 1018.8619646661409,
-        "objective_replay_error": 0.0,
+        "minimum_cash_EUR": 1041.8561342062821,
+        "objective_replay_error": 5.551115123125783e-17,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "stoch2A",
         "policy": "NO_SALE",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T09:43:19.734299+00:00",
-        "policy_sha256": "7e7a5d8a30b6bbe8f7cd0e51478f5901fe6f374136c30e083964e7dedaa2f2b8",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T10:32:46.094168+00:00",
+        "policy_sha256": "1fae4c7f6bec2f0336876c3f51b409c9c18c73cbd02b3c78b76cdc7c9ee9669c",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "e1f4019218b373036117db6ff4f8e063ca39d6da2532b461ff572e0e258a3f1c"
+      "proof_sha256": "c53444f295803fa582e32300fd957b6e52a07b56fdb12ff31b7423fb8aa0899d"
     },
     {
       "model": "stoch2A",
@@ -609,36 +609,36 @@
           "proved_penalty_lower_bound": true
         },
         "terminal": {
-          "netSD": 0.47770700636942676,
-          "OUT": 155,
-          "IN": 5,
-          "D": 314,
-          "expected_return": 0.005835960472782147
+          "netSD": 0.43529411764705883,
+          "OUT": 128,
+          "IN": 17,
+          "D": 255,
+          "expected_return": 0.006145138886467449
         },
-        "expected_penalty": 0.38027613962872414,
-        "objective": 0.09743086674070262,
-        "expected_penalty_lower_bound": 0.03610661053262351,
+        "expected_penalty": 0.06313725867552393,
+        "objective": 0.3721568589715349,
+        "expected_penalty_lower_bound": 0.036106058806951516,
         "penalty_components": {
-          "effective_positions": 0.011247225575031146,
-          "new_share_count": 0.002399999999999999,
-          "small_new_positions": 0.009572521921284993,
-          "dividend": 0.032706610532623526,
-          "liquidity": 0.32434978159978456
+          "effective_positions": 0.011225515458432967,
+          "new_share_count": 0.0023999999999999994,
+          "small_new_positions": 0.009579655957098442,
+          "dividend": 0.03270605880695151,
+          "liquidity": 0.007226028453040992
         },
         "nodes": 4421,
         "outcomes": 16000,
-        "minimum_cash_EUR": 1018.8619646661409,
-        "objective_replay_error": 0.0,
+        "minimum_cash_EUR": 1041.8561342062821,
+        "objective_replay_error": 5.551115123125783e-17,
         "same_dominance_counts": true,
         "not_worse_than_heuristic": true,
         "model": "stoch2A",
         "policy": "NO_INITIAL_SALES",
-        "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-        "validated_UTC": "2026-12-10T10:10:28.468974+00:00",
-        "policy_sha256": "7e7a5d8a30b6bbe8f7cd0e51478f5901fe6f374136c30e083964e7dedaa2f2b8",
-        "independent_checker_sha256": "cb37abba12e4465ef3ff7a18526b5e6f38144cc18c95545d0b0e953e3d688fe0"
+        "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+        "validated_UTC": "2026-12-09T10:46:12.423656+00:00",
+        "policy_sha256": "1fae4c7f6bec2f0336876c3f51b409c9c18c73cbd02b3c78b76cdc7c9ee9669c",
+        "independent_checker_sha256": "b3a225464ac995c01e7b3eee6a80f68b9e621ca4bdc4ac9c87e44908ee234e18"
       },
-      "proof_sha256": "ed402f1f0b54dc8efb1011363862c347a7331064556e6664ce50c3bd5b0699eb"
+      "proof_sha256": "6569c90928aad5593d553a37c2ac6a21b2444bc69a3ce06dee70ab8922fbe6db"
     }
   ],
   "historical_proofs": [
@@ -646,57 +646,127 @@
       "scope": "UPDATE2",
       "policy": "SALE",
       "context": "FULL",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.7704744338434951,
-      "baseline_netSD": 0.8157894736842105,
-      "objective": 0.7730996248247104,
-      "netSD": 0.8157894736842105,
-      "penalty": 0.04268984885950006,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.6811559668633265,
+      "baseline_netSD": 0.7456140350877193,
+      "objective": 0.8033651232604019,
+      "netSD": 0.8245614035087719,
+      "penalty": 0.021196280248370048,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.4319999217987,
+      "seconds": 600.3589999675751,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
         "passed": true,
-        "objective": 0.7730996248247104,
-        "netSD": 0.8157894736842105,
-        "penalty": 0.04268984885950006,
-        "OUT": 186,
+        "objective": 0.8033651232604019,
+        "netSD": 0.8245614035087719,
+        "penalty": 0.021196280248370048,
+        "OUT": 188,
         "IN": 0,
         "D": 228,
         "original_objective_error": 0.0,
         "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
       },
       "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.2269003751752896,
-      "oracle_calls": 3443,
-      "distinct_original_policies": 3442,
+      "original_gap_absolute": 0.19663487673959812,
+      "oracle_calls": 3753,
+      "distinct_original_policies": 3751,
       "numerically_rejected": 0,
-      "policy_sha256": "e1001455729736db67f8cbfb88154c2580209ef1be086b53333b4d6087f74db1",
-      "completed_UTC": "2026-12-10T08:34:58.982838+00:00",
+      "policy_sha256": "a75ccbdbfd81b9021409ed49a8fa427c9f8cae7f80746bd05dec787f22b418c7",
+      "completed_UTC": "2026-12-09T06:48:48.421995+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "UPDATE2",
       "policy": "NO_SALE",
       "context": "FULL",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.795646883674617,
-      "baseline_netSD": 0.8245614035087719,
-      "objective": 0.8065727928417632,
-      "netSD": 0.8377192982456141,
-      "penalty": 0.031146505403850895,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.7852225504791625,
+      "baseline_netSD": 0.8114035087719298,
+      "objective": 0.804439647504458,
+      "netSD": 0.8333333333333334,
+      "penalty": 0.028893685828875443,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.5550000667572,
+      "seconds": 600.6440000534058,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
         "passed": true,
-        "objective": 0.8065727928417632,
+        "objective": 0.804439647504458,
+        "netSD": 0.8333333333333334,
+        "penalty": 0.028893685828875443,
+        "OUT": 190,
+        "IN": 0,
+        "D": 228,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "original_upper_bound": 1.0,
+      "original_gap_absolute": 0.19556035249554204,
+      "oracle_calls": 2903,
+      "distinct_original_policies": 2901,
+      "numerically_rejected": 0,
+      "policy_sha256": "39a7b8744c25547dd4c5c84f3ef999afd7fda48eb6dbe089cbd9ad8670813ada",
+      "completed_UTC": "2026-12-09T06:58:51.641229+00:00",
+      "global_optimality_proved": false
+    },
+    {
+      "scope": "UPDATE3",
+      "policy": "SALE",
+      "context": "FULL",
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.7760347347751704,
+      "baseline_netSD": 0.8333333333333334,
+      "objective": 0.7910165854297008,
+      "netSD": 0.8245614035087719,
+      "penalty": 0.03354481807907113,
+      "status": 9,
+      "solver": "Gurobi 14.0.0",
+      "seconds": 600.0759999752045,
+      "threads": 2,
+      "source": "Gurobi_original_objective_incumbent",
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.7910165854297008,
+        "netSD": 0.8245614035087719,
+        "penalty": 0.03354481807907113,
+        "OUT": 188,
+        "IN": 0,
+        "D": 228,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "original_upper_bound": 1.0,
+      "original_gap_absolute": 0.20898341457029923,
+      "oracle_calls": 4091,
+      "distinct_original_policies": 4090,
+      "numerically_rejected": 0,
+      "policy_sha256": "0050d04d6260981c1d027c06af02ec40b14215ba94fbddfb41f7f72b133052e3",
+      "completed_UTC": "2026-12-09T07:08:54.266289+00:00",
+      "global_optimality_proved": false
+    },
+    {
+      "scope": "UPDATE3",
+      "policy": "NO_SALE",
+      "context": "FULL",
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.8086287978100478,
+      "baseline_netSD": 0.8333333333333334,
+      "objective": 0.8094271475262887,
+      "netSD": 0.8377192982456141,
+      "penalty": 0.02829215071932529,
+      "status": 9,
+      "solver": "Gurobi 14.0.0",
+      "seconds": 600.6960000991821,
+      "threads": 2,
+      "source": "Gurobi_original_objective_incumbent",
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.8094271475262887,
         "netSD": 0.8377192982456141,
-        "penalty": 0.031146505403850895,
+        "penalty": 0.02829215071932529,
         "OUT": 191,
         "IN": 0,
         "D": 228,
@@ -704,97 +774,27 @@
         "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
       },
       "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.1934272071582368,
-      "oracle_calls": 2252,
-      "distinct_original_policies": 2251,
+      "original_gap_absolute": 0.19057285247371125,
+      "oracle_calls": 3737,
+      "distinct_original_policies": 3736,
       "numerically_rejected": 0,
-      "policy_sha256": "23a7c6b10e39b01d1cc469d7d9cdc607f2b7cf3399731e5ad3445f0c82a9ed9a",
-      "completed_UTC": "2026-12-10T08:45:02.634572+00:00",
-      "global_optimality_proved": false
-    },
-    {
-      "scope": "UPDATE3",
-      "policy": "SALE",
-      "context": "FULL",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.7821832720200352,
-      "baseline_netSD": 0.8157894736842105,
-      "objective": 0.7857351490945557,
-      "netSD": 0.8245614035087719,
-      "penalty": 0.038826254414216235,
-      "status": 9,
-      "solver": "Gurobi 14.0.0",
-      "seconds": 600.4729998111725,
-      "threads": 2,
-      "source": "Gurobi_original_objective_incumbent",
-      "independent_validation": {
-        "passed": true,
-        "objective": 0.7857351490945557,
-        "netSD": 0.8245614035087719,
-        "penalty": 0.038826254414216235,
-        "OUT": 188,
-        "IN": 0,
-        "D": 228,
-        "original_objective_error": 0.0,
-        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
-      },
-      "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.21426485090544434,
-      "oracle_calls": 3745,
-      "distinct_original_policies": 3744,
-      "numerically_rejected": 0,
-      "policy_sha256": "196aa07177262f8918b5da2cfd17ac93ec2c6c32e6666662a20f75cdbcab087e",
-      "completed_UTC": "2026-12-10T08:55:06.156259+00:00",
-      "global_optimality_proved": false
-    },
-    {
-      "scope": "UPDATE3",
-      "policy": "NO_SALE",
-      "context": "FULL",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.7918580234982786,
-      "baseline_netSD": 0.8201754385964912,
-      "objective": 0.7984726918301331,
-      "netSD": 0.8245614035087719,
-      "penalty": 0.0260887116786388,
-      "status": 9,
-      "solver": "Gurobi 14.0.0",
-      "seconds": 600.2339999675751,
-      "threads": 2,
-      "source": "Gurobi_original_objective_incumbent",
-      "independent_validation": {
-        "passed": true,
-        "objective": 0.7984726918301331,
-        "netSD": 0.8245614035087719,
-        "penalty": 0.0260887116786388,
-        "OUT": 188,
-        "IN": 0,
-        "D": 228,
-        "original_objective_error": 0.0,
-        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
-      },
-      "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.20152730816986686,
-      "oracle_calls": 3027,
-      "distinct_original_policies": 3026,
-      "numerically_rejected": 0,
-      "policy_sha256": "6c4a3492a69f827dd908626dd2393db287e5d896fe07f110b58c4fb7c4aa6199",
-      "completed_UTC": "2026-12-10T09:05:09.406533+00:00",
+      "policy_sha256": "fc9c438b5554f841c2db1bfab9bbac2fbb9e107a75a8a918de6c8a57d9ba657e",
+      "completed_UTC": "2026-12-09T07:18:57.562596+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_FULL",
       "policy": "SALE",
       "context": "FULL",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.8289473684210527,
-      "baseline_netSD": 0.8289473684210527,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.8070175438596491,
+      "baseline_netSD": 0.8070175438596491,
       "objective": 0.8377192982456141,
       "netSD": 0.8377192982456141,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.5320000648499,
+      "seconds": 600.5840001106262,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
@@ -810,158 +810,158 @@
       },
       "original_upper_bound": 1.0,
       "original_gap_absolute": 0.16228070175438591,
-      "oracle_calls": 3473,
-      "distinct_original_policies": 3472,
+      "oracle_calls": 4261,
+      "distinct_original_policies": 4259,
       "numerically_rejected": 0,
-      "policy_sha256": "e5669535f985be10bf86f32aed3c2795313094d86292dfc9ffa0ceb95313e0bd",
-      "completed_UTC": "2026-12-10T09:15:12.969208+00:00",
+      "policy_sha256": "a760126fe8b78b237ba08ddb076fb234eee561ffa7aee2c67cf92b4f5d0180b7",
+      "completed_UTC": "2026-12-09T07:29:00.767040+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_FULL",
       "policy": "NO_SALE",
       "context": "FULL",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
       "baseline_objective": 0.8245614035087719,
       "baseline_netSD": 0.8245614035087719,
-      "objective": 0.8245614035087719,
-      "netSD": 0.8245614035087719,
+      "objective": 0.8333333333333334,
+      "netSD": 0.8333333333333334,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.5880000591278,
+      "seconds": 600.6559998989105,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
         "passed": true,
-        "objective": 0.8245614035087719,
-        "netSD": 0.8245614035087719,
+        "objective": 0.8333333333333334,
+        "netSD": 0.8333333333333334,
         "penalty": 0.0,
-        "OUT": 188,
+        "OUT": 190,
         "IN": 0,
         "D": 228,
         "original_objective_error": 0.0,
         "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
       },
       "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.17543859649122806,
-      "oracle_calls": 4436,
-      "distinct_original_policies": 4435,
+      "original_gap_absolute": 0.16666666666666663,
+      "oracle_calls": 4591,
+      "distinct_original_policies": 4590,
       "numerically_rejected": 0,
-      "policy_sha256": "ffa7cf74027aab121437894fc245978f91756d18c893f6decc9ee956af9ef3e1",
-      "completed_UTC": "2026-12-10T09:25:16.578268+00:00",
+      "policy_sha256": "f50b42cd29713e8c17ff0107e2837d48773743fecc162d382f5ed2760d008067",
+      "completed_UTC": "2026-12-09T07:49:44.282871+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_R1",
       "policy": "SALE",
       "context": "R1",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.6311475409836066,
-      "baseline_netSD": 0.6311475409836066,
-      "objective": 0.6311475409836066,
-      "netSD": 0.6311475409836066,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.6122448979591837,
+      "baseline_netSD": 0.6122448979591837,
+      "objective": 0.6285714285714286,
+      "netSD": 0.6285714285714286,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.3780000209808,
+      "seconds": 600.7339999675751,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
         "passed": true,
-        "objective": 0.6311475409836066,
-        "netSD": 0.6311475409836066,
+        "objective": 0.6285714285714286,
+        "netSD": 0.6285714285714286,
         "penalty": 0.0,
         "OUT": 154,
         "IN": 0,
-        "D": 244,
+        "D": 245,
         "original_objective_error": 0.0,
         "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
       },
       "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.3688524590163934,
-      "oracle_calls": 2508,
-      "distinct_original_policies": 2507,
+      "original_gap_absolute": 0.37142857142857144,
+      "oracle_calls": 5501,
+      "distinct_original_policies": 5500,
       "numerically_rejected": 0,
-      "policy_sha256": "79633bfe5fe26aa4abe332131859243a665df25f29ad82690f3fd8eae124634b",
-      "completed_UTC": "2026-12-10T09:35:20.016057+00:00",
+      "policy_sha256": "15dcfe9b3d173bd03dc4d98ed32ec726752daa32cc2f8abf8af826c26a8d60e5",
+      "completed_UTC": "2026-12-09T07:59:47.768214+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_R1",
       "policy": "NO_SALE",
       "context": "R1",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.6434426229508197,
-      "baseline_netSD": 0.6434426229508197,
-      "objective": 0.6598360655737705,
-      "netSD": 0.6598360655737705,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.636734693877551,
+      "baseline_netSD": 0.636734693877551,
+      "objective": 0.636734693877551,
+      "netSD": 0.636734693877551,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.5150001049042,
+      "seconds": 600.6610000133514,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
         "passed": true,
-        "objective": 0.6598360655737705,
-        "netSD": 0.6598360655737705,
+        "objective": 0.636734693877551,
+        "netSD": 0.636734693877551,
         "penalty": 0.0,
-        "OUT": 161,
+        "OUT": 156,
         "IN": 0,
-        "D": 244,
+        "D": 245,
         "original_objective_error": 0.0,
         "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
       },
       "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.3401639344262295,
-      "oracle_calls": 4499,
-      "distinct_original_policies": 4498,
+      "original_gap_absolute": 0.363265306122449,
+      "oracle_calls": 3612,
+      "distinct_original_policies": 3611,
       "numerically_rejected": 0,
-      "policy_sha256": "53aaf7964326ee2157ec8917cd914d2c82aa4ceed72c60e5c78b02ceda17704d",
-      "completed_UTC": "2026-12-10T09:45:23.265673+00:00",
+      "policy_sha256": "08ae8b693925a62dc5bfc342679bd06dc7c757d2b4dd3e8597bb8b6d828a1506",
+      "completed_UTC": "2026-12-09T08:09:50.851983+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_R2",
       "policy": "SALE",
       "context": "R2",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.6164874551971327,
-      "baseline_netSD": 0.6164874551971327,
-      "objective": 0.6308243727598566,
-      "netSD": 0.6308243727598566,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.6200716845878136,
+      "baseline_netSD": 0.6200716845878136,
+      "objective": 0.6236559139784946,
+      "netSD": 0.6236559139784946,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.327999830246,
+      "seconds": 600.7339999675751,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
         "passed": true,
-        "objective": 0.6308243727598566,
-        "netSD": 0.6308243727598566,
+        "objective": 0.6236559139784946,
+        "netSD": 0.6236559139784946,
         "penalty": 0.0,
-        "OUT": 178,
+        "OUT": 176,
         "IN": 2,
         "D": 279,
         "original_objective_error": 0.0,
         "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
       },
       "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.3691756272401434,
-      "oracle_calls": 3180,
-      "distinct_original_policies": 3179,
+      "original_gap_absolute": 0.3763440860215054,
+      "oracle_calls": 3998,
+      "distinct_original_policies": 3997,
       "numerically_rejected": 0,
-      "policy_sha256": "0a610253e2ddb8cc2465af8bc4aa18b5a1968fb7d86d511f82ddb13aa018f459",
-      "completed_UTC": "2026-12-10T09:55:25.437583+00:00",
+      "policy_sha256": "498d3ae38bf9e6faada8bb83a73f8f4597e5b8417c1cbc628f133d618c471c21",
+      "completed_UTC": "2026-12-09T08:19:53.266793+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_R2",
       "policy": "NO_SALE",
       "context": "R2",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
       "baseline_objective": 0.6487455197132617,
       "baseline_netSD": 0.6487455197132617,
       "objective": 0.6487455197132617,
@@ -969,7 +969,7 @@
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.2739999294281,
+      "seconds": 600.3120000362396,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
@@ -985,26 +985,26 @@
       },
       "original_upper_bound": 1.0,
       "original_gap_absolute": 0.35125448028673834,
-      "oracle_calls": 3029,
-      "distinct_original_policies": 3028,
+      "oracle_calls": 3862,
+      "distinct_original_policies": 3861,
       "numerically_rejected": 0,
-      "policy_sha256": "4b81a63d5459f8c6199173950422b2972a7270f69dd06d1f21522c51f855353a",
-      "completed_UTC": "2026-12-10T10:05:27.440842+00:00",
+      "policy_sha256": "e770da52bcc7034c5ac0501ff7a9d98b90d40629bc138ebaa25706f1da9a754c",
+      "completed_UTC": "2026-12-09T08:29:55.235456+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_R3",
       "policy": "SALE",
       "context": "R3",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.7761194029850746,
-      "baseline_netSD": 0.7761194029850746,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.7649253731343284,
+      "baseline_netSD": 0.7649253731343284,
       "objective": 0.7761194029850746,
       "netSD": 0.7761194029850746,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.3849999904633,
+      "seconds": 600.3439998626709,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
@@ -1020,26 +1020,26 @@
       },
       "original_upper_bound": 1.0,
       "original_gap_absolute": 0.22388059701492535,
-      "oracle_calls": 3518,
-      "distinct_original_policies": 3517,
+      "oracle_calls": 3471,
+      "distinct_original_policies": 3471,
       "numerically_rejected": 0,
-      "policy_sha256": "e5c118da2eb937cf7c54bac91ddd039e9248ce97f53bbc9e5406e2eb168e3619",
-      "completed_UTC": "2026-12-10T10:15:29.813429+00:00",
+      "policy_sha256": "a07e4e18b2276d27860735f19d24db25cd137f35fe28514fa112d9d9e08100db",
+      "completed_UTC": "2026-12-09T08:42:38.829607+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_R3",
       "policy": "NO_SALE",
       "context": "R3",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.8208955223880597,
-      "baseline_netSD": 0.8208955223880597,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.8171641791044776,
+      "baseline_netSD": 0.8171641791044776,
       "objective": 0.8208955223880597,
       "netSD": 0.8208955223880597,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.0789999961853,
+      "seconds": 600.5629999637604,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
@@ -1055,26 +1055,26 @@
       },
       "original_upper_bound": 1.0,
       "original_gap_absolute": 0.17910447761194026,
-      "oracle_calls": 3076,
-      "distinct_original_policies": 3075,
+      "oracle_calls": 3444,
+      "distinct_original_policies": 3444,
       "numerically_rejected": 0,
-      "policy_sha256": "4a7d7726258504aa423354a071310cfce17f7c8dfa98a52ad879d22fb04fe93c",
-      "completed_UTC": "2026-12-10T10:25:31.793622+00:00",
+      "policy_sha256": "700d976e219337e236428a929ef4eb67c117501741bc948471888c1a962a7fbf",
+      "completed_UTC": "2026-12-09T09:58:48.981680+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_R4",
       "policy": "SALE",
       "context": "R4",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.7819548872180451,
-      "baseline_netSD": 0.7819548872180451,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.7669172932330827,
+      "baseline_netSD": 0.7669172932330827,
       "objective": 0.7857142857142857,
       "netSD": 0.7857142857142857,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.6930000782013,
+      "seconds": 600.3129999637604,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
@@ -1090,46 +1090,46 @@
       },
       "original_upper_bound": 1.0,
       "original_gap_absolute": 0.2142857142857143,
-      "oracle_calls": 3360,
-      "distinct_original_policies": 3359,
+      "oracle_calls": 3506,
+      "distinct_original_policies": 3506,
       "numerically_rejected": 0,
-      "policy_sha256": "39e581a3e770c8910c46a243c245f435b19a19cea9233cb2041e3fb7a6caad2f",
-      "completed_UTC": "2026-12-10T10:35:34.267556+00:00",
+      "policy_sha256": "23234203349c04064f5f3400bbf0f8feceb961b9cd9c8329fd3590992813534c",
+      "completed_UTC": "2026-12-09T10:56:49.376243+00:00",
       "global_optimality_proved": false
     },
     {
       "scope": "NETSD_R4",
       "policy": "NO_SALE",
       "context": "R4",
-      "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-      "baseline_objective": 0.7706766917293233,
-      "baseline_netSD": 0.7706766917293233,
-      "objective": 0.7781954887218046,
-      "netSD": 0.7781954887218046,
+      "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+      "baseline_objective": 0.7894736842105263,
+      "baseline_netSD": 0.7894736842105263,
+      "objective": 0.7894736842105263,
+      "netSD": 0.7894736842105263,
       "penalty": 0.0,
       "status": 9,
       "solver": "Gurobi 14.0.0",
-      "seconds": 600.5629999637604,
+      "seconds": 600.0940001010895,
       "threads": 2,
       "source": "Gurobi_original_objective_incumbent",
       "independent_validation": {
         "passed": true,
-        "objective": 0.7781954887218046,
-        "netSD": 0.7781954887218046,
+        "objective": 0.7894736842105263,
+        "netSD": 0.7894736842105263,
         "penalty": 0.0,
-        "OUT": 213,
+        "OUT": 216,
         "IN": 6,
         "D": 266,
         "original_objective_error": 0.0,
         "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
       },
       "original_upper_bound": 1.0,
-      "original_gap_absolute": 0.22180451127819545,
-      "oracle_calls": 3761,
-      "distinct_original_policies": 3760,
+      "original_gap_absolute": 0.21052631578947367,
+      "oracle_calls": 3918,
+      "distinct_original_policies": 3917,
       "numerically_rejected": 0,
-      "policy_sha256": "f594211f1d44046bf78e034cdeaae97f6284a18cdda3c52647623592d8438c33",
-      "completed_UTC": "2026-12-10T10:45:36.548378+00:00",
+      "policy_sha256": "8f9281133d7f72bbac72d37eea9b40640422977916456a9972c243617a3cf271",
+      "completed_UTC": "2026-12-09T11:06:51.173238+00:00",
       "global_optimality_proved": false
     }
   ],
@@ -1138,18 +1138,18 @@
       "scope": "MARKOWITZ",
       "policy": "SALE",
       "solver_status": 2,
-      "sol_count": 10,
-      "solver_seconds": 20.124000072479248,
+      "sol_count": 5,
+      "solver_seconds": 5.093999862670898,
       "threads": 2,
       "baseline": {
-        "risk_objective": 1.2954181115151253e-05,
-        "mean_daily_percent": 0.04533562283935754,
-        "annualised_SD_percent": 5.713539737213988,
-        "CVaR95_daily_percent": 0.8278160721227588,
-        "worst_daily_loss_percent": 1.938805759322516,
-        "invested_EUR": 13079.937716715542,
-        "cash_EUR": 2844.931054754501,
-        "gross_purchases_EUR": 991.8212802560662
+        "risk_objective": 1.556534025568528e-05,
+        "mean_daily_percent": 0.04795793308197951,
+        "annualised_SD_percent": 6.262959154053341,
+        "CVaR95_daily_percent": 0.9130029751652977,
+        "worst_daily_loss_percent": 2.2923353206441286,
+        "invested_EUR": 13047.36525478282,
+        "cash_EUR": 2871.930146947838,
+        "gross_purchases_EUR": 999.9997441517561
       },
       "baseline_validation": {
         "passed": true,
@@ -1171,14 +1171,14 @@
       "certificate_scope": "same objective and constraints on full physical-unit basket, subject to numeric validation",
       "optimality_proved": true,
       "candidate": {
-        "risk_objective": 1.2787818089359275e-05,
-        "mean_daily_percent": 0.04516146356452917,
-        "annualised_SD_percent": 5.676733348005287,
-        "CVaR95_daily_percent": 0.8234397862966699,
-        "worst_daily_loss_percent": 1.9452977477211542,
-        "invested_EUR": 13078.941602992454,
-        "cash_EUR": 2845.9271684775886,
-        "gross_purchases_EUR": 999.9998455882353
+        "risk_objective": 1.2682519668958908e-05,
+        "mean_daily_percent": 0.044485340207805896,
+        "annualised_SD_percent": 5.653313142362667,
+        "CVaR95_daily_percent": 0.820804463094439,
+        "worst_daily_loss_percent": 1.9109069668704866,
+        "invested_EUR": 13047.444428227049,
+        "cash_EUR": 2871.8509735036096,
+        "gross_purchases_EUR": 999.9998808999188
       },
       "candidate_validation": {
         "passed": true,
@@ -1198,34 +1198,34 @@
         }
       },
       "mip_gap": 0.0,
-      "changed_assets": 16,
-      "turnover_difference_EUR": 180.57176358779301,
-      "solver_bound_original_units": 1.2787818089359275e-05,
-      "solver_objective_original_units": 1.2787818089359275e-05,
-      "maximum_constraint_violation": 5.684341886080802e-14,
+      "changed_assets": 20,
+      "turnover_difference_EUR": 3428.63995798774,
+      "solver_bound_original_units": 1.2682519668958905e-05,
+      "solver_objective_original_units": 1.2682519668958905e-05,
+      "maximum_constraint_violation": 1.1368683772161603e-13,
       "maximum_integrality_violation": 0.0,
       "bound_consistent_with_baseline": true,
-      "objective_replay_error": 0.0,
-      "risk_reduction_percent": 1.2842419317219476,
+      "objective_replay_error": 3.3881317890172014e-21,
+      "risk_reduction_percent": 18.520768189910996,
       "usable_comparison": true,
-      "elapsed_seconds": 20.234342575073242
+      "elapsed_seconds": 5.203227519989014
     },
     {
       "scope": "MARKOWITZ",
       "policy": "NO_SALE",
       "solver_status": 2,
-      "sol_count": 10,
-      "solver_seconds": 7.328000068664551,
+      "sol_count": 5,
+      "solver_seconds": 2.0789999961853027,
       "threads": 2,
       "baseline": {
-        "risk_objective": 1.5025957082895475e-05,
-        "mean_daily_percent": 0.04523367443313192,
-        "annualised_SD_percent": 6.1534877716551755,
-        "CVaR95_daily_percent": 0.9044807199599093,
-        "worst_daily_loss_percent": 2.100898266115393,
-        "invested_EUR": 14467.30535891315,
-        "cash_EUR": 1457.5634125568922,
-        "gross_purchases_EUR": 1999.9999999821957
+        "risk_objective": 1.4715064039257398e-05,
+        "mean_daily_percent": 0.04460054030434778,
+        "annualised_SD_percent": 6.08949597968655,
+        "CVaR95_daily_percent": 0.8951101304894581,
+        "worst_daily_loss_percent": 2.0728306123627553,
+        "invested_EUR": 14425.76519058646,
+        "cash_EUR": 1493.530211144198,
+        "gross_purchases_EUR": 1999.9999565769908
       },
       "baseline_validation": {
         "passed": true,
@@ -1247,14 +1247,14 @@
       "certificate_scope": "same objective and constraints on full physical-unit basket, subject to numeric validation",
       "optimality_proved": true,
       "candidate": {
-        "risk_objective": 1.4774349555653223e-05,
-        "mean_daily_percent": 0.045161462603939585,
-        "annualised_SD_percent": 6.101750633019712,
-        "CVaR95_daily_percent": 0.8966875017876421,
-        "worst_daily_loss_percent": 2.0917520860415633,
-        "invested_EUR": 14467.305385367474,
-        "cash_EUR": 1457.563386102569,
-        "gross_purchases_EUR": 1999.9998599166836
+        "risk_objective": 1.4681916475307667e-05,
+        "mean_daily_percent": 0.044485340395202126,
+        "annualised_SD_percent": 6.082633428508209,
+        "CVaR95_daily_percent": 0.8941936421481632,
+        "worst_daily_loss_percent": 2.0764425653334535,
+        "invested_EUR": 14405.340375426838,
+        "cash_EUR": 1513.95502630382,
+        "gross_purchases_EUR": 1999.9997027976674
       },
       "candidate_validation": {
         "passed": true,
@@ -1273,35 +1273,35 @@
           "separate_funding_pools": true
         }
       },
-      "mip_gap": 9.941060456792293e-07,
-      "changed_assets": 24,
-      "turnover_difference_EUR": 370.34178271331155,
-      "solver_bound_original_units": 1.4774334868382994e-05,
-      "solver_objective_original_units": 1.4774349555653208e-05,
-      "maximum_constraint_violation": 1.3642420526593924e-12,
+      "mip_gap": 2.9873071325159304e-08,
+      "changed_assets": 13,
+      "turnover_difference_EUR": 102.56352267687913,
+      "solver_bound_original_units": 1.4681916036713718e-05,
+      "solver_objective_original_units": 1.4681916475307656e-05,
+      "maximum_constraint_violation": 9.094947017729282e-13,
       "maximum_integrality_violation": 0.0,
       "bound_consistent_with_baseline": true,
-      "objective_replay_error": 1.5246593050577406e-20,
-      "risk_reduction_percent": 1.6744858637235456,
+      "objective_replay_error": 1.1858461261560205e-20,
+      "risk_reduction_percent": 0.22526279098274993,
       "usable_comparison": true,
-      "elapsed_seconds": 7.44329571723938
+      "elapsed_seconds": 2.187990665435791
     },
     {
       "scope": "MINIMAX",
       "policy": "SALE",
       "solver_status": 2,
-      "sol_count": 6,
-      "solver_seconds": 4.875,
+      "sol_count": 10,
+      "solver_seconds": 5.186999797821045,
       "threads": 2,
       "baseline": {
-        "risk_objective": 0.017633562889503053,
-        "mean_daily_percent": 0.04516427616043053,
-        "annualised_SD_percent": 5.981645317825454,
-        "CVaR95_daily_percent": 0.8710369136161522,
-        "worst_daily_loss_percent": 1.7633562889503054,
-        "invested_EUR": 13081.200972022607,
-        "cash_EUR": 2843.6677994474358,
-        "gross_purchases_EUR": 963.9977020076022
+        "risk_objective": 0.020260405878858384,
+        "mean_daily_percent": 0.053607040159383924,
+        "annualised_SD_percent": 6.551386040747998,
+        "CVaR95_daily_percent": 0.9304683611477185,
+        "worst_daily_loss_percent": 2.0260405878858383,
+        "invested_EUR": 13149.745963331421,
+        "cash_EUR": 2769.5494383992373,
+        "gross_purchases_EUR": 999.999736731702
       },
       "baseline_validation": {
         "passed": true,
@@ -1323,14 +1323,14 @@
       "certificate_scope": "same objective and constraints on full physical-unit basket, subject to numeric validation",
       "optimality_proved": true,
       "candidate": {
-        "risk_objective": 0.017148283215231985,
-        "mean_daily_percent": 0.04516146263552019,
-        "annualised_SD_percent": 6.043632628471776,
-        "CVaR95_daily_percent": 0.8775105246100503,
-        "worst_daily_loss_percent": 1.7148283215231985,
-        "invested_EUR": 13078.942079462253,
-        "cash_EUR": 2845.92669200779,
-        "gross_purchases_EUR": 999.9999440090517
+        "risk_objective": 0.016660020361517165,
+        "mean_daily_percent": 0.044485341508101885,
+        "annualised_SD_percent": 5.941454482914231,
+        "CVaR95_daily_percent": 0.8634194683772849,
+        "worst_daily_loss_percent": 1.6660020361517165,
+        "invested_EUR": 13047.365571374932,
+        "cash_EUR": 2871.929830355726,
+        "gross_purchases_EUR": 999.9996671074093
       },
       "candidate_validation": {
         "passed": true,
@@ -1349,35 +1349,35 @@
           "separate_funding_pools": true
         }
       },
-      "mip_gap": 8.139853093511973e-08,
-      "changed_assets": 17,
-      "turnover_difference_EUR": 538.2602774632508,
-      "solver_bound_original_units": 0.01714828181938692,
-      "solver_objective_original_units": 0.017148283215231982,
+      "mip_gap": 9.707797863049328e-08,
+      "changed_assets": 20,
+      "turnover_difference_EUR": 2692.7042733749586,
+      "solver_bound_original_units": 0.016660018744196065,
+      "solver_objective_original_units": 0.016660020361517168,
       "maximum_constraint_violation": 3.637978807091713e-12,
       "maximum_integrality_violation": 0.0,
       "bound_consistent_with_baseline": true,
       "objective_replay_error": 3.469446951953614e-18,
-      "risk_reduction_percent": 2.752022817577871,
+      "risk_reduction_percent": 17.77054980472134,
       "usable_comparison": true,
-      "elapsed_seconds": 5.006039142608643
+      "elapsed_seconds": 5.312161922454834
     },
     {
       "scope": "MINIMAX",
       "policy": "NO_SALE",
       "solver_status": 2,
-      "sol_count": 10,
-      "solver_seconds": 0.9679999351501465,
+      "sol_count": 6,
+      "solver_seconds": 0.2980000972747803,
       "threads": 2,
       "baseline": {
-        "risk_objective": 0.019221694387108135,
-        "mean_daily_percent": 0.04763738423969277,
-        "annualised_SD_percent": 6.636578551584159,
-        "CVaR95_daily_percent": 0.962957796890445,
-        "worst_daily_loss_percent": 1.9221694387108135,
-        "invested_EUR": 14467.30535892355,
-        "cash_EUR": 1457.563412546493,
-        "gross_purchases_EUR": 1999.999999870188
+        "risk_objective": 0.01835841620959619,
+        "mean_daily_percent": 0.04701515381749141,
+        "annualised_SD_percent": 6.618743693409687,
+        "CVaR95_daily_percent": 0.9556981218672156,
+        "worst_daily_loss_percent": 1.8358416209596191,
+        "invested_EUR": 14413.805161635673,
+        "cash_EUR": 1505.490240094985,
+        "gross_purchases_EUR": 1988.8054885049405
       },
       "baseline_validation": {
         "passed": true,
@@ -1399,14 +1399,14 @@
       "certificate_scope": "same objective and constraints on full physical-unit basket, subject to numeric validation",
       "optimality_proved": true,
       "candidate": {
-        "risk_objective": 0.018488107673669932,
-        "mean_daily_percent": 0.04863542765533358,
-        "annualised_SD_percent": 6.611330187173557,
-        "CVaR95_daily_percent": 0.9567229944822447,
-        "worst_daily_loss_percent": 1.8488107673669933,
-        "invested_EUR": 14467.30536966533,
-        "cash_EUR": 1457.563401804713,
-        "gross_purchases_EUR": 1999.9999033267497
+        "risk_objective": 0.01821849591857587,
+        "mean_daily_percent": 0.04720746341376164,
+        "annualised_SD_percent": 6.619460944349608,
+        "CVaR95_daily_percent": 0.9570600912652263,
+        "worst_daily_loss_percent": 1.821849591857587,
+        "invested_EUR": 14405.339944178742,
+        "cash_EUR": 1513.955457551916,
+        "gross_purchases_EUR": 1999.999964241395
       },
       "candidate_validation": {
         "passed": true,
@@ -1425,35 +1425,35 @@
           "separate_funding_pools": true
         }
       },
-      "mip_gap": 3.1691178779224915e-08,
-      "changed_assets": 17,
-      "turnover_difference_EUR": 1021.9316690334011,
-      "solver_bound_original_units": 0.018488107087760004,
-      "solver_objective_original_units": 0.01848810767366993,
-      "maximum_constraint_violation": 1.3642420526593924e-12,
+      "mip_gap": 1.6314105815945356e-08,
+      "changed_assets": 12,
+      "turnover_difference_EUR": 138.38285038352788,
+      "solver_bound_original_units": 0.01821849562135739,
+      "solver_objective_original_units": 0.01821849591857586,
+      "maximum_constraint_violation": 3.637978807091713e-12,
       "maximum_integrality_violation": 0.0,
       "bound_consistent_with_baseline": true,
-      "objective_replay_error": 3.469446951953614e-18,
-      "risk_reduction_percent": 3.816451862486244,
+      "objective_replay_error": 1.0408340855860843e-17,
+      "risk_reduction_percent": 0.7621588345250744,
       "usable_comparison": true,
-      "elapsed_seconds": 1.0871546268463135
+      "elapsed_seconds": 0.4078354835510254
     },
     {
       "scope": "ROBUST",
       "policy": "SALE",
       "solver_status": 2,
-      "sol_count": 10,
-      "solver_seconds": 123.89800000190735,
+      "sol_count": 6,
+      "solver_seconds": 35.889999866485596,
       "threads": 2,
       "baseline": {
-        "risk_objective": 0.009750803119392696,
-        "mean_daily_percent": 0.04521021920345204,
-        "annualised_SD_percent": 5.748865911250469,
-        "CVaR95_daily_percent": 0.8254620324610726,
-        "worst_daily_loss_percent": 1.8667641126330907,
-        "invested_EUR": 13079.57352075329,
-        "cash_EUR": 2845.295250716752,
-        "gross_purchases_EUR": 990.9782456803141
+        "risk_objective": 0.010954064528223244,
+        "mean_daily_percent": 0.05379787023499778,
+        "annualised_SD_percent": 6.55109649251025,
+        "CVaR95_daily_percent": 0.9350647412319409,
+        "worst_daily_loss_percent": 1.9726175887440147,
+        "invested_EUR": 13312.346344788722,
+        "cash_EUR": 2606.949056941936,
+        "gross_purchases_EUR": 999.1811312683518
       },
       "baseline_validation": {
         "passed": true,
@@ -1476,14 +1476,14 @@
       "certificate_scope": "same objective and constraints on full physical-unit basket, subject to numeric validation",
       "optimality_proved": true,
       "candidate": {
-        "risk_objective": 0.009679250919462616,
-        "mean_daily_percent": 0.04516147314279645,
-        "annualised_SD_percent": 5.717924734276266,
-        "CVaR95_daily_percent": 0.8194441447370513,
-        "worst_daily_loss_percent": 1.8436401184208613,
-        "invested_EUR": 13078.942751680503,
-        "cash_EUR": 2845.92601978954,
-        "gross_purchases_EUR": 999.9993436984456
+        "risk_objective": 0.009636737530921395,
+        "mean_daily_percent": 0.044485340932277455,
+        "annualised_SD_percent": 5.700506428855222,
+        "CVaR95_daily_percent": 0.8184757832783723,
+        "worst_daily_loss_percent": 1.7728124550295976,
+        "invested_EUR": 13047.366306540649,
+        "cash_EUR": 2871.9290951900093,
+        "gross_purchases_EUR": 999.9999178970013
       },
       "candidate_validation": {
         "passed": true,
@@ -1503,35 +1503,35 @@
           "separate_funding_pools": true
         }
       },
-      "mip_gap": 9.006115008120654e-07,
-      "changed_assets": 17,
-      "turnover_difference_EUR": 580.767180108083,
-      "solver_bound_original_units": 0.009679208154779448,
-      "solver_objective_original_units": 0.0096792509194627,
-      "maximum_constraint_violation": 5.684341886080802e-14,
+      "mip_gap": 2.273278759288558e-09,
+      "changed_assets": 20,
+      "turnover_difference_EUR": 2816.718406008653,
+      "solver_bound_original_units": 0.009636737422567432,
+      "solver_objective_original_units": 0.009636737530503654,
+      "maximum_constraint_violation": 1.4301655346105058e-11,
       "maximum_integrality_violation": 0.0,
       "bound_consistent_with_baseline": true,
-      "objective_replay_error": 8.500145032286355e-17,
-      "risk_reduction_percent": 0.7338082725491093,
+      "objective_replay_error": 4.177404949734509e-13,
+      "risk_reduction_percent": 12.025919638393079,
       "usable_comparison": true,
-      "elapsed_seconds": 124.23896384239197
+      "elapsed_seconds": 36.21736168861389
     },
     {
       "scope": "ROBUST",
       "policy": "NO_SALE",
       "solver_status": 2,
-      "sol_count": 10,
-      "solver_seconds": 44.9060001373291,
+      "sol_count": 3,
+      "solver_seconds": 9.957000017166138,
       "threads": 2,
       "baseline": {
-        "risk_objective": 0.010576703638746954,
-        "mean_daily_percent": 0.04516152011520626,
-        "annualised_SD_percent": 6.152896621746342,
-        "CVaR95_daily_percent": 0.892368478438369,
-        "worst_daily_loss_percent": 2.0282655387612523,
-        "invested_EUR": 14467.305358920183,
-        "cash_EUR": 1457.56341254986,
-        "gross_purchases_EUR": 1999.9999999872937
+        "risk_objective": 0.010533404058973512,
+        "mean_daily_percent": 0.04448534353790832,
+        "annualised_SD_percent": 6.128433534312406,
+        "CVaR95_daily_percent": 0.889147090910352,
+        "worst_daily_loss_percent": 2.009084951487335,
+        "invested_EUR": 14430.670182187481,
+        "cash_EUR": 1488.625219543177,
+        "gross_purchases_EUR": 1995.6890123062653
       },
       "baseline_validation": {
         "passed": true,
@@ -1554,14 +1554,14 @@
       "certificate_scope": "same objective and constraints on full physical-unit basket, subject to numeric validation",
       "optimality_proved": true,
       "candidate": {
-        "risk_objective": 0.010544770881360802,
-        "mean_daily_percent": 0.045161474540782204,
-        "annualised_SD_percent": 6.149093911969567,
-        "CVaR95_daily_percent": 0.8899919681466657,
-        "worst_daily_loss_percent": 1.9791263210132144,
-        "invested_EUR": 14467.305363328516,
-        "cash_EUR": 1457.5634081415265,
-        "gross_purchases_EUR": 1999.8062092094701
+        "risk_objective": 0.010526634747978287,
+        "mean_daily_percent": 0.04448533993278234,
+        "annualised_SD_percent": 6.125293661717057,
+        "CVaR95_daily_percent": 0.8886241472516286,
+        "worst_daily_loss_percent": 2.013700470760743,
+        "invested_EUR": 14405.339975385783,
+        "cash_EUR": 1513.9554263448754,
+        "gross_purchases_EUR": 1999.9999102167562
       },
       "candidate_validation": {
         "passed": true,
@@ -1581,18 +1581,18 @@
           "separate_funding_pools": true
         }
       },
-      "mip_gap": 7.604082630991571e-07,
-      "changed_assets": 18,
-      "turnover_difference_EUR": 399.3202546317718,
-      "solver_bound_original_units": 0.010544734115800265,
-      "solver_objective_original_units": 0.010544770881214235,
-      "maximum_constraint_violation": 5.392967183937003e-10,
+      "mip_gap": 4.280684613148454e-07,
+      "changed_assets": 7,
+      "turnover_difference_EUR": 95.81200262267728,
+      "solver_bound_original_units": 0.010526614042172706,
+      "solver_objective_original_units": 0.010526634747978311,
+      "maximum_constraint_violation": 9.094947017729282e-13,
       "maximum_integrality_violation": 0.0,
       "bound_consistent_with_baseline": true,
-      "objective_replay_error": 1.4656678648528043e-13,
-      "risk_reduction_percent": 0.30191597001138387,
+      "objective_replay_error": 2.42861286636753e-17,
+      "risk_reduction_percent": 0.0642651792082137,
       "usable_comparison": true,
-      "elapsed_seconds": 45.232569456100464
+      "elapsed_seconds": 10.264623641967773
     }
   ],
   "independent_initial_pool_replay": [
@@ -1603,20 +1603,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -3.883288889028336e-05,
-        "maximum_NONUS_cash_increase_EUR": -89.91808545000004,
+        "maximum_US_cash_increase_EUR": -3.0929087756703666e-05,
+        "maximum_NONUS_cash_increase_EUR": -435.62808724000024,
         "US_cash_EUR": [
-          264.9799611671111
+          264.97996907091226
         ],
         "NONUS_cash_EUR": [
-          2491.029374750001
+          2171.3221193299996
         ],
-        "minimum_US_cash_EUR": 264.9799611671111,
-        "minimum_NONUS_cash_EUR": 2491.029374750001,
+        "minimum_US_cash_EUR": 264.97996907091226,
+        "minimum_NONUS_cash_EUR": 2171.3221193299996,
         "total_cash_EUR": [
-          2756.009335917112
+          2436.302088400912
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1627,20 +1627,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -230.10798492456883,
-        "maximum_NONUS_cash_increase_EUR": -1439.176,
+        "maximum_US_cash_increase_EUR": -29.662942281987142,
+        "maximum_NONUS_cash_increase_EUR": -1481.94339368,
         "US_cash_EUR": [
-          34.87201507543119
+          235.31705771801288
         ],
         "NONUS_cash_EUR": [
-          1141.771460200001
+          1125.0068128899998
         ],
-        "minimum_US_cash_EUR": 34.87201507543119,
-        "minimum_NONUS_cash_EUR": 1141.771460200001,
+        "minimum_US_cash_EUR": 235.31705771801288,
+        "minimum_NONUS_cash_EUR": 1125.0068128899998,
         "total_cash_EUR": [
-          1176.6434752754321
+          1360.3238706080126
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1651,20 +1651,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -28.914489535824373,
-        "maximum_NONUS_cash_increase_EUR": -1502.0121333000002,
+        "maximum_US_cash_increase_EUR": -26.068179687754707,
+        "maximum_NONUS_cash_increase_EUR": -1477.6060000000002,
         "US_cash_EUR": [
-          236.06551046417565
+          238.9118203122453
         ],
         "NONUS_cash_EUR": [
-          1078.9353269000007
+          1129.3442065699996
         ],
-        "minimum_US_cash_EUR": 236.06551046417565,
-        "minimum_NONUS_cash_EUR": 1078.9353269000007,
+        "minimum_US_cash_EUR": 238.9118203122453,
+        "minimum_NONUS_cash_EUR": 1129.3442065699996,
         "total_cash_EUR": [
-          1315.0008373641763
+          1368.256026882245
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1675,20 +1675,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -264.9507256594124,
-        "maximum_NONUS_cash_increase_EUR": -99.93646020000006,
+        "maximum_US_cash_increase_EUR": 0.0,
+        "maximum_NONUS_cash_increase_EUR": -731.7184417600001,
         "US_cash_EUR": [
-          0.029274340587619463
+          264.98
         ],
         "NONUS_cash_EUR": [
-          2481.011000000001
+          1875.2317648099997
         ],
-        "minimum_US_cash_EUR": 0.029274340587619463,
-        "minimum_NONUS_cash_EUR": 2481.011000000001,
+        "minimum_US_cash_EUR": 264.98,
+        "minimum_NONUS_cash_EUR": 1875.2317648099997,
         "total_cash_EUR": [
-          2481.0402743405884
+          2140.2117648099997
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1699,20 +1699,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -230.10798492456883,
-        "maximum_NONUS_cash_increase_EUR": -1439.176,
+        "maximum_US_cash_increase_EUR": -264.97999527940874,
+        "maximum_NONUS_cash_increase_EUR": -1329.371,
         "US_cash_EUR": [
-          34.87201507543119
+          4.720591277873609e-06
         ],
         "NONUS_cash_EUR": [
-          1141.771460200001
+          1277.5792065699998
         ],
-        "minimum_US_cash_EUR": 34.87201507543119,
-        "minimum_NONUS_cash_EUR": 1141.771460200001,
+        "minimum_US_cash_EUR": 4.720591277873609e-06,
+        "minimum_NONUS_cash_EUR": 1277.5792065699998,
         "total_cash_EUR": [
-          1176.6434752754321
+          1277.579211290591
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1723,20 +1723,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -264.97978128251236,
-        "maximum_NONUS_cash_increase_EUR": -2547.5,
+        "maximum_US_cash_increase_EUR": -264.97999527940874,
+        "maximum_NONUS_cash_increase_EUR": -1329.371,
         "US_cash_EUR": [
-          0.00021871748765533994
+          4.720591277873609e-06
         ],
         "NONUS_cash_EUR": [
-          33.44746020000093
+          1277.5792065699998
         ],
-        "minimum_US_cash_EUR": 0.00021871748765533994,
-        "minimum_NONUS_cash_EUR": 33.44746020000093,
+        "minimum_US_cash_EUR": 4.720591277873609e-06,
+        "minimum_NONUS_cash_EUR": 1277.5792065699998,
         "total_cash_EUR": [
-          33.44767891748859
+          1277.579211290591
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1747,20 +1747,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -37.04107248396019,
-        "maximum_NONUS_cash_increase_EUR": -1.9500000234984327e-05,
+        "maximum_US_cash_increase_EUR": -0.002271463913587013,
+        "maximum_NONUS_cash_increase_EUR": -0.00012554000022646505,
         "US_cash_EUR": [
-          227.93892751603983
+          264.97772853608643
         ],
         "NONUS_cash_EUR": [
-          2580.9474407000007
+          2606.9500810299996
         ],
-        "minimum_US_cash_EUR": 227.93892751603983,
-        "minimum_NONUS_cash_EUR": 2580.9474407000007,
+        "minimum_US_cash_EUR": 264.97772853608643,
+        "minimum_NONUS_cash_EUR": 2606.9500810299996,
         "total_cash_EUR": [
-          2808.8863682160404
+          2871.927809566086
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1771,20 +1771,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -0.3034955338590066,
-        "maximum_NONUS_cash_increase_EUR": -1826.7620000000002,
+        "maximum_US_cash_increase_EUR": -7.236371681074161e-05,
+        "maximum_NONUS_cash_increase_EUR": -1830.074,
         "US_cash_EUR": [
-          264.676504466141
+          264.9799276362832
         ],
         "NONUS_cash_EUR": [
-          754.1854602000008
+          776.8762065699998
         ],
-        "minimum_US_cash_EUR": 264.676504466141,
-        "minimum_NONUS_cash_EUR": 754.1854602000008,
+        "minimum_US_cash_EUR": 264.9799276362832,
+        "minimum_NONUS_cash_EUR": 776.8762065699998,
         "total_cash_EUR": [
-          1018.8619646661418
+          1041.856134206283
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1795,20 +1795,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -0.3034955338590066,
-        "maximum_NONUS_cash_increase_EUR": -1826.7620000000002,
+        "maximum_US_cash_increase_EUR": -7.236371681074161e-05,
+        "maximum_NONUS_cash_increase_EUR": -1830.074,
         "US_cash_EUR": [
-          264.676504466141
+          264.9799276362832
         ],
         "NONUS_cash_EUR": [
-          754.1854602000008
+          776.8762065699998
         ],
-        "minimum_US_cash_EUR": 264.676504466141,
-        "minimum_NONUS_cash_EUR": 754.1854602000008,
+        "minimum_US_cash_EUR": 264.9799276362832,
+        "minimum_NONUS_cash_EUR": 776.8762065699998,
         "total_cash_EUR": [
-          1018.8619646661418
+          1041.856134206283
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1819,20 +1819,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -0.3034955338590066,
-        "maximum_NONUS_cash_increase_EUR": -1826.7620000000002,
+        "maximum_US_cash_increase_EUR": -0.002271463913587013,
+        "maximum_NONUS_cash_increase_EUR": -0.00012554000022646505,
         "US_cash_EUR": [
-          264.676504466141
+          264.97772853608643
         ],
         "NONUS_cash_EUR": [
-          754.1854602000008
+          2606.9500810299996
         ],
-        "minimum_US_cash_EUR": 264.676504466141,
-        "minimum_NONUS_cash_EUR": 754.1854602000008,
+        "minimum_US_cash_EUR": 264.97772853608643,
+        "minimum_NONUS_cash_EUR": 2606.9500810299996,
         "total_cash_EUR": [
-          1018.8619646661418
+          2871.927809566086
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1843,20 +1843,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -0.3034955338590066,
-        "maximum_NONUS_cash_increase_EUR": -1826.7620000000002,
+        "maximum_US_cash_increase_EUR": -7.236371681074161e-05,
+        "maximum_NONUS_cash_increase_EUR": -1830.074,
         "US_cash_EUR": [
-          264.676504466141
+          264.9799276362832
         ],
         "NONUS_cash_EUR": [
-          754.1854602000008
+          776.8762065699998
         ],
-        "minimum_US_cash_EUR": 264.676504466141,
-        "minimum_NONUS_cash_EUR": 754.1854602000008,
+        "minimum_US_cash_EUR": 264.9799276362832,
+        "minimum_NONUS_cash_EUR": 776.8762065699998,
         "total_cash_EUR": [
-          1018.8619646661418
+          1041.856134206283
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1867,20 +1867,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -0.3034955338590066,
-        "maximum_NONUS_cash_increase_EUR": -1826.7620000000002,
+        "maximum_US_cash_increase_EUR": -7.236371681074161e-05,
+        "maximum_NONUS_cash_increase_EUR": -1830.074,
         "US_cash_EUR": [
-          264.676504466141
+          264.9799276362832
         ],
         "NONUS_cash_EUR": [
-          754.1854602000008
+          776.8762065699998
         ],
-        "minimum_US_cash_EUR": 264.676504466141,
-        "minimum_NONUS_cash_EUR": 754.1854602000008,
+        "minimum_US_cash_EUR": 264.9799276362832,
+        "minimum_NONUS_cash_EUR": 776.8762065699998,
         "total_cash_EUR": [
-          1018.8619646661418
+          1041.856134206283
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1891,20 +1891,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -2.4622412297503615e-05,
-        "maximum_NONUS_cash_increase_EUR": -0.000267100000201026,
+        "maximum_US_cash_increase_EUR": -0.07821838639171119,
+        "maximum_NONUS_cash_increase_EUR": -0.0010146800000256917,
         "US_cash_EUR": [
-          264.9799753775877
+          264.9017816136083
         ],
         "NONUS_cash_EUR": [
-          2580.9471931000007
+          2606.94919189
         ],
-        "minimum_US_cash_EUR": 264.9799753775877,
-        "minimum_NONUS_cash_EUR": 2580.9471931000007,
+        "minimum_US_cash_EUR": 264.9017816136083,
+        "minimum_NONUS_cash_EUR": 2606.94919189,
         "total_cash_EUR": [
-          2845.9271684775886
+          2871.850973503608
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1915,20 +1915,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -264.9390740974335,
-        "maximum_NONUS_cash_increase_EUR": -1123.425,
+        "maximum_US_cash_increase_EUR": -264.89518026618174,
+        "maximum_NONUS_cash_increase_EUR": -1093.08,
         "US_cash_EUR": [
-          0.04092590256652784
+          0.08481973381827856
         ],
         "NONUS_cash_EUR": [
-          1457.522460200001
+          1513.87020657
         ],
-        "minimum_US_cash_EUR": 0.04092590256652784,
-        "minimum_NONUS_cash_EUR": 1457.522460200001,
+        "minimum_US_cash_EUR": 0.08481973381827856,
+        "minimum_NONUS_cash_EUR": 1513.87020657,
         "total_cash_EUR": [
-          1457.5633861025676
+          1513.9550263038182
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1939,20 +1939,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -1.429221208582021e-05,
-        "maximum_NONUS_cash_increase_EUR": -0.0007538999998359941,
+        "maximum_US_cash_increase_EUR": -0.00033017427392678655,
+        "maximum_NONUS_cash_increase_EUR": -4.6040000142966164e-05,
         "US_cash_EUR": [
-          264.97998570778793
+          264.9796698257261
         ],
         "NONUS_cash_EUR": [
-          2580.946706300001
+          2606.9501605299997
         ],
-        "minimum_US_cash_EUR": 264.97998570778793,
-        "minimum_NONUS_cash_EUR": 2580.946706300001,
+        "minimum_US_cash_EUR": 264.9796698257261,
+        "minimum_NONUS_cash_EUR": 2606.9501605299997,
         "total_cash_EUR": [
-          2845.926692007789
+          2871.9298303557257
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1963,20 +1963,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -264.8990583952875,
-        "maximum_NONUS_cash_increase_EUR": -1123.465,
+        "maximum_US_cash_increase_EUR": -264.92474901808504,
+        "maximum_NONUS_cash_increase_EUR": -1093.05,
         "US_cash_EUR": [
-          0.08094160471250689
+          0.05525098191498046
         ],
         "NONUS_cash_EUR": [
-          1457.482460200001
+          1513.90020657
         ],
-        "minimum_US_cash_EUR": 0.08094160471250689,
-        "minimum_NONUS_cash_EUR": 1457.482460200001,
+        "minimum_US_cash_EUR": 0.05525098191498046,
+        "minimum_NONUS_cash_EUR": 1513.90020657,
         "total_cash_EUR": [
-          1457.5634018047135
+          1513.9554575519148
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -1987,20 +1987,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -3.636046017163608e-05,
-        "maximum_NONUS_cash_increase_EUR": -0.0014040500000191969,
+        "maximum_US_cash_increase_EUR": -8.129993545935577e-06,
+        "maximum_NONUS_cash_increase_EUR": -0.0011032500001419976,
         "US_cash_EUR": [
-          264.97996363953985
+          264.9799918700065
         ],
         "NONUS_cash_EUR": [
-          2580.946056150001
+          2606.9491033199997
         ],
-        "minimum_US_cash_EUR": 264.97996363953985,
-        "minimum_NONUS_cash_EUR": 2580.946056150001,
+        "minimum_US_cash_EUR": 264.9799918700065,
+        "minimum_NONUS_cash_EUR": 2606.9491033199997,
         "total_cash_EUR": [
-          2845.926019789541
+          2871.929095190006
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2011,20 +2011,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -264.9340520584722,
-        "maximum_NONUS_cash_increase_EUR": -1123.4299999999998,
+        "maximum_US_cash_increase_EUR": -264.96978022512604,
+        "maximum_NONUS_cash_increase_EUR": -1093.005,
         "US_cash_EUR": [
-          0.045947941527799685
+          0.010219774873974075
         ],
         "NONUS_cash_EUR": [
-          1457.517460200001
+          1513.9452065699998
         ],
-        "minimum_US_cash_EUR": 0.045947941527799685,
-        "minimum_NONUS_cash_EUR": 1457.517460200001,
+        "minimum_US_cash_EUR": 0.010219774873974075,
+        "minimum_NONUS_cash_EUR": 1513.9452065699998,
         "total_cash_EUR": [
-          1457.563408141529
+          1513.9554263448738
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2035,20 +2035,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -89.1618452228658,
-        "maximum_NONUS_cash_increase_EUR": -6.585000028280774e-05,
+        "maximum_US_cash_increase_EUR": -3.8550953882390218,
+        "maximum_NONUS_cash_increase_EUR": -2.713566020000144,
         "US_cash_EUR": [
-          175.81815477713423
+          261.124904611761
         ],
         "NONUS_cash_EUR": [
-          2580.9473943500006
+          2604.2366405499997
         ],
-        "minimum_US_cash_EUR": 175.81815477713423,
-        "minimum_NONUS_cash_EUR": 2580.9473943500006,
+        "minimum_US_cash_EUR": 261.124904611761,
+        "minimum_NONUS_cash_EUR": 2604.2366405499997,
         "total_cash_EUR": [
-          2756.765549127135
+          2865.3615451617607
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2059,20 +2059,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -250.02997714230588,
-        "maximum_NONUS_cash_increase_EUR": -1497.866,
+        "maximum_US_cash_increase_EUR": -35.48808012457101,
+        "maximum_NONUS_cash_increase_EUR": -1717.3400000000001,
         "US_cash_EUR": [
-          14.950022857694137
+          229.491919875429
         ],
         "NONUS_cash_EUR": [
-          1083.081460200001
+          889.6102065699997
         ],
-        "minimum_US_cash_EUR": 14.950022857694137,
-        "minimum_NONUS_cash_EUR": 1083.081460200001,
+        "minimum_US_cash_EUR": 229.491919875429,
+        "minimum_NONUS_cash_EUR": 889.6102065699997,
         "total_cash_EUR": [
-          1098.0314830576951
+          1119.1021264454287
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2083,20 +2083,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -5.766224581634219,
-        "maximum_NONUS_cash_increase_EUR": -3.6812606500002403,
+        "maximum_US_cash_increase_EUR": -1.8837054133568927,
+        "maximum_NONUS_cash_increase_EUR": -63.599911780000184,
         "US_cash_EUR": [
-          259.2137754183658
+          263.0962945866431
         ],
         "NONUS_cash_EUR": [
-          2577.2661995500007
+          2543.3502947899997
         ],
-        "minimum_US_cash_EUR": 259.2137754183658,
-        "minimum_NONUS_cash_EUR": 2577.2661995500007,
+        "minimum_US_cash_EUR": 263.0962945866431,
+        "minimum_NONUS_cash_EUR": 2543.3502947899997,
         "total_cash_EUR": [
-          2836.4799749683666
+          2806.446589376643
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2107,20 +2107,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -264.98000000056095,
-        "maximum_NONUS_cash_increase_EUR": -1496.86550495,
+        "maximum_US_cash_increase_EUR": -259.50412607975557,
+        "maximum_NONUS_cash_increase_EUR": -1224.9680775299998,
         "US_cash_EUR": [
-          -5.609308573184535e-10
+          5.475873920244453
         ],
         "NONUS_cash_EUR": [
-          1084.0819552500009
+          1381.98212904
         ],
-        "minimum_US_cash_EUR": -5.609308573184535e-10,
-        "minimum_NONUS_cash_EUR": 1084.0819552500009,
+        "minimum_US_cash_EUR": 5.475873920244453,
+        "minimum_NONUS_cash_EUR": 1381.98212904,
         "total_cash_EUR": [
-          1084.08195524944
+          1387.4580029602444
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2131,20 +2131,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -255.45039865591946,
-        "maximum_NONUS_cash_increase_EUR": -7.236540849999983,
+        "maximum_US_cash_increase_EUR": -8.915515936081817,
+        "maximum_NONUS_cash_increase_EUR": -1.8860384800000247,
         "US_cash_EUR": [
-          9.529601344080561
+          256.0644840639182
         ],
         "NONUS_cash_EUR": [
-          2573.710919350001
+          2605.06416809
         ],
-        "minimum_US_cash_EUR": 9.529601344080561,
-        "minimum_NONUS_cash_EUR": 2573.710919350001,
+        "minimum_US_cash_EUR": 256.0644840639182,
+        "minimum_NONUS_cash_EUR": 2605.06416809,
         "total_cash_EUR": [
-          2583.2405206940816
+          2861.128652153918
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2155,20 +2155,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -184.46638127786974,
-        "maximum_NONUS_cash_increase_EUR": -1205.364,
+        "maximum_US_cash_increase_EUR": -154.1346936808506,
+        "maximum_NONUS_cash_increase_EUR": -1227.0837453800002,
         "US_cash_EUR": [
-          80.51361872213027
+          110.84530631914942
         ],
         "NONUS_cash_EUR": [
-          1375.583460200001
+          1379.8664611899997
         ],
-        "minimum_US_cash_EUR": 80.51361872213027,
-        "minimum_NONUS_cash_EUR": 1375.583460200001,
+        "minimum_US_cash_EUR": 110.84530631914942,
+        "minimum_NONUS_cash_EUR": 1379.8664611899997,
         "total_cash_EUR": [
-          1456.0970789221312
+          1490.711767509149
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2179,20 +2179,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -264.9799998807065,
-        "maximum_NONUS_cash_increase_EUR": -0.004484000000047672,
+        "maximum_US_cash_increase_EUR": -264.9799681002817,
+        "maximum_NONUS_cash_increase_EUR": -1.1678857900001276,
         "US_cash_EUR": [
-          1.1929353149753297e-07
+          3.189971829442584e-05
         ],
         "NONUS_cash_EUR": [
-          2580.942976200001
+          2605.7823207799997
         ],
-        "minimum_US_cash_EUR": 1.1929353149753297e-07,
-        "minimum_NONUS_cash_EUR": 2580.942976200001,
+        "minimum_US_cash_EUR": 3.189971829442584e-05,
+        "minimum_NONUS_cash_EUR": 2605.7823207799997,
         "total_cash_EUR": [
-          2580.9429763192943
+          2605.782352679718
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2203,20 +2203,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -202.52661662710398,
-        "maximum_NONUS_cash_increase_EUR": -1206.48222515,
+        "maximum_US_cash_increase_EUR": -190.3828429211521,
+        "maximum_NONUS_cash_increase_EUR": -1191.48241735,
         "US_cash_EUR": [
-          62.45338337289604
+          74.59715707884791
         ],
         "NONUS_cash_EUR": [
-          1374.465235050001
+          1415.4677892199998
         ],
-        "minimum_US_cash_EUR": 62.45338337289604,
-        "minimum_NONUS_cash_EUR": 1374.465235050001,
+        "minimum_US_cash_EUR": 74.59715707884791,
+        "minimum_NONUS_cash_EUR": 1415.4677892199998,
         "total_cash_EUR": [
-          1436.918618422897
+          1490.0649462988476
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2227,20 +2227,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -28.019789766563918,
-        "maximum_NONUS_cash_increase_EUR": -0.0006002999998599989,
+        "maximum_US_cash_increase_EUR": -16.71107788130263,
+        "maximum_NONUS_cash_increase_EUR": -0.0006238900000425929,
         "US_cash_EUR": [
-          236.9602102334361
+          248.2689221186974
         ],
         "NONUS_cash_EUR": [
-          2580.946859900001
+          2606.94958268
         ],
-        "minimum_US_cash_EUR": 236.9602102334361,
-        "minimum_NONUS_cash_EUR": 2580.946859900001,
+        "minimum_US_cash_EUR": 248.2689221186974,
+        "minimum_NONUS_cash_EUR": 2606.94958268,
         "total_cash_EUR": [
-          2817.907070133437
+          2855.2185047986973
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2251,20 +2251,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -262.11052663856384,
-        "maximum_NONUS_cash_increase_EUR": -1126.7904457999998,
+        "maximum_US_cash_increase_EUR": -247.9018175483098,
+        "maximum_NONUS_cash_increase_EUR": -1110.7063054999999,
         "US_cash_EUR": [
-          2.869473361436178
+          17.078182451690225
         ],
         "NONUS_cash_EUR": [
-          1454.1570144000011
+          1496.24390107
         ],
-        "minimum_US_cash_EUR": 2.869473361436178,
-        "minimum_NONUS_cash_EUR": 1454.1570144000011,
+        "minimum_US_cash_EUR": 17.078182451690225,
+        "minimum_NONUS_cash_EUR": 1496.24390107,
         "total_cash_EUR": [
-          1457.0264877614372
+          1513.3220835216903
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2275,20 +2275,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -7.268640939628256,
-        "maximum_NONUS_cash_increase_EUR": -169.53289700000005,
+        "maximum_US_cash_increase_EUR": -12.796151904725662,
+        "maximum_NONUS_cash_increase_EUR": -50.75581040999987,
         "US_cash_EUR": [
-          257.71135906037176
+          252.18384809527436
         ],
         "NONUS_cash_EUR": [
-          2411.414563200001
+          2556.19439616
         ],
-        "minimum_US_cash_EUR": 257.71135906037176,
-        "minimum_NONUS_cash_EUR": 2411.414563200001,
+        "minimum_US_cash_EUR": 252.18384809527436,
+        "minimum_NONUS_cash_EUR": 2556.19439616,
         "total_cash_EUR": [
-          2669.1259222603726
+          2808.3782442552742
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2299,20 +2299,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -194.19249306359004,
-        "maximum_NONUS_cash_increase_EUR": -1215.0,
+        "maximum_US_cash_increase_EUR": -193.3430312780796,
+        "maximum_NONUS_cash_increase_EUR": -1223.04,
         "US_cash_EUR": [
-          70.78750693640998
+          71.63696872192043
         ],
         "NONUS_cash_EUR": [
-          1365.947460200001
+          1383.91020657
         ],
-        "minimum_US_cash_EUR": 70.78750693640998,
-        "minimum_NONUS_cash_EUR": 1365.947460200001,
+        "minimum_US_cash_EUR": 71.63696872192043,
+        "minimum_NONUS_cash_EUR": 1383.91020657,
         "total_cash_EUR": [
-          1436.734967136411
+          1455.5471752919202
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2323,20 +2323,20 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -4.562681828947632,
-        "maximum_NONUS_cash_increase_EUR": -43.40009689999988,
+        "maximum_US_cash_increase_EUR": -15.345605943199018,
+        "maximum_NONUS_cash_increase_EUR": -1.4216126500000428,
         "US_cash_EUR": [
-          260.4173181710524
+          249.634394056801
         ],
         "NONUS_cash_EUR": [
-          2537.547363300001
+          2605.52859392
         ],
-        "minimum_US_cash_EUR": 260.4173181710524,
-        "minimum_NONUS_cash_EUR": 2537.547363300001,
+        "minimum_US_cash_EUR": 249.634394056801,
+        "minimum_NONUS_cash_EUR": 2605.52859392,
         "total_cash_EUR": [
-          2797.9646814710536
+          2855.1629879768007
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     },
@@ -2347,203 +2347,203 @@
         "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
         "sales_reinvestment_required": true,
         "sales_reinvestment_passed": true,
-        "maximum_US_cash_increase_EUR": -14.25828285332284,
-        "maximum_NONUS_cash_increase_EUR": -1375.4550000000002,
+        "maximum_US_cash_increase_EUR": -5.778133129297203e-05,
+        "maximum_NONUS_cash_increase_EUR": -1483.31,
         "US_cash_EUR": [
-          250.72171714667718
+          264.9799422186687
         ],
         "NONUS_cash_EUR": [
-          1205.4924602000008
+          1123.64020657
         ],
-        "minimum_US_cash_EUR": 250.72171714667718,
-        "minimum_NONUS_cash_EUR": 1205.4924602000008,
+        "minimum_US_cash_EUR": 264.9799422186687,
+        "minimum_NONUS_cash_EUR": 1123.64020657,
         "total_cash_EUR": [
-          1456.2141773466778
+          1388.6201487886688
         ],
-        "opening_total_wealth_EUR": 15924.868771470043,
+        "opening_total_wealth_EUR": 15919.295401730658,
         "cross_pool_transfers_allowed": false
       }
     }
   ],
   "market": {
-    "as_of": "2026-12-09T21:15:45.535817+00:00",
-    "requested_end": "2026-12-09",
-    "share_last": "2026-12-09",
-    "fund_last": "2026-12-08",
+    "as_of": "2026-12-08T21:15:30.745106+00:00",
+    "requested_end": "2026-12-08",
+    "share_last": "2026-12-08",
+    "fund_last": "2026-12-07",
     "per_asset_quote_dates": {
-      "AIR": "2026-12-09",
-      "AKO1L": "2026-12-09",
-      "AMG1L": "2026-12-09",
-      "APG1L": "2026-12-09",
-      "ARC1T": "2026-12-09",
-      "AUG1L": "2026-12-09",
-      "BAL1R": "2026-12-09",
-      "BERCM": "2026-12-09",
-      "CPA1T": "2026-12-09",
-      "CTS1L": "2026-12-09",
-      "DGR1R": "2026-12-09",
-      "EFT1T": "2026-12-09",
-      "EGG": "2026-12-09",
-      "ELEVR": "2026-12-09",
-      "EWA1L": "2026-12-09",
-      "GRB2G": "2026-12-09",
-      "GRG1L": "2026-12-09",
-      "HAE1T": "2026-12-09",
-      "HPR1T": "2026-12-09",
-      "IDX1R": "2026-12-09",
-      "IGN1L": "2026-12-09",
-      "IGR1R": "2026-12-09",
-      "INC1L": "2026-12-09",
-      "INF1T": "2026-12-09",
-      "INL1L": "2026-12-09",
-      "INR1L": "2026-12-09",
-      "IVL1L": "2026-12-09",
-      "KALVE": "2026-12-09",
-      "KNE1L": "2026-12-09",
-      "KNR1L": "2026-12-09",
-      "LGD1L": "2026-12-09",
-      "LHV1T": "2026-12-09",
-      "LINDA": "2026-12-09",
-      "LVN1T": "2026-12-09",
-      "MAGIC": "2026-12-09",
-      "MDARA": "2026-12-09",
-      "MODE": "2026-12-09",
-      "MOLNR": "2026-12-09",
-      "MRK1T": "2026-12-09",
-      "NCN1T": "2026-12-09",
-      "NEOFI": "2026-12-09",
-      "NTU1L": "2026-12-09",
-      "PKG1T": "2026-12-09",
-      "PRF1T": "2026-12-09",
-      "PRIMO": "2026-12-09",
-      "PZV1L": "2026-12-09",
-      "RKB1R": "2026-12-09",
-      "ROE1L": "2026-12-09",
-      "RSU1L": "2026-12-09",
-      "SAF1R": "2026-12-09",
-      "SAUNA": "2026-12-09",
-      "SCM1R": "2026-12-09",
-      "SFG1T": "2026-12-09",
-      "SKN1T": "2026-12-09",
-      "TAL1T": "2026-12-09",
-      "TEL1L": "2026-12-09",
-      "TKM1T": "2026-12-09",
-      "TPD1T": "2026-12-09",
-      "TSM1T": "2026-12-09",
-      "TVE1T": "2026-12-09",
-      "UTR1L": "2026-12-09",
-      "VBL1L": "2026-12-09",
-      "VIRSI": "2026-12-09",
-      "VLP1L": "2026-12-09",
-      "ZMP1L": "2026-12-09",
-      "US_PFE": "2026-12-09",
-      "US_NVDA": "2026-12-09",
-      "US_AMZN": "2026-12-09",
-      "US_MSFT": "2026-12-09",
-      "US_AAPL": "2026-12-09",
-      "US_GOOGL": "2026-12-09",
-      "US_META": "2026-12-09",
-      "US_AVGO": "2026-12-09",
-      "US_LLY": "2026-12-09",
-      "US_TSLA": "2026-12-09",
-      "US_BRK_B": "2026-12-09",
-      "US_MU": "2026-12-09",
-      "US_JPM": "2026-12-09",
-      "US_AMD": "2026-12-09",
-      "US_V": "2026-12-09",
-      "US_XOM": "2026-12-09",
-      "US_JNJ": "2026-12-09",
-      "US_WMT": "2026-12-09",
-      "US_MA": "2026-12-09",
-      "US_ABBV": "2026-12-09",
-      "US_COST": "2026-12-09",
-      "US_PG": "2026-12-09",
-      "US_CVX": "2026-12-09",
-      "US_KO": "2026-12-09",
-      "US_MRK": "2026-12-09",
-      "US_HD": "2026-12-09",
-      "US_GE": "2026-12-09",
-      "US_RTX": "2026-12-09",
-      "US_CAT": "2026-12-09",
-      "US_NFLX": "2026-12-09",
-      "US_LIN": "2026-12-09",
-      "US_GEV": "2026-12-09",
-      "US_DIS": "2026-12-09",
-      "US_MCD": "2026-12-09",
-      "US_NEE": "2026-12-09",
-      "US_WELL": "2026-12-09",
-      "US_COP": "2026-12-09",
-      "US_NEM": "2026-12-09",
-      "US_PLD": "2026-12-09",
-      "US_MPC": "2026-12-09",
-      "US_SO": "2026-12-09",
-      "US_EQIX": "2026-12-09",
-      "US_CEG": "2026-12-09",
-      "US_DUK": "2026-12-09",
-      "US_FCX": "2026-12-09",
-      "US_SHW": "2026-12-09",
-      "US_AMT": "2026-12-09",
-      "US_AMAT": "2026-12-09",
-      "US_APP": "2026-12-09",
-      "US_AXP": "2026-12-09",
-      "US_BAC": "2026-12-09",
-      "US_CB": "2026-12-09",
-      "US_CNI": "2026-12-09",
-      "US_CVS": "2026-12-09",
-      "US_DE": "2026-12-09",
-      "US_ECL": "2026-12-09",
-      "US_FDX": "2026-12-09",
-      "US_HUM": "2026-12-09",
-      "US_JCI": "2026-12-09",
-      "US_KHC": "2026-12-09",
-      "US_KOF": "2026-12-09",
-      "US_LRCX": "2026-12-09",
-      "US_MCO": "2026-12-09",
-      "US_OXY": "2026-12-09",
-      "US_SCHW": "2026-12-09",
-      "US_SHEL": "2026-12-09",
-      "US_SUNB": "2026-12-09",
-      "US_WCN": "2026-12-09",
-      "US_WM": "2026-12-09",
-      "SE0015192331": "2026-12-08",
-      "SE0015192349": "2026-12-08",
-      "SE0014263281": "2026-12-08",
-      "SE0014263273": "2026-12-08",
-      "SE0015192323": "2026-12-08",
-      "SE0029504588": "2026-12-08",
-      "SE0014263299": "2026-12-08",
-      "SE0013876950": "2026-12-08",
-      "SE0013876927": "2026-12-08",
-      "SE0013876968": "2026-12-08",
-      "SE0015192315": "2026-12-08",
-      "SE0014261756": "2026-12-08",
-      "SE0014261889": "2026-12-08",
-      "SE0015948617": "2026-12-08",
-      "SE0014261897": "2026-12-08",
-      "SE0014261764": "2026-12-08",
-      "SE0015948609": "2026-12-08",
-      "SE0017072416": "2026-12-08",
-      "SE0019354200": "2026-12-08",
-      "SE0014261871": "2026-12-08",
-      "SE0026821472": "2026-12-08",
-      "SE0025667215": "2026-12-08",
-      "SE0027397514": "2026-12-08",
-      "SE0025667199": "2026-12-08"
+      "AIR": "2026-12-08",
+      "AKO1L": "2026-12-08",
+      "AMG1L": "2026-12-08",
+      "APG1L": "2026-12-08",
+      "ARC1T": "2026-12-08",
+      "AUG1L": "2026-12-08",
+      "BAL1R": "2026-12-08",
+      "BERCM": "2026-12-08",
+      "CPA1T": "2026-12-08",
+      "CTS1L": "2026-12-08",
+      "DGR1R": "2026-12-08",
+      "EFT1T": "2026-12-08",
+      "EGG": "2026-12-08",
+      "ELEVR": "2026-12-08",
+      "EWA1L": "2026-12-08",
+      "GRB2G": "2026-12-08",
+      "GRG1L": "2026-12-08",
+      "HAE1T": "2026-12-08",
+      "HPR1T": "2026-12-08",
+      "IDX1R": "2026-12-08",
+      "IGN1L": "2026-12-08",
+      "IGR1R": "2026-12-08",
+      "INC1L": "2026-12-08",
+      "INF1T": "2026-12-08",
+      "INL1L": "2026-12-08",
+      "INR1L": "2026-12-08",
+      "IVL1L": "2026-12-08",
+      "KALVE": "2026-12-08",
+      "KNE1L": "2026-12-08",
+      "KNR1L": "2026-12-08",
+      "LGD1L": "2026-12-08",
+      "LHV1T": "2026-12-08",
+      "LINDA": "2026-12-08",
+      "LVN1T": "2026-12-08",
+      "MAGIC": "2026-12-08",
+      "MDARA": "2026-12-08",
+      "MODE": "2026-12-08",
+      "MOLNR": "2026-12-08",
+      "MRK1T": "2026-12-08",
+      "NCN1T": "2026-12-08",
+      "NEOFI": "2026-12-08",
+      "NTU1L": "2026-12-08",
+      "PKG1T": "2026-12-08",
+      "PRF1T": "2026-12-08",
+      "PRIMO": "2026-12-08",
+      "PZV1L": "2026-12-08",
+      "RKB1R": "2026-12-08",
+      "ROE1L": "2026-12-08",
+      "RSU1L": "2026-12-08",
+      "SAF1R": "2026-12-08",
+      "SAUNA": "2026-12-08",
+      "SCM1R": "2026-12-08",
+      "SFG1T": "2026-12-08",
+      "SKN1T": "2026-12-08",
+      "TAL1T": "2026-12-08",
+      "TEL1L": "2026-12-08",
+      "TKM1T": "2026-12-08",
+      "TPD1T": "2026-12-08",
+      "TSM1T": "2026-12-08",
+      "TVE1T": "2026-12-08",
+      "UTR1L": "2026-12-08",
+      "VBL1L": "2026-12-08",
+      "VIRSI": "2026-12-08",
+      "VLP1L": "2026-12-08",
+      "ZMP1L": "2026-12-08",
+      "US_PFE": "2026-12-08",
+      "US_NVDA": "2026-12-08",
+      "US_AMZN": "2026-12-08",
+      "US_MSFT": "2026-12-08",
+      "US_AAPL": "2026-12-08",
+      "US_GOOGL": "2026-12-08",
+      "US_META": "2026-12-08",
+      "US_AVGO": "2026-12-08",
+      "US_LLY": "2026-12-08",
+      "US_TSLA": "2026-12-08",
+      "US_BRK_B": "2026-12-08",
+      "US_MU": "2026-12-08",
+      "US_JPM": "2026-12-08",
+      "US_AMD": "2026-12-08",
+      "US_V": "2026-12-08",
+      "US_XOM": "2026-12-08",
+      "US_JNJ": "2026-12-08",
+      "US_WMT": "2026-12-08",
+      "US_MA": "2026-12-08",
+      "US_ABBV": "2026-12-08",
+      "US_COST": "2026-12-08",
+      "US_PG": "2026-12-08",
+      "US_CVX": "2026-12-08",
+      "US_KO": "2026-12-08",
+      "US_MRK": "2026-12-08",
+      "US_HD": "2026-12-08",
+      "US_GE": "2026-12-08",
+      "US_RTX": "2026-12-08",
+      "US_CAT": "2026-12-08",
+      "US_NFLX": "2026-12-08",
+      "US_LIN": "2026-12-08",
+      "US_GEV": "2026-12-08",
+      "US_DIS": "2026-12-08",
+      "US_MCD": "2026-12-08",
+      "US_NEE": "2026-12-08",
+      "US_WELL": "2026-12-08",
+      "US_COP": "2026-12-08",
+      "US_NEM": "2026-12-08",
+      "US_PLD": "2026-12-08",
+      "US_MPC": "2026-12-08",
+      "US_SO": "2026-12-08",
+      "US_EQIX": "2026-12-08",
+      "US_CEG": "2026-12-08",
+      "US_DUK": "2026-12-08",
+      "US_FCX": "2026-12-08",
+      "US_SHW": "2026-12-08",
+      "US_AMT": "2026-12-08",
+      "US_AMAT": "2026-12-08",
+      "US_APP": "2026-12-08",
+      "US_AXP": "2026-12-08",
+      "US_BAC": "2026-12-08",
+      "US_CB": "2026-12-08",
+      "US_CNI": "2026-12-08",
+      "US_CVS": "2026-12-08",
+      "US_DE": "2026-12-08",
+      "US_ECL": "2026-12-08",
+      "US_FDX": "2026-12-08",
+      "US_HUM": "2026-12-08",
+      "US_JCI": "2026-12-08",
+      "US_KHC": "2026-12-08",
+      "US_KOF": "2026-12-08",
+      "US_LRCX": "2026-12-08",
+      "US_MCO": "2026-12-08",
+      "US_OXY": "2026-12-08",
+      "US_SCHW": "2026-12-08",
+      "US_SHEL": "2026-12-08",
+      "US_SUNB": "2026-12-08",
+      "US_WCN": "2026-12-08",
+      "US_WM": "2026-12-08",
+      "SE0015192331": "2026-12-07",
+      "SE0015192349": "2026-12-07",
+      "SE0014263281": "2026-12-07",
+      "SE0014263273": "2026-12-07",
+      "SE0015192323": "2026-12-07",
+      "SE0029504588": "2026-12-07",
+      "SE0014263299": "2026-12-07",
+      "SE0013876950": "2026-12-07",
+      "SE0013876927": "2026-12-07",
+      "SE0013876968": "2026-12-07",
+      "SE0015192315": "2026-12-07",
+      "SE0014261756": "2026-12-07",
+      "SE0014261889": "2026-12-07",
+      "SE0015948617": "2026-12-07",
+      "SE0014261897": "2026-12-07",
+      "SE0014261764": "2026-12-07",
+      "SE0015948609": "2026-12-07",
+      "SE0017072416": "2026-12-07",
+      "SE0019354200": "2026-12-07",
+      "SE0014261871": "2026-12-07",
+      "SE0026821472": "2026-12-07",
+      "SE0025667215": "2026-12-07",
+      "SE0027397514": "2026-12-07",
+      "SE0025667199": "2026-12-07"
     },
     "intraday": false,
     "price_status": "Verified scheduled Baltic close and latest individually available completed US close / published fund NAV",
-    "source_collection_manifest": "D:\\codex_temp\\portfolio\\market-daily\\generations\\2026-12-09\\us-robur\\manifest.json"
+    "source_collection_manifest": "D:\\codex_temp\\portfolio\\market-daily\\generations\\2026-12-08\\us-robur\\manifest.json"
   },
   "source_revision": {
-    "runtime": "D:\\codex_temp\\portfolio\\daily\\funding-revisions\\20261209_DAILY_FUNDING\\20261209_us_robur_full_81b3ed9b_h8b15e906\\runtime",
-    "run": "20261209_us_robur_full_81b3ed9b_h8b15e906",
-    "source_runtime": "D:\\codex_temp\\portfolio\\daily\\20261209_us_robur_full_81b3ed9b_h8b15e906\\runtime",
-    "input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419",
-    "total_initial_model_wealth_EUR": 15924.868771470043,
+    "runtime": "D:\\codex_temp\\portfolio\\daily\\funding-revisions\\20261208_DAILY_FUNDING\\20261208_us_robur_full_a3a7b5c5_h8b15e906\\runtime",
+    "run": "20261208_us_robur_full_a3a7b5c5_h8b15e906",
+    "source_runtime": "D:\\codex_temp\\portfolio\\daily\\20261208_us_robur_full_a3a7b5c5_h8b15e906\\runtime",
+    "input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
+    "total_initial_model_wealth_EUR": 15919.295401730658,
     "US_opening_cash_EUR": 264.98,
-    "NONUS_opening_cash_EUR": 2580.947460200001,
+    "NONUS_opening_cash_EUR": 2606.95020657,
     "positions": 19,
-    "at_UTC": "2026-12-10T07:56:50.750429+00:00"
+    "at_UTC": "2026-12-09T06:34:47.635151+00:00"
   },
-  "rule": "Strict original investor constraints and separate pools at every decision node; no old-input policy presented as a Dec9 optimisation"
+  "rule": "Strict original investor constraints and separate pools at every decision node; no old-input policy presented as a Dec8 optimisation"
 }
