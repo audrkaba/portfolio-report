@@ -5,6 +5,7 @@ import os,shutil,re,json,argparse,hashlib
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from always_available_watch import ensure_watch
+from always_available_sections import install as keep_complete_sections
 PARTS={'current-portfolio-overview':'Current portfolio','analytics-1-1':'1.1. Assets and portfolio comparison','long-history-summary-2':'1.2. Current versus models','long-history-summary-3':'1.3. No-sale allocations','stochastic-update3':'1.4. Four-week stochastic policies','analytics-1-3':'1.5. Earnings outcomes','asset-trades-dividends':'1.6. Asset trades and dividends','analytics-2':'2. Market analysis','portfolio-results':'3. Portfolio results','extended-us-reference':'Extended reference and systemic risk','daily-market-watch':"Today's technical signals and upcoming events"}
 class Sections(HTMLParser):
  def __init__(self,text):
@@ -66,7 +67,8 @@ def main(source,out,commit,target):
   original=(source/'index.html').read_text(encoding='utf8');complete=(source/'version-1d/index.html').read_text(encoding='utf8');asof=json.loads((source/'current-overview.json').read_text())['asof']
   restored=ensure_watch(ensure_current(original,complete,asof),complete,json.loads((source/'daily-market-watch.json').read_text()));(out/'index.html').unlink();(out/'index.html').write_text(restored,encoding='utf8')
   state.setdefault('sections',{})['current-portfolio-overview']='current-known';state['sections']['daily-market-watch']='known-watch';(out/'report-versions.json').unlink();(out/'report-versions.json').write_text(json.dumps(state),encoding='utf8')
-  print('Preserved Current and progressive sections with immutable previous version',flush=True);return
+  keep_complete_sections(out)
+  print('Preserved complete dated sections and immutable previous version',flush=True);return
  original=(source/'index.html').read_text(encoding='utf8');scientific(original)
  old=json.loads((source/'daily-model-provenance.json').read_text());date=old.get('share_date') or old.get('asof')
  # The saved model proof carries the actual completed share date.
@@ -75,6 +77,7 @@ def main(source,out,commit,target):
  if target<=date:
   current=ensure_watch(ensure_current(original,original,json.loads((source/'current-overview.json').read_text())['asof']),original,json.loads((source/'daily-market-watch.json').read_text()));(out/'index.html').unlink();(out/'index.html').write_text(current,encoding='utf8')
   if (source/'version-1d').exists():shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
+  keep_complete_sections(out)
   return
  previous=out/'version-1d';shutil.copytree(source,previous,ignore=ignore,copy_function=os.link)
  ptext=original;s=Sections(ptext).spans
@@ -96,10 +99,11 @@ def main(source,out,commit,target):
  original=ensure_watch(ensure_current(original,ptext,json.loads((source/'current-overview.json').read_text())['asof']),ptext,json.loads((source/'daily-market-watch.json').read_text()))
  scientific(original)
  (out/'index.html').unlink();(out/'index.html').write_text(original,encoding='utf8')
- state=dict(version=1,mode='progressive',target_date=target,previous_complete=snapshot,sections={k:('current-known' if k=='current-portfolio-overview' else 'known-watch' if k=='daily-market-watch' else 'under-update') for k in PARTS})
+ state=dict(version=1,mode='progressive',target_date=target,previous_complete=snapshot,sections={k:('current-known' if k=='current-portfolio-overview' else 'known-watch' if k=='daily-market-watch' else 'known-profiles' if k=='analytics-1-1' else 'under-update') for k in PARTS})
  statefile=out/'report-versions.json'
  if statefile.exists():statefile.unlink()
  statefile.write_text(json.dumps(state),encoding='utf8')
+ keep_complete_sections(out)
  print(json.dumps(dict(mode='progressive',target=target,previous=date,placeholders=len(edits)-1,previous_scientific_JSON_unchanged=True)),flush=True)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--source',default='.');p.add_argument('--out',default='_version_source');p.add_argument('--commit',required=True);p.add_argument('--target',required=True);a=p.parse_args();main(a.source,a.out,a.commit,a.target)

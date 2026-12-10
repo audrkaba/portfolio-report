@@ -61,7 +61,7 @@ with sync_playwright() as p:
 
  versions=page.evaluate("async()=>{const r=await fetch('report-versions.json');return await r.json()}")
  assert versions.get('sections',{}).get('current-portfolio-overview')!='under-update'
- for item in page.locator('[data-report-state="under-update"]').all():assert item.locator('a[href^="version-1d/index.html#"]').count()==1
+ assert page.locator('[data-report-state="under-update"]').count()==0,"Published report must contain complete dated sections, never empty update placeholders"
  assert page.locator('#report-version-navigation a').count()>0
  page.goto(base+'version-1d/index.html',wait_until='domcontentloaded',timeout=120000)
  print('Previous complete report loaded',flush=True)
