@@ -1,7 +1,8 @@
 {
   "version": 1,
-  "mode": "complete",
-  "target_date": "2026-12-08",
+  "mode": "progressive",
+  "target_date": "2026-12-09",
+  "target_collection_sha256": "81b3ed9b84d3a1ee3cdd7c7ad6859131f84635babad6c1638f17fa8c75130f39",
   "previous_complete": {
     "date": "2026-12-08",
     "model_input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
@@ -9,25 +10,26 @@
     "files": 4833,
     "scope": "Last complete published report; dependencies and dated scientific payloads frozen together"
   },
-  "base_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
   "sections": {
-    "current-portfolio-overview": "ready",
-    "analytics-1-1": "ready",
-    "analytics-1-2": "ready",
-    "analytics-1-3": "ready",
-    "analytics-1-4": "ready",
-    "analytics-1-5": "ready",
-    "analytics-1-6": "ready",
-    "analytics-2": "ready",
-    "analytics-3": "ready"
+    "current-portfolio-overview": "under-update",
+    "analytics-1-1": "under-update",
+    "long-history-summary-2": "under-update",
+    "long-history-summary-3": "under-update",
+    "stochastic-update3": "under-update",
+    "analytics-1-3": "under-update",
+    "asset-trades-dividends": "under-update",
+    "analytics-2": "under-update",
+    "portfolio-results": "under-update",
+    "extended-us-reference": "under-update"
   },
+  "base_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
   "reviewed_files": {
     "current-overview.js": {
-      "published_sha256": "e4e41a7a5d836992edd2957ca0c87ecbc932b3aebb45347aa8ea923660c20b41",
+      "published_sha256": "b059754af934638690c534fe73bd2908a75e71cf1d09ec6b8571fd9341b96086",
       "base_sha256": "77bdcb1efae16ccb6e1d4ef6702305d8a9f3ecd37b7d11cbb54673adc3553ff0"
     },
     "index.html": {
-      "published_sha256": "904c371c51da15268732501b23729780006944372c2abd314b27134dbd0fcb16",
+      "published_sha256": "ebb0de422893e6b8dcda6a88b6c80b3260de85e7b80823f6e8d945453489d3d7",
       "base_sha256": "e0bca4a182dfdc3f1a41fd4a18b6ec66e4e9a67fa8490f5569c7d9b4cedceee9"
     },
     "profile-selection-summary.css": {
@@ -39,7 +41,7 @@
       "base_sha256": "adc9e544fa3596573c043f17a3de37e651377375efe327af2d4cde51820cf425"
     },
     "watch-latest-quotes.json": {
-      "published_sha256": "5992f14dc63be476ac1213ac45578041e0699d4bc82ec6faa7b6414fa8f21c33",
+      "published_sha256": "e7c3cf13ff134fdced43d4cab71f548eabd1614a2787796d2b21e90a4ccecdae",
       "base_sha256": "f262a22c87421c5445f5b5850d6f4d8d2a27181ee6ace0e41a646dde01c3f175"
     },
     "report-numeric-signs.css": {
@@ -48,6 +50,38 @@
     },
     "report-numeric-signs.js": {
       "published_sha256": "b8dba74603b59900a0a16f18f556e4296e9bf7cecabe1f555ab50999922dbdd3",
+      "base_sha256": null
+    },
+    ".github/workflows/pages.yml": {
+      "published_sha256": "007ce0c6f8dc0e66ceac0649b6afb92b55a9300b94db3e3f3726cabc99ca8816",
+      "base_sha256": "eb75cb69140b1675188c3179e30877d05b76b2dae07a9d4ff894513e22de400b"
+    },
+    ".gitignore": {
+      "published_sha256": "2714b474be9656d60912c2d2c87ca58c29e499721d187f0752e3c5d61cdab28b",
+      "base_sha256": null
+    },
+    "profile-smi.js": {
+      "published_sha256": "9e2ff38197d1e6a31084d8db79bd25bf0eb41952d4d7c4e734dac46d80a08618",
+      "base_sha256": "3d83a44ca88dae76c0bed847d6b49407fa82d0669c946f08ab6aef06b819fa25"
+    },
+    "report-data-transport.js": {
+      "published_sha256": "3116ee50736c6b412544129115b81cbc2ffd33b873ceeeba88cd4034b8ee8ca0",
+      "base_sha256": null
+    },
+    "report-ui.js": {
+      "published_sha256": "8b9804a23f28f5b083de9a55687cd6a304792ae8047d175283100df0d53e83c8",
+      "base_sha256": "6c7a0e1a54203561ecb04d9cf6ba4c6fe8ad65ed9e8f0bf3282b84a13df261ec"
+    },
+    "scripts/build-versioned-pages.py": {
+      "published_sha256": "caf9da9c0ff24623aeba9a57851f60a1d828fc28c788bd6b128a6a860a0cc7fb",
+      "base_sha256": null
+    },
+    "scripts/cloud-ui-check.py": {
+      "published_sha256": "3b66a81de0a445072d64d6f0d6f2206b71be8ceb933dd53adeb63c6e5b3fac43",
+      "base_sha256": null
+    },
+    "scripts/materialize-report-versions.py": {
+      "published_sha256": "d301a7a9f7172253700b6965d39709ec817f42e1a9be7991a9324807aba9b582",
       "base_sha256": null
     }
   }
