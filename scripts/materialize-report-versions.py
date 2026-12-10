@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 import os,shutil,re,json,argparse,hashlib
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from always_available_watch import ensure_watch
 PARTS={'current-portfolio-overview':'Current portfolio','analytics-1-1':'1.1. Assets and portfolio comparison','long-history-summary-2':'1.2. Current versus models','long-history-summary-3':'1.3. No-sale allocations','stochastic-update3':'1.4. Four-week stochastic policies','analytics-1-3':'1.5. Earnings outcomes','asset-trades-dividends':'1.6. Asset trades and dividends','analytics-2':'2. Market analysis','portfolio-results':'3. Portfolio results','extended-us-reference':'Extended reference and systemic risk','daily-market-watch':"Today's technical signals and upcoming events"}
 class Sections(HTMLParser):
  def __init__(self,text):
@@ -51,8 +52,8 @@ def main(source,out,commit,target):
   assert (source/'version-1d/snapshot.json').is_file(),'Progressive source must retain its complete snapshot'
   shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
   original=(source/'index.html').read_text(encoding='utf8');complete=(source/'version-1d/index.html').read_text(encoding='utf8');asof=json.loads((source/'current-overview.json').read_text())['asof']
-  restored=ensure_current(original,complete,asof);(out/'index.html').unlink();(out/'index.html').write_text(restored,encoding='utf8')
-  state.setdefault('sections',{})['current-portfolio-overview']='current-known';(out/'report-versions.json').unlink();(out/'report-versions.json').write_text(json.dumps(state),encoding='utf8')
+  restored=ensure_watch(ensure_current(original,complete,asof),complete,json.loads((source/'daily-market-watch.json').read_text()));(out/'index.html').unlink();(out/'index.html').write_text(restored,encoding='utf8')
+  state.setdefault('sections',{})['current-portfolio-overview']='current-known';state['sections']['daily-market-watch']='known-watch';(out/'report-versions.json').unlink();(out/'report-versions.json').write_text(json.dumps(state),encoding='utf8')
   print('Preserved Current and progressive sections with immutable previous version',flush=True);return
  original=(source/'index.html').read_text(encoding='utf8');scientific(original)
  old=json.loads((source/'daily-model-provenance.json').read_text());date=old.get('share_date') or old.get('asof')
@@ -60,7 +61,7 @@ def main(source,out,commit,target):
  if not date:
   date=re.search(r'Baltic closes (\d{4}-\d{2}-\d{2})',original)[1]
  if target<=date:
-  current=ensure_current(original,original,json.loads((source/'current-overview.json').read_text())['asof']);(out/'index.html').unlink();(out/'index.html').write_text(current,encoding='utf8')
+  current=ensure_watch(ensure_current(original,original,json.loads((source/'current-overview.json').read_text())['asof']),original,json.loads((source/'daily-market-watch.json').read_text()));(out/'index.html').unlink();(out/'index.html').write_text(current,encoding='utf8')
   if (source/'version-1d').exists():shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
   return
  previous=out/'version-1d';shutil.copytree(source,previous,ignore=ignore,copy_function=os.link)
@@ -75,16 +76,15 @@ def main(source,out,commit,target):
  if 'report-version-navigation' in spans:
   a,b=spans['report-version-navigation'];edits.append((a,b,f'<nav id="report-version-navigation"><a href="version-1d/index.html">Previous complete report ({date})</a></nav>'))
  for ident,title in PARTS.items():
-  if ident=='current-portfolio-overview' or ident not in spans:continue
+  if ident in ['current-portfolio-overview','daily-market-watch'] or ident not in spans:continue
   a,b=spans[ident];edits.append((a,b,f'<details id="{ident}" data-report-state="under-update"><summary>{title} - Under update</summary><p>Under update. <a href="version-1d/index.html#{ident}">Previous complete report ({date})</a></p></details>'))
  if 'portfolio-report-header' in spans:
   a,b=spans['portfolio-report-header'];edits.append((a,b,'<header id="portfolio-report-header"><h1>Baltic investment plan</h1><p>(updated '+datetime.now(ZoneInfo('Europe/Vilnius')).strftime('%Y-%m-%d %H:%M')+')</p><p>Updating to '+target+' closes. Completed research retains its stated observation dates.</p></header>'))
  for a,b,new in sorted(edits,reverse=True):original=original[:a]+new+original[b:]
- original=re.sub(r'<script\b[^>]*id="daily-market-watch-data"[^>]*>.*?</script>','',original,flags=re.S)
- original=ensure_current(original,ptext,json.loads((source/'current-overview.json').read_text())['asof'])
+ original=ensure_watch(ensure_current(original,ptext,json.loads((source/'current-overview.json').read_text())['asof']),ptext,json.loads((source/'daily-market-watch.json').read_text()))
  scientific(original)
  (out/'index.html').unlink();(out/'index.html').write_text(original,encoding='utf8')
- state=dict(version=1,mode='progressive',target_date=target,previous_complete=snapshot,sections={k:('current-known' if k=='current-portfolio-overview' else 'under-update') for k in PARTS})
+ state=dict(version=1,mode='progressive',target_date=target,previous_complete=snapshot,sections={k:('current-known' if k=='current-portfolio-overview' else 'known-watch' if k=='daily-market-watch' else 'under-update') for k in PARTS})
  statefile=out/'report-versions.json'
  if statefile.exists():statefile.unlink()
  statefile.write_text(json.dumps(state),encoding='utf8')

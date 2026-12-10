@@ -20,7 +20,8 @@
     "asset-trades-dividends": "under-update",
     "analytics-2": "under-update",
     "portfolio-results": "under-update",
-    "extended-us-reference": "under-update"
+    "extended-us-reference": "under-update",
+    "daily-market-watch": "known-watch"
   },
   "base_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
   "reviewed_files": {
@@ -29,7 +30,7 @@
       "base_sha256": "77bdcb1efae16ccb6e1d4ef6702305d8a9f3ecd37b7d11cbb54673adc3553ff0"
     },
     "index.html": {
-      "published_sha256": "ea2e9eef07a53a4cee38a59c6c35880c8e1b579993cb944444a2e31a9cd6ee64",
+      "published_sha256": "e5bc74ff4d2ad47365981a2c569471a56e715a5ac411a1503a45bec62411158f",
       "base_sha256": "e0bca4a182dfdc3f1a41fd4a18b6ec66e4e9a67fa8490f5569c7d9b4cedceee9"
     },
     "profile-selection-summary.css": {
@@ -41,7 +42,7 @@
       "base_sha256": "adc9e544fa3596573c043f17a3de37e651377375efe327af2d4cde51820cf425"
     },
     "watch-latest-quotes.json": {
-      "published_sha256": "dfb1fb22d6bd0158d57780f74d1f3cf529451a79619d6b70d1efe650d4d3cec3",
+      "published_sha256": "1b719418f0347ace0cf449e49d37228d75a1f801a8757a25d682a72e02f87f21",
       "base_sha256": "f262a22c87421c5445f5b5850d6f4d8d2a27181ee6ace0e41a646dde01c3f175"
     },
     "report-numeric-signs.css": {
@@ -77,15 +78,23 @@
       "base_sha256": null
     },
     "scripts/cloud-ui-check.py": {
-      "published_sha256": "c8bb846999ec6c58ed0914d380cd960f4cc3dab490471c8623d2669ab1aec3ed",
+      "published_sha256": "fb5686a783459f22b1d6470b275f09091a208fec01ef474333d77a3319262f3d",
       "base_sha256": null
     },
     "scripts/materialize-report-versions.py": {
-      "published_sha256": "d41f590d2706e755acc3eba53b323186628f2d8d3859f39e3de7e2bf1a0b6f36",
+      "published_sha256": "fffb60e58b5a160f91e5aca3384d286cf37c6c9f52bd5f13a6e13d52c5333d45",
       "base_sha256": null
     },
     "report-availability.js": {
       "published_sha256": "c72628d0088051fcfffbf6848f6ad4aaca583bc45d138f5d38bd8ef7d36163fa",
+      "base_sha256": null
+    },
+    "daily-market-watch.json": {
+      "published_sha256": "8e79197094748f72e94a0243bc56a2936358cfeef423660b7890dce1c87433e7",
+      "base_sha256": "7af833f981c23eb51ba0c848806fe6d3368873ed76119e23438c9f753f146edb"
+    },
+    "scripts/always_available_watch.py": {
+      "published_sha256": "97094cbe8cc90e72221d428e9dbce4e1e1d4889bc89dc8ebc83aa716d368ca1e",
       "base_sha256": null
     }
   }

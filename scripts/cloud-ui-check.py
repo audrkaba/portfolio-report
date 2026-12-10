@@ -45,6 +45,20 @@ with sync_playwright() as p:
  assert current.locator('#co-known-snapshot-note').count()==1
  assert page.evaluate("document.getElementById('current-overview-price').data.some(t=>t.name==='SMI (close-range)')")
  print('Main Current remains available with confirmed quantities, latest quotes and interactive charts',flush=True)
+ watch=page.locator('#daily-market-watch');assert watch.get_attribute('data-report-state')!='under-update'
+ assert 'Under update' not in watch.locator(':scope > summary').inner_text();watch.evaluate('e=>e.open=true')
+ page.wait_for_function("document.getElementById('daily-market-watch')?.dataset.ready==='true' && document.getElementById('daily-market-watch')?.dataset.latestQuotes==='ready'",timeout=120000)
+ assert watch.locator('#watch-buy .watch-side-title').count()==1 and watch.locator('#watch-sell .watch-side-title').count()==1
+ assert 'BUY' in watch.locator('#watch-status').inner_text() and 'Signal calculations use closes through' in watch.locator('#watch-dates').inner_text()
+ calendar=page.locator('#upcoming-events');assert calendar.get_attribute('data-report-state')!='under-update';calendar.evaluate('e=>e.open=true')
+ assert calendar.locator('input[data-event-filter][value="current"]').is_checked()
+ assert calendar.locator(':scope > table > tbody > tr:not([hidden])').count()>0
+ calendar.locator('input[data-event-filter][value="all"]').check()
+ events=page.evaluate("async()=>{const r=await fetch('upcoming-events.json');return (await r.json()).events.length}")
+ assert calendar.locator(':scope > table > tbody > tr:not([hidden])').count()==events
+ calendar.evaluate('e=>e.open=false');watch.evaluate('e=>e.open=false')
+ print('Main technical watch and event filters stay available without model completion',flush=True)
+
  versions=page.evaluate("async()=>{const r=await fetch('report-versions.json');return await r.json()}")
  assert versions.get('sections',{}).get('current-portfolio-overview')!='under-update'
  for item in page.locator('[data-report-state="under-update"]').all():assert item.locator('a[href^="version-1d/index.html#"]').count()==1
