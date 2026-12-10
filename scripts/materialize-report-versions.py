@@ -26,6 +26,18 @@ def scientific(text):
  for p in payloads:json.loads(p)
  return payloads
 def ensure_current(text,complete,asof):
+ # Asset profiles and their Current selector must also remain available.
+ ident='analytics-1-1';spans=Sections(text).spans
+ if ident in spans:
+  a,b=spans[ident];section=text[a:b]
+  if 'data-report-state="under-update"' in section[:section.index('>')+1]:
+   old=Sections(complete).spans;assert ident in old,'Missing last known asset profiles'
+   section=complete[slice(*old[ident])]
+   section=re.sub(r'(<details\b[^>]*?)\sdata-report-state="[^"]*"',r'\1',section,count=1)
+   section=section.replace('<details','<details data-report-state="known-profiles"',1)
+   note='<p id="profiles-known-snapshot-note">Current holdings remain available during model updates. Saved allocations and historical analytics retain their stated input dates.</p>'
+   end=section.index('</summary>')+len('</summary>');section=section[:end]+note+section[end:]
+   text=text[:a]+section+text[b:]
  spans=Sections(text).spans;ident='current-portfolio-overview'
  current=text[slice(*spans[ident])] if ident in spans else ''
  if 'id="co-holdings"' not in current:
@@ -76,7 +88,7 @@ def main(source,out,commit,target):
  if 'report-version-navigation' in spans:
   a,b=spans['report-version-navigation'];edits.append((a,b,f'<nav id="report-version-navigation"><a href="version-1d/index.html">Previous complete report ({date})</a></nav>'))
  for ident,title in PARTS.items():
-  if ident in ['current-portfolio-overview','daily-market-watch'] or ident not in spans:continue
+  if ident in ['current-portfolio-overview','daily-market-watch','analytics-1-1'] or ident not in spans:continue
   a,b=spans[ident];edits.append((a,b,f'<details id="{ident}" data-report-state="under-update"><summary>{title} - Under update</summary><p>Under update. <a href="version-1d/index.html#{ident}">Previous complete report ({date})</a></p></details>'))
  if 'portfolio-report-header' in spans:
   a,b=spans['portfolio-report-header'];edits.append((a,b,'<header id="portfolio-report-header"><h1>Baltic investment plan</h1><p>(updated '+datetime.now(ZoneInfo('Europe/Vilnius')).strftime('%Y-%m-%d %H:%M')+')</p><p>Updating to '+target+' closes. Completed research retains its stated observation dates.</p></header>'))
