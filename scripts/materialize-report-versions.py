@@ -24,6 +24,24 @@ def scientific(text):
  payloads=re.findall(r'<script\b[^>]*type=["\']application/json["\'][^>]*>(.*?)</script\s*>',text,re.I|re.S)
  for p in payloads:json.loads(p)
  return payloads
+def ensure_current(text,complete,asof):
+ spans=Sections(text).spans;ident='current-portfolio-overview'
+ current=text[slice(*spans[ident])] if ident in spans else ''
+ if 'id="co-holdings"' not in current:
+  old=Sections(complete).spans;assert ident in old,'Missing last known Current section'
+  current=complete[slice(*old[ident])]
+ assert 'id="co-holdings"' in current,'Current must contain its composition'
+ current=re.sub(r'(<details\b[^>]*?)\sdata-report-state="[^"]*"',r'\1',current,count=1)
+ current=current.replace('<details','<details data-report-state="current-known"',1)
+ current=re.sub(r'<summary>.*?</summary>','<summary>Current portfolio</summary>',current,count=1,flags=re.S)
+ if not re.search(r'\bopen(?:=|\s|>)',current[:current.index('>')+1]):current=current.replace('data-report-state="current-known"','data-report-state="current-known" open',1)
+ current=re.sub(r'<p\b[^>]*id="co-known-snapshot-note"[^>]*>.*?</p>','',current,flags=re.S)
+ note='<p id="co-known-snapshot-note">Holdings and valuation use the latest confirmed positions and available verified quotes, dated per row. Historical charts and performance: through '+asof+'. Saved model allocations retain their own dates.</p>'
+ end=current.index('</summary>')+len('</summary>');current=current[:end]+note+current[end:]
+ if ident in spans:
+  a,b=spans[ident];return text[:a]+current+text[b:]
+ raise AssertionError('Current section position is missing')
+
 def main(source,out,commit,target):
  source=Path(source).resolve();out=Path(out).resolve();assert out.parent==source and out.name=='_version_source' and not out.exists()
  ignore=shutil.ignore_patterns('.git','.github','.githooks','scripts','_site','_version_source','version-1d','__pycache__')
@@ -32,13 +50,17 @@ def main(source,out,commit,target):
  if state.get('mode')=='progressive':
   assert (source/'version-1d/snapshot.json').is_file(),'Progressive source must retain its complete snapshot'
   shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
-  print('Preserved existing progressive sections and immutable previous version',flush=True);return
+  original=(source/'index.html').read_text(encoding='utf8');complete=(source/'version-1d/index.html').read_text(encoding='utf8');asof=json.loads((source/'current-overview.json').read_text())['asof']
+  restored=ensure_current(original,complete,asof);(out/'index.html').unlink();(out/'index.html').write_text(restored,encoding='utf8')
+  state.setdefault('sections',{})['current-portfolio-overview']='current-known';(out/'report-versions.json').unlink();(out/'report-versions.json').write_text(json.dumps(state),encoding='utf8')
+  print('Preserved Current and progressive sections with immutable previous version',flush=True);return
  original=(source/'index.html').read_text(encoding='utf8');scientific(original)
  old=json.loads((source/'daily-model-provenance.json').read_text());date=old.get('share_date') or old.get('asof')
  # The saved model proof carries the actual completed share date.
  if not date:
   date=re.search(r'Baltic closes (\d{4}-\d{2}-\d{2})',original)[1]
  if target<=date:
+  current=ensure_current(original,original,json.loads((source/'current-overview.json').read_text())['asof']);(out/'index.html').unlink();(out/'index.html').write_text(current,encoding='utf8')
   if (source/'version-1d').exists():shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
   return
  previous=out/'version-1d';shutil.copytree(source,previous,ignore=ignore,copy_function=os.link)
@@ -53,15 +75,16 @@ def main(source,out,commit,target):
  if 'report-version-navigation' in spans:
   a,b=spans['report-version-navigation'];edits.append((a,b,f'<nav id="report-version-navigation"><a href="version-1d/index.html">Previous complete report ({date})</a></nav>'))
  for ident,title in PARTS.items():
-  if ident not in spans:continue
+  if ident=='current-portfolio-overview' or ident not in spans:continue
   a,b=spans[ident];edits.append((a,b,f'<details id="{ident}" data-report-state="under-update"><summary>{title} - Under update</summary><p>Under update. <a href="version-1d/index.html#{ident}">Previous complete report ({date})</a></p></details>'))
  if 'portfolio-report-header' in spans:
   a,b=spans['portfolio-report-header'];edits.append((a,b,'<header id="portfolio-report-header"><h1>Baltic investment plan</h1><p>(updated '+datetime.now(ZoneInfo('Europe/Vilnius')).strftime('%Y-%m-%d %H:%M')+')</p><p>Updating to '+target+' closes. Completed research retains its stated observation dates.</p></header>'))
  for a,b,new in sorted(edits,reverse=True):original=original[:a]+new+original[b:]
  original=re.sub(r'<script\b[^>]*id="daily-market-watch-data"[^>]*>.*?</script>','',original,flags=re.S)
+ original=ensure_current(original,ptext,json.loads((source/'current-overview.json').read_text())['asof'])
  scientific(original)
  (out/'index.html').unlink();(out/'index.html').write_text(original,encoding='utf8')
- state=dict(version=1,mode='progressive',target_date=target,previous_complete=snapshot,sections={k:'under-update' for k in PARTS})
+ state=dict(version=1,mode='progressive',target_date=target,previous_complete=snapshot,sections={k:('current-known' if k=='current-portfolio-overview' else 'under-update') for k in PARTS})
  statefile=out/'report-versions.json'
  if statefile.exists():statefile.unlink()
  statefile.write_text(json.dumps(state),encoding='utf8')

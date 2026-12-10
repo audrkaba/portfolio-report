@@ -348,7 +348,7 @@ root.addEventListener('click',event=>{
  const best=event.target.closest('[data-composition-id]');if(best){showSavedComposition(best.dataset.compositionId);return;}
  if(event.target.closest('[data-close-composition]')){$('co-saved-composition').hidden=true;root.querySelector('[data-composition-id]')?.focus();return;}
  const fixed=event.target.closest('a.co-fixed-income-link');if(fixed){const target=document.getElementById(fixed.hash.slice(1));if(target){event.preventDefault();for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;target.scrollIntoView({block:'start'});}return;}
- const link=event.target.closest('a.co-asset-link');if(!link)return;const target=document.getElementById(link.hash.slice(1));if(!target)return;event.preventDefault();
+ const link=event.target.closest('a.co-asset-link');if(!link)return;const target=document.getElementById(link.hash.slice(1));if(!target){if(document.getElementById('analytics-1-1')?.dataset.reportState==='under-update'){event.preventDefault();location.href='version-1d/index.html'+link.hash;}return;}event.preventDefault();
  for(const [name,value] of [['portfolio-scope','CURRENT'],['profile-update-mode','ALL'],['profile-instrument-type','ALL']]){const r=document.querySelector('input[name="'+name+'"][value="'+value+'"]');if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}));}}
  document.querySelectorAll('#analytics-1-1 .profile-filters input[type=checkbox]').forEach(c=>c.checked=true);
  const selected=document.querySelector('input[name="portfolio-scope"][value="CURRENT"]');if(selected)selected.dispatchEvent(new Event('change',{bubbles:true}));

@@ -24,7 +24,29 @@ with sync_playwright() as p:
  page.goto(base,wait_until='domcontentloaded',timeout=120000)
  print('Main progressive report loaded',flush=True)
  assert page.locator('#research-results').count()==1
- assert page.locator('[data-report-state="under-update"]').count()>=10
+ current=page.locator('#current-portfolio-overview')
+ assert current.get_attribute('data-report-state')!='under-update'
+ assert current.locator('#co-holdings').count()==1
+ assert 'Under update' not in current.locator('summary').first.inner_text()
+ current.evaluate('e=>e.open=true')
+ page.wait_for_function("document.querySelector('#current-portfolio-overview')?.dataset.ready==='true'",timeout=120000)
+ basis=page.evaluate("async()=>{const r=await fetch('current-cost-basis.json');const d=await r.json();return d.positions}")
+ quotes=page.evaluate("async()=>{const r=await fetch('watch-latest-quotes.json');const d=await r.json();return d.prices}")
+ composition=page.evaluate("async()=>{const r=await fetch('current-cost-basis.json');return (await r.json()).composition}")
+ rows=page.locator('#co-holdings tbody tr').evaluate_all("rows=>Object.fromEntries(rows.filter(r=>r.querySelector('.co-asset-link')).map(r=>[r.querySelector('.co-asset-link').textContent.split(' ')[0],{units:Number(r.cells[1].textContent),price:Number(r.cells[2].textContent),date:r.querySelector('time')?.dateTime}]))")
+ for asset,position in basis.items():
+  if not position['units']>0:continue
+  assert asset in rows and abs(rows[asset]['units']-position['units'])<1e-8,(asset,rows.get(asset))
+  mark=next(r for r in composition if r['asset']==asset);quote=quotes.get(asset)
+  if quote and quote.get('price_EUR',0)>0 and quote['date']>=mark['date']:mark=dict(price_EUR=quote['price_EUR'],date=quote['date'])
+  assert abs(rows[asset]['price']-mark['price_EUR'])<0.00006 and rows[asset]['date']==mark['date'],(asset,rows[asset],mark)
+ # Model completion is not a prerequisite for the actual holdings panel.
+ assert len(rows)>0
+ assert current.locator('#co-known-snapshot-note').count()==1
+ assert page.evaluate("document.getElementById('current-overview-price').data.some(t=>t.name==='SMI (close-range)')")
+ print('Main Current remains available with confirmed quantities, latest quotes and interactive charts',flush=True)
+ versions=page.evaluate("async()=>{const r=await fetch('report-versions.json');return await r.json()}")
+ assert versions.get('sections',{}).get('current-portfolio-overview')!='under-update'
  for item in page.locator('[data-report-state="under-update"]').all():assert item.locator('a[href^="version-1d/index.html#"]').count()==1
  assert page.locator('#report-version-navigation a').count()>0
  page.goto(base+'version-1d/index.html',wait_until='domcontentloaded',timeout=120000)
@@ -52,4 +74,4 @@ with sync_playwright() as p:
    print(page.evaluate("()=>({width:innerWidth,body:document.documentElement.scrollWidth,overflow:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+3).slice(0,15).map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),width:e.getBoundingClientRect().width,right:e.getBoundingClientRect().right}))})"),flush=True);raise
  assert not errors,errors
  browser.close()
-print(json.dumps(dict(passed=True,two_versions=True,main_target='2026-12-09',previous='2026-12-08',Current_FULL=True,All_policy_rows=True,SMI_inline_and_current=True,page_errors=errors)),flush=True);server.shutdown()
+print(json.dumps(dict(passed=True,two_versions=True,main_target=versions['target_date'],previous=versions['previous_complete']['date'],Current_FULL=True,All_policy_rows=True,SMI_inline_and_current=True,page_errors=errors)),flush=True);server.shutdown()
