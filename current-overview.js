@@ -2,6 +2,14 @@
 'use strict';
 const root=document.getElementById('current-portfolio-overview');if(!root||root.dataset.reportState==='under-update')return;
 const $=id=>document.getElementById(id);
+// Keep chart controls beside the full-height indicator stack, never below an
+// overflowing plot. Older progressive templates receive the same arrangement.
+const sidebar=root.querySelector('.co-portfolio-picker');
+const chartControls=root.querySelector(':scope > .co-controls');
+if(sidebar&&chartControls)sidebar.prepend(chartControls);
+root.querySelector('#co-comparison-method')?.remove();
+root.querySelector('#co-selected-lines')?.remove();
+
 let data,loaded,rendering=false,pending=false,performanceWindow="FULL",performanceWindows,modelManifest;
 const regimeColors=['#e5eaef','#86b8d3','#e6bd77','#b8a0d3','#dd8f8d'];
 const regimeNames=['Unclassified','R1: Baltic calm; world calm','R2: Baltic stress; world calm','R3: Baltic calm; world stress','R4: Baltic stress; world stress'];
@@ -248,7 +256,7 @@ async function render(){
    traces.push(line(p.label.replace('; later sales allowed',''),dates,values,style.color,{showlegend:true,meta:{portfolio_id:p.id},line:{color:style.color,width:1.7,dash:style.dash}}));
    selectedLegend.push({label:p.label,...style});
   }
-  $('co-selected-lines-list').innerHTML=selectedLegend.map(p=>'<div class="co-selected-line"><span style="border-color:'+p.color+';border-top-style:'+(p.dash==='solid'?'solid':p.dash==='dash'?'dashed':'dotted')+'"></span><span>'+esc(p.label)+'</span></div>').join('');
+  if($('co-selected-lines-list'))$('co-selected-lines-list').innerHTML=selectedLegend.map(p=>'<div class="co-selected-line"><span style="border-color:'+p.color+';border-top-style:'+(p.dash==='solid'?'solid':p.dash==='dash'?'dashed':'dotted')+'"></span><span>'+esc(p.label)+'</span></div>').join('');
   traces.push(line('Stoch RSI %K',dates,data.stoch_rsi.K,'#096e94',{yaxis:'y2',showlegend:false}),line('Stoch RSI %D',dates,data.stoch_rsi.D,'#c47b29',{yaxis:'y2',showlegend:false}));
   const smi=portfolioSMI(graphValue);
   traces.push(line('SMI (close-range)',dates,smi.value,'#087c92',{yaxis:'y4',showlegend:false}),line('SMI EMA(10)',dates,smi.signal,'#c56e00',{yaxis:'y4',showlegend:false,line:{color:'#c56e00',width:1.6,dash:'dash'}}));
@@ -266,6 +274,7 @@ async function render(){
   main.annotations.push({xref:'paper',yref:'paper',x:0,y:.31,text:'SMI (10,3,3,10) - close-range approximation',showarrow:false,xanchor:'left',font:{size:11}});
   main.shapes=[20,80].map(y=>({type:'line',xref:'paper',yref:'y2',x0:0,x1:1,y0:y,y1:y,line:{color:'#b1bfca',dash:'dot',width:1}}));
   main.shapes.push(...[-40,40].map(y=>({type:'line',xref:'paper',yref:'y4',x0:0,x1:1,y0:y,y1:y,line:{color:'#b1bfca',dash:'dot',width:1}})));
+  $('current-overview-price').style.height=main.height+'px';
   await Plotly.react('current-overview-price',traces,main,cfg);
   const valuePlot=$('current-overview-price');if(!valuePlot._coCurrentPinned){valuePlot._coCurrentPinned=true;valuePlot.on('plotly_legendclick',e=>e.data[e.curveNumber].name==='Current'?false:undefined);}bindValueAutoscale(valuePlot);await fitVisibleValueAxis(valuePlot);
   $('co-context').textContent=(data.total_holdings_value_EUR!=null?`Total holdings ${eur(data.total_holdings_value_EUR)} · ${data.total_holdings_count} positions (bonds at indicative bid; savings notes at nominal; cash ${eur(data.reported_cash_EUR)}). `:'')+(account?'Chart: total-value illustration with constant latest fixed-income marks and reported cash; not historical bond quotes. ':'Chart: shares/fund price history only. ')+`Archived performance covers ${Object.keys(data.holdings).length} shares/fund positions (${eur(data.current_value_EUR)}). The correlation matrix separately uses ${Object.keys(data.current_correlation_snapshot?.holdings||data.holdings).length} confirmed current shares/funds and its displayed observation dates. Drag or zoom the common time axis to move all four panels together. Chart rebasing follows History: ${period.first}–${period.last}. Performance sample uses the separate Full / In-sample / Out-of-sample buttons below. S&P500 last close ${data.benchmark_last.SP500_EUR}; Baltic index last close ${data.benchmark_last[baltic]}. Berkshire Hathaway B (individual share, EUR) last close ${data.benchmark_last.BERKSHIRE_EUR||'unavailable'}.`;

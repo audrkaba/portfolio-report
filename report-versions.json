@@ -11,7 +11,7 @@
     "scope": "Last complete published report; dependencies and dated scientific payloads frozen together"
   },
   "sections": {
-    "current-portfolio-overview": "ready",
+    "current-portfolio-overview": "current-known",
     "analytics-1-1": "ready",
     "long-history-summary-2": "under-update",
     "long-history-summary-3": "under-update",
@@ -26,11 +26,11 @@
   "base_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
   "reviewed_files": {
     "current-overview.js": {
-      "published_sha256": "8357ac14f8153be4bdc659d51d8031fa841fe21200fcb8ef5e05ee7283a014e2",
+      "published_sha256": "77f484eb64d0bd841bfe1aabc7b4819ec834b4a0cefc07f0a18d2e9caec8cfd3",
       "base_sha256": "77bdcb1efae16ccb6e1d4ef6702305d8a9f3ecd37b7d11cbb54673adc3553ff0"
     },
     "index.html": {
-      "published_sha256": "69aaf58b8c0c4aebe94ed865446d3c5b4064381b0ea642e997ef52b3b28c41ee",
+      "published_sha256": "8b8e83bd52fc7e34b65ab4777d168e9adc6fac32ab2a5b78cff3dfb249c6308a",
       "base_sha256": "e0bca4a182dfdc3f1a41fd4a18b6ec66e4e9a67fa8490f5569c7d9b4cedceee9"
     },
     "profile-selection-summary.css": {
@@ -42,7 +42,7 @@
       "base_sha256": "adc9e544fa3596573c043f17a3de37e651377375efe327af2d4cde51820cf425"
     },
     "watch-latest-quotes.json": {
-      "published_sha256": "e6b1e4dad03cd6e965bd07756ad33b49890dff2e00283a54d5007b0e0e012766",
+      "published_sha256": "dc5158b979b59e85d6430f5d64c7a1ef9b4b5be10004813afdbb144224dea2a8",
       "base_sha256": "f262a22c87421c5445f5b5850d6f4d8d2a27181ee6ace0e41a646dde01c3f175"
     },
     "report-numeric-signs.css": {
@@ -234,7 +234,7 @@
       "base_sha256": "e260841ec0afd79d210db1068334d99d6fa72a0221e440e3e12ae742c1c8f9da"
     },
     "execution-validation.json": {
-      "published_sha256": "c0c4f21eef24bf67d09d58fd61ee3cd8787e6bcbb1081ad5ad3a7b359553fdac",
+      "published_sha256": "b815c6d82e4cfcb352dddff52d0c5d25d1032176440bcb8ba9cf93a4f44941c5",
       "base_sha256": "74c107d91e66f58fa81667e6a241874874f90edb8417bbb19e329ca676c5bb32"
     },
     "extended-reference.html": {
@@ -2344,6 +2344,10 @@
     "scripts/check-execution-contract.py": {
       "published_sha256": "2f1a744d5e23b9f6f15679a77d9fede4cace066fa3c80de78a426107fe81577c",
       "base_sha256": "43af21010c41127350c80d9e77dacac655dc05e1594a6665d6aaf4402699a610"
+    },
+    "current-overview.css": {
+      "published_sha256": "8dce06be1974bfcd756c963661556bf590b94b73ff93af055a0880185fcfb62a",
+      "base_sha256": "c06ec03c6c8cafcb74a94416ff8053d1a11ba54c8dca9f524df004f15a1dfe44"
     }
   },
   "model_input_hash": "ac93319c64dd24a78882c10ce9985d9e799cb335667b7619da4e06ce7f51d419"

@@ -65,3 +65,6 @@ html body #current-portfolio-overview #co-saved-composition .co-saved-compositio
 #co-saved-composition table.co-saved-composition-table tfoot tr{display:table-row!important}
 #co-saved-composition table.co-saved-composition-table tfoot td{display:table-cell!important;visibility:visible!important;border-top:1px solid #cbd5e1;background:#f8fafc}
 #co-saved-composition table.co-saved-composition-table .co-model-budget-total td{font-weight:600;background:#edf3f7}
+
+/* Main chart controls share the right column; reserve the full plot height. */
+.co-main-grid .co-price{height:880px}.co-portfolio-picker .co-controls{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:0 0 12px;border-bottom:1px solid #d4dfe5;margin-bottom:12px}.co-portfolio-picker .co-controls label{display:flex;align-items:flex-start;flex-wrap:wrap;width:100%;font-size:.85rem}.co-portfolio-picker .co-controls select{width:100%;box-sizing:border-box}.co-portfolio-picker .co-controls input[type=checkbox]{flex:0 0 auto}@media(max-width:500px){.co-main-grid .co-price{height:800px}}
