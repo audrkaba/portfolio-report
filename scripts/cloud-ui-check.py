@@ -9,7 +9,7 @@ else:
  if not (root/'portfolio-report').exists():(root/'portfolio-report').symlink_to(Path('_site').resolve(),target_is_directory=True)
 class Quiet(SimpleHTTPRequestHandler):
  def log_message(self,*args):pass
-server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)));threading.Thread(target=server.serve_forever,daemon=True).start();base=f'http://127.0.0.1:{server.server_port}/portfolio-report/';errors=[]
+server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)));threading.Thread(target=server.serve_forever,daemon=True).start();base=os.environ.get('REPORT_UI_BASE',f'http://127.0.0.1:{server.server_port}/portfolio-report/');errors=[]
 with sync_playwright() as p:
  browser=p.chromium.launch(executable_path=os.environ.get('REPORT_BROWSER','/usr/bin/google-chrome'),headless=True,args=['--no-sandbox','--disable-gpu'])
  page=browser.new_page(viewport=dict(width=1440,height=1000));page.on('pageerror',lambda e:errors.append(e.stack))
@@ -18,7 +18,7 @@ with sync_playwright() as p:
   if url.hostname=='127.0.0.1' and request.request.resource_type!='document':
    path=(root/'portfolio-report'/unquote(url.path).removeprefix('/portfolio-report/')).resolve()
    if path.is_file() and path.is_relative_to((root/'portfolio-report').resolve()):return request.fulfill(path=str(path),content_type=mimetypes.guess_type(str(path))[0] or 'application/octet-stream')
-  if url.hostname in ['127.0.0.1','raw.githubusercontent.com']:return request.continue_()
+  if url.hostname in ['127.0.0.1','raw.githubusercontent.com','audrkaba.github.io']:return request.continue_()
   return request.abort()
  page.route('**/*',route)
  page.goto(base,wait_until='domcontentloaded',timeout=120000)

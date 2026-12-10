@@ -60,3 +60,8 @@ html body #current-portfolio-overview #co-composition table.co-composition-table
 #co-saved-composition .co-composition-distance{margin:.65rem 0;font-variant-numeric:tabular-nums}
 
 html body #current-portfolio-overview #co-saved-composition .co-saved-composition-scroll{max-width:100%!important;min-width:0!important;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain}
+
+#co-saved-composition table.co-saved-composition-table tfoot{display:table-footer-group!important}
+#co-saved-composition table.co-saved-composition-table tfoot tr{display:table-row!important}
+#co-saved-composition table.co-saved-composition-table tfoot td{display:table-cell!important;visibility:visible!important;border-top:1px solid #cbd5e1;background:#f8fafc}
+#co-saved-composition table.co-saved-composition-table .co-model-budget-total td{font-weight:600;background:#edf3f7}

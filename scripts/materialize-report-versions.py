@@ -28,12 +28,19 @@ def main(source,out,commit,target):
  source=Path(source).resolve();out=Path(out).resolve();assert out.parent==source and out.name=='_version_source' and not out.exists()
  ignore=shutil.ignore_patterns('.git','.github','.githooks','scripts','_site','_version_source','version-1d','__pycache__')
  shutil.copytree(source,out,ignore=ignore,copy_function=os.link)
+ statefile=source/'report-versions.json';state=json.loads(statefile.read_text()) if statefile.exists() else {}
+ if state.get('mode')=='progressive':
+  assert (source/'version-1d/snapshot.json').is_file(),'Progressive source must retain its complete snapshot'
+  shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
+  print('Preserved existing progressive sections and immutable previous version',flush=True);return
  original=(source/'index.html').read_text(encoding='utf8');scientific(original)
  old=json.loads((source/'daily-model-provenance.json').read_text());date=old.get('share_date') or old.get('asof')
  # The saved model proof carries the actual completed share date.
  if not date:
   date=re.search(r'Baltic closes (\d{4}-\d{2}-\d{2})',original)[1]
- if target<=date:return
+ if target<=date:
+  if (source/'version-1d').exists():shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
+  return
  previous=out/'version-1d';shutil.copytree(source,previous,ignore=ignore,copy_function=os.link)
  ptext=original;s=Sections(ptext).spans
  if 'report-version-navigation' in s:
