@@ -10,6 +10,14 @@ if(sidebar&&chartControls)sidebar.prepend(chartControls);
 root.querySelector('#co-comparison-method')?.remove();
 root.querySelector('#co-selected-lines')?.remove();
 root.querySelector('#co-baltic')?.closest('label')?.remove();
+if(sidebar){
+ let footer=sidebar.querySelector('.co-sidebar-footer');
+ if(!footer){footer=document.createElement('div');footer.className='co-sidebar-footer';sidebar.append(footer)}
+ const bands=root.querySelector('#co-bands')?.closest('label');
+ const download=root.querySelector('a[download][href="current-overview.json"]');
+ if(bands)footer.append(bands);if(download)footer.append(download);
+}
+
 
 let data,loaded,rendering=false,pending=false,performanceWindow="FULL",performanceWindows,modelManifest;
 const regimeColors=['#e5eaef','#86b8d3','#e6bd77','#b8a0d3','#dd8f8d'];

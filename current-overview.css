@@ -73,3 +73,9 @@ html body #current-portfolio-overview #co-saved-composition .co-saved-compositio
 .co-portfolio-picker .co-controls select{height:auto;min-height:2rem;width:100%;max-width:100%;padding:5px;font:inherit;font-size:.9rem}
 .co-portfolio-picker .co-controls{align-items:flex-start}
 .co-portfolio-picker .co-controls label{max-width:100%;min-width:0}
+
+/* Secondary controls sit at the bottom of the right-hand column. */
+.co-main-grid>.co-portfolio-picker{display:flex;flex-direction:column;align-self:stretch;min-height:0}
+.co-portfolio-picker .co-sidebar-footer{margin-top:auto;padding-top:16px;display:flex;flex-direction:column;gap:10px;font-size:.85rem}
+.co-sidebar-footer label{display:flex;align-items:flex-start;gap:6px}
+.co-sidebar-footer input{flex:0 0 auto}
