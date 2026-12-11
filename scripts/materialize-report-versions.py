@@ -1,3 +1,4 @@
+from profile_intro_policy import clean as clean_profile_intro
 """CI-only version assembly. Never parse/reserialise financial JSON payloads."""
 from pathlib import Path
 from html.parser import HTMLParser
@@ -36,8 +37,6 @@ def ensure_current(text,complete,asof):
    section=complete[slice(*old[ident])]
    section=re.sub(r'(<details\b[^>]*?)\sdata-report-state="[^"]*"',r'\1',section,count=1)
    section=section.replace('<details','<details data-report-state="known-profiles"',1)
-   note='<p id="profiles-known-snapshot-note">Current holdings remain available during model updates. Saved allocations and historical analytics retain their stated input dates.</p>'
-   end=section.index('</summary>')+len('</summary>');section=section[:end]+note+section[end:]
    text=text[:a]+section+text[b:]
  spans=Sections(text).spans;ident='current-portfolio-overview'
  current=text[slice(*spans[ident])] if ident in spans else ''
@@ -53,7 +52,7 @@ def ensure_current(text,complete,asof):
  note='<p id="co-known-snapshot-note">Holdings and valuation use the latest confirmed positions and available verified quotes, dated per row. Historical charts and performance: through '+asof+'. Saved model allocations retain their own dates.</p>'
  end=current.index('</summary>')+len('</summary>');current=current[:end]+note+current[end:]
  if ident in spans:
-  a,b=spans[ident];return text[:a]+current+text[b:]
+  a,b=spans[ident];return clean_profile_intro(text[:a]+current+text[b:])
  raise AssertionError('Current section position is missing')
 
 def main(source,out,commit,target):
