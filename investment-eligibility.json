@@ -1,0 +1,3970 @@
+{
+  "version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+  "active": true,
+  "activation_reason": "User confirmed combined total wealth and no extra purchases of already held reference-only assets on2026-12-11",
+  "knowledge_checked_UTC": "2026-12-11T09:43:49.095325+00:00",
+  "volume_asof": "2026-12-10",
+  "lookback_calendar_months": 3,
+  "lookback_interval": "(2026-09-10,2026-12-10]",
+  "minimum_position_fraction": 0.001,
+  "minimum_position_basis": "total_portfolio_wealth",
+  "excluded_existing_position_mode": "no_new_buys",
+  "minimum_applies_at_every_decision_node": true,
+  "US_strict_nonzero_trade_gt_EUR1_retained": true,
+  "old_eligibility_constraints_retained": true,
+  "funds_exempt_from_exchange_share_volume_filter": true,
+  "assets": [
+    {
+      "asset": "AIR",
+      "name": "Airobot Technologies",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AIR/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-24",
+        "2026-10-09",
+        "2026-10-26",
+        "2026-11-11",
+        "2026-11-25",
+        "2026-12-04"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "AKO1L",
+      "name": "Akola Group",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 150.0
+    },
+    {
+      "asset": "AMG1L",
+      "name": "Amber Grid",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-28",
+        "2026-10-20",
+        "2026-10-22",
+        "2026-11-06",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "APG1L",
+      "name": "Apranga",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 200.0
+    },
+    {
+      "asset": "ARC1T",
+      "name": "Arco Vara",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "AUG1L",
+      "name": "AUGA group",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AUG1L/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "BAL1R",
+      "name": "Amber Latvijas balzams",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BAL1R/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "BERCM",
+      "name": "Bercman Technologies",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BERCM/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-10-16",
+        "2026-10-26",
+        "2026-10-29",
+        "2026-11-04",
+        "2026-11-05"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "CPA1T",
+      "name": "Coop Pank",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "CTS1L",
+      "name": "City Service",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "DGR1R",
+      "name": "DelfinGroup",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/DGR1R/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "EFT1T",
+      "name": "EfTEN Real Estate Fund",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "EGG",
+      "name": "Agrova Baltics",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-16"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "EJTC",
+      "name": "Estonian Japan Trading Company",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "ELEVR",
+      "name": "Eleving Group",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "EWA1L",
+      "name": "East West Agro",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-14",
+        "2026-09-18",
+        "2026-09-30",
+        "2026-10-21",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-12-01",
+        "2026-12-10"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "FRGTE",
+      "name": "Frigate",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "GRB2G",
+      "name": "Grab2Go",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/GRB2G/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-22",
+        "2026-09-24",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-15",
+        "2026-10-19",
+        "2026-10-23",
+        "2026-11-03"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "GRG1L",
+      "name": "Grigeo Group",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-11-06"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 543.0
+    },
+    {
+      "asset": "HAE1T",
+      "name": "Harju Elekter Group",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 100.0
+    },
+    {
+      "asset": "HPR1T",
+      "name": "Hepsor",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "IDX1R",
+      "name": "INDEXO",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-10-12",
+        "2026-10-13"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "IGN1L",
+      "name": "Ignitis grup<U+0117>",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "IGR1R",
+      "name": "LAU Infra Grupa",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-12-07"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "INC1L",
+      "name": "INVL Technology",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-18",
+        "2026-10-27",
+        "2026-11-05",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-30",
+        "2026-12-07"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "INF1T",
+      "name": "Infortar",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "INL1L",
+      "name": "INVL Baltic Farmland",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-15",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-10-02",
+        "2026-10-06",
+        "2026-10-09",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "INR1L",
+      "name": "INVL Baltic Real Estate",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-15",
+        "2026-10-19",
+        "2026-11-18"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "IVL1L",
+      "name": "Invalda INVL",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-22",
+        "2026-09-29",
+        "2026-10-22"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "KALVE",
+      "name": "Kalve Coffee",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-25"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "KNE1L",
+      "name": "KN Energies",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 1000.0
+    },
+    {
+      "asset": "KNR1L",
+      "name": "Kauno energija",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-15",
+        "2026-09-18",
+        "2026-09-22",
+        "2026-09-24",
+        "2026-10-01",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-15",
+        "2026-10-27",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-03",
+        "2026-11-06",
+        "2026-11-11",
+        "2026-11-16",
+        "2026-11-18",
+        "2026-11-25"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "LGD1L",
+      "name": "LITGRID",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-18",
+        "2026-10-20"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "LHV1T",
+      "name": "LHV Group",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "LINDA",
+      "name": "Linda Nektar",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-29",
+        "2026-10-01",
+        "2026-10-06",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "LVN1T",
+      "name": "Liven",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "MAGIC",
+      "name": "TextMagic",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "MDARA",
+      "name": "MADARA Cosmetics",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-11-23"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "MODE",
+      "name": "Modera",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-10-23",
+        "2026-10-30",
+        "2026-11-11",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-26",
+        "2026-12-04"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "MOLNR",
+      "name": "J. Molner",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-22",
+        "2026-09-24",
+        "2026-10-05",
+        "2026-10-07",
+        "2026-10-09",
+        "2026-10-14",
+        "2026-10-20",
+        "2026-10-26",
+        "2026-10-28",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-30",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "MRK1T",
+      "name": "Merko Ehitus",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 36.0
+    },
+    {
+      "asset": "NCN1T",
+      "name": "Nordecon",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "NEOFI",
+      "name": "NEO Finance",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-28",
+        "2026-10-30",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-17",
+        "2026-11-20",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "NTU1L",
+      "name": "Novaturas",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-12-07"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "PKG1T",
+      "name": "Pro Kapital Grupp",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "PRF1T",
+      "name": "PRFoods",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRF1T/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "PRIMO",
+      "name": "Primostar Group",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRIMO/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-25",
+        "2026-09-29",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-19",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-10",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-02"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "PZV1L",
+      "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "RKB1R",
+      "name": "R<U+012B>gas ku<U+0123>u b<U+016B>v<U+0113>tava",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/RKB1R/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-16",
+        "2026-10-12",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-11-04",
+        "2026-11-20",
+        "2026-11-26",
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-08"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "ROE1L",
+      "name": "Artea Bankas",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 700.0
+    },
+    {
+      "asset": "RSU1L",
+      "name": "Roki<U+0161>kio s<U+016B>ris",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-18",
+        "2026-09-28",
+        "2026-10-15",
+        "2026-11-25",
+        "2026-12-03",
+        "2026-12-07"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 150.0
+    },
+    {
+      "asset": "SAF1R",
+      "name": "SAF Tehnika",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 100.0
+    },
+    {
+      "asset": "SAUNA",
+      "name": "Saunum Group",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SAUNA/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-10-08",
+        "2026-10-19",
+        "2026-11-30",
+        "2026-12-08"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SCM1R",
+      "name": "Siguldas ciltslietu un m<U+0101>ksl<U+012B>g<U+0101>s aps<U+0113>klo<U+0161>anas stacija",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-22",
+        "2026-09-24",
+        "2026-10-06",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-16",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-23",
+        "2026-11-26",
+        "2026-12-01",
+        "2026-12-08"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SFG1T",
+      "name": "Silvano Fashion Group",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SFG1T/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SKN1T",
+      "name": "Nordic Fibreboard",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-19",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-11-26",
+        "2026-12-01",
+        "2026-12-09"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "TAL1T",
+      "name": "Tallink Grupp",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 1000.0
+    },
+    {
+      "asset": "TEL1L",
+      "name": "Telia Lietuva",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "TKM1T",
+      "name": "TKM Grupp",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 288.0
+    },
+    {
+      "asset": "TPD1T",
+      "name": "Trigon Property Development",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-18",
+        "2026-09-25",
+        "2026-10-01",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-20",
+        "2026-10-22",
+        "2026-11-13",
+        "2026-12-07"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "TSM1T",
+      "name": "Tallinna Sadam",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 330.0
+    },
+    {
+      "asset": "TVE1T",
+      "name": "Tallinna Vesi",
+      "type": "Share",
+      "market": "TLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 65,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "UTR1L",
+      "name": "Utenos trikota<U+017E>as",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": true,
+        "notes": [
+          {
+            "title": "Observation status is applied to the security. Click here for more information.",
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/UTR1L/2026-12-11/SL"
+          }
+        ],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-11",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-18",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-26",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-12-02",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "VBL1L",
+      "name": "Vilniaus baldai",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-16",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-25",
+        "2026-10-15",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-23",
+        "2026-11-05",
+        "2026-11-12",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "VIRSI",
+      "name": "VIR<U+0160>I-A",
+      "type": "Share",
+      "market": "RIG",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-18"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "VLP1L",
+      "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 140.0
+    },
+    {
+      "asset": "ZMP1L",
+      "name": "<U+017D>emaitijos pienas",
+      "type": "Share",
+      "market": "VLN",
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
+      "status_evidence": {
+        "listed": true,
+        "risk_flag": false,
+        "notes": [],
+        "source": "https://nasdaqbaltic.com/statistics/en/shares"
+      },
+      "zero_volume_session_dates": [
+        "2026-09-23",
+        "2026-09-28",
+        "2026-11-13",
+        "2026-11-25"
+      ],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [
+        "2026-11-02"
+      ],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0013876927",
+      "name": "Swedbank Robur Access Edge Japan C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0013876950",
+      "name": "Swedbank Robur Access Edge Em Mkt C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0013876968",
+      "name": "Swedbank Robur Access Asien C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0014261756",
+      "name": "Swedbank Robur Global High Dividend C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 2.6129
+    },
+    {
+      "asset": "SE0014261764",
+      "name": "Swedbank Robur Technology C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 15.4759
+    },
+    {
+      "asset": "SE0014261871",
+      "name": "Swedbank Robur Healthcare C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0014261889",
+      "name": "Swedbank Robur Global Impact C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0014261897",
+      "name": "Swedbank Robur Fastighet C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0014263273",
+      "name": "Swedbank Savings Fund 30 N",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0014263281",
+      "name": "Swedbank Savings Fund 100 N",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0014263299",
+      "name": "Swedbank Savings Fund 60 N",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0015192315",
+      "name": "Swedbank Robur Access Edge Sweden C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0015192323",
+      "name": "Swedbank Robur Access Edge USA C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0015192331",
+      "name": "Swedbank Robur Access Edge Europe C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0015192349",
+      "name": "Swedbank Robur Access Edge Global C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0015948609",
+      "name": "Swedbank Robur Corp Bond Europe HY C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0015948617",
+      "name": "Swedbank Robur Corp Bond Europe C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0017072416",
+      "name": "Swedbank Robur Corp Bond Nordic C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0019354200",
+      "name": "Swedbank Robur Emerging Europe C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0025667199",
+      "name": "Swedbank Robur Corp Bond Nordic HY C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0025667215",
+      "name": "Swedbank Robur Security and Defence C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0026821472",
+      "name": "Swedbank Robur Small Cap Europe C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0027397514",
+      "name": "Swedbank Robur New Energy C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "SE0029504588",
+      "name": "Swedbank Robur Food and Water C",
+      "type": "Fund",
+      "market": "FUND",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Exact-class fund registry; exchange share-volume filter not applicable"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 0,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_AAPL",
+      "name": "Apple Inc.",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "AAPL",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_ABBV",
+      "name": "AbbVie Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "ABBV",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_AMAT",
+      "name": "Applied Materials, Inc.",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "AMAT",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_AMD",
+      "name": "ADVANCED MICRO DEVICES INC",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "AMD",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_AMT",
+      "name": "AMERICAN TOWER CORP /MA/",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "AMT",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_AMZN",
+      "name": "AMAZON COM INC",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "AMZN",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_APP",
+      "name": "AppLovin Corporation",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "APP",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_AVGO",
+      "name": "Broadcom Inc.",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "AVGO",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_AXP",
+      "name": "American Express Company",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "AXP",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_BAC",
+      "name": "Bank of America Corporation",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "BAC",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_BRK_B",
+      "name": "BERKSHIRE HATHAWAY INC",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "BRK.B",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.018993
+    },
+    {
+      "asset": "US_CAT",
+      "name": "CATERPILLAR INC",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "CAT",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_CB",
+      "name": "Chubb Limited",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "CB",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_CEG",
+      "name": "Constellation Energy Corp",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "CEG",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_CNI",
+      "name": "Canadian National Railway Company",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "CNI",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_COP",
+      "name": "CONOCOPHILLIPS",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "COP",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_COST",
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "COST",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_CVS",
+      "name": "CVS Health Corporation",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "CVS",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_CVX",
+      "name": "CHEVRON CORP",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "CVX",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_DE",
+      "name": "Deere & Company",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "DE",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_DIS",
+      "name": "Walt Disney Co",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "DIS",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_DUK",
+      "name": "Duke Energy CORP",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "DUK",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_ECL",
+      "name": "Ecolab Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "ECL",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_EQIX",
+      "name": "EQUINIX INC",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "EQIX",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_FCX",
+      "name": "FREEPORT-MCMORAN INC",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "FCX",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_FDX",
+      "name": "FedEx Corporation",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "FDX",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_GE",
+      "name": "GENERAL ELECTRIC CO",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "GE",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_GEV",
+      "name": "GE Vernova Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "GEV",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_GOOGL",
+      "name": "Alphabet Inc.",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "GOOGL",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.186551
+    },
+    {
+      "asset": "US_HD",
+      "name": "HOME DEPOT, INC.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "HD",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_HUM",
+      "name": "Humana Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "HUM",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_JCI",
+      "name": "Johnson Controls International plc",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "JCI",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_JNJ",
+      "name": "JOHNSON & JOHNSON",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "JNJ",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "JPM",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_KHC",
+      "name": "The Kraft Heinz Company",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "KHC",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_KO",
+      "name": "COCA COLA CO",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "KO",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_KOF",
+      "name": "Coca-Cola FEMSA, S.A.B. de C.V.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "KOF",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_LIN",
+      "name": "LINDE PLC",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "LIN",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_LLY",
+      "name": "ELI LILLY & Co",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "LLY",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_LRCX",
+      "name": "Lam Research Corporation",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "LRCX",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_MA",
+      "name": "Mastercard Inc",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "MA",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_MCD",
+      "name": "MCDONALDS CORP",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "MCD",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_MCO",
+      "name": "Moody's Corporation",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "MCO",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_META",
+      "name": "Meta Platforms, Inc.",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "META",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_MPC",
+      "name": "Marathon Petroleum Corp",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "MPC",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_MRK",
+      "name": "Merck & Co., Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "MRK",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_MSFT",
+      "name": "MICROSOFT CORP",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "MSFT",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_MU",
+      "name": "MICRON TECHNOLOGY INC",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "MU",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_NEE",
+      "name": "NEXTERA ENERGY INC",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "NEE",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_NEM",
+      "name": "NEWMONT Corp /DE/",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "NEM",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_NFLX",
+      "name": "NETFLIX INC",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "NFLX",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_NVDA",
+      "name": "NVIDIA CORP",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "NVDA",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 3.670128
+    },
+    {
+      "asset": "US_OXY",
+      "name": "Occidental Petroleum Corporation",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "OXY",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_PFE",
+      "name": "Pfizer Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "PFE",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 5.883
+    },
+    {
+      "asset": "US_PG",
+      "name": "PROCTER & GAMBLE Co",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "PG",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_PLD",
+      "name": "Prologis, Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "PLD",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_RTX",
+      "name": "RTX Corp",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "RTX",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_SCHW",
+      "name": "The Charles Schwab Corporation",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "SCHW",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_SHEL",
+      "name": "Shell plc",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "SHEL",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_SHW",
+      "name": "SHERWIN WILLIAMS CO",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "SHW",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_SO",
+      "name": "SOUTHERN CO",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "SO",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_SUNB",
+      "name": "Sunbelt Rentals Holdings, Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "SUNB",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_TSLA",
+      "name": "Tesla, Inc.",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "TSLA",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_V",
+      "name": "VISA INC.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "V",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_WCN",
+      "name": "Waste Connections, Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "WCN",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_WELL",
+      "name": "WELLTOWER INC.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "WELL",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_WM",
+      "name": "Waste Management, Inc.",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "WM",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_WMT",
+      "name": "Walmart Inc.",
+      "type": "Share",
+      "market": "NASDAQ",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official Nasdaq Trader symbol directory",
+        "symbol": "WMT",
+        "financial_status": "N"
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    },
+    {
+      "asset": "US_XOM",
+      "name": "ExxonMobil Holdings Corp",
+      "type": "Share",
+      "market": "NYSE",
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
+      "status_evidence": {
+        "provider": "Official other-listed directory and complete NYSE noncompliant list",
+        "symbol": "XOM",
+        "listed": true,
+        "noncompliant": false
+      },
+      "zero_volume_session_dates": [],
+      "missing_session_dates": [],
+      "expected_sessions": 64,
+      "excluded_market_holidays": [],
+      "current_units": 0.0
+    }
+  ],
+  "source_sha256": {
+    "official-shares.html": "3519a7a8266f37278d7c1692094a129cf393e62f60e7f7f91480ee0686c822a2",
+    "calendar.html": "73ae98eadced42aeaba5bcf359235bfc8bbd27cd2fa4300b1f59abe1dab026e0",
+    "nasdaqlisted.txt": "946e8885a0042be4073544662af73229f78c445dbf5203cc9bb5351cdc008e80",
+    "otherlisted.txt": "ba9ab8771c0ed020cbf6d3f7e079b5dbd0d14deeafcf868893bb84179c611ba1",
+    "nyse-noncompliant.json": "5060d05dc66165e5175b5df06005035d1057dba67aadf684f63a2585a193eeac",
+    "liquidity_daily.csv": "39198a60a32001ff6bd0d24d00e6a702872281b5acc791eb2daff90277346a4e",
+    "official_share_history.csv": "50e255d3f77c561c8975403d9cc325272bab5a6d774daeff14e37ef6a0790afd"
+  },
+  "semantic_hash": "e4b385f14ea8dc76f13cfa5b6e76ea3abc302fc6881cf25af54b51cb97cee084",
+  "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-10\\20261211T094344313668"
+}
