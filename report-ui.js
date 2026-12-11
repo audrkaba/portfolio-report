@@ -843,7 +843,7 @@ if(basketDataElement){
  let data=fullData;
  const regimeDataElement=document.getElementById('regime-netsd-data'),regimeData=regimeDataElement?JSON.parse(regimeDataElement.textContent):null;
  const historyFilter=document.querySelector('select[name="profile-history-regime"]');
- let activeHistory=historyFilter?.value||'FULL',fullHistoryScope=document.querySelector('input[name="portfolio-scope"]:checked')?.value||'STOCHASTIC2';
+ let activeHistory=historyFilter?.value||'FULL';
  if(regimeData)data={...fullData,NETSD:regimeData.portfolios[activeHistory]};
  function historyKey(){return historyFilter?.value||'FULL';}
  function evaluation(scope,policy){return regimeData?.evaluations[historyKey()]?.[scope]?.[policy];}
@@ -1035,9 +1035,7 @@ window.renderSelectedPortfolioSensitivity=function(profile,scope,policy){
  }
  document.querySelectorAll('input[name="portfolio-scope"],input[name="sale-policy"]').forEach(x=>x.addEventListener('change',drawBasket));drawBasket();
  if(historyFilter&&regimeData)historyFilter.addEventListener('change',()=>{
-  if(activeHistory==='FULL')fullHistoryScope=document.querySelector('input[name="portfolio-scope"]:checked')?.value||'STOCHASTIC2';
   data={...fullData,NETSD:regimeData.portfolios[historyKey()]};
-  document.querySelector('input[name="portfolio-scope"][value="'+(historyKey()==='FULL'?fullHistoryScope:'NETSD')+'"]').checked=true;
   activeHistory=historyKey();
   document.querySelector('input[name="portfolio-scope"]:checked')?.dispatchEvent(new Event('change'));
  });

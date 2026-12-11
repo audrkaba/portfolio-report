@@ -168,6 +168,11 @@ function showHistoricalSavedComposition(id){
  panel.dataset.portfolioId=id;panel.dataset.l1=comparison.L1??'';panel.dataset.l2=comparison.L2??'';panel.dataset.basisEur=comparison.basis;
  const metrics=comparison.missing.length?'<p class="co-composition-distance">L1 / L2 unavailable: missing dated EUR prices for '+esc(comparison.missing.join(', '))+'.</p>':'<p class="co-composition-distance"><strong>L1: '+comparison.L1.toFixed(6)+'</strong> ('+(100*comparison.L1).toFixed(4)+' pp) &nbsp; <strong>L2: '+comparison.L2.toFixed(6)+'</strong> ('+(100*comparison.L2).toFixed(4)+' pp).</p>';
  panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' \u2014 initial composition versus Current</h4><p>Confirmed Current quantities versus the saved initial model targets. Positive change means an addition; negative means a reduction. Positions held only in Current have target zero. These differences are a comparison with an earlier model snapshot, not a newly optimised order list.</p><div class="co-saved-composition-scroll" tabindex="0" role="region" aria-label="Current and target composition">'+table(['Asset','Name','Current units','Target units','Change, units','Current weight %','Target weight %','Change, pp'],rows).replace('<table>','<table class="horizontal-summary-group co-saved-composition-table">').replace('</table>',footer+'</table>')+'</div>'+metrics+'<p class="co-note">Common model-capital basis: '+eur(comparison.basis)+'. For each share/fund, both quantities use the same dated EUR mark from the report snapshot through '+esc(data.asof)+', not live watch quotes. Weights = units \u00d7 sealed model mark / '+eur(comparison.basis)+'. L1 = sum of absolute weight differences; L2 = square root of the sum of squared weight differences. Cash rows show the model-budget balances in each separate pool, not the reported broker cash balance. They complete the allocation to 100% and are excluded from L1/L2. Direct fixed income and later conditional trades are excluded; weights are not renormalised. L1/2 is not automatically one-way turnover. <a href="#portfolio-allocation-distance-method">Methodology</a>.</p>';
+ const sample=performanceWindow==='FULL'?portfolio.performance:performanceWindows?.windows[performanceWindow]?.portfolio_metrics?.[id];
+ const sampleNote=document.createElement('p');sampleNote.className='co-composition-sample';sampleNote.dataset.performanceWindow=performanceWindow;
+ sampleNote.textContent='Performance window: '+performanceWindow+' | '+(sample?.first||'Unavailable')+' to '+(sample?.last||'Unavailable')+' | '+(sample?.observations??0)+' return observations. Model snapshot: '+data.asof+'. Section1.1 has its own historical/regime window; changing that window must preserve this allocation.';
+ panel.querySelector('h4').after(sampleNote);
+ const openProfile=document.createElement('button');openProfile.type='button';openProfile.dataset.openProfileAllocation=id;openProfile.textContent='Show this exact allocation in section1.1';sampleNote.after(openProfile);
  panel.hidden=false;panel.querySelector('h4').focus();panel.scrollIntoView({block:'nearest'});
 }
 async function showSavedComposition(id){
@@ -373,10 +378,20 @@ function acquisitionCell(row){
  return '<span class="co-acquisition-percent" title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+'</span>';
 }
 async function load(){if(loaded)return loaded;loaded=(async()=>{const response=await fetch('current-overview.json',{cache:'no-store'});if(!response.ok)throw Error('Portfolio data HTTP'+response.status);const raw=await response.text();data=JSON.parse(raw);const modelResponse=await fetch('interactive/corrected-tree/manifest.json',{cache:'no-store'});if(!modelResponse.ok)throw Error('Model capital metadata unavailable');modelManifest=await modelResponse.json();if(modelManifest.input_hash!==data.model_input_hash)throw Error('Model metadata and Current data have different revisions');try{const windows=await fetch('current-performance-windows.json',{cache:'no-store'});if(windows.ok){const candidate=await windows.json();const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw)))).map(x=>x.toString(16).padStart(2,'0')).join('');if(candidate.source_current_sha256===digest)performanceWindows=candidate;else console.warn('Performance windows belong to another overview')}}catch(error){console.warn('Performance windows unavailable',error)}const correlations=await fetch('current-correlations.json',{cache:'no-store'});if(correlations.ok)data.current_correlation_snapshot=await correlations.json();await loadAcquisitionBasis();setupPortfolioPicker();$('co-period').value=data.default_period||'1Y';await plotly();$('current-overview-price').replaceChildren();await render();})();return loaded;}
+function selectProfileAllocation(id){
+ const plan=data.portfolio_comparison.portfolios.find(p=>p.id===id);if(!plan)return;
+ const model=document.querySelector('input[name="portfolio-scope"][value="'+plan.model+'"]'),policy=document.querySelector('input[name="sale-policy"][value="'+plan.policy+'"]');
+ if(!model||!policy)return;
+ model.checked=true;policy.checked=true;
+ const history=document.querySelector('select[name="profile-history-regime"]');if(history){history.value=plan.regime||'FULL';history.dispatchEvent(new Event('change',{bubbles:true}))}
+ for(const input of [model,policy])input.dispatchEvent(new Event('change',{bubbles:true}));
+ const section=document.getElementById('analytics-1-1');for(let p=section;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;section?.scrollIntoView({block:'start'});
+}
 function selectPerformanceWindow(key,focus=false){
  performanceWindow=key;
  root.querySelectorAll('[data-performance-window]').forEach(button=>{const selected=button.dataset.performanceWindow===key;button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;if(selected){$('co-performance-panel').setAttribute('aria-labelledby',button.id);if(focus)button.focus()}});
  if(data)renderPerformance(new Set([...$('co-portfolios').selectedOptions].map(o=>o.value)),'OMXBBGI');
+ const panel=$('co-saved-composition');if(data&&panel&&!panel.hidden&&panel.dataset.portfolioId)showSavedComposition(panel.dataset.portfolioId).catch(console.error);
 }
 root.querySelectorAll('[data-performance-window]').forEach(button=>{
  button.addEventListener('click',()=>selectPerformanceWindow(button.dataset.performanceWindow));
@@ -390,6 +405,7 @@ $('co-composition').addEventListener('toggle',()=>{if($('co-composition').open)r
 $('co-portfolios-reset').addEventListener('click',()=>{for(const option of $('co-portfolios').options)option.selected=false;render().catch(console.error)});
 root.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&window.Plotly)requestAnimationFrame(()=>d.querySelectorAll('.js-plotly-plot').forEach(p=>Plotly.Plots.resize(p)));}));
 root.addEventListener('click',event=>{
+ const profile=event.target.closest('[data-open-profile-allocation]');if(profile){selectProfileAllocation(profile.dataset.openProfileAllocation);return;}
  const best=event.target.closest('[data-composition-id]');if(best){showSavedComposition(best.dataset.compositionId);return;}
  if(event.target.closest('[data-close-composition]')){$('co-saved-composition').hidden=true;root.querySelector('[data-composition-id]')?.focus();return;}
  const fixed=event.target.closest('a.co-fixed-income-link');if(fixed){const target=document.getElementById(fixed.hash.slice(1));if(target){event.preventDefault();for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;target.scrollIntoView({block:'start'});}return;}
