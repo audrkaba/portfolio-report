@@ -298,7 +298,7 @@
         },
         {
           "asset": "IGN1L",
-          "name": "Ignitis grup<U+0117>",
+          "name": "Ignitis grupė",
           "current_units": 0.0,
           "target_units": 1.0,
           "change": 1.0,
@@ -368,7 +368,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -438,7 +438,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 140.0,
           "change": 0.0,
@@ -709,7 +709,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -769,7 +769,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 140.0,
           "change": 0.0,
@@ -1021,7 +1021,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -1081,7 +1081,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 140.0,
           "change": 0.0,
@@ -1322,7 +1322,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -1372,7 +1372,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 140.0,
           "change": 0.0,
@@ -1564,7 +1564,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -1624,7 +1624,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 140.0,
           "change": 0.0,
@@ -1815,7 +1815,7 @@
         },
         {
           "asset": "IGN1L",
-          "name": "Ignitis grup<U+0117>",
+          "name": "Ignitis grupė",
           "current_units": 0.0,
           "target_units": 1.0,
           "change": 1.0,
@@ -1865,7 +1865,7 @@
         },
         {
           "asset": "PZV1L",
-          "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
+          "name": "Pieno žvaigždės",
           "current_units": 0.0,
           "target_units": 2.0,
           "change": 2.0,
@@ -1885,7 +1885,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -1945,7 +1945,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 140.0,
           "change": 0.0,
@@ -2038,6 +2038,328 @@
       "initial_NONUS_cash_EUR": 2564.5037922,
       "purchases_EUR": 999.9999853378304,
       "sales_EUR": 979.667124242495
+    },
+    {
+      "label": "ROBUST / NO_SALE / FULL",
+      "model": "ROBUST",
+      "policy": "NO_SALE",
+      "context": "FULL",
+      "role": "Gurobi feasibility projection; original-objective optimisation not completed",
+      "checks": {
+        "finite": true,
+        "nonnegative": true,
+        "physical_lattice": true,
+        "bounds": true,
+        "separate_pools_and_reinvestment": true,
+        "strict_US": true,
+        "purchase_caps": true,
+        "sector30": true,
+        "US30": true,
+        "fund_count": true,
+        "reference_only": true,
+        "new_fund_minimum": true,
+        "new_Baltic_minimum": true,
+        "no_initial_nonUS_sales": true
+      },
+      "decision_nodes_checked": 1,
+      "source_sha256": "fae4481e2c8cfdc4ca601ac3fe6acc68bc153bc07673dda28351a74b543e8693",
+      "marker_sha256": "816a078c80d17e5b3c1c41887f869a6ce2d9bdf97c1849bbfaa9ebcd335ac8fa",
+      "rows": [
+        {
+          "asset": "AKO1L",
+          "name": "Akola Group",
+          "current_units": 150.0,
+          "target_units": 155.0,
+          "change": 5.0,
+          "price_EUR": 1.685,
+          "target_value_EUR": 261.175,
+          "weight_percent": 1.6428000897788528
+        },
+        {
+          "asset": "APG1L",
+          "name": "Apranga",
+          "current_units": 200.0,
+          "target_units": 200.0,
+          "change": 0.0,
+          "price_EUR": 3.99,
+          "target_value_EUR": 798.0,
+          "weight_percent": 5.019448536971473
+        },
+        {
+          "asset": "BERCM",
+          "name": "Bercman Technologies",
+          "current_units": 0.0,
+          "target_units": 45.0,
+          "change": 45.0,
+          "price_EUR": 0.354,
+          "target_value_EUR": 15.93,
+          "weight_percent": 0.10020026966661098
+        },
+        {
+          "asset": "DGR1R",
+          "name": "DelfinGroup",
+          "current_units": 0.0,
+          "target_units": 63.0,
+          "change": 63.0,
+          "price_EUR": 1.915,
+          "target_value_EUR": 120.645,
+          "weight_percent": 0.758861364339503
+        },
+        {
+          "asset": "EFT1T",
+          "name": "EfTEN Real Estate Fund",
+          "current_units": 0.0,
+          "target_units": 30.0,
+          "change": 30.0,
+          "price_EUR": 19.45,
+          "target_value_EUR": 583.5,
+          "weight_percent": 3.670235866319367
+        },
+        {
+          "asset": "EWA1L",
+          "name": "East West Agro",
+          "current_units": 0.0,
+          "target_units": 1.0,
+          "change": 1.0,
+          "price_EUR": 10.3,
+          "target_value_EUR": 10.3,
+          "weight_percent": 0.06478736833434358
+        },
+        {
+          "asset": "GRG1L",
+          "name": "Grigeo Group",
+          "current_units": 543.0,
+          "target_units": 558.0,
+          "change": 15.0,
+          "price_EUR": 0.926,
+          "target_value_EUR": 516.708,
+          "weight_percent": 3.2501117977963108
+        },
+        {
+          "asset": "HAE1T",
+          "name": "Harju Elekter Group",
+          "current_units": 100.0,
+          "target_units": 100.0,
+          "change": 0.0,
+          "price_EUR": 5.08,
+          "target_value_EUR": 508.0,
+          "weight_percent": 3.1953381663928675
+        },
+        {
+          "asset": "KNE1L",
+          "name": "KN Energies",
+          "current_units": 1000.0,
+          "target_units": 1000.0,
+          "change": 0.0,
+          "price_EUR": 0.452,
+          "target_value_EUR": 452.0,
+          "weight_percent": 2.8430961637983785
+        },
+        {
+          "asset": "MRK1T",
+          "name": "Merko Ehitus",
+          "current_units": 36.0,
+          "target_units": 37.0,
+          "change": 1.0,
+          "price_EUR": 25.75,
+          "target_value_EUR": 952.75,
+          "weight_percent": 5.992831570926781
+        },
+        {
+          "asset": "NCN1T",
+          "name": "Nordecon",
+          "current_units": 0.0,
+          "target_units": 4.0,
+          "change": 4.0,
+          "price_EUR": 0.544,
+          "target_value_EUR": 2.176,
+          "weight_percent": 0.01368711781510016
+        },
+        {
+          "asset": "PKG1T",
+          "name": "Pro Kapital Grupp",
+          "current_units": 0.0,
+          "target_units": 350.0,
+          "change": 350.0,
+          "price_EUR": 0.52,
+          "target_value_EUR": 182.0,
+          "weight_percent": 1.1447865084320903
+        },
+        {
+          "asset": "ROE1L",
+          "name": "Artea Bankas",
+          "current_units": 700.0,
+          "target_units": 709.0,
+          "change": 9.0,
+          "price_EUR": 0.847,
+          "target_value_EUR": 600.523,
+          "weight_percent": 3.7773111450723307
+        },
+        {
+          "asset": "RSU1L",
+          "name": "Rokiškio sūris",
+          "current_units": 150.0,
+          "target_units": 150.0,
+          "change": 0.0,
+          "price_EUR": 4.32,
+          "target_value_EUR": 648.0,
+          "weight_percent": 4.075943172879091
+        },
+        {
+          "asset": "SAF1R",
+          "name": "SAF Tehnika",
+          "current_units": 100.0,
+          "target_units": 100.0,
+          "change": 0.0,
+          "price_EUR": 16.2,
+          "target_value_EUR": 1620.0,
+          "weight_percent": 10.189857932197727
+        },
+        {
+          "asset": "TAL1T",
+          "name": "Tallink Grupp",
+          "current_units": 1000.0,
+          "target_units": 1000.0,
+          "change": 0.0,
+          "price_EUR": 0.604,
+          "target_value_EUR": 604.0,
+          "weight_percent": 3.7991815994119924
+        },
+        {
+          "asset": "TKM1T",
+          "name": "TKM Grupp",
+          "current_units": 288.0,
+          "target_units": 288.0,
+          "change": 0.0,
+          "price_EUR": 8.92,
+          "target_value_EUR": 2568.96,
+          "weight_percent": 16.158850267591774
+        },
+        {
+          "asset": "TSM1T",
+          "name": "Tallinna Sadam",
+          "current_units": 330.0,
+          "target_units": 330.0,
+          "change": 0.0,
+          "price_EUR": 1.23,
+          "target_value_EUR": 405.9,
+          "weight_percent": 2.5531255152339862
+        },
+        {
+          "asset": "TVE1T",
+          "name": "Tallinna Vesi",
+          "current_units": 0.0,
+          "target_units": 21.0,
+          "change": 21.0,
+          "price_EUR": 10.85,
+          "target_value_EUR": 227.85,
+          "weight_percent": 1.4331846480563286
+        },
+        {
+          "asset": "VLP1L",
+          "name": "Vilkyškių pieninė",
+          "current_units": 140.0,
+          "target_units": 140.0,
+          "change": 0.0,
+          "price_EUR": 15.25,
+          "target_value_EUR": 2135.0,
+          "weight_percent": 13.429226348914906
+        },
+        {
+          "asset": "SE0014261756",
+          "name": "Swedbank Robur Global High Dividend C",
+          "current_units": 2.6129,
+          "target_units": 2.6129,
+          "change": 0.0,
+          "price_EUR": 19.5355,
+          "target_value_EUR": 51.04430794999999,
+          "weight_percent": 0.3210705223813895
+        },
+        {
+          "asset": "SE0014261764",
+          "name": "Swedbank Robur Technology C",
+          "current_units": 15.4759,
+          "target_units": 15.4759,
+          "change": 0.0,
+          "price_EUR": 23.8515,
+          "target_value_EUR": 369.12342885,
+          "weight_percent": 2.321799567547652
+        },
+        {
+          "asset": "US_APP",
+          "name": "AppLovin Corporation",
+          "current_units": 0.0,
+          "target_units": 0.30422,
+          "change": 0.30422,
+          "price_EUR": 403.841543175668,
+          "target_value_EUR": 122.85667426490171,
+          "weight_percent": 0.7727728745565686
+        },
+        {
+          "asset": "US_BRK_B",
+          "name": "BERKSHIRE HATHAWAY INC",
+          "current_units": 0.018993,
+          "target_units": 0.018993,
+          "change": 0.0,
+          "price_EUR": 519.1616654011689,
+          "target_value_EUR": 9.8604375109644,
+          "weight_percent": 0.062022504559284326
+        },
+        {
+          "asset": "US_GOOGL",
+          "name": "Alphabet Inc.",
+          "current_units": 0.186551,
+          "target_units": 0.182461,
+          "change": -0.0040899999999999825,
+          "price_EUR": 250.557356965756,
+          "target_value_EUR": 45.71694590932881,
+          "weight_percent": 0.2875612246358201
+        },
+        {
+          "asset": "US_META",
+          "name": "Meta Platforms, Inc.",
+          "current_units": 0.0,
+          "target_units": 0.076163,
+          "change": 0.076163,
+          "price_EUR": 598.1944052100127,
+          "target_value_EUR": 45.5602804840102,
+          "weight_percent": 0.28657579350811396
+        },
+        {
+          "asset": "US_NVDA",
+          "name": "NVIDIA CORP",
+          "current_units": 3.670128,
+          "target_units": 0.055835,
+          "change": -3.614293,
+          "price_EUR": 115.6794101288109,
+          "target_value_EUR": 6.458959864542157,
+          "weight_percent": 0.04062708852435287
+        },
+        {
+          "asset": "US_PFE",
+          "name": "Pfizer Inc.",
+          "current_units": 5.883,
+          "target_units": 1.323996,
+          "change": -4.559004,
+          "price_EUR": 25.840625736582727,
+          "target_value_EUR": 34.21288511273258,
+          "weight_percent": 0.21520027083293067
+        },
+        {
+          "asset": "US_WMT",
+          "name": "Walmart Inc.",
+          "current_units": 0.0,
+          "target_units": 5.518037,
+          "change": 5.518037,
+          "price_EUR": 114.80424020873518,
+          "target_value_EUR": 633.4940452286884,
+          "weight_percent": 3.9847001986256645
+        }
+      ],
+      "initial_US_cash_EUR": 0.0005779806635928253,
+      "initial_NONUS_cash_EUR": 1366.4152632000007,
+      "purchases_EUR": 1999.9999999776,
+      "sales_EUR": 536.9315779582639
     },
     {
       "label": "ROBUST / SALE / FULL",
@@ -2166,7 +2488,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -2226,7 +2548,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 140.0,
           "change": 0.0,
@@ -2428,7 +2750,7 @@
         },
         {
           "asset": "PZV1L",
-          "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
+          "name": "Pieno žvaigždės",
           "current_units": 0.0,
           "target_units": 38.0,
           "change": 38.0,
@@ -2448,7 +2770,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -2498,7 +2820,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 144.0,
           "change": 4.0,
@@ -2690,7 +3012,7 @@
         },
         {
           "asset": "PZV1L",
-          "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
+          "name": "Pieno žvaigždės",
           "current_units": 0.0,
           "target_units": 38.0,
           "change": 38.0,
@@ -2710,7 +3032,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -2760,7 +3082,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 144.0,
           "change": 4.0,
@@ -2961,7 +3283,7 @@
         },
         {
           "asset": "PZV1L",
-          "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
+          "name": "Pieno žvaigždės",
           "current_units": 0.0,
           "target_units": 8.0,
           "change": 8.0,
@@ -2981,7 +3303,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -3031,7 +3353,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 141.0,
           "change": 1.0,
@@ -3243,7 +3565,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -3293,7 +3615,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 173.0,
           "change": 33.0,
@@ -3515,7 +3837,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -3565,7 +3887,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 173.0,
           "change": 33.0,
@@ -3766,7 +4088,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 148.0,
           "change": -2.0,
@@ -3816,7 +4138,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 187.0,
           "change": 47.0,
@@ -4018,7 +4340,7 @@
         },
         {
           "asset": "PZV1L",
-          "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
+          "name": "Pieno žvaigždės",
           "current_units": 0.0,
           "target_units": 38.0,
           "change": 38.0,
@@ -4038,7 +4360,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -4088,7 +4410,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 144.0,
           "change": 4.0,
@@ -4280,7 +4602,7 @@
         },
         {
           "asset": "PZV1L",
-          "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
+          "name": "Pieno žvaigždės",
           "current_units": 0.0,
           "target_units": 38.0,
           "change": 38.0,
@@ -4300,7 +4622,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -4350,7 +4672,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 144.0,
           "change": 4.0,
@@ -4551,7 +4873,7 @@
         },
         {
           "asset": "PZV1L",
-          "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
+          "name": "Pieno žvaigždės",
           "current_units": 0.0,
           "target_units": 8.0,
           "change": 8.0,
@@ -4571,7 +4893,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -4621,7 +4943,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 141.0,
           "change": 1.0,
@@ -4833,7 +5155,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -4883,7 +5205,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 173.0,
           "change": 33.0,
@@ -5105,7 +5427,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -5155,7 +5477,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 173.0,
           "change": 33.0,
@@ -5356,7 +5678,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 148.0,
           "change": -2.0,
@@ -5406,7 +5728,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 187.0,
           "change": 47.0,
@@ -5598,7 +5920,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -5648,7 +5970,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 184.0,
           "change": 44.0,
@@ -5859,7 +6181,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 129.0,
           "change": -21.0,
@@ -5909,7 +6231,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 140.0,
           "change": 0.0,
@@ -6081,7 +6403,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -6131,7 +6453,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 179.0,
           "change": 39.0,
@@ -6282,7 +6604,7 @@
         },
         {
           "asset": "IGN1L",
-          "name": "Ignitis grup<U+0117>",
+          "name": "Ignitis grupė",
           "current_units": 0.0,
           "target_units": 8.0,
           "change": 8.0,
@@ -6322,7 +6644,7 @@
         },
         {
           "asset": "RSU1L",
-          "name": "Roki<U+0161>kio s<U+016B>ris",
+          "name": "Rokiškio sūris",
           "current_units": 150.0,
           "target_units": 150.0,
           "change": 0.0,
@@ -6372,7 +6694,7 @@
         },
         {
           "asset": "VLP1L",
-          "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
+          "name": "Vilkyškių pieninė",
           "current_units": 140.0,
           "target_units": 159.0,
           "change": 19.0,
