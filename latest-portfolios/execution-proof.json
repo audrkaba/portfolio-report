@@ -1,7 +1,7 @@
 {
   "passed": true,
   "model_input_hash": "7d6073c5b44ac367f3e9404d78f636cd93fa714fd4b65a86f88875369d0cbc31",
-  "cases": 25,
+  "cases": 26,
   "models": [
     {
       "id": "MARKOWITZ_SALE_FULL",
@@ -1771,6 +1771,57 @@
         }
       },
       "policy_sha256": "80af1664445516561f8ef4829dac19636f424222b46cf86d27267a50f32b1924"
+    },
+    {
+      "id": "NETSD_R1_NO_SALE_R1",
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.6434426229508197,
+        "netSD": 0.6434426229508197,
+        "penalty": 0.0,
+        "OUT": 157,
+        "IN": 0,
+        "D": 244,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "pool_and_execution_replay": {
+        "passed": true,
+        "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
+        "sales_reinvestment_required": true,
+        "sales_reinvestment_passed": true,
+        "maximum_US_cash_increase_EUR": -214.0916407425575,
+        "maximum_NONUS_cash_increase_EUR": -1212.04792697,
+        "US_cash_EUR": [
+          50.88835925744252
+        ],
+        "NONUS_cash_EUR": [
+          1362.9930396299997
+        ],
+        "minimum_US_cash_EUR": 50.88835925744252,
+        "minimum_NONUS_cash_EUR": 1362.9930396299997,
+        "total_cash_EUR": [
+          1413.8813988874422
+        ],
+        "opening_total_wealth_EUR": 15905.017402455356,
+        "cross_pool_transfers_allowed": false,
+        "investment_execution_validation": {
+          "passed": true,
+          "checks": {
+            "minimum_position": true,
+            "no_reference_only_buys": true,
+            "finite_wealth": true
+          },
+          "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+          "policy_sha256": "283fa5f8296be902e015819a859ad648b0cb68006c0d50ba5cc8e2cc57880883",
+          "minimum_position_fraction": 0.001,
+          "denominator": "Total market value of both pools including permitted cash, at each node",
+          "decision_nodes": 1,
+          "minimum_position_violations": 0,
+          "reference_only_purchase_violations": 0
+        }
+      },
+      "policy_sha256": "ffdc613378d4371cffa1fd43971e9f781b9ae9e1d1e6999fed5ccf2793775301"
     }
   ]
 }
