@@ -1,0 +1,877 @@
+{
+  "passed": true,
+  "model_input_hash": "b8c92c43105e08ec433670a25bb01d779d218b6c6c635a12b5b496eac4281ae5",
+  "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+  "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+  "cases": 32,
+  "proofs": [
+    {
+      "model": "STOCHASTIC",
+      "policy": "SALE",
+      "context": "original",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC",
+      "policy": "NO_SALE",
+      "context": "original",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC",
+      "policy": "NO_INITIAL_SALES",
+      "context": "original",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stochA",
+      "policy": "SALE",
+      "context": "original",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stochA",
+      "policy": "NO_SALE",
+      "context": "original",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stochA",
+      "policy": "NO_INITIAL_SALES",
+      "context": "original",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC2",
+      "policy": "SALE",
+      "context": "weekly",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "context": "weekly",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC2",
+      "policy": "NO_INITIAL_SALES",
+      "context": "weekly",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stoch2A",
+      "policy": "SALE",
+      "context": "weekly",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stoch2A",
+      "policy": "NO_SALE",
+      "context": "weekly",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stoch2A",
+      "policy": "NO_INITIAL_SALES",
+      "context": "weekly",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "MARKOWITZ",
+      "policy": "SALE",
+      "context": "Historical deterministic risk objective",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "MARKOWITZ",
+      "policy": "NO_SALE",
+      "context": "Historical deterministic risk objective",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "MINIMAX",
+      "policy": "SALE",
+      "context": "Historical deterministic risk objective",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "MINIMAX",
+      "policy": "NO_SALE",
+      "context": "Historical deterministic risk objective",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "ROBUST",
+      "policy": "SALE",
+      "context": "Historical deterministic risk objective",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "ROBUST",
+      "policy": "NO_SALE",
+      "context": "Historical deterministic risk objective",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "UPDATE2",
+      "policy": "SALE",
+      "context": "FULL",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "UPDATE2",
+      "policy": "NO_SALE",
+      "context": "FULL",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "UPDATE3",
+      "policy": "SALE",
+      "context": "FULL",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "UPDATE3",
+      "policy": "NO_SALE",
+      "context": "FULL",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "SALE",
+      "context": "FULL",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "NO_SALE",
+      "context": "FULL",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "SALE",
+      "context": "R1",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "NO_SALE",
+      "context": "R1",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "SALE",
+      "context": "R2",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "NO_SALE",
+      "context": "R2",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "SALE",
+      "context": "R3",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "NO_SALE",
+      "context": "R3",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "SALE",
+      "context": "R4",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "NETSD",
+      "policy": "NO_SALE",
+      "context": "R4",
+      "initial": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 1,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC",
+      "policy": "SALE",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 21,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC",
+      "policy": "NO_SALE",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 21,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC",
+      "policy": "NO_INITIAL_SALES",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 21,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC2",
+      "policy": "SALE",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 4421,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC2",
+      "policy": "NO_SALE",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 4421,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "STOCHASTIC2",
+      "policy": "NO_INITIAL_SALES",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 4421,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stochA",
+      "policy": "SALE",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 21,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stochA",
+      "policy": "NO_SALE",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 21,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stochA",
+      "policy": "NO_INITIAL_SALES",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 21,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stoch2A",
+      "policy": "SALE",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 4421,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stoch2A",
+      "policy": "NO_SALE",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 4421,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    },
+    {
+      "model": "stoch2A",
+      "policy": "NO_INITIAL_SALES",
+      "full_tree": {
+        "passed": true,
+        "checks": {
+          "minimum_position": true,
+          "no_reference_only_buys": true,
+          "finite_wealth": true
+        },
+        "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+        "policy_sha256": "0a4a7ab03af616cc3d534e8aeed3e96f0fa4b7e505ce5e27a8f1cfffdb8d0b34",
+        "minimum_position_fraction": 0.001,
+        "denominator": "Total market value of both pools including permitted cash, at each node",
+        "decision_nodes": 4421,
+        "minimum_position_violations": 0,
+        "reference_only_purchase_violations": 0
+      }
+    }
+  ]
+}
