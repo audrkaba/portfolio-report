@@ -9,7 +9,7 @@
   monitored.add(profile);
   original?.(profile,'ALL',policy);
   const raw=profile.dataset.currentAsset||profile.id.replace(/^(share-|fund-)/,'').toUpperCase();
-  const asset=raw.replace(/^US_/, 'US:'),units=Number(holdings.units[raw]??holdings.units[asset]??0);
+  const asset=raw.replace(/^US_/, 'US:'),units=holdings.units[asset]||0;
   profile.dataset.portfolioScopes=units>0?'CURRENT':'';
   profile.dataset.saleMembership=JSON.stringify({CURRENT:units>0?['SALE','NO_SALE','NO_INITIAL_SALES']:[]});
   profile.dataset.signal='HOLD';profile.dataset.hasUpdate='false';profile.dataset.netsdEffect='UNCHANGED';

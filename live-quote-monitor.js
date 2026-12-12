@@ -18,7 +18,7 @@
   const row=table.createTBody().insertRow();for(const _ of table.tHead.rows[0].cells)row.insertCell().textContent='—';profile.append(table);
  }
  window.updateSelectedPortfolioProfile=function(profile,scope,policy){
-  const asset=assetOf(profile),units=Number(holdings.units[asset]??holdings.units[asset.replace(/^US:/,'US_')]??0),isCurrent=scope==='CURRENT',quote=market.quotes[asset.replace('US:','US_')];
+  const asset=assetOf(profile),units=holdings.units[asset]||0,isCurrent=scope==='CURRENT',quote=market.quotes[asset.replace('US:','US_')];
   if(!isCurrent&&cache.has(profile)){
    const f=fields(tableOf(profile));for(const [label,value] of Object.entries(cache.get(profile)))f.set(label,value);
    cache.delete(profile);
