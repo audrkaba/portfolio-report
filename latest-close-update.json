@@ -1,8 +1,8 @@
 {
   "passed": true,
-  "observed_at_UTC": "2026-12-12T12:30:19.732057+00:00",
-  "scope": "Completed financial revision. Individual genuine quote dates retained. Historical Current metrics are the full-history fixed-quantity reconstruction, distinct from terminal model objectives.",
-  "models_recalculated": true,
+  "observed_at_UTC": "2026-12-13T16:41:52.729915+00:00",
+  "scope": "Current quantities/valuation updated; trading policies retain their previous inventory until reoptimisation completes. Individual genuine quote dates retained. Historical Current metrics are the full-history fixed-quantity reconstruction, distinct from terminal model objectives.",
+  "models_recalculated": false,
   "rows": [
     {
       "asset": "AIR",
@@ -262,8 +262,8 @@
       "date": "2026-12-10",
       "price_EUR": 0.452,
       "previous_price_EUR": 0.452,
-      "units": 1000.0,
-      "value_EUR": 452.0
+      "units": 1100.0,
+      "value_EUR": 497.2
     },
     {
       "asset": "KNR1L",
@@ -730,8 +730,8 @@
       "date": "2026-12-10",
       "price_EUR": 8.92,
       "previous_price_EUR": 8.88,
-      "units": 288.0,
-      "value_EUR": 2568.96
+      "units": 300.0,
+      "value_EUR": 2676.0
     },
     {
       "asset": "TPD1T",
@@ -1018,8 +1018,8 @@
       "date": "2026-12-10",
       "price_EUR": 250.557356965756,
       "previous_price_EUR": 259.6875078537885,
-      "units": 0.186551,
-      "value_EUR": 46.74172549931875
+      "units": 0.285385,
+      "value_EUR": 71.50531131767227
     },
     {
       "asset": "US_HD",
@@ -1225,8 +1225,8 @@
       "date": "2026-12-10",
       "price_EUR": 115.6794101288109,
       "previous_price_EUR": 122.07721261417164,
-      "units": 3.670128,
-      "value_EUR": 424.5582421372325
+      "units": 4.096168,
+      "value_EUR": 473.84229802851104
     },
     {
       "asset": "US_OXY",
@@ -1427,7 +1427,7 @@
       "value_EUR": 0.0
     }
   ],
-  "current_value_EUR": 13068.676543155832,
+  "current_value_EUR": 13294.964184865465,
   "positions": 19,
   "historical_Current_netSD": 0.3952569169960474,
   "historical_Current_denominator": 253

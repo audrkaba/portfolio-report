@@ -3,10 +3,10 @@
   "models_refitted": false,
   "valuation_date": "2026-12-10",
   "holdings": {
-    "TKM1T": 288.0,
+    "TKM1T": 300.0,
     "SAF1R": 100.0,
     "APG1L": 200.0,
-    "KNE1L": 1000.0,
+    "KNE1L": 1100.0,
     "VLP1L": 140.0,
     "RSU1L": 150.0,
     "MRK1T": 36.0,
@@ -17,13 +17,13 @@
     "TSM1T": 330.0,
     "SE0014261764": 15.4759,
     "US_PFE": 5.883,
-    "US_NVDA": 3.670128,
+    "US_NVDA": 4.096168,
     "AKO1L": 150.0,
     "SE0014261756": 2.6129,
-    "US_GOOGL": 0.186551,
+    "US_GOOGL": 0.285385,
     "US_BRK_B": 0.018993
   },
-  "source_sha256": "2619728d647b7a32b0017775ddb934ff9a526695820595d998d3fe4250633c87",
+  "source_sha256": "964555c520a6cea48b1b37f8502a315f3e0d157866b9bde9681625d7b2e7d02d",
   "native_function_source_sha256": "66f56a5aea907be56add6428d6acf4a9e7202a2b90e9933345175023dbc9df4f",
   "entities": [
     "CURRENT",
@@ -50,7 +50,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "ArithmeticReturn",
-      "value": 0.0003070922540843,
+      "value": 0.0003061992664819,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -59,7 +59,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "GeometricReturn",
-      "value": 0.0002915670300842,
+      "value": 0.0002906882875157,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -68,7 +68,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Arithmetic",
-      "value": 0.0773872480292596,
+      "value": 0.0771622151534631,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -77,7 +77,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Geometric",
-      "value": 0.0762299878286412,
+      "value": 0.0759917598271949,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -86,7 +86,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "CumulativeReturn",
-      "value": 0.540395739984235,
+      "value": 0.538391576782074,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -95,7 +95,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Volatility",
-      "value": 0.005564679198235,
+      "value": 0.0055621797591028,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -104,7 +104,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Volatility_Annualized",
-      "value": 0.0883365437063056,
+      "value": 0.088296866340139,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -113,7 +113,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "MaximumDrawdown",
-      "value": 0.177553865709916,
+      "value": 0.178281850891545,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -122,7 +122,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "AverageDrawdown",
-      "value": 0.0163842203233024,
+      "value": 0.0164861084017211,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -131,7 +131,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "AverageDrawdownLength",
-      "value": 34.5121951219512,
+      "value": 34.4878048780488,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -149,7 +149,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Sharpe_Daily",
-      "value": 0.0551859762521015,
+      "value": 0.0550502284614023,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -158,7 +158,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Sharpe_Annualized",
-      "value": 0.876050214128262,
+      "value": 0.873895284756962,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -167,7 +167,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Sharpe_VaR",
-      "value": 0.0414986826769762,
+      "value": 0.0411978081891539,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -176,7 +176,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Sharpe_ES",
-      "value": 0.0212115426004734,
+      "value": 0.02114222900323,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -185,7 +185,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Sortino",
-      "value": 0.0751702365688802,
+      "value": 0.0749661839839146,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -194,7 +194,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Calmar",
-      "value": 0.429334430561957,
+      "value": 0.426245068957823,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -203,7 +203,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Omega",
-      "value": 1.18458791688477,
+      "value": 1.18374004231907,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -212,7 +212,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Sterling",
-      "value": 0.274649346474289,
+      "value": 0.273074796591069,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -221,7 +221,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Burke",
-      "value": 0.324320894238544,
+      "value": 0.322943648345692,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -230,7 +230,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Martin",
-      "value": 1.03985601042642,
+      "value": 1.03871035193445,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -239,7 +239,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "UlcerIndex",
-      "value": 0.0733082148531135,
+      "value": 0.0731597212694292,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -248,7 +248,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "PainIndex",
-      "value": 0.056177780278906,
+      "value": 0.0559195971825995,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -257,7 +257,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "PainRatio",
-      "value": 1.35694196976424,
+      "value": 1.35894683895973,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -266,7 +266,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "VaR_Loss",
-      "value": 0.0074000482491156,
+      "value": 0.0074324164304112,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -275,7 +275,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "ES_Loss",
-      "value": 0.014477601175386,
+      "value": 0.0144828280137926,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -284,7 +284,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "DownsideDeviation",
-      "value": 0.0040852905099343,
+      "value": 0.004084498505989,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -293,7 +293,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "DrawdownDeviation",
-      "value": 0.0057221822732948,
+      "value": 0.0057609707924257,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -302,7 +302,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Rachev",
-      "value": 0.923631727372757,
+      "value": 0.922883895863419,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -311,7 +311,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "AdjustedSharpe",
-      "value": 0.470126313364974,
+      "value": 0.475383975462228,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -320,7 +320,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Skewness",
-      "value": -0.950918718548453,
+      "value": -0.946522640308605,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -329,7 +329,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Kurtosis",
-      "value": 13.1481702665321,
+      "value": 12.9984774050042,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -338,7 +338,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "UpsidePotential",
-      "value": 0.482402940840657,
+      "value": 0.482967526738234,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -347,7 +347,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "UpsideRisk",
-      "value": 0.003788069056586,
+      "value": 0.0037851813536434,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -356,7 +356,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "BernardoLedoit",
-      "value": 1.18458791688477,
+      "value": 1.18374004231907,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -365,7 +365,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "DRatio",
-      "value": 0.688996113293655,
+      "value": 0.689489618843393,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -374,7 +374,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Hurst",
-      "value": 0.364691267993508,
+      "value": 0.364029874937587,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -383,7 +383,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Kappa",
-      "value": 0.0448983424005346,
+      "value": 0.0448647714022552,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -392,7 +392,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Kelly",
-      "value": 9.9171891651193,
+      "value": 9.89724008313641,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -401,7 +401,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Prospect",
-      "value": -0.433870643770841,
+      "value": -0.435035494458985,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -410,7 +410,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Information_Daily",
-      "value": -0.015923772201595,
+      "value": -0.0160861697094947,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -419,7 +419,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Information_Annualized",
-      "value": -0.278091544144702,
+      "value": -0.280896902477639,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -428,7 +428,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "CAPMAlpha",
-      "value": 0.0002406494593042,
+      "value": 0.0002370809292076,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -437,7 +437,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "JensenAlpha",
-      "value": 0.0605249520564583,
+      "value": 0.0596543079936448,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -446,7 +446,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Treynor_Daily",
-      "value": 0.0023246760875169,
+      "value": 0.0022279537873652,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -455,7 +455,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Treynor_Annualized",
-      "value": 0.607784871306397,
+      "value": 0.582431891434106,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -464,7 +464,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Modigliani",
-      "value": 0.0006121219600388,
+      "value": 0.00061061624773,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -473,7 +473,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "TrackingError_Daily",
-      "value": 0.0110966542796435,
+      "value": 0.0110392555048435,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -482,7 +482,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "TrackingError_Annualized",
-      "value": 0.176153925652784,
+      "value": 0.1752427483507,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -491,7 +491,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "M2Sortino",
-      "value": 0.0805591590361565,
+      "value": 0.080310121853278,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -500,7 +500,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Appraisal",
-      "value": 0.70787295916705,
+      "value": 0.699946127475846,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -509,7 +509,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "CAPMBeta",
-      "value": 0.125422647761517,
+      "value": 0.130473212309996,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -518,7 +518,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "ActiveReturn",
-      "value": -0.0489869171919337,
+      "value": -0.0492251451933801,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -527,7 +527,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "OmegaExcessReturn",
-      "value": 0.0524078718190801,
+      "value": 0.0521742621452212,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -536,7 +536,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "BetaCoSkewness",
-      "value": 4.50240127514196,
+      "value": 4.465260492546,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -545,7 +545,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "BetaCoKurtosis",
-      "value": 0.115484283072839,
+      "value": 0.120634175507649,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -554,7 +554,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "CDD",
-      "value": 0.0381363589117477,
+      "value": 0.0378387764323308,
       "observations": 1482,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -563,7 +563,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "CoSkewness",
-      "value": -1.27397091386948e-07,
+      "value": -1.26346179354588e-07,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -572,7 +572,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "CoKurtosis",
-      "value": 1.58549251765869e-08,
+      "value": 1.65619578311507e-08,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -581,7 +581,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "FamaBeta",
-      "value": 0.50168475260203,
+      "value": 0.501459415173214,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -590,7 +590,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "MSquaredExcess",
-      "value": 0.0237563806475307,
+      "value": 0.0233948596692397,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -599,7 +599,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "NetSelectivity",
-      "value": 0.0134105758118022,
+      "value": 0.0132005638657774,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -608,7 +608,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "Selectivity",
-      "value": 0.0605249520564583,
+      "value": 0.0596543079936448,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -617,7 +617,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "SpecificRisk",
-      "value": 0.0855025626740675,
+      "value": 0.0852269991245909,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -626,7 +626,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "SystematicRisk",
-      "value": 0.0220843929345701,
+      "value": 0.0229736952577208,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -635,7 +635,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "TotalRisk",
-      "value": 0.0883085988741829,
+      "value": 0.0882690888906057,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -644,7 +644,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "UpCapture",
-      "value": 0.165175303392565,
+      "value": 0.170297320803475,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -653,7 +653,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "UpNumber",
-      "value": 0.646232439335888,
+      "value": 0.65389527458493,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -662,7 +662,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "UpPercent",
-      "value": 0.174968071519796,
+      "value": 0.18007662835249,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -671,7 +671,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "DownCapture",
-      "value": 0.104886424391729,
+      "value": 0.11099857937357,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -680,7 +680,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "DownNumber",
-      "value": 0.558599695585997,
+      "value": 0.569254185692542,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -689,7 +689,7 @@
       "period": "ALL",
       "entity": "CURRENT",
       "metric": "DownPercent",
-      "value": 0.878234398782344,
+      "value": 0.875190258751903,
       "observations": 1482,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -3938,7 +3938,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "ArithmeticReturn",
-      "value": 0.0001966951132593,
+      "value": 0.0001960741597264,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -3947,7 +3947,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "GeometricReturn",
-      "value": 0.0001825701489504,
+      "value": 0.0001819567752412,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -3956,7 +3956,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Arithmetic",
-      "value": 0.0495671685413584,
+      "value": 0.0494106882510553,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -3965,7 +3965,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Geometric",
-      "value": 0.0470780529313317,
+      "value": 0.0469162478903649,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -3974,7 +3974,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "CumulativeReturn",
-      "value": 0.260001248797355,
+      "value": 0.259023376575467,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -3983,7 +3983,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Volatility",
-      "value": 0.0053055092987236,
+      "value": 0.0053041876311035,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -3992,7 +3992,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Volatility_Annualized",
-      "value": 0.0842223490977815,
+      "value": 0.0842013682747493,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4001,7 +4001,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "MaximumDrawdown",
-      "value": 0.175939295921726,
+      "value": 0.17644676648231,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4010,7 +4010,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "AverageDrawdown",
-      "value": 0.0209942635295584,
+      "value": 0.0211698112769549,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4019,7 +4019,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "AverageDrawdownLength",
-      "value": 47.1923076923077,
+      "value": 47.2307692307692,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4028,7 +4028,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "AverageRecoveryTime",
-      "value": 31.3076923076923,
+      "value": 31.3846153846154,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4037,7 +4037,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Sharpe_Daily",
-      "value": 0.0370737477185605,
+      "value": 0.0369659170004918,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4046,7 +4046,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Sharpe_Annualized",
-      "value": 0.588527499794755,
+      "value": 0.586815740212536,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4055,7 +4055,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Sharpe_VaR",
-      "value": 0.027900372812152,
+      "value": 0.0283063794366668,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4064,7 +4064,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Sharpe_ES",
-      "value": 0.0142459368676175,
+      "value": 0.0142093202551496,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4073,7 +4073,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Sortino",
-      "value": 0.0492623531285236,
+      "value": 0.0491273894312475,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4082,7 +4082,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Calmar",
-      "value": 0.267581228427084,
+      "value": 0.265894631143997,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4091,7 +4091,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Omega",
-      "value": 1.12191478864389,
+      "value": 1.12124213166633,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4100,7 +4100,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Sterling",
-      "value": 0.170610179945832,
+      "value": 0.169711689839451,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4109,7 +4109,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Burke",
-      "value": 0.225291884625288,
+      "value": 0.224256856985119,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4118,7 +4118,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Martin",
-      "value": 0.604301204553987,
+      "value": 0.603488097187794,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4127,7 +4127,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "UlcerIndex",
-      "value": 0.0779049463687208,
+      "value": 0.0777417949235301,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4136,7 +4136,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "PainIndex",
-      "value": 0.0618618165783589,
+      "value": 0.0615613540600466,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4145,7 +4145,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "PainRatio",
-      "value": 0.761019568051305,
+      "value": 0.762105522315234,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4154,7 +4154,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "VaR_Loss",
-      "value": 0.0070499098554585,
+      "value": 0.0069268540741888,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4163,7 +4163,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "ES_Loss",
-      "value": 0.013807102690906,
+      "value": 0.0137989823725277,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4172,7 +4172,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "DownsideDeviation",
-      "value": 0.0039928079104582,
+      "value": 0.0039911373674925,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4181,7 +4181,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "DrawdownDeviation",
-      "value": 0.0059689724696716,
+      "value": 0.0060086675676509,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4190,7 +4190,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Rachev",
-      "value": 0.888524173398319,
+      "value": 0.888448929336113,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4199,7 +4199,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "AdjustedSharpe",
-      "value": 0.40837720765972,
+      "value": 0.410609952963035,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4208,7 +4208,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Skewness",
-      "value": -1.23868320158897,
+      "value": -1.22887604852886,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4217,7 +4217,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Kurtosis",
-      "value": 15.7913932756249,
+      "value": 15.5513520341005,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4226,7 +4226,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "UpsidePotential",
-      "value": 0.453334358473303,
+      "value": 0.454328030133034,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4235,7 +4235,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "UpsideRisk",
-      "value": 0.0034960504473677,
+      "value": 0.0034959191847098,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4244,7 +4244,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "BernardoLedoit",
-      "value": 1.12191478864389,
+      "value": 1.12124213166633,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4253,7 +4253,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "DRatio",
-      "value": 0.75600677615363,
+      "value": 0.756460320681349,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4262,7 +4262,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Hurst",
-      "value": 0.379409784736979,
+      "value": 0.378705793046073,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4271,7 +4271,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Kappa",
-      "value": 0.0287645070000048,
+      "value": 0.0287535961715842,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4280,7 +4280,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Kelly",
-      "value": 6.98778300652099,
+      "value": 6.96919482706925,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4289,7 +4289,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Prospect",
-      "value": -0.455827653552451,
+      "value": -0.457373411445986,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4298,7 +4298,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Information_Daily",
-      "value": -0.0146935675381411,
+      "value": -0.0148332911517289,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4307,7 +4307,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Information_Annualized",
-      "value": -0.24932204265489,
+      "value": -0.251673652542879,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4316,7 +4316,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "CAPMAlpha",
-      "value": 0.0001450827584925,
+      "value": 0.0001422006845004,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4325,7 +4325,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "JensenAlpha",
-      "value": 0.0356397609339046,
+      "value": 0.0349768480444519,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4334,7 +4334,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Treynor_Daily",
-      "value": 0.0014617080381429,
+      "value": 0.0013956540460739,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4343,7 +4343,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Treynor_Annualized",
-      "value": 0.376920152530192,
+      "value": 0.359859373788,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4352,7 +4352,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Modigliani",
-      "value": 0.0004243100889859,
+      "value": 0.0004230759633743,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4361,7 +4361,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "TrackingError_Daily",
-      "value": 0.0112434703453881,
+      "value": 0.0111789125485396,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4370,7 +4370,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "TrackingError_Annualized",
-      "value": 0.178484558443358,
+      "value": 0.17745973518945,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4379,7 +4379,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "M2Sortino",
-      "value": 0.0502101512777478,
+      "value": 0.0500410680621384,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4388,7 +4388,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Appraisal",
-      "value": 0.439586899512945,
+      "value": 0.433047448172288,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4397,7 +4397,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "CAPMBeta",
-      "value": 0.124901925819848,
+      "value": 0.130373838526169,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4406,7 +4406,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "ActiveReturn",
-      "value": -0.0445001346934542,
+      "value": -0.044661939734421,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4415,7 +4415,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "OmegaExcessReturn",
-      "value": 0.0229356819889699,
+      "value": 0.0227839778265975,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4424,7 +4424,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "BetaCoSkewness",
-      "value": -7.56875413509865,
+      "value": -7.47405252504746,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4433,7 +4433,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "BetaCoKurtosis",
-      "value": 0.114618536543084,
+      "value": 0.11987371213786,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4442,7 +4442,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "CDD",
-      "value": 0.0600511436304739,
+      "value": 0.0612547379353479,
       "observations": 1266,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -4451,7 +4451,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "CoSkewness",
-      "value": -1.32968122870035e-07,
+      "value": -1.31304401853801e-07,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4460,7 +4460,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "CoKurtosis",
-      "value": 1.78770804389257e-08,
+      "value": 1.86967314278665e-08,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4469,7 +4469,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "FamaBeta",
-      "value": 0.463564544810688,
+      "value": 0.463449065181078,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4478,7 +4478,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "MSquaredExcess",
-      "value": 0.0091412987450869,
+      "value": 0.0088446392840499,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4487,7 +4487,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "NetSelectivity",
-      "value": 0.0046256520704601,
+      "value": 0.0044744224446805,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4496,7 +4496,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "Selectivity",
-      "value": 0.0356397609339046,
+      "value": 0.0349768480444519,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4505,7 +4505,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "SpecificRisk",
-      "value": 0.0810755756675025,
+      "value": 0.0807690893736345,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4514,7 +4514,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "SystematicRisk",
-      "value": 0.0226927052923783,
+      "value": 0.0236868653232593,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4523,7 +4523,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "TotalRisk",
-      "value": 0.0841914950770187,
+      "value": 0.0841707394947222,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4532,7 +4532,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "UpCapture",
-      "value": 0.139688205206109,
+      "value": 0.145640697301153,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4541,7 +4541,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "UpNumber",
-      "value": 0.643835616438356,
+      "value": 0.65296803652968,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4550,7 +4550,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "UpPercent",
-      "value": 0.161339421613394,
+      "value": 0.165905631659056,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4559,7 +4559,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "DownCapture",
-      "value": 0.103150745507348,
+      "value": 0.109913177151587,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4568,7 +4568,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "DownNumber",
-      "value": 0.571678321678322,
+      "value": 0.583916083916084,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -4577,7 +4577,7 @@
       "period": "5Y",
       "entity": "CURRENT",
       "metric": "DownPercent",
-      "value": 0.88986013986014,
+      "value": 0.886363636363636,
       "observations": 1266,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -7826,7 +7826,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "ArithmeticReturn",
-      "value": 0.0004655258991188,
+      "value": 0.0004642853821111,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7835,7 +7835,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "GeometricReturn",
-      "value": 0.0004557366505479,
+      "value": 0.000454388755688,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7844,7 +7844,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Arithmetic",
-      "value": 0.117312526577958,
+      "value": 0.116999916292022,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7853,7 +7853,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Geometric",
-      "value": 0.121670928755796,
+      "value": 0.121290169286254,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7862,7 +7862,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "CumulativeReturn",
-      "value": 0.410582570712717,
+      "value": 0.40914845883438,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7871,7 +7871,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Volatility",
-      "value": 0.004425111459983,
+      "value": 0.0044491519512344,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7880,7 +7880,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Volatility_Annualized",
-      "value": 0.0702464666811431,
+      "value": 0.0706280976486241,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7889,7 +7889,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "MaximumDrawdown",
-      "value": 0.0621617655895151,
+      "value": 0.0624084685972144,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7898,7 +7898,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "AverageDrawdown",
-      "value": 0.0117717675952866,
+      "value": 0.0115833262276904,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7907,7 +7907,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "AverageDrawdownLength",
-      "value": 16.8536585365854,
+      "value": 16.5238095238095,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7916,7 +7916,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "AverageRecoveryTime",
-      "value": 7.82926829268293,
+      "value": 7.71428571428571,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7925,7 +7925,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Sharpe_Daily",
-      "value": 0.105200943146562,
+      "value": 0.104353680701416,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7934,7 +7934,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Sharpe_Annualized",
-      "value": 1.67001319953149,
+      "value": 1.65656332518112,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7943,7 +7943,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Sharpe_VaR",
-      "value": 0.0752818898050553,
+      "value": 0.0753313963052622,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7952,7 +7952,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Sharpe_ES",
-      "value": 0.0440991865158695,
+      "value": 0.0437574511958451,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7961,7 +7961,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Sortino",
-      "value": 0.153690263757467,
+      "value": 0.152033763376877,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7970,7 +7970,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Calmar",
-      "value": 1.95732742791202,
+      "value": 1.94348895290258,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7979,7 +7979,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Omega",
-      "value": 1.34354246588966,
+      "value": 1.33999460076206,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7988,7 +7988,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Sterling",
-      "value": 0.750305895557309,
+      "value": 0.746821704150557,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -7997,7 +7997,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Burke",
-      "value": 1.00592541012361,
+      "value": 0.991876335899011,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8006,7 +8006,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Martin",
-      "value": 5.50343478977578,
+      "value": 5.49827488677386,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8015,7 +8015,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "UlcerIndex",
-      "value": 0.022108180328008,
+      "value": 0.0220596772231265,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8024,7 +8024,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "PainIndex",
-      "value": 0.0164553193532956,
+      "value": 0.0162713922364309,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8033,7 +8033,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "PainRatio",
-      "value": 7.39401807667911,
+      "value": 7.45419737437654,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8042,7 +8042,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "VaR_Loss",
-      "value": 0.0061837700982849,
+      "value": 0.006163238767403,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8051,7 +8051,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "ES_Loss",
-      "value": 0.0105563375630831,
+      "value": 0.0106104302106902,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8060,7 +8060,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "DownsideDeviation",
-      "value": 0.0030289875736924,
+      "value": 0.0030538307531089,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8069,7 +8069,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "DrawdownDeviation",
-      "value": 0.0049324542865479,
+      "value": 0.004988779123194,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8078,7 +8078,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Rachev",
-      "value": 1.04184102088093,
+      "value": 1.03574621944825,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8087,7 +8087,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "AdjustedSharpe",
-      "value": 0.713961193148298,
+      "value": 0.706025631324339,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8096,7 +8096,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Skewness",
-      "value": -0.533651821108977,
+      "value": -0.554749157567736,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8105,7 +8105,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Kurtosis",
-      "value": 6.64824044503884,
+      "value": 6.67877998679418,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8114,7 +8114,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "UpsidePotential",
-      "value": 0.601059305484121,
+      "value": 0.599198991989659,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8123,7 +8123,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "UpsideRisk",
-      "value": 0.0032553992328526,
+      "value": 0.0032647225382371,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8132,7 +8132,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "BernardoLedoit",
-      "value": 1.34354246588966,
+      "value": 1.33999460076206,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8141,7 +8141,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "DRatio",
-      "value": 0.603294335185954,
+      "value": 0.604891660229104,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8150,7 +8150,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Hurst",
-      "value": 0.33506802065139,
+      "value": 0.335060458624422,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8159,7 +8159,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Kappa",
-      "value": 0.0986899104224282,
+      "value": 0.0975813963280363,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8168,7 +8168,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Kelly",
-      "value": 23.7736256132551,
+      "value": 23.4547351596889,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8177,7 +8177,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Prospect",
-      "value": -0.40552103840085,
+      "value": -0.406922772389099,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8186,7 +8186,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Information_Daily",
-      "value": -0.0093126523990876,
+      "value": -0.0095377991187076,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8195,7 +8195,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Information_Annualized",
-      "value": -0.167648290385362,
+      "value": -0.171672510558446,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8204,7 +8204,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "CAPMAlpha",
-      "value": 0.0003726319076393,
+      "value": 0.000366057553536,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8213,7 +8213,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "JensenAlpha",
-      "value": 0.0988606889546844,
+      "value": 0.0971701988849914,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8222,7 +8222,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Treynor_Daily",
-      "value": 0.0029495605122605,
+      "value": 0.002781147422924,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8231,7 +8231,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Treynor_Annualized",
-      "value": 0.787463037077761,
+      "value": 0.742372775544807,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8240,7 +8240,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Modigliani",
-      "value": 0.0011000905093655,
+      "value": 0.0010912306517732,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8249,7 +8249,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "TrackingError_Daily",
-      "value": 0.0097539765409445,
+      "value": 0.0096650481675389,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8258,7 +8258,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "TrackingError_Annualized",
-      "value": 0.154839577327784,
+      "value": 0.153427883164612,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8267,7 +8267,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "M2Sortino",
-      "value": 0.132197813830419,
+      "value": 0.131643635714601,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8276,7 +8276,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Appraisal",
-      "value": 1.51271311986779,
+      "value": 1.49102751164841,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8285,7 +8285,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "CAPMBeta",
-      "value": 0.1545100189176,
+      "value": 0.16338175817027,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8294,7 +8294,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "ActiveReturn",
-      "value": -0.0259585904229951,
+      "value": -0.0263393498925368,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8303,7 +8303,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "OmegaExcessReturn",
-      "value": 0.10485445101896,
+      "value": 0.104335766000565,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8312,7 +8312,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "BetaCoSkewness",
-      "value": 2.03795895180653,
+      "value": 2.00345124220422,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8321,7 +8321,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "BetaCoKurtosis",
-      "value": 0.11411130708284,
+      "value": 0.121233436155909,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8330,7 +8330,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "CDD",
-      "value": 0.0343885981609493,
+      "value": 0.0319626619695108,
       "observations": 755,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -8339,7 +8339,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "CoSkewness",
-      "value": -1.98565317276116e-07,
+      "value": -1.9520311299836e-07,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8348,7 +8348,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "CoKurtosis",
-      "value": 2.02794763926222e-08,
+      "value": 2.15451971357705e-08,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8357,7 +8357,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "FamaBeta",
-      "value": 0.423170543837685,
+      "value": 0.425469520450805,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8366,7 +8366,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "MSquaredExcess",
-      "value": 0.121897080557303,
+      "value": 0.119763543749154,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8375,7 +8375,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "NetSelectivity",
-      "value": 0.0591984648384107,
+      "value": 0.0584783085568708,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8384,7 +8384,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "Selectivity",
-      "value": 0.0988606889546844,
+      "value": 0.0971701988849914,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8393,7 +8393,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "SpecificRisk",
-      "value": 0.0653532303357855,
+      "value": 0.0651699570436261,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8402,7 +8402,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "SystematicRisk",
-      "value": 0.0256487202473174,
+      "value": 0.0271214322422608,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8411,7 +8411,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "TotalRisk",
-      "value": 0.0702061362392731,
+      "value": 0.0705882099782932,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8420,7 +8420,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "UpCapture",
-      "value": 0.213410825689509,
+      "value": 0.222287026089278,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8429,7 +8429,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "UpNumber",
-      "value": 0.654228855721393,
+      "value": 0.664179104477612,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8438,7 +8438,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "UpPercent",
-      "value": 0.186567164179104,
+      "value": 0.194029850746269,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8447,7 +8447,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "DownCapture",
-      "value": 0.107507507678636,
+      "value": 0.118449215600271,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8456,7 +8456,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "DownNumber",
-      "value": 0.570996978851964,
+      "value": 0.583081570996979,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -8465,7 +8465,7 @@
       "period": "3Y",
       "entity": "CURRENT",
       "metric": "DownPercent",
-      "value": 0.885196374622356,
+      "value": 0.879154078549849,
       "observations": 755,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -11714,7 +11714,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "ArithmeticReturn",
-      "value": 0.0004633952656859,
+      "value": 0.0004494168781167,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11723,7 +11723,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "GeometricReturn",
-      "value": 0.00045370072808,
+      "value": 0.0004395932509357,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11732,7 +11732,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Arithmetic",
-      "value": 0.116775606952868,
+      "value": 0.113253053285415,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11741,7 +11741,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Geometric",
-      "value": 0.121095861750448,
+      "value": 0.11711912073087,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11750,7 +11750,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "CumulativeReturn",
-      "value": 0.12058745040832,
+      "value": 0.116628258484636,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11759,7 +11759,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Volatility",
-      "value": 0.00441078641316,
+      "value": 0.0044398921847474,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11768,7 +11768,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Volatility_Annualized",
-      "value": 0.0700190636126651,
+      "value": 0.0704811034126853,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11777,7 +11777,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "MaximumDrawdown",
-      "value": 0.060620002558312,
+      "value": 0.061566945495917,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11786,7 +11786,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "AverageDrawdown",
-      "value": 0.0138066864338607,
+      "value": 0.0140709267605323,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11795,7 +11795,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "AverageDrawdownLength",
-      "value": 14.8666666666667,
+      "value": 15.0,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11804,7 +11804,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "AverageRecoveryTime",
-      "value": 7.93333333333333,
+      "value": 8.06666666666667,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11813,7 +11813,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Sharpe_Daily",
-      "value": 0.105059556795448,
+      "value": 0.101222475550337,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11822,7 +11822,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Sharpe_Annualized",
-      "value": 1.66776876078854,
+      "value": 1.60685698437905,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11831,7 +11831,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Sharpe_VaR",
-      "value": 0.0673872119906311,
+      "value": 0.0650960746996026,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11840,7 +11840,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Sharpe_ES",
-      "value": 0.0458847659908004,
+      "value": 0.044253421087454,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11849,7 +11849,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Sortino",
-      "value": 0.154955388760194,
+      "value": 0.148595357506531,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11858,7 +11858,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Calmar",
-      "value": 1.99762218145673,
+      "value": 1.90230520269415,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11867,7 +11867,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Omega",
-      "value": 1.3185293390951,
+      "value": 1.30508677370675,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11876,7 +11876,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Sterling",
-      "value": 0.753927654225287,
+      "value": 0.724895308080389,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11885,7 +11885,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Burke",
-      "value": 1.53818065723229,
+      "value": 1.46744957716616,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11894,7 +11894,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Martin",
-      "value": 5.48170014746477,
+      "value": 5.21292623128862,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11903,7 +11903,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "UlcerIndex",
-      "value": 0.0220909313703438,
+      "value": 0.0224670589098129,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11912,7 +11912,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "PainIndex",
-      "value": 0.0148961362714212,
+      "value": 0.0150333005944733,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11921,7 +11921,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "PainRatio",
-      "value": 8.12934706986904,
+      "value": 7.79064583953882,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11930,7 +11930,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "VaR_Loss",
-      "value": 0.0068766053973328,
+      "value": 0.0069039013518194,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11939,7 +11939,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "ES_Loss",
-      "value": 0.0100991092725392,
+      "value": 0.01015552847832,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11948,7 +11948,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "DownsideDeviation",
-      "value": 0.0029905075866908,
+      "value": 0.0030244341792237,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11957,7 +11957,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "DrawdownDeviation",
-      "value": 0.0057540796704476,
+      "value": 0.0058664697058423,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11966,7 +11966,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Rachev",
-      "value": 0.978741749458711,
+      "value": 0.9704495661675,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11975,7 +11975,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "AdjustedSharpe",
-      "value": 1.27930027222263,
+      "value": 1.24278107583194,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11984,7 +11984,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Skewness",
-      "value": -0.34907870889876,
+      "value": -0.366781708387857,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -11993,7 +11993,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Kurtosis",
-      "value": 4.17259569236586,
+      "value": 4.19302240422827,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12002,7 +12002,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "UpsidePotential",
-      "value": 0.641426710995068,
+      "value": 0.635654680666055,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12011,7 +12011,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "UpsideRisk",
-      "value": 0.0032632998976525,
+      "value": 0.0032693852041799,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12020,7 +12020,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "BernardoLedoit",
-      "value": 1.3185293390951,
+      "value": 1.30508677370675,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12029,7 +12029,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "DRatio",
-      "value": 0.662203185374273,
+      "value": 0.65839243533115,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12038,7 +12038,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Hurst",
-      "value": 0.348204348428999,
+      "value": 0.349161352769992,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12047,7 +12047,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Kappa",
-      "value": 0.107763882995811,
+      "value": 0.103296807952901,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12056,7 +12056,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Kelly",
-      "value": 23.8187812681184,
+      "value": 22.7984084609243,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12065,7 +12065,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Prospect",
-      "value": -0.4531337640334,
+      "value": -0.460228796442873,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12074,7 +12074,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Information_Daily",
-      "value": 0.0093741517521632,
+      "value": 0.0079308063966197,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12083,7 +12083,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Information_Annualized",
-      "value": 0.164967036227278,
+      "value": 0.139319340713008,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12092,7 +12092,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "CAPMAlpha",
-      "value": 0.0003981165935158,
+      "value": 0.0003792612842656,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12101,7 +12101,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "JensenAlpha",
-      "value": 0.105822019173843,
+      "value": 0.100704180586914,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12110,7 +12110,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Treynor_Daily",
-      "value": 0.0028828359378676,
+      "value": 0.0025990251016386,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12119,7 +12119,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Treynor_Annualized",
-      "value": 0.76944884716971,
+      "value": 0.692448152953667,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12128,7 +12128,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Modigliani",
-      "value": 0.0010220526876232,
+      "value": 0.0009847243443595,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12137,7 +12137,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "TrackingError_Daily",
-      "value": 0.0091818438070794,
+      "value": 0.0090740482706325,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12146,7 +12146,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "TrackingError_Annualized",
-      "value": 0.145757251743424,
+      "value": 0.144046050652137,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12155,7 +12155,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "M2Sortino",
-      "value": 0.130562333852355,
+      "value": 0.126117019670469,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12164,7 +12164,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Appraisal",
-      "value": 1.61475124192879,
+      "value": 1.54142712187353,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12173,7 +12173,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "CAPMBeta",
-      "value": 0.157380002836938,
+      "value": 0.169137747326343,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12182,7 +12182,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "ActiveReturn",
-      "value": 0.024045141828746,
+      "value": 0.0200684008091683,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12191,7 +12191,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "OmegaExcessReturn",
-      "value": 0.105634277138949,
+      "value": 0.101482128144029,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12200,7 +12200,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "BetaCoSkewness",
-      "value": 0.873765016460747,
+      "value": 0.808665063017903,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12209,7 +12209,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "BetaCoKurtosis",
-      "value": 0.173369662521048,
+      "value": 0.188349203494343,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12218,7 +12218,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "CDD",
-      "value": 0.0443697360127567,
+      "value": 0.0453279037189514,
       "observations": 251,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -12227,7 +12227,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "CoSkewness",
-      "value": -7.1061786688614e-08,
+      "value": -6.57673208793367e-08,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12236,7 +12236,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "CoKurtosis",
-      "value": 1.19182984116859e-08,
+      "value": 1.29480670389861e-08,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12245,7 +12245,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "FamaBeta",
-      "value": 0.453396650972668,
+      "value": 0.456388511862213,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12254,7 +12254,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "MSquaredExcess",
-      "value": 0.15499301646881,
+      "value": 0.145454364826728,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12263,7 +12263,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "NetSelectivity",
-      "value": 0.0770933903634618,
+      "value": 0.0728262870906482,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12272,7 +12272,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "Selectivity",
-      "value": 0.105822019173843,
+      "value": 0.100704180586914,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12281,7 +12281,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "SpecificRisk",
-      "value": 0.0655345643502595,
+      "value": 0.0653317819297955,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12290,7 +12290,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "SystematicRisk",
-      "value": 0.0243045474781534,
+      "value": 0.0261203223798404,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12299,7 +12299,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "TotalRisk",
-      "value": 0.0698962813939062,
+      "value": 0.0703598818315462,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12308,7 +12308,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "UpCapture",
-      "value": 0.22988924653477,
+      "value": 0.238651874533239,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12317,7 +12317,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "UpNumber",
-      "value": 0.64,
+      "value": 0.648,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12335,7 +12335,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "DownCapture",
-      "value": 0.114770022966402,
+      "value": 0.12904180169164,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -12353,7 +12353,7 @@
       "period": "1Y",
       "entity": "CURRENT",
       "metric": "DownPercent",
-      "value": 0.857142857142857,
+      "value": 0.848739495798319,
       "observations": 251,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -15602,7 +15602,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "ArithmeticReturn",
-      "value": 0.0001801571635405,
+      "value": 0.0001562415605727,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15611,7 +15611,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "GeometricReturn",
-      "value": 0.0001730813102471,
+      "value": 0.0001489068508249,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15620,7 +15620,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Arithmetic",
-      "value": 0.0453996052122132,
+      "value": 0.0393728732643275,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15629,7 +15629,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Geometric",
-      "value": 0.0445777283187936,
+      "value": 0.0382345606384944,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15638,7 +15638,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "CumulativeReturn",
-      "value": 0.0227536261822083,
+      "value": 0.0195450001496782,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15647,7 +15647,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Volatility",
-      "value": 0.0037754039431721,
+      "value": 0.0038437196193474,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15656,7 +15656,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Volatility_Annualized",
-      "value": 0.0599326795946768,
+      "value": 0.0610171573335187,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15665,7 +15665,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "MaximumDrawdown",
-      "value": 0.0595857135986063,
+      "value": 0.0615669454959171,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15674,7 +15674,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "AverageDrawdown",
-      "value": 0.0109788935378633,
+      "value": 0.0113192378359804,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15683,7 +15683,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "AverageDrawdownLength",
-      "value": 11.5,
+      "value": 11.7,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15692,7 +15692,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "AverageRecoveryTime",
-      "value": 4.4,
+      "value": 4.6,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15701,7 +15701,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Sharpe_Daily",
-      "value": 0.0477186458064559,
+      "value": 0.0406485321630339,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15710,7 +15710,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Sharpe_Annualized",
-      "value": 0.757510018227944,
+      "value": 0.645275443579189,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15719,7 +15719,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Sharpe_VaR",
-      "value": 0.0295011884301192,
+      "value": 0.0254893594413858,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15728,7 +15728,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Sharpe_ES",
-      "value": 0.0217242999758873,
+      "value": 0.0184840672558525,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15737,7 +15737,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Sortino",
-      "value": 0.0692172046946143,
+      "value": 0.0585071252726086,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15746,7 +15746,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Calmar",
-      "value": 0.748127791488533,
+      "value": 0.621024160456847,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15755,7 +15755,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Omega",
-      "value": 1.13129592331443,
+      "value": 1.11103513980927,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15764,7 +15764,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Sterling",
-      "value": 0.279334078932131,
+      "value": 0.236648409246931,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15773,7 +15773,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Burke",
-      "value": 0.920002536056589,
+      "value": 0.769131278999524,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15782,7 +15782,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Martin",
-      "value": 2.07420815607678,
+      "value": 1.70371350722311,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15791,7 +15791,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "UlcerIndex",
-      "value": 0.0214914439460644,
+      "value": 0.022441895586549,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15800,7 +15800,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "PainIndex",
-      "value": 0.0124380474576538,
+      "value": 0.0129839885737232,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15809,7 +15809,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "PainRatio",
-      "value": 3.58398120529461,
+      "value": 2.94474694131146,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15818,7 +15818,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "VaR_Loss",
-      "value": 0.0061067764767265,
+      "value": 0.0061296777948466,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15827,7 +15827,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "ES_Loss",
-      "value": 0.0082928869395327,
+      "value": 0.0084527695344355,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15836,7 +15836,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "DownsideDeviation",
-      "value": 0.0026027801084337,
+      "value": 0.0026704706451519,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15845,7 +15845,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "DrawdownDeviation",
-      "value": 0.0054935565464858,
+      "value": 0.0056742019599178,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15854,7 +15854,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Rachev",
-      "value": 0.952345942516039,
+      "value": 0.940763344593179,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15863,7 +15863,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "AdjustedSharpe",
-      "value": 0.722856507932347,
+      "value": 0.618701180265702,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15872,7 +15872,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Skewness",
-      "value": -0.280067780613406,
+      "value": -0.289881435589025,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15881,7 +15881,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Kurtosis",
-      "value": 3.43445899480257,
+      "value": 3.57681443633562,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15890,7 +15890,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "UpsidePotential",
-      "value": 0.596401925646339,
+      "value": 0.585431532925079,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15899,7 +15899,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "UpsideRisk",
-      "value": 0.0027206660198372,
+      "value": 0.0027483687759081,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15908,7 +15908,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "BernardoLedoit",
-      "value": 1.13129592331443,
+      "value": 1.11103513980927,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15917,7 +15917,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "DRatio",
-      "value": 0.969484792568776,
+      "value": 0.957208305467847,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15926,7 +15926,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Hurst",
-      "value": 0.354063062382052,
+      "value": 0.366513087433037,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15935,7 +15935,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Kappa",
-      "value": 0.0494375645726419,
+      "value": 0.0417028128790682,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15944,7 +15944,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Kelly",
-      "value": 12.6393484047596,
+      "value": 10.5753114661197,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15953,7 +15953,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Prospect",
-      "value": -0.589763696495041,
+      "value": -0.60014838429298,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -15962,7 +15962,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Information_Daily",
-      "value": -0.006373018146242,
+      "value": -0.0090585810997252,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -15971,7 +15971,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Information_Annualized",
-      "value": -0.106460452318528,
+      "value": -0.150865502779491,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -15980,7 +15980,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "CAPMAlpha",
-      "value": 0.0001256673171739,
+      "value": 9.82268454970031e-05,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -15989,7 +15989,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "JensenAlpha",
-      "value": 0.0332921346963634,
+      "value": 0.0262189184202907,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -15998,7 +15998,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Treynor_Daily",
-      "value": 0.0009279487362426,
+      "value": 0.0007498353472097,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16007,7 +16007,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Treynor_Annualized",
-      "value": 0.238996611470736,
+      "value": 0.192533955912399,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16016,7 +16016,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Modigliani",
-      "value": 0.000520437033026,
+      "value": 0.0004433277834747,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16025,7 +16025,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "TrackingError_Daily",
-      "value": 0.009424953662808,
+      "value": 0.0092994542098196,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16034,7 +16034,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "TrackingError_Annualized",
-      "value": 0.149616501060585,
+      "value": 0.147624259006892,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16043,7 +16043,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "M2Sortino",
-      "value": 0.0501125203987253,
+      "value": 0.042850077173503,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16052,7 +16052,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Appraisal",
-      "value": 0.661950131390807,
+      "value": 0.52214455539504,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16061,7 +16061,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "CAPMBeta",
-      "value": 0.186520336185821,
+      "value": 0.198586064766107,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16070,7 +16070,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "ActiveReturn",
-      "value": -0.0159282403772254,
+      "value": -0.0222714080575246,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16079,7 +16079,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "OmegaExcessReturn",
-      "value": 0.0295445764538419,
+      "value": 0.0228104413940828,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16088,7 +16088,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "BetaCoSkewness",
-      "value": -0.945561311909511,
+      "value": -0.811553400664185,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16097,7 +16097,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "BetaCoKurtosis",
-      "value": 0.189336236715564,
+      "value": 0.205008444491996,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16106,7 +16106,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "CDD",
-      "value": 0.0133038710848283,
+      "value": 0.0137289613795347,
       "observations": 130,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -16115,7 +16115,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "CoSkewness",
-      "value": -9.42276416882264e-08,
+      "value": -8.08734051250657e-08,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16124,7 +16124,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "CoKurtosis",
-      "value": 2.09990454207299e-08,
+      "value": 2.27372304013199e-08,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16133,7 +16133,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "FamaBeta",
-      "value": 0.346165149879926,
+      "value": 0.352428984594918,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16142,7 +16142,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "MSquaredExcess",
-      "value": 0.064374866476373,
+      "value": 0.0452451261718414,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16151,7 +16151,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "NetSelectivity",
-      "value": 0.0236326705965061,
+      "value": 0.0169105035290245,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16160,7 +16160,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "Selectivity",
-      "value": 0.0332921346963634,
+      "value": 0.0262189184202907,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16169,7 +16169,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "SpecificRisk",
-      "value": 0.0502940223403447,
+      "value": 0.0502139075269189,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16178,7 +16178,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "SystematicRisk",
-      "value": 0.0322928623819981,
+      "value": 0.0343818405628735,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16187,7 +16187,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "TotalRisk",
-      "value": 0.0597688685186006,
+      "value": 0.0608567783374442,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16196,7 +16196,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "UpCapture",
-      "value": 0.197891866797097,
+      "value": 0.20596417810778,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16205,7 +16205,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "UpNumber",
-      "value": 0.609375,
+      "value": 0.625,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16223,7 +16223,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "DownCapture",
-      "value": 0.163828417204555,
+      "value": 0.179215909038812,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -16241,7 +16241,7 @@
       "period": "6M",
       "entity": "CURRENT",
       "metric": "DownPercent",
-      "value": 0.919354838709677,
+      "value": 0.903225806451613,
       "observations": 130,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19490,7 +19490,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "ArithmeticReturn",
-      "value": -0.0007978672218525,
+      "value": -0.0008279095846064,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19499,7 +19499,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "GeometricReturn",
-      "value": -0.0008054303572558,
+      "value": -0.0008358722735731,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19508,7 +19508,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Arithmetic",
-      "value": -0.201062539906845,
+      "value": -0.208633215320829,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19517,7 +19517,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Geometric",
-      "value": -0.183762761176323,
+      "value": -0.190005560389549,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19526,7 +19526,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "CumulativeReturn",
-      "value": -0.0510261801896615,
+      "value": -0.0529036206365939,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19535,7 +19535,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Volatility",
-      "value": 0.0039161523964668,
+      "value": 0.0040182209754675,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19544,7 +19544,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Volatility_Annualized",
-      "value": 0.0621669920236859,
+      "value": 0.0637872804839425,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19553,7 +19553,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "MaximumDrawdown",
-      "value": 0.0595857135986061,
+      "value": 0.0615669454959171,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19562,7 +19562,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "AverageDrawdown",
-      "value": 0.0176004072001602,
+      "value": 0.0179404123671128,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19589,7 +19589,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Sharpe_Daily",
-      "value": -0.203737531402605,
+      "value": -0.20603883899395,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19598,7 +19598,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Sharpe_Annualized",
-      "value": -3.23423304492903,
+      "value": -3.27076517039081,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19607,7 +19607,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Sharpe_VaR",
-      "value": -0.105888343009147,
+      "value": -0.110307794980895,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19616,7 +19616,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Sharpe_ES",
-      "value": -0.0825674978564974,
+      "value": -0.083738452487369,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19625,7 +19625,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Sortino",
-      "value": -0.242896522298163,
+      "value": -0.245469220775992,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19634,7 +19634,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Calmar",
-      "value": -3.08400705602395,
+      "value": -3.0861618821442,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19643,7 +19643,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Omega",
-      "value": 0.576361140669913,
+      "value": 0.570746544546761,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19652,7 +19652,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Sterling",
-      "value": -1.15149882174621,
+      "value": -1.17601753134802,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19661,7 +19661,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Burke",
-      "value": -4.12260078334135,
+      "value": -4.13834517519751,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19670,7 +19670,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Martin",
-      "value": -6.09751957517998,
+      "value": -6.03648051433417,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19679,7 +19679,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "UlcerIndex",
-      "value": 0.030137297455236,
+      "value": 0.031476215310952,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19688,7 +19688,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "PainIndex",
-      "value": 0.0221673753354873,
+      "value": 0.0231434669093565,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19697,7 +19697,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "PainRatio",
-      "value": -8.28978435178754,
+      "value": -8.20990049302998,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19706,7 +19706,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "VaR_Loss",
-      "value": 0.0075349863750689,
+      "value": 0.0075054494992838,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19715,7 +19715,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "ES_Loss",
-      "value": 0.0096632118274827,
+      "value": 0.0098868507837703,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19724,7 +19724,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "DownsideDeviation",
-      "value": 0.003284802986488,
+      "value": 0.0033727633223799,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19733,7 +19733,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "DrawdownDeviation",
-      "value": 0.0074476673176739,
+      "value": 0.0076870408171885,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19742,7 +19742,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Rachev",
-      "value": 0.678929173658827,
+      "value": 0.682143629680031,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19751,7 +19751,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "AdjustedSharpe",
-      "value": -2.70356330090491,
+      "value": -2.40433144634565,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19760,7 +19760,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Skewness",
-      "value": -0.345238950766504,
+      "value": -0.332211473281204,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19769,7 +19769,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Kurtosis",
-      "value": 3.80344334837725,
+      "value": 4.00056992367315,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19778,7 +19778,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "UpsidePotential",
-      "value": 0.330460989527506,
+      "value": 0.326382252188406,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19787,7 +19787,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "UpsideRisk",
-      "value": 0.002224178215566,
+      "value": 0.0022820166790967,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19796,7 +19796,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "BernardoLedoit",
-      "value": 0.576361140669913,
+      "value": 0.570746544546761,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19805,7 +19805,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "DRatio",
-      "value": 2.77603725702308,
+      "value": 2.80334592524005,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19814,7 +19814,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Hurst",
-      "value": 0.40408610563329,
+      "value": 0.416735739766384,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19823,7 +19823,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Kappa",
-      "value": -0.181244187332765,
+      "value": -0.182646776711978,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19832,7 +19832,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Kelly",
-      "value": -52.0249241542324,
+      "value": -51.2761344515099,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19841,7 +19841,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Prospect",
-      "value": -0.95959341208025,
+      "value": -0.96028356198149,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -19850,7 +19850,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Information_Daily",
-      "value": -0.0615111356727907,
+      "value": -0.0650796344733924,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19859,7 +19859,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Information_Annualized",
-      "value": -0.872242296614611,
+      "value": -0.91942882336153,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19868,7 +19868,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "CAPMAlpha",
-      "value": -0.0007951210579078,
+      "value": -0.0008249806978185,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19877,7 +19877,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "JensenAlpha",
-      "value": -0.179050084983912,
+      "value": -0.184979314574172,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19886,7 +19886,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Treynor_Daily",
-      "value": -0.0044189937554813,
+      "value": -0.0042999082510258,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19895,7 +19895,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Treynor_Annualized",
-      "value": -1.00821441209994,
+      "value": -0.97742980918277,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19904,7 +19904,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Modigliani",
-      "value": -0.0027374144037872,
+      "value": -0.0027683347379285,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19913,7 +19913,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "TrackingError_Daily",
-      "value": 0.0114041531747704,
+      "value": 0.0112465955810358,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19922,7 +19922,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "TrackingError_Annualized",
-      "value": 0.181035319282381,
+      "value": 0.178534170021232,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19931,7 +19931,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "M2Sortino",
-      "value": -0.208539442958491,
+      "value": -0.214701915201782,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19940,7 +19940,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Appraisal",
-      "value": -3.71954240723003,
+      "value": -3.84575859483589,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19949,7 +19949,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "CAPMBeta",
-      "value": 0.182265556781297,
+      "value": 0.194393048589763,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19958,7 +19958,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "ActiveReturn",
-      "value": -0.157906662659223,
+      "value": -0.164149461872449,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19967,7 +19967,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "OmegaExcessReturn",
-      "value": -0.207877002149395,
+      "value": -0.214765531637616,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19976,7 +19976,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "BetaCoSkewness",
-      "value": -0.629397494538523,
+      "value": -0.422071848729761,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19985,7 +19985,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "BetaCoKurtosis",
-      "value": 0.192420784903903,
+      "value": 0.208527306036245,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -19994,7 +19994,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "CDD",
-      "value": 0.0433241214541607,
+      "value": 0.0446941098774012,
       "observations": 65,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -20003,7 +20003,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "CoSkewness",
-      "value": -8.00997000851149e-08,
+      "value": -5.37145902088661e-08,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20012,7 +20012,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "CoKurtosis",
-      "value": 4.04181364059829e-08,
+      "value": 4.38013237704764e-08,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20021,7 +20021,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "FamaBeta",
-      "value": 0.291467459493419,
+      "value": 0.299064117233873,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20030,7 +20030,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "MSquaredExcess",
-      "value": -0.620666273894495,
+      "value": -0.625654753771135,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20039,7 +20039,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "NetSelectivity",
-      "value": -0.176226549829133,
+      "value": -0.18227292911142,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20048,7 +20048,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "Selectivity",
-      "value": -0.179050084983912,
+      "value": -0.184979314574172,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20057,7 +20057,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "SpecificRisk",
-      "value": 0.0481376646320459,
+      "value": 0.0480995647575394,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20066,7 +20066,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "SystematicRisk",
-      "value": 0.0388753565640196,
+      "value": 0.0414620250306626,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20075,7 +20075,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "TotalRisk",
-      "value": 0.0618751008419944,
+      "value": 0.0635032884936522,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20084,7 +20084,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "UpCapture",
-      "value": 0.054759441370411,
+      "value": 0.0613373308612959,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20111,7 +20111,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "DownCapture",
-      "value": 0.229694894807032,
+      "value": 0.242844753826661,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -20129,7 +20129,7 @@
       "period": "3M",
       "entity": "CURRENT",
       "metric": "DownPercent",
-      "value": 0.862068965517241,
+      "value": 0.827586206896552,
       "observations": 65,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23378,7 +23378,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "ArithmeticReturn",
-      "value": 0.0002583004159903,
+      "value": 0.0002452231323891,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23387,7 +23387,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "GeometricReturn",
-      "value": 0.0002491160413558,
+      "value": 0.0002359037604227,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23396,7 +23396,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Arithmetic",
-      "value": 0.0650917048295604,
+      "value": 0.0617962293620575,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23405,7 +23405,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "AnnualizedReturn_Geometric",
-      "value": 0.0647812982430316,
+      "value": 0.0612428664203866,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23414,7 +23414,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "CumulativeReturn",
-      "value": 0.0613390006292247,
+      "value": 0.0579936690588621,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23423,7 +23423,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Volatility",
-      "value": 0.0042925373334679,
+      "value": 0.0043238187964544,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23432,7 +23432,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Volatility_Annualized",
-      "value": 0.0681419176668999,
+      "value": 0.0686384954971509,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23441,7 +23441,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "MaximumDrawdown",
-      "value": 0.0606200025583122,
+      "value": 0.0615669454959172,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23450,7 +23450,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "AverageDrawdown",
-      "value": 0.0143636418680048,
+      "value": 0.0146504103088914,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23459,7 +23459,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "AverageDrawdownLength",
-      "value": 15.6428571428571,
+      "value": 15.7857142857143,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23468,7 +23468,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "AverageRecoveryTime",
-      "value": 8.35714285714286,
+      "value": 8.5,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23477,7 +23477,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Sharpe_Daily",
-      "value": 0.0601742969074272,
+      "value": 0.0567144794759206,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23486,7 +23486,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Sharpe_Annualized",
-      "value": 0.955237349611293,
+      "value": 0.900314450578576,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23495,7 +23495,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Sharpe_VaR",
-      "value": 0.0367370772180593,
+      "value": 0.0353611239217564,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23504,7 +23504,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Sharpe_ES",
-      "value": 0.0249444580215456,
+      "value": 0.0235236567843879,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23513,7 +23513,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Sortino",
-      "value": 0.0848755165572968,
+      "value": 0.0796808790667451,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23522,7 +23522,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Calmar",
-      "value": 1.06864558741509,
+      "value": 0.994736151470237,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23531,7 +23531,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Omega",
-      "value": 1.17189242251319,
+      "value": 1.1611079286836,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23540,7 +23540,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Sterling",
-      "value": 0.403320241633747,
+      "value": 0.379055667806347,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23549,7 +23549,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Burke",
-      "value": 0.825699890158862,
+      "value": 0.769823775565306,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23558,7 +23558,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Martin",
-      "value": 2.86231611558568,
+      "value": 2.66065118948853,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23567,7 +23567,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "UlcerIndex",
-      "value": 0.0226324751100303,
+      "value": 0.0230179990005227,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23576,7 +23576,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "PainIndex",
-      "value": 0.0155927850990915,
+      "value": 0.0157372328319942,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23585,7 +23585,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "PainRatio",
-      "value": 4.1545687849444,
+      "value": 3.89159054035714,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23594,7 +23594,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "VaR_Loss",
-      "value": 0.0070310551505535,
+      "value": 0.0069348229126348,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23603,7 +23603,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "ES_Loss",
-      "value": 0.0103550221763573,
+      "value": 0.0104245328282406,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23612,7 +23612,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "DownsideDeviation",
-      "value": 0.0030432853485604,
+      "value": 0.003077565599944,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23621,7 +23621,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "DrawdownDeviation",
-      "value": 0.00588393879241,
+      "value": 0.0059995754847623,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23630,7 +23630,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Rachev",
-      "value": 0.896193318767822,
+      "value": 0.890261009169792,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23639,7 +23639,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "AdjustedSharpe",
-      "value": 0.841308120650743,
+      "value": 0.798502134829339,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23648,7 +23648,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Skewness",
-      "value": -0.459771838413218,
+      "value": -0.475887559779318,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23657,7 +23657,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Kurtosis",
-      "value": 4.21171810097564,
+      "value": 4.23401783910586,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23666,7 +23666,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "UpsidePotential",
-      "value": 0.578646651528563,
+      "value": 0.574261622037059,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23675,7 +23675,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "UpsideRisk",
-      "value": 0.00302554365903,
+      "value": 0.003034124235874,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23684,7 +23684,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "BernardoLedoit",
-      "value": 1.17189242251319,
+      "value": 1.1611079286836,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23693,7 +23693,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "DRatio",
-      "value": 0.791386083758276,
+      "value": 0.785456698270911,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23702,7 +23702,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Hurst",
-      "value": 0.350018406739585,
+      "value": 0.348611175895339,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23711,7 +23711,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Kappa",
-      "value": 0.0592670878744829,
+      "value": 0.0556150669436104,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23720,7 +23720,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Kelly",
-      "value": 14.0183514394298,
+      "value": 13.1167567712196,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23729,7 +23729,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Prospect",
-      "value": -0.532338402156785,
+      "value": -0.538545049646148,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23738,7 +23738,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Information_Daily",
-      "value": -0.0201685472326994,
+      "value": -0.0218669998720061,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23747,7 +23747,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Information_Annualized",
-      "value": -0.348871082374387,
+      "value": -0.377629085119486,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23756,7 +23756,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "CAPMAlpha",
-      "value": 0.0001802157110169,
+      "value": 0.0001615157082236,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23765,7 +23765,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "JensenAlpha",
-      "value": 0.0460830090051358,
+      "value": 0.0411981517872419,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23774,7 +23774,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Treynor_Daily",
-      "value": 0.001541129511768,
+      "value": 0.0013613641272123,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23783,7 +23783,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Treynor_Annualized",
-      "value": 0.40076251207922,
+      "value": 0.353423113065172,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23792,7 +23792,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Modigliani",
-      "value": 0.000594373231227,
+      "value": 0.0005601987917752,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23801,7 +23801,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "TrackingError_Daily",
-      "value": 0.0091896371072429,
+      "value": 0.0090800709811169,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23810,7 +23810,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "TrackingError_Annualized",
-      "value": 0.145880966548175,
+      "value": 0.144141658217099,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23819,7 +23819,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "M2Sortino",
-      "value": 0.0700204921321161,
+      "value": 0.0661180449389605,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23828,7 +23828,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Appraisal",
-      "value": 0.730083687496257,
+      "value": 0.654983956480793,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23837,7 +23837,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "CAPMBeta",
-      "value": 0.161645104745291,
+      "value": 0.173284836662885,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23846,7 +23846,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "ActiveReturn",
-      "value": -0.0508936506974835,
+      "value": -0.0544320825201285,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23855,7 +23855,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "OmegaExcessReturn",
-      "value": 0.048833182110243,
+      "value": 0.045115107116646,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23864,7 +23864,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "BetaCoSkewness",
-      "value": 0.605983703424279,
+      "value": 0.551123572829173,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23873,7 +23873,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "BetaCoKurtosis",
-      "value": 0.173664330161158,
+      "value": 0.188616627873974,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23882,7 +23882,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "CDD",
-      "value": 0.0494417285413731,
+      "value": 0.0505517009412312,
       "observations": 239,
       "paired_benchmark": false,
       "unavailable_reason": null
@@ -23891,7 +23891,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "CoSkewness",
-      "value": -6.0098634594445e-08,
+      "value": -5.46578629634455e-08,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23900,7 +23900,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "CoKurtosis",
-      "value": 1.25135413427035e-08,
+      "value": 1.35909427608536e-08,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23909,7 +23909,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "FamaBeta",
-      "value": 0.434576125605578,
+      "value": 0.437743058338334,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23918,7 +23918,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "MSquaredExcess",
-      "value": 0.0299306092644331,
+      "value": 0.0217187087779092,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23927,7 +23927,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "NetSelectivity",
-      "value": 0.0145117271028395,
+      "value": 0.0106069604980348,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23936,7 +23936,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "Selectivity",
-      "value": 0.0460830090051358,
+      "value": 0.0411981517872419,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23945,7 +23945,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "SpecificRisk",
-      "value": 0.0631201734737732,
+      "value": 0.0628994823149535,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23954,7 +23954,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "SystematicRisk",
-      "value": 0.0253460942049267,
+      "value": 0.0271712143789542,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23963,7 +23963,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "TotalRisk",
-      "value": 0.0680189737558885,
+      "value": 0.0685172953809199,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23972,7 +23972,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "UpCapture",
-      "value": 0.210986907878925,
+      "value": 0.219605441112544,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23981,7 +23981,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "UpNumber",
-      "value": 0.633333333333333,
+      "value": 0.641666666666667,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -23999,7 +23999,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "DownCapture",
-      "value": 0.162304218874481,
+      "value": 0.176289900625543,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
@@ -24017,7 +24017,7 @@
       "period": "YTD",
       "entity": "CURRENT",
       "metric": "DownPercent",
-      "value": 0.848214285714286,
+      "value": 0.839285714285714,
       "observations": 239,
       "paired_benchmark": true,
       "unavailable_reason": null
