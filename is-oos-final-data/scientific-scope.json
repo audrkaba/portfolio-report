@@ -1,0 +1,15 @@
+{
+  "study": "EXPANDING_HISTORY_ADAPTIVE_20261204",
+  "label": "Cash accumulation allowed",
+  "complete": true,
+  "outer_origins": 223,
+  "selected_policies": 3568,
+  "grid_rows": 356800,
+  "sequential_paths": 1616,
+  "observations_end": "2026-11-25",
+  "training": "Six calendar months per portfolio fit; regime identification uses expanding information available at the time.",
+  "TOPSIS": "Descriptive OOS comparison; all beneficial criteria, matched complete windows, weights 0.4/0.2/0.3/0.1. Not a new forward test.",
+  "regimes": "Named-strategy tables use regimes of individual observation days; grid summary groups by origin regime, not regime-filtered returns.",
+  "cash": "Historical frozen cash accumulation allowed, no certification under current execution rules.",
+  "legacy_completion_SHA256": "9681b0a894b8655a66209296465338c2fdbeaa75761f3907ff1c27173c072e62"
+}
