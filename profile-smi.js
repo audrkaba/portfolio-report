@@ -14,6 +14,18 @@ async function render(detail){
  const host=detail.querySelector('.smi-plot');if(!host||!detail.closest('details.technical-indicators')?.open)return;
  try{const data=await load(host.dataset.smiSrc);await draw(host,data,+detail.querySelector('select').value);host.dataset.ready='true'}catch(e){host.textContent='SMI chart unavailable: '+e.message}
 }
+// Keep SMI visible inside the common technical block, directly after Stochastic RSI.
+for(const old of document.querySelectorAll('details.technical-indicators .smi-indicator')){
+ const block=old.closest('details.technical-indicators');let panel=old;
+ if(old.tagName==='DETAILS'){
+  panel=document.createElement('section');for(const a of old.attributes)if(a.name!=='open')panel.setAttribute(a.name,a.value);
+  const heading=document.createElement('h4');heading.textContent='Stochastic Momentum Index (10,3,3,10)';panel.append(heading);
+  for(const child of [...old.childNodes])if(child.nodeType!==1||child.tagName!=='SUMMARY')panel.append(child);
+  old.replaceWith(panel);
+ }
+ const main=[...block.children].find(n=>n.tagName==='IMG');if(main&&main.nextElementSibling!==panel)main.after(panel);
+ panel.dataset.integratedTechnical='true';
+}
 for(const detail of document.querySelectorAll('.smi-indicator')){
  const block=detail.closest('details.technical-indicators');block?.addEventListener('toggle',()=>render(detail));if(block?.open)render(detail);detail.querySelector('select')?.addEventListener('change',()=>render(detail));
  detail.querySelector('[data-smi-fullscreen]')?.addEventListener('click',async()=>{
