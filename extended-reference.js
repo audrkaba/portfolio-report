@@ -168,7 +168,55 @@
   host('reference-dcc-fit',['Parameter','Value'],[['Estimator','Pairwise Gaussian composite likelihood DCC(1,1)'],['Training observations',d.observations],['Fitted a',num(d.a,7)],['Fitted b',num(d.b,7)],['Persistence',num(d.persistence,7)],['Converged',String(d.converged)],['CPU call, seconds',num(d.CPU_seconds,6)],['GPU call, seconds',num(d.GPU_seconds,6)],['Selected DCC backend',d.backend],['CPU/CUDA equality verified',String(d.CPU_GPU_verified)]]);
   get('reference-compute').textContent=`Analysis used ${summary.CPU_workers} CPU workers and ${summary.GPU_available?'one CUDA owner':'CPU only'}. Generalised FEVD CUDA results were checked against float64 CPU results. DCC uses the faster measured backend for this workload. Total analytics calculation: ${num(summary.elapsed_seconds,2)} seconds, excluding data download, report preparation, browser checks and deployment; this is not a full-refresh duration. Energy was not continuously measured for this partial analysis.`;
  }
- function render(){const s=summary.scopes[scope];get('reference-window').textContent=context.available?`${context.reference_assets} asset references + Current reference + evaluated candidate · ${context.observations} selected training observations · common training ${context.train_start}–${context.train_end};126 reserved diagnostic observations ${context.test_start}–${context.test_end}. ${context.unclassified_training} unclassified training dates remain only in Full history.${context.small_sample?' Small regime sample: descriptive empirical scores only.':''}`:context.reason;get('reference-window').className=context.small_sample?'reference-warning':'';
+
+ function renderDirectedSpillover(){
+  const parent=get('extended-reference-network');if(!parent)return;
+  if(!context?.available){get('directed-spillover-network')?.remove();return;}
+  let box=get('directed-spillover-network');
+  if(!box){
+   box=el('section');box.id='directed-spillover-network';box.style.cssText='margin:18px 0;padding:12px;border:1px solid #ccd5db;border-radius:8px';
+   box.append(el('h3','Directional spillover network'));
+   const controls=el('div');controls.style.cssText='display:flex;gap:18px;align-items:center;flex-wrap:wrap';
+   const label=el('label','Assets: '),select=el('select');select.id='spillover-node-count';
+   for(const [v,t] of [['20','20 most connected'],['40','40 most connected'],['all','All assets']]){const o=el('option',t);o.value=v;select.append(o);}label.append(select);controls.append(label);
+   const edgeLabel=el('label','Strongest directed links: '),edges=el('select');edges.id='spillover-edge-count';
+   for(const n of [20,40,80,160]){const o=el('option',String(n));o.value=String(n);edges.append(o);}edges.value='40';edgeLabel.append(edges);controls.append(edgeLabel);
+   const full=el('button','Enlarge');full.type='button';full.addEventListener('click',()=>box.requestFullscreen?.());controls.append(full);box.append(controls);
+   const note=el('p');note.id='spillover-graph-note';box.append(note);
+   const canvas=el('div');canvas.id='spillover-graph-svg';canvas.style.cssText='width:100%;overflow:auto;background:white';box.append(canvas);
+   const legend=el('p','Arrow: shock source → receiver. Width: directional GFEVD contribution (% of receiver forecast-error variance). Green nodes: net transmitters; red: net receivers; grey: balanced. Node size: TO + FROM. Display filters do not change full-system estimates. Predictive connectedness is not proof of causation.');legend.style.fontSize='.85rem';box.append(legend);
+   parent.insertBefore(box,parent.children[2]||null);
+   select.addEventListener('change',renderDirectedSpillover);edges.addEventListener('change',renderDirectedSpillover);
+  }
+  const M=context.matrices?.GFEVD,host=get('spillover-graph-svg'),note=get('spillover-graph-note');host.replaceChildren();
+  if(!M||!context.connectedness?.available){note.textContent=context.connectedness?.reason||'Directional connectedness is unavailable for this context.';return;}
+  const names=context.reference_names,n=names.length,meta=summary.scopes[scope].assets;
+  const from=M.map((r,i)=>r.reduce((s,v,j)=>s+(i!==j&&Number.isFinite(v)?v:0),0));
+  const to=names.map((_,j)=>M.reduce((s,r,i)=>s+(i!==j&&Number.isFinite(r[j])?r[j]:0),0));
+  const rank=names.map((_,i)=>i).sort((a,b)=>(to[b]+from[b])-(to[a]+from[a])||names[a].localeCompare(names[b]));
+  const count=get('spillover-node-count').value,ids=rank.slice(0,count==='all'?n:Number(count)).sort((a,b)=>a-b),links=[];
+  for(const receiver of ids)for(const source of ids)if(receiver!==source&&Number.isFinite(M[receiver][source])&&M[receiver][source]>0)links.push({source,receiver,value:M[receiver][source]});
+  links.sort((a,b)=>b.value-a.value||a.source-b.source||a.receiver-b.receiver);const shown=links.slice(0,Number(get('spillover-edge-count').value));
+  note.textContent=`${scope} / ${regime} · estimation observations ${context.train_start}–${context.train_end}; selected context ${context.context_first}–${context.context_last}. ${ids.length}/${n} assets, ${shown.length}/${links.length} eligible directed links shown. Full-system TCI ${num(context.connectedness.TCI,2)}%. Horizon ${context.connectedness.horizon||10} sessions; ridge VAR(1) generalised FEVD.`;
+  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 1100 900');svg.setAttribute('role','img');svg.setAttribute('aria-label','Directional generalised forecast-error variance spillover network');svg.style.cssText='display:block;width:100%;min-width:800px;max-height:85vh;background:white';
+  const add=(tag,attrs,parent=svg)=>{const e=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,String(v)));parent.append(e);return e;};
+  const defs=add('defs',{}),marker=add('marker',{id:'spillover-arrowhead',viewBox:'0 -5 10 10',refX:9,refY:0,markerWidth:6,markerHeight:6,orient:'auto',markerUnits:'strokeWidth'},defs);add('path',{d:'M0,-4L9,0L0,4Z',fill:'#546e7a'},marker);
+  const pos=new Map(ids.map((id,k)=>{const angle=2*Math.PI*k/ids.length-Math.PI/2;return [id,{x:550+350*Math.cos(angle),y:450+350*Math.sin(angle)}];}));
+  const peak=Math.max(...to.map((v,i)=>v+from[i]),1),radius=i=>7+11*Math.sqrt((to[i]+from[i])/peak),max=Math.max(...shown.map(e=>e.value),1);
+  for(const e of shown){const a=pos.get(e.source),b=pos.get(e.receiver),dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy),ra=radius(e.source)+2,rb=radius(e.receiver)+8;
+   const x1=a.x+dx*ra/len,y1=a.y+dy*ra/len,x2=b.x-dx*rb/len,y2=b.y-dy*rb/len,cx=(x1+x2)/2-dy*.09,cy=(y1+y2)/2+dx*.09;
+   const path=add('path',{d:`M${x1},${y1} Q${cx},${cy} ${x2},${y2}`,fill:'none',stroke:'#546e7a','stroke-width':.8+4*Math.sqrt(e.value/max),opacity:.58,'marker-end':'url(#spillover-arrowhead)','data-source':names[e.source],'data-receiver':names[e.receiver],'data-weight':e.value,tabindex:0});
+   add('title',{},path).textContent=`${meta[names[e.source]]?.ticker||names[e.source]} → ${meta[names[e.receiver]]?.ticker||names[e.receiver]}: ${num(e.value,3)}% of receiver variance`;
+   path.addEventListener('click',()=>{get('reference-matrix').value='GFEVD';get('reference-row').value=names[e.receiver];get('reference-column').value=names[e.source];renderMatrix();});
+  }
+  for(const i of ids){const p=pos.get(i),net=to[i]-from[i],g=add('g',{'data-asset':names[i]}),circle=add('circle',{cx:p.x,cy:p.y,r:radius(i),fill:net>1e-8?'#14815f':net< -1e-8?'#c94949':'#7f8c8d',stroke:'white','stroke-width':2,tabindex:0},g);
+   add('title',{},circle).textContent=`${meta[names[i]]?.name||names[i]} · TO ${num(to[i],2)}, FROM ${num(from[i],2)}, NET ${num(net,2)} pp`;
+   const right=p.x>=550;add('text',{x:p.x+(right?radius(i)+5:-radius(i)-5),y:p.y+4,'text-anchor':right?'start':'end',fill:'#183748','font-size':ids.length>40?10:13},g).textContent=meta[names[i]]?.ticker||names[i];
+  }
+  host.append(svg);box.dataset.spilloverReady='true';box.dataset.context=regime;
+ }
+
+ function render(){renderDirectedSpillover();const s=summary.scopes[scope];get('reference-window').textContent=context.available?`${context.reference_assets} asset references + Current reference + evaluated candidate · ${context.observations} selected training observations · common training ${context.train_start}–${context.train_end};126 reserved diagnostic observations ${context.test_start}–${context.test_end}. ${context.unclassified_training} unclassified training dates remain only in Full history.${context.small_sample?' Small regime sample: descriptive empirical scores only.':''}`:context.reason;get('reference-window').className=context.small_sample?'reference-warning':'';
   if(!context.available)return;const cur=context.portfolios.Current;get('reference-headline').replaceChildren(card('Current · expanded historical netSD',num(cur.netSD.netSD),'Invested holdings; candidate D='+cur.netSD.D),card('Current ·71 refs, same window',num(cur.narrow_same_window_netSD.netSD),'Identical observations and marks'),card('Current · change in netSD',num(cur.delta_netSD),'Reference-universe effect'),card('System connectedness · TCI',num(context.connectedness.TCI,2)+'%',context.connectedness.available?context.connectedness.pairs+' adjacent training pairs':context.connectedness.reason));
   fillPair();renderPortfolios();renderAssets();renderMatrix();fitTables();get('reference-snapshot').textContent=`Completed closes through ${summary.asof} · ${summary.US_companies_including_PFE} US companies (${summary.long_history_US_companies} with the required history). Long-history reference set ${summary.scopes.long.reference_assets} assets; expanded short-history reference set ${summary.scopes.short.reference_assets}. No new US trade quantities are proposed.`;document.documentElement.dataset.referenceReady='true';window.reportTableFit?.();
  }
