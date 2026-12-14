@@ -751,6 +751,9 @@ if(!document.getElementById('forecast-transposed-style')){
 // Each baseline retains its fitted path. Only the explicit regime models react
 // to a changed initial state; no arbitrary drift adjustment is applied.
 function initialiseForecastComparison(box) {
+ const section=box.closest('details.weekly-forecast'),heading=section?.querySelector(':scope > summary');
+ if(heading&&heading.nextElementSibling!==box)heading.after(box);
+ const firstChart=box.querySelector('canvas.forecast-comparison-chart');if(firstChart&&box.firstElementChild!==firstChart)box.prepend(firstChart);
  if(box.dataset.ready)return;
  box.dataset.ready='yes';
  const data=JSON.parse(box.querySelector('.forecast-comparison-data').textContent);
