@@ -2,10 +2,10 @@
   "version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
   "active": true,
   "activation_reason": "User confirmed combined total wealth and no extra purchases of already held reference-only assets on2026-12-11",
-  "knowledge_checked_UTC": "2026-12-11T09:43:49.095325+00:00",
-  "volume_asof": "2026-12-10",
+  "knowledge_checked_UTC": "2026-12-15T07:06:17.668460+00:00",
+  "volume_asof": "2026-12-14",
   "lookback_calendar_months": 3,
-  "lookback_interval": "(2026-09-10,2026-12-10]",
+  "lookback_interval": "(2026-09-14,2026-12-14]",
   "minimum_position_fraction": 0.001,
   "minimum_position_basis": "total_portfolio_wealth",
   "excluded_existing_position_mode": "no_new_buys",
@@ -23,7 +23,8 @@
       "reference_only": true,
       "reasons": [
         "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -31,7 +32,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AIR/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AIR/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -42,9 +43,12 @@
         "2026-10-26",
         "2026-11-11",
         "2026-11-25",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -54,9 +58,11 @@
       "name": "Akola Group",
       "type": "Share",
       "market": "VLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -64,12 +70,14 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
       ],
-      "current_units": 150.0
+      "current_units": 300.0
     },
     {
       "asset": "AMG1L",
@@ -79,7 +87,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -96,7 +105,9 @@
         "2026-11-23",
         "2026-11-24"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -108,9 +119,11 @@
       "name": "Apranga",
       "type": "Share",
       "market": "VLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -118,7 +131,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -130,9 +145,11 @@
       "name": "Arco Vara",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -140,7 +157,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -153,7 +172,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -161,13 +181,15 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AUG1L/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AUG1L/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -182,7 +204,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -190,13 +213,15 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BAL1R/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BAL1R/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -212,7 +237,8 @@
       "reference_only": true,
       "reasons": [
         "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -220,7 +246,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BERCM/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BERCM/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -232,7 +258,9 @@
         "2026-11-04",
         "2026-11-05"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -242,9 +270,11 @@
       "name": "Coop Pank",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -252,7 +282,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -265,7 +297,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -274,8 +307,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
-        "2026-09-14",
         "2026-09-16",
         "2026-09-17",
         "2026-09-18",
@@ -334,9 +365,12 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -351,7 +385,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -359,13 +394,15 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/DGR1R/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/DGR1R/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -377,9 +414,11 @@
       "name": "EfTEN Real Estate Fund",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -387,7 +426,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -400,7 +441,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -411,7 +453,9 @@
       "zero_volume_session_dates": [
         "2026-09-16"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -426,7 +470,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -435,8 +480,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
-        "2026-09-14",
         "2026-09-15",
         "2026-09-16",
         "2026-09-17",
@@ -499,9 +542,12 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -511,9 +557,11 @@
       "name": "Eleving Group",
       "type": "Share",
       "market": "RIG",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -521,7 +569,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -536,7 +586,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -545,7 +596,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-14",
         "2026-09-18",
         "2026-09-30",
         "2026-10-21",
@@ -556,7 +606,9 @@
         "2026-12-01",
         "2026-12-10"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -571,7 +623,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -580,8 +633,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
-        "2026-09-14",
         "2026-09-15",
         "2026-09-16",
         "2026-09-17",
@@ -643,9 +694,12 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -661,7 +715,8 @@
       "reference_only": true,
       "reasons": [
         "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -669,7 +724,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/GRB2G/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/GRB2G/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -684,7 +739,9 @@
         "2026-10-23",
         "2026-11-03"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -697,7 +754,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -708,7 +766,9 @@
       "zero_volume_session_dates": [
         "2026-11-06"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -720,9 +780,11 @@
       "name": "Harju Elekter Group",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -730,7 +792,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 100.0
@@ -740,9 +804,11 @@
       "name": "Hepsor",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -750,7 +816,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -763,7 +831,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -775,7 +844,9 @@
         "2026-10-12",
         "2026-10-13"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -784,12 +855,14 @@
     },
     {
       "asset": "IGN1L",
-      "name": "Ignitis grupė",
+      "name": "Ignitis grup<U+0117>",
       "type": "Share",
       "market": "VLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -797,7 +870,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -812,7 +887,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -823,7 +899,9 @@
       "zero_volume_session_dates": [
         "2026-12-07"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -838,7 +916,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -853,9 +932,12 @@
         "2026-11-24",
         "2026-11-25",
         "2026-11-30",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -867,9 +949,11 @@
       "name": "Infortar",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -877,7 +961,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -890,7 +976,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -930,7 +1017,9 @@
         "2026-12-07",
         "2026-12-08"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -945,7 +1034,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -958,7 +1048,9 @@
         "2026-10-19",
         "2026-11-18"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -973,7 +1065,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -988,7 +1081,9 @@
         "2026-09-29",
         "2026-10-22"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1003,7 +1098,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1014,7 +1110,9 @@
       "zero_volume_session_dates": [
         "2026-09-25"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -1026,9 +1124,11 @@
       "name": "KN Energies",
       "type": "Share",
       "market": "VLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1036,12 +1136,14 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
       ],
-      "current_units": 1000.0
+      "current_units": 1100.0
     },
     {
       "asset": "KNR1L",
@@ -1051,7 +1153,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1079,7 +1182,9 @@
         "2026-11-18",
         "2026-11-25"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1094,7 +1199,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1106,7 +1212,9 @@
         "2026-09-18",
         "2026-10-20"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1118,9 +1226,11 @@
       "name": "LHV Group",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1128,7 +1238,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1141,7 +1253,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1196,9 +1309,12 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1208,9 +1324,11 @@
       "name": "Liven",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1218,7 +1336,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1228,9 +1348,11 @@
       "name": "TextMagic",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1238,7 +1360,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1251,7 +1375,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1262,7 +1387,9 @@
       "zero_volume_session_dates": [
         "2026-11-23"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -1277,7 +1404,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1296,7 +1424,9 @@
         "2026-11-26",
         "2026-12-04"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1309,7 +1439,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1318,7 +1449,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
         "2026-09-16",
         "2026-09-17",
         "2026-09-22",
@@ -1343,9 +1473,12 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1355,9 +1488,11 @@
       "name": "Merko Ehitus",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1365,7 +1500,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 36.0
@@ -1375,9 +1512,11 @@
       "name": "Nordecon",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1385,7 +1524,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1398,7 +1539,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1407,8 +1549,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
-        "2026-09-14",
         "2026-09-22",
         "2026-09-23",
         "2026-09-24",
@@ -1442,7 +1582,9 @@
         "2026-12-07",
         "2026-12-08"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1457,7 +1599,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1468,7 +1611,9 @@
       "zero_volume_session_dates": [
         "2026-12-07"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1480,9 +1625,11 @@
       "name": "Pro Kapital Grupp",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1490,7 +1637,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1503,7 +1652,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1511,13 +1661,15 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRF1T/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRF1T/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1531,7 +1683,8 @@
       "reference_only": true,
       "reasons": [
         "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1539,13 +1692,12 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRIMO/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRIMO/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
         "2026-09-15",
         "2026-09-16",
         "2026-09-17",
@@ -1581,21 +1733,26 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
     {
       "asset": "PZV1L",
-      "name": "Pieno žvaigždės",
+      "name": "Pieno <U+017E>vaig<U+017E>d<U+0117>s",
       "type": "Share",
       "market": "VLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1603,7 +1760,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1612,14 +1771,15 @@
     },
     {
       "asset": "RKB1R",
-      "name": "Rīgas kuģu būvētava",
+      "name": "R<U+012B>gas ku<U+0123>u b<U+016B>v<U+0113>tava",
       "type": "Share",
       "market": "RIG",
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
         "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1627,7 +1787,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/RKB1R/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/RKB1R/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -1644,7 +1804,9 @@
         "2026-12-03",
         "2026-12-08"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -1656,9 +1818,11 @@
       "name": "Artea Bankas",
       "type": "Share",
       "market": "VLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1666,7 +1830,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1675,13 +1841,14 @@
     },
     {
       "asset": "RSU1L",
-      "name": "Rokiškio sūris",
+      "name": "Roki<U+0161>kio s<U+016B>ris",
       "type": "Share",
       "market": "VLN",
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1695,9 +1862,12 @@
         "2026-10-15",
         "2026-11-25",
         "2026-12-03",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1709,9 +1879,11 @@
       "name": "SAF Tehnika",
       "type": "Share",
       "market": "RIG",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1719,7 +1891,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -1735,7 +1909,8 @@
       "reference_only": true,
       "reasons": [
         "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1743,32 +1918,34 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SAUNA/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SAUNA/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
         "2026-10-08",
         "2026-10-19",
         "2026-11-30",
         "2026-12-08"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
     {
       "asset": "SCM1R",
-      "name": "Siguldas ciltslietu un mākslīgās apsēklošanas stacija",
+      "name": "Siguldas ciltslietu un m<U+0101>ksl<U+012B>g<U+0101>s aps<U+0113>klo<U+0161>anas stacija",
       "type": "Share",
       "market": "RIG",
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1777,8 +1954,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
-        "2026-09-14",
         "2026-09-15",
         "2026-09-17",
         "2026-09-18",
@@ -1805,9 +1980,12 @@
         "2026-11-23",
         "2026-11-26",
         "2026-12-01",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-11"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -1822,7 +2000,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+        "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1830,13 +2009,15 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SFG1T/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SFG1T/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1849,7 +2030,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1858,7 +2040,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
         "2026-09-17",
         "2026-09-18",
         "2026-10-07",
@@ -1871,7 +2052,9 @@
         "2026-12-01",
         "2026-12-09"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1881,9 +2064,11 @@
       "name": "Tallink Grupp",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1891,7 +2076,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 1000.0
@@ -1901,9 +2088,11 @@
       "name": "Telia Lietuva",
       "type": "Share",
       "market": "VLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1911,7 +2100,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -1923,9 +2114,11 @@
       "name": "TKM Grupp",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1933,10 +2126,12 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
-      "current_units": 288.0
+      "current_units": 300.0
     },
     {
       "asset": "TPD1T",
@@ -1946,7 +2141,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -1955,7 +2151,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
         "2026-09-18",
         "2026-09-25",
         "2026-10-01",
@@ -1969,7 +2164,9 @@
         "2026-11-13",
         "2026-12-07"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
@@ -1979,9 +2176,11 @@
       "name": "Tallinna Sadam",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -1989,7 +2188,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 330.0
@@ -1999,9 +2200,11 @@
       "name": "Tallinna Vesi",
       "type": "Share",
       "market": "TLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -2009,21 +2212,24 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 65,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
     {
       "asset": "UTR1L",
-      "name": "Utenos trikotažas",
+      "name": "Utenos trikota<U+017E>as",
       "type": "Share",
       "market": "VLN",
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
         "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -2031,13 +2237,12 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/UTR1L/2026-12-11/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/UTR1L/2026-12-15/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-11",
         "2026-09-15",
         "2026-09-16",
         "2026-09-18",
@@ -2064,7 +2269,9 @@
         "2026-12-04",
         "2026-12-07"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -2079,7 +2286,8 @@
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -2106,7 +2314,9 @@
         "2026-12-03",
         "2026-12-04"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -2115,12 +2325,14 @@
     },
     {
       "asset": "VIRSI",
-      "name": "VIRŠI-A",
+      "name": "VIR<U+0160>I-A",
       "type": "Share",
       "market": "RIG",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -2128,7 +2340,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-18"
@@ -2137,12 +2351,14 @@
     },
     {
       "asset": "VLP1L",
-      "name": "Vilkyškių pieninė",
+      "name": "Vilky<U+0161>ki<U+0173> pienin<U+0117>",
       "type": "Share",
       "market": "VLN",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
@@ -2150,7 +2366,9 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -2159,13 +2377,14 @@
     },
     {
       "asset": "ZMP1L",
-      "name": "Žemaitijos pienas",
+      "name": "<U+017D>emaitijos pienas",
       "type": "Share",
       "market": "VLN",
       "additional_purchase_eligible": false,
       "reference_only": true,
       "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS",
+        "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
       ],
       "status_evidence": {
         "listed": true,
@@ -2179,7 +2398,9 @@
         "2026-11-13",
         "2026-11-25"
       ],
-      "missing_session_dates": [],
+      "missing_session_dates": [
+        "2026-12-14"
+      ],
       "expected_sessions": 64,
       "excluded_market_holidays": [
         "2026-11-02"
@@ -3162,7 +3383,7 @@
       "missing_session_dates": [],
       "expected_sessions": 64,
       "excluded_market_holidays": [],
-      "current_units": 0.186551
+      "current_units": 0.383309
     },
     {
       "asset": "US_HD",
@@ -3615,7 +3836,7 @@
       "missing_session_dates": [],
       "expected_sessions": 64,
       "excluded_market_holidays": [],
-      "current_units": 3.670128
+      "current_units": 4.349718
     },
     {
       "asset": "US_OXY",
@@ -3957,14 +4178,14 @@
     }
   ],
   "source_sha256": {
-    "official-shares.html": "3519a7a8266f37278d7c1692094a129cf393e62f60e7f7f91480ee0686c822a2",
-    "calendar.html": "73ae98eadced42aeaba5bcf359235bfc8bbd27cd2fa4300b1f59abe1dab026e0",
-    "nasdaqlisted.txt": "946e8885a0042be4073544662af73229f78c445dbf5203cc9bb5351cdc008e80",
-    "otherlisted.txt": "ba9ab8771c0ed020cbf6d3f7e079b5dbd0d14deeafcf868893bb84179c611ba1",
-    "nyse-noncompliant.json": "5060d05dc66165e5175b5df06005035d1057dba67aadf684f63a2585a193eeac",
-    "liquidity_daily.csv": "39198a60a32001ff6bd0d24d00e6a702872281b5acc791eb2daff90277346a4e",
-    "official_share_history.csv": "50e255d3f77c561c8975403d9cc325272bab5a6d774daeff14e37ef6a0790afd"
+    "official-shares.html": "5ce6e472647ef54665dca2af0ce77ea66f1e958817012239c27c99c484ea4f40",
+    "calendar.html": "ac5ee2c7cbd11d9a59052a2e040bc08a160ee2377c187df78a2aa56857959d15",
+    "nasdaqlisted.txt": "426e4d3dbf28ab527386c05e986327fad7e8a1e3de0952bb2dd4d218a4fb4a7a",
+    "otherlisted.txt": "6032da9db64ddf61598415cef32b77842906210473971e85421e744a19a69023",
+    "nyse-noncompliant.json": "3eed347200115828ed7554d9b5680774253e4d3dc58e129f2cf969e28b7db77d",
+    "liquidity_daily.csv": "7258153870484352fb5fbad6d085adf853bc2908d7426384a82c794150ff77a5",
+    "official_share_history.csv": "bcdc2ccdcfd6a40c894e46e38bbf8ee592547d25bb28d527606922f05aa90c0c"
   },
-  "semantic_hash": "e4b385f14ea8dc76f13cfa5b6e76ea3abc302fc6881cf25af54b51cb97cee084",
-  "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-10\\20261211T094344313668"
+  "semantic_hash": "da4223ef5531349e989b82865b6c42472e1003bb6683f415877b45b73e7e89ec",
+  "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-14\\20261215T070613101190"
 }

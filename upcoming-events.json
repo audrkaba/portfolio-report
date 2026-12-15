@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-12",
-  "checked_at": "2026-12-12T11:26:33.800147+02:00",
+  "as_of": "2026-12-15",
+  "checked_at": "2026-12-14T23:18:51.350282+02:00",
   "assets_in_scope": [
     "AKO1L",
     "AMG1L",
@@ -152,11 +152,15 @@
       "title": "Takeover offer period",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bb4766732155e0d391fb954d3ec9915fc&lang=en&src=notices",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "0e60113eb7246e89",
       "merged_sources": [
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=bb4766732155e0d391fb954d3ec9915fc&lang=en&src=notices",
@@ -164,52 +168,9 @@
           "title": "Takeover offer period",
           "type": "Takeover offer period",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
-        },
-        {
-          "url": "https://view.news.eu.nasdaq.com/view?id=bb4766732155e0d391fb954d3ec9915fc&lang=en&src=notices",
-          "source": "Nasdaq Baltic investor calendar",
-          "title": "Takeover offer period",
-          "type": "Takeover offer period",
-          "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
-      ],
-      "id": "0e60113eb7246e89"
-    },
-    {
-      "asset": "BERCM",
-      "date": "2026-12-07",
-      "end_date": "2026-12-14",
-      "date_precision": "range",
-      "type": "EGM",
-      "title": "Extraordinary General Meeting",
-      "status": "Scheduled (official calendar)",
-      "url": "https://view.news.eu.nasdaq.com/view?id=bdd14217830a779ce0cca90246e76a028&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
-      "amount": null,
-      "currency": null,
-      "source": "Nasdaq Baltic investor calendar",
-      "verification": "Current official calendar snapshot; publication time not backdated",
-      "merged_sources": [
-        {
-          "url": "https://view.news.eu.nasdaq.com/view?id=bdd14217830a779ce0cca90246e76a028&lang=en&src=listed",
-          "source": "Nasdaq Baltic investor calendar",
-          "title": "Extraordinary General Meeting",
-          "type": "EGM",
-          "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
-        },
-        {
-          "url": "https://view.news.eu.nasdaq.com/view?id=bdd14217830a779ce0cca90246e76a028&lang=en&src=listed",
-          "source": "Nasdaq Baltic investor calendar",
-          "title": "Extraordinary General Meeting",
-          "type": "EGM",
-          "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
-        }
-      ],
-      "id": "ec155ba6baaf8cfa"
+      ]
     },
     {
       "asset": "PRF1T",
@@ -220,7 +181,7 @@
       "title": "Annual General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=ba0044800ceedf12f575feb8c8e2e6fa6&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -236,157 +197,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
-        }
-      ]
-    },
-    {
-      "asset": "IVL1L",
-      "date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "date_precision": "day",
-      "type": "Ex-dividend",
-      "title": "Dividend ex-date",
-      "status": "Scheduled (official calendar)",
-      "url": "https://view.news.eu.nasdaq.com/view?id=b557599a414885a1797124b253a00a04f&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
-      "amount": null,
-      "currency": null,
-      "source": "Nasdaq Baltic investor calendar",
-      "verification": "Current official calendar snapshot; publication time not backdated",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "10bd6868473ba0cb",
-      "merged_sources": [
-        {
-          "url": "https://view.news.eu.nasdaq.com/view?id=b557599a414885a1797124b253a00a04f&lang=en&src=listed",
-          "source": "Nasdaq Baltic investor calendar",
-          "title": "Dividend ex-date",
-          "type": "Ex-dividend",
-          "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
-        }
-      ]
-    },
-    {
-      "asset": "US_GOOGL",
-      "date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "date_precision": "day",
-      "type": "Court hearing",
-      "title": "BIRA/AGC carriage dispute and joint management of advertising competition claims.",
-      "url": "https://www.catribunal.org.uk/cases/17957726-bira-trading-limited",
-      "known_at": "2026-12-07",
-      "status": "Scheduled",
-      "source": "Official legal/government calendar",
-      "verification": "Primary tribunal, court order or legislature source checked on 2026-12-07; a scheduled event is not confirmation it occurred.",
-      "date_basis": "Scheduled event",
-      "amount": null,
-      "currency": null,
-      "windows": {},
-      "note": "",
-      "case_number": "1795/7/7/26; 1773/7/7/26",
-      "id": "4281937be731b4e5",
-      "merged_sources": [
-        {
-          "url": "https://www.catribunal.org.uk/cases/17957726-bira-trading-limited",
-          "source": "Official legal/government calendar",
-          "title": "BIRA/AGC carriage dispute and joint management of advertising competition claims.",
-          "type": "Court hearing",
-          "date_basis": "Scheduled event",
-          "known_at": "2026-12-07"
-        }
-      ]
-    },
-    {
-      "asset": "US_GOOGL",
-      "date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "date_precision": "day",
-      "type": "Dividend payment",
-      "title": "Dividend payment for common-share cash dividend",
-      "amount": 0.22,
-      "currency": "USD",
-      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
-      "known_at": "2026-10-28",
-      "source": "Issuer publication",
-      "status": "Declared (issuer)",
-      "date_basis": "Event date",
-      "windows": {},
-      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
-      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
-      "authority": "issuer_confirmation",
-      "id": "c9c59001fa7e9b8b",
-      "merged_sources": [
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
-          "source": "Issuer publication",
-          "title": "Dividend payment for common-share cash dividend",
-          "type": "Dividend payment",
-          "date_basis": "Event date",
-          "known_at": "2026-10-28"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
-          "source": "Issuer publication",
-          "title": "Dividend payment for common-share cash dividend",
-          "type": "Dividend payment",
-          "date_basis": "Event date",
-          "known_at": "2026-10-28"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
-          "source": "Issuer publication",
-          "title": "Dividend payment ? declared common-share cash dividend",
-          "type": "Dividend payment",
-          "date_basis": "Scheduled event",
-          "known_at": "2026-10-28"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
-          "source": "Issuer publication",
-          "title": "Dividend payment ? declared common-share cash dividend",
-          "type": "Dividend payment",
-          "date_basis": null,
-          "known_at": "2026-10-28"
-        }
-      ]
-    },
-    {
-      "asset": "US_META",
-      "date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "date_precision": "day",
-      "type": "Record date",
-      "title": "Record date for declared common-share dividend",
-      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
-      "known_at": "2026-12-03",
-      "status": "Declared (issuer)",
-      "amount": 0.525,
-      "currency": "USD",
-      "source": "Issuer publication",
-      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
-      "date_basis": "Scheduled event",
-      "windows": {},
-      "note": "",
-      "id": "f2f8a0202c305eff",
-      "merged_sources": [
-        {
-          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
-          "source": "Issuer publication",
-          "title": "Record date for declared common-share dividend",
-          "type": "Record date",
-          "date_basis": "Scheduled event",
-          "known_at": "2026-12-03"
-        },
-        {
-          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
-          "source": "Issuer publication",
-          "title": "Record date for declared common-share dividend",
-          "type": "Record date",
-          "date_basis": null,
-          "known_at": "2026-12-03"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -399,7 +210,7 @@
       "title": "Dividend record date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b557599a414885a1797124b253a00a04f&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -415,7 +226,7 @@
           "title": "Dividend record date",
           "type": "Record date",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -561,6 +372,35 @@
       ]
     },
     {
+      "asset": "DGR1R",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "date_precision": "day",
+      "type": "Ex-dividend",
+      "title": "Dividend ex-date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b790e2bd00259bd545222ebe16d42d25d&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "d153d464537b3670",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b790e2bd00259bd545222ebe16d42d25d&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend ex-date",
+          "type": "Ex-dividend",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
+    },
+    {
       "asset": "US_DIS",
       "date": "2026-12-16",
       "end_date": "2026-12-16",
@@ -672,6 +512,35 @@
       ]
     },
     {
+      "asset": "DGR1R",
+      "date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "date_precision": "day",
+      "type": "Record date",
+      "title": "Dividend record date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b790e2bd00259bd545222ebe16d42d25d&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "e8ebb0d1ad96c7c5",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b790e2bd00259bd545222ebe16d42d25d&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend record date",
+          "type": "Record date",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
+    },
+    {
       "asset": "NEOFI",
       "date": "2026-12-17",
       "end_date": "2026-12-17",
@@ -680,7 +549,7 @@
       "title": "Extraordinary General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b451100fc3f5fe42d409a1cc47450e809&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -696,9 +565,43 @@
           "title": "Extraordinary General Meeting",
           "type": "EGM",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
+    },
+    {
+      "asset": "SAF1R",
+      "date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "date_precision": "day",
+      "type": "Ex-dividend",
+      "title": "Dividend ex-date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend ex-date",
+          "type": "Ex-dividend",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend ex-date",
+          "type": "Ex-dividend",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "2a243a65735e7216"
     },
     {
       "asset": "US_MU",
@@ -758,6 +661,103 @@
           "known_at": "2026-12-02"
         }
       ]
+    },
+    {
+      "asset": "SAF1R",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "date_precision": "day",
+      "type": "Record date",
+      "title": "Dividend record date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend record date",
+          "type": "Record date",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend record date",
+          "type": "Record date",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "da36031a3b74039e"
+    },
+    {
+      "asset": "DGR1R",
+      "date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "date_precision": "day",
+      "type": "Dividend payment",
+      "title": "Dividend payment date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b790e2bd00259bd545222ebe16d42d25d&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "b2bdcc670d9b03d2",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b790e2bd00259bd545222ebe16d42d25d&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend payment date",
+          "type": "Dividend payment",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
+    },
+    {
+      "asset": "SAF1R",
+      "date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "date_precision": "day",
+      "type": "Dividend payment",
+      "title": "Dividend payment date",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend payment date",
+          "type": "Dividend payment",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b38e6e2cf2a89de0d26b6a5c41da48505&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Dividend payment date",
+          "type": "Dividend payment",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "7994e399e894f4c0"
     },
     {
       "asset": "US_NEM",
@@ -842,7 +842,7 @@
       "title": "Dividend ex-date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b1711a81eca842c4302b4ce1274575b08&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -854,7 +854,7 @@
           "title": "Dividend ex-date",
           "type": "Ex-dividend",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b1711a81eca842c4302b4ce1274575b08&lang=en&src=listed",
@@ -862,7 +862,7 @@
           "title": "Dividend ex-date",
           "type": "Ex-dividend",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "b5c4037c781d08cc"
@@ -996,7 +996,7 @@
       "title": "Dividend record date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b1711a81eca842c4302b4ce1274575b08&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1008,7 +1008,7 @@
           "title": "Dividend record date",
           "type": "Record date",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b1711a81eca842c4302b4ce1274575b08&lang=en&src=listed",
@@ -1016,7 +1016,7 @@
           "title": "Dividend record date",
           "type": "Record date",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "5d3a6fec1c102e4b"
@@ -1104,7 +1104,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1116,7 +1116,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -1124,7 +1124,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "7cf798eaa5f7f0d8"
@@ -1212,7 +1212,7 @@
       "title": "Dividend payment date",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b1711a81eca842c4302b4ce1274575b08&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1228,7 +1228,7 @@
           "title": "Dividend payment date",
           "type": "Dividend payment",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -1302,7 +1302,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -1557,7 +1557,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1569,7 +1569,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
@@ -1577,7 +1577,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "8076d067acbf19ba"
@@ -1625,7 +1625,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1637,7 +1637,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -1645,7 +1645,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "9987380383386acb"
@@ -1693,7 +1693,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1705,7 +1705,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
@@ -1713,7 +1713,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "8fb826d0331a01fa"
@@ -1760,31 +1760,31 @@
       "type": "Earnings",
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
-      "url": "https://view.news.eu.nasdaq.com/view?id=bf26681be7d3fc1e7775c0f61319b8115&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated",
       "merged_sources": [
         {
-          "url": "https://view.news.eu.nasdaq.com/view?id=bf26681be7d3fc1e7775c0f61319b8115&lang=en&src=listed",
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
           "source": "Nasdaq Baltic investor calendar",
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
-          "url": "https://view.news.eu.nasdaq.com/view?id=bf26681be7d3fc1e7775c0f61319b8115&lang=en&src=listed",
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
           "source": "Nasdaq Baltic investor calendar",
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
-      "id": "cb94ce4495116295"
+      "id": "a6f64e926337d2da"
     },
     {
       "asset": "US_GOOGL",
@@ -1866,7 +1866,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1878,7 +1878,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
@@ -1886,7 +1886,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "a90d70532878c342"
@@ -1900,7 +1900,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1912,7 +1912,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
@@ -1920,7 +1920,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "cbae1ce914236086"
@@ -1934,7 +1934,7 @@
       "title": "Investors’ event",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1946,7 +1946,7 @@
           "title": "Investors’ event",
           "type": "Investors' event",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
@@ -1954,7 +1954,7 @@
           "title": "Investors’ event",
           "type": "Investors' event",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "7bd1c33206680277"
@@ -1968,7 +1968,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -1980,7 +1980,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -1988,7 +1988,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "b30bec55be71e6b3"
@@ -2096,7 +2096,7 @@
       "title": "Audited annual report",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bf79036680c674960f31a177a896b977d&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2108,7 +2108,7 @@
           "title": "Audited annual report",
           "type": "Audited annual report",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "267bd7bf45206ffa"
@@ -2146,7 +2146,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -2181,6 +2181,40 @@
       ]
     },
     {
+      "asset": "KNE1L",
+      "date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 12 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 12 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 12 months",
+          "type": "Earnings",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "fecd6838f26a54a4"
+    },
+    {
       "asset": "EFT1T",
       "date": "2027-02-26",
       "end_date": "2027-02-26",
@@ -2189,7 +2223,7 @@
       "title": "Audited annual report",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2201,7 +2235,7 @@
           "title": "Audited annual report",
           "type": "Audited annual report",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
@@ -2209,10 +2243,73 @@
           "title": "Audited annual report",
           "type": "Audited annual report",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "eeceef97da12938d"
+    },
+    {
+      "asset": "IDX1R",
+      "date": "2027-02-26",
+      "end_date": "2027-02-26",
+      "date_precision": "day",
+      "type": "Audited annual report",
+      "title": "Audited annual report",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "5c235394f7ab0dbb",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Audited annual report",
+          "type": "Audited annual report",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
+    },
+    {
+      "asset": "KNE1L",
+      "date": "2027-02-26",
+      "end_date": "2027-02-26",
+      "date_precision": "day",
+      "type": "Investors' event",
+      "title": "Investors’ event",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Investors’ event",
+          "type": "Investors' event",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Investors’ event",
+          "type": "Investors' event",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "1e8b6b04ae2eb8ae"
     },
     {
       "asset": "TSM1T",
@@ -2252,7 +2349,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b74f0d4117dbbcbaefdd72d739f2333be&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2264,7 +2361,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "a475515e89f17aa5"
@@ -2278,7 +2375,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2294,7 +2391,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -2341,7 +2438,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2353,7 +2450,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -2361,7 +2458,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "38de23b7ac8fe5ee"
@@ -2465,6 +2562,35 @@
       ]
     },
     {
+      "asset": "IDX1R",
+      "date": "2027-03-24",
+      "end_date": "2027-03-24",
+      "date_precision": "day",
+      "type": "AGM",
+      "title": "Annual General Meeting",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "7367fc79dc89f2d0",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Annual General Meeting",
+          "type": "AGM",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
+    },
+    {
       "asset": "IGN1L",
       "date": "2027-03-24",
       "end_date": "2027-03-24",
@@ -2497,7 +2623,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -2510,11 +2636,15 @@
       "title": "Annual General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b70f4940cb222c178395206ac01351c24&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
       "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "9a9b0238ab8838be",
       "merged_sources": [
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b70f4940cb222c178395206ac01351c24&lang=en&src=listed",
@@ -2522,18 +2652,43 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
+    },
+    {
+      "asset": "KNE1L",
+      "date": "2027-04-02",
+      "end_date": "2027-04-02",
+      "date_precision": "day",
+      "type": "Audited annual report",
+      "title": "Audited annual report",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Audited annual report",
+          "type": "Audited annual report",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
-          "url": "https://view.news.eu.nasdaq.com/view?id=b70f4940cb222c178395206ac01351c24&lang=en&src=listed",
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
           "source": "Nasdaq Baltic investor calendar",
-          "title": "Annual General Meeting",
-          "type": "AGM",
+          "title": "Audited annual report",
+          "type": "Audited annual report",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
-      "id": "9a9b0238ab8838be"
+      "id": "b3ac04a61e73b42c"
     },
     {
       "asset": "TSM1T",
@@ -2568,7 +2723,7 @@
           "title": "Audited annual report",
           "type": "Audited annual report",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -2581,7 +2736,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2593,7 +2748,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -2601,7 +2756,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "9053a68e7d88a105"
@@ -2639,7 +2794,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -2652,7 +2807,7 @@
       "title": "Annual General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2664,7 +2819,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
@@ -2672,7 +2827,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "b28b117115e27a97"
@@ -2710,7 +2865,7 @@
           "title": "Dividend ex-date",
           "type": "Ex-dividend",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -2747,7 +2902,7 @@
           "title": "Dividend record date",
           "type": "Record date",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -2789,7 +2944,7 @@
       "title": "Annual General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b7fa095d602c1a29f4abde237540019f8&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2801,7 +2956,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b7fa095d602c1a29f4abde237540019f8&lang=en&src=listed",
@@ -2809,7 +2964,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "b41b9f13f4a5f5ac"
@@ -2823,7 +2978,7 @@
       "title": "Interim report, 3 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2839,9 +2994,43 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
+    },
+    {
+      "asset": "NCN1T",
+      "date": "2027-04-19",
+      "end_date": "2027-04-23",
+      "date_precision": "range",
+      "type": "Audited annual report",
+      "title": "Audited annual report",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Audited annual report",
+          "type": "Audited annual report",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Audited annual report",
+          "type": "Audited annual report",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "8150f850711d260c"
     },
     {
       "asset": "US_GOOGL",
@@ -2886,7 +3075,7 @@
       "title": "Interim report, 3 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2898,7 +3087,7 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
@@ -2906,7 +3095,7 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "8245903ff57e2ff5"
@@ -2920,7 +3109,7 @@
       "title": "Audited annual report",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2936,7 +3125,7 @@
           "title": "Audited annual report",
           "type": "Audited annual report",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -2949,7 +3138,7 @@
       "title": "Annual General Meeting",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2961,7 +3150,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
@@ -2969,7 +3158,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "3ce6098f7198926d"
@@ -2983,7 +3172,7 @@
       "title": "Audited annual report",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b3032e627daba5e2aec464d3926032174&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -2999,7 +3188,7 @@
           "title": "Audited annual report",
           "type": "Audited annual report",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3036,7 +3225,7 @@
           "title": "Annual General Meeting",
           "type": "AGM",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3049,7 +3238,7 @@
       "title": "Interim report, 3 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3061,7 +3250,7 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
@@ -3069,10 +3258,44 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "33ef36d5ad1fd736"
+    },
+    {
+      "asset": "KNE1L",
+      "date": "2027-04-29",
+      "end_date": "2027-04-29",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 3 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 3 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 3 months",
+          "type": "Earnings",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "dceaadc3ceffbfa9"
     },
     {
       "asset": "TAL1T",
@@ -3083,7 +3306,7 @@
       "title": "Interim report, 3 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3095,7 +3318,7 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -3103,7 +3326,7 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "54ca6a14f216750c"
@@ -3117,7 +3340,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3129,7 +3352,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -3137,10 +3360,44 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "cafb1ee783e6a45c"
+    },
+    {
+      "asset": "NCN1T",
+      "date": "2027-05-06",
+      "end_date": "2027-05-06",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 3 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 3 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 3 months",
+          "type": "Earnings",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "7cba7eb5846d256a"
     },
     {
       "asset": "TSM1T",
@@ -3175,7 +3432,36 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
+    },
+    {
+      "asset": "IDX1R",
+      "date": "2027-05-12",
+      "end_date": "2027-05-12",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 3 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "9274d6bafbbde346",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 3 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3212,7 +3498,7 @@
           "title": "Interim report, 3 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3225,7 +3511,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3237,7 +3523,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
@@ -3245,10 +3531,44 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "5c8bf7b5fd73d885"
+    },
+    {
+      "asset": "NCN1T",
+      "date": "2027-05-17",
+      "end_date": "2027-05-21",
+      "date_precision": "range",
+      "type": "AGM",
+      "title": "Annual General Meeting",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Annual General Meeting",
+          "type": "AGM",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Annual General Meeting",
+          "type": "AGM",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "bb9744c5a48e0948"
     },
     {
       "asset": "AKO1L",
@@ -3259,7 +3579,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3271,7 +3591,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
@@ -3279,7 +3599,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "66a85ff88fa3c291"
@@ -3293,7 +3613,7 @@
       "title": "Investors’ event",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3305,7 +3625,7 @@
           "title": "Investors’ event",
           "type": "Investors' event",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
@@ -3313,7 +3633,7 @@
           "title": "Investors’ event",
           "type": "Investors' event",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "01a711a9e6e20223"
@@ -3327,7 +3647,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3339,7 +3659,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -3347,7 +3667,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "1a89c1d349630ff1"
@@ -3398,7 +3718,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3410,7 +3730,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -3418,7 +3738,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "49725d7507700020"
@@ -3456,7 +3776,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3535,7 +3855,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3547,7 +3867,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
@@ -3555,7 +3875,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "b8bcb700b6443152"
@@ -3569,7 +3889,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3581,7 +3901,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
@@ -3589,10 +3909,44 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "c2ba09757aa29600"
+    },
+    {
+      "asset": "KNE1L",
+      "date": "2027-07-29",
+      "end_date": "2027-07-29",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 6 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 6 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 6 months",
+          "type": "Earnings",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "ce0be551d3106ddd"
     },
     {
       "asset": "TAL1T",
@@ -3603,7 +3957,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3615,7 +3969,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -3623,10 +3977,44 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "0604a1be1c500541"
+    },
+    {
+      "asset": "KNE1L",
+      "date": "2027-07-30",
+      "end_date": "2027-07-30",
+      "date_precision": "day",
+      "type": "Investors' event",
+      "title": "Investors’ event",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Investors’ event",
+          "type": "Investors' event",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Investors’ event",
+          "type": "Investors' event",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "df1493a78d73a140"
     },
     {
       "asset": "TAL1T",
@@ -3637,7 +4025,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3649,7 +4037,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -3657,10 +4045,44 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "0fceb0bf4b60f2bd"
+    },
+    {
+      "asset": "NCN1T",
+      "date": "2027-08-05",
+      "end_date": "2027-08-05",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 6 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 6 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 6 months",
+          "type": "Earnings",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "74961fda50ae3b5a"
     },
     {
       "asset": "VIRSI",
@@ -3671,7 +4093,7 @@
       "title": "Interim report, 6 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3687,7 +4109,36 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
+    },
+    {
+      "asset": "IDX1R",
+      "date": "2027-08-10",
+      "end_date": "2027-08-10",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 6 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "dd2de5730540f0af",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 6 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3724,7 +4175,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3761,7 +4212,7 @@
           "title": "Interim report, 6 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3774,7 +4225,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3786,7 +4237,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
@@ -3794,7 +4245,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "7941ca98a85d81bb"
@@ -3808,7 +4259,7 @@
       "title": "Interim report, 12 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3820,7 +4271,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=1456941&lang=en",
@@ -3828,7 +4279,7 @@
           "title": "Interim report, 12 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "7b440e66118e8902"
@@ -3842,7 +4293,7 @@
       "title": "Investors’ event",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3854,7 +4305,7 @@
           "title": "Investors’ event",
           "type": "Investors' event",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b014cd1b72e88045a5a1ac682bf5ea72e&lang=en&src=listed",
@@ -3862,7 +4313,7 @@
           "title": "Investors’ event",
           "type": "Investors' event",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "301937ab83c23292"
@@ -3876,7 +4327,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -3888,7 +4339,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -3896,7 +4347,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "68882329d6cd60dd"
@@ -3934,7 +4385,7 @@
           "title": "Extraordinary General Meeting",
           "type": "EGM",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -3971,7 +4422,7 @@
           "title": "Dividend ex-date",
           "type": "Ex-dividend",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -4008,7 +4459,7 @@
           "title": "Dividend record date",
           "type": "Record date",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -4045,7 +4496,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -4058,7 +4509,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -4070,7 +4521,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -4078,7 +4529,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "958b3c59f4287e54"
@@ -4121,7 +4572,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b90772ed134d80543158463c23082b8a9&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -4137,7 +4588,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -4150,7 +4601,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -4162,7 +4613,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=bb94f4aedb0adf70b0b2fdfc0a16b896b&lang=en&src=listed",
@@ -4170,7 +4621,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "9cbc767a74d0fb4c"
@@ -4184,7 +4635,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -4196,7 +4647,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b268fd570353321d5f30a07fd5cba4783&lang=en&src=listed",
@@ -4204,10 +4655,44 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "6a728fef6f14ca07"
+    },
+    {
+      "asset": "KNE1L",
+      "date": "2027-10-28",
+      "end_date": "2027-10-28",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 9 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 9 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=b7a189783a787d641b70c39589583cf66&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 9 months",
+          "type": "Earnings",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "be4c06b9b156aa70"
     },
     {
       "asset": "TAL1T",
@@ -4218,7 +4703,7 @@
       "title": "Interim report, 9 months",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -4230,7 +4715,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -4238,7 +4723,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "62c9d2187a00b0dc"
@@ -4252,7 +4737,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -4264,7 +4749,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -4272,10 +4757,73 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "2545af849ec94e62"
+    },
+    {
+      "asset": "NCN1T",
+      "date": "2027-11-04",
+      "end_date": "2027-11-04",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 9 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 9 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        },
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bc0dbb5af0b6c74b44b19128f6932f213&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 9 months",
+          "type": "Earnings",
+          "date_basis": null,
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ],
+      "id": "4d002785ec002159"
+    },
+    {
+      "asset": "IDX1R",
+      "date": "2027-11-10",
+      "end_date": "2027-11-10",
+      "date_precision": "day",
+      "type": "Earnings",
+      "title": "Interim report, 9 months",
+      "status": "Scheduled (official calendar)",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
+      "amount": null,
+      "currency": null,
+      "source": "Nasdaq Baltic investor calendar",
+      "verification": "Current official calendar snapshot; publication time not backdated",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "80f30f1380b4d5d7",
+      "merged_sources": [
+        {
+          "url": "https://view.news.eu.nasdaq.com/view?id=bd795b07017f772ddac8e39e40973f067&lang=en&src=listed",
+          "source": "Nasdaq Baltic investor calendar",
+          "title": "Interim report, 9 months",
+          "type": "Earnings",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
+        }
+      ]
     },
     {
       "asset": "IGN1L",
@@ -4310,7 +4858,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -4347,7 +4895,7 @@
           "title": "Interim report, 9 months",
           "type": "Earnings",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ]
     },
@@ -4360,7 +4908,7 @@
       "title": "Activity results",
       "status": "Scheduled (official calendar)",
       "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
-      "known_at": "2026-12-12T11:26:33.800147+02:00",
+      "known_at": "2026-12-14T23:18:51.350282+02:00",
       "amount": null,
       "currency": null,
       "source": "Nasdaq Baltic investor calendar",
@@ -4372,7 +4920,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": "Scheduled event",
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         },
         {
           "url": "https://view.news.eu.nasdaq.com/view?id=b08e7c72b7bc43ccc98a0fe9f9bf6ce3b&lang=en&src=listed",
@@ -4380,7 +4928,7 @@
           "title": "Activity results",
           "type": "Operating results",
           "date_basis": null,
-          "known_at": "2026-12-12T11:26:33.800147+02:00"
+          "known_at": "2026-12-14T23:18:51.350282+02:00"
         }
       ],
       "id": "f0d5b5c439a1b1da"
@@ -4422,14 +4970,13 @@
     "ARC1T",
     "AUG1L",
     "BAL1R",
+    "BERCM",
     "CTS1L",
     "EWA1L",
     "HPR1T",
-    "IDX1R",
     "INC1L",
     "INL1L",
     "INR1L",
-    "KNE1L",
     "KNR1L",
     "LGD1L",
     "LINDA",
@@ -4520,396 +5067,202 @@
   ],
   "source_snapshots": [
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31",
-      "sha256": "d114ee6509dd06747ba38fc6e6aec9a2650f9966276c67d9f87abd8684458d65",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31",
+      "sha256": "4aa9f81a4de469225e4fdfa53904e9c45274187f0a78459aef8130bab5254a1a",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=2",
-      "sha256": "20092920abdd46f600a6a4780b77b692de33713e0550cb00c2a58318dfe88a2a",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=2",
+      "sha256": "6182756a38d19924a96e1b25b8898c4a2dff91e2d969572f4abfa1a05a04f812",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=3",
-      "sha256": "ad648b96607bb1e8ae8cea79c6ac6bd8fba4ebbe5875b8c5fe20fc3c60b81367",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=3",
+      "sha256": "ce7bd89092ebd997bb5f67e83f6633be601b782a7e20c25461af25b784283473",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=4",
-      "sha256": "3be97492fd2f5b9877fca0623295d387fb20052452f167cc687ba256b5b5f087",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=4",
+      "sha256": "a1fbdfc22f9a347e7b34434b59c97cd8802326579289fa69b613a86024b9e987",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=5",
-      "sha256": "cbdeed3c0bbb13c793d2387152024975adfe45471d24fbb364529e63c0f40ce0",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=5",
+      "sha256": "5be1cff293fd9a311432315e2979941f6503ca6ee14f25a14823e608006a5c85",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=6",
-      "sha256": "2d4b9125910a73eb4e97e9dd69ffbf15f14ac1572d1791e4d89e6fdb43e6c5b6",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=6",
+      "sha256": "c0bc0d67ee1a6609ace934cf5b06030fb20cadbbe1df2fd2e28146eaef2d77ad",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=7",
-      "sha256": "57c77f4c498df88e8abd8b4cd9955d5f94267605e755eabdfb49db59190e3522",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=7",
+      "sha256": "bd21c608735eee8fd5826920a195bb644c84ba457f109d8099b24f007e790194",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=8",
-      "sha256": "eeed519b1bd8f896745a96f93c69e7404f93a1df33806d8e53645b779900f555",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=8",
+      "sha256": "d6346816e68ef657206fc03311648089913e7d428e662e9e5e9df54f9a372f6f",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=9",
-      "sha256": "6b0ca7d8903f02bd6f0bae3bd0ba65944456ed47c87819fd4e6f6d57af6dba5e",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=9",
+      "sha256": "c8053e81a3ce1e3f5f761412f58ad4b5e0a099b685c6d2f51d5ad216e437706f",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=10",
-      "sha256": "a9b8e4249c8412cb3aaebdbe2a1c8536db8339372e22a88a1057b94ad58f6489",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=10",
+      "sha256": "1824b956937a5e8289783ecc9b25468c89ac560e98db13987b8e78a13e0fbb7d",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=11",
-      "sha256": "8fd8bd35febab73b9136ba33013e6f4c3df87de5c0771941781fb002d896997c",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=11",
+      "sha256": "78a3b1f5d8e5fd09ee4c12a43cf188d5918775315f831f0815a358eac10238b9",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=12",
-      "sha256": "2e31e4c2e85e7d8b74a0155b53c79d246f3813c0020021b84c38a95fd1030d72",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=12",
+      "sha256": "a7695cca39dccf089b2fd6229472af680feb4229425dab11d2cc1c62273cf940",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=13",
-      "sha256": "dd7bf4b016116d668b64fbf342352442ffe12d082dcbf0bfb46c6c71036a773e",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=13",
+      "sha256": "50f0f2fdc636de1c24a5dce37d7eb209f011ea789541f6e234d756ebf30b69d4",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=14",
-      "sha256": "83b1e3d69691da56c0439a940eeb6845442889a2fed7d92ca05419181f8c5350",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=14",
+      "sha256": "321a98e9019a4d1edb6a44fc75cb779c54fd3f13e4f9676e041824aa46af061a",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=15",
-      "sha256": "4846eec00b3841bbb8ddb64b1d80ef37664ef8f452d6acb359f4d16ffa47b934",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=15",
+      "sha256": "070fd49ec8daaa8b4425f3d2421c48d17094060667f0ac3c8d09e2d4493da5e8",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=16",
-      "sha256": "64e15fe0d025601a2b57624f642ea9384bbc85de2a2fef5078c28b3f24732ae6",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=16",
+      "sha256": "79a58c8626d49f880a6c3f421427e7009c8f81f7310d38e83c18638aac8b12a0",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=17",
-      "sha256": "53f11e28c9bbc3f727deb63cd59ecdd050bbba812d1298507dd827ae8875f04b",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=17",
+      "sha256": "fa97839cc61929a64aae6e98a5d0decf5236f709ffa3712452eda5142aa4e3a1",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=18",
-      "sha256": "ae055e506ecda3c26c2fd75e3e4e223ce35299b6b0f4142d838553feaf9caf7d",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=18",
+      "sha256": "005487b9b7091d68cdcbf5eb9b312babfa27c13d257788fbe88c8bef720a9797",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=19",
-      "sha256": "f71341a05dd518dbbe7673e69608b372f1d9cfc62d650495f34f12dd41994736",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=19",
+      "sha256": "4d1d4d7b27c68086f87a9b91c6b869aaad10d0c907d76f05266943fbccb9313b",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=20",
-      "sha256": "ee64ae0e0eca411aa987666605cd3c8136c5acc3fbfee18f85c8dbad471f9f36",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=20",
+      "sha256": "ee366f6e91f81a959e17253813bfc4ce5af58084321a2d7f364b74abd3a5d993",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=21",
-      "sha256": "1e2627bc8ae0943ff1cc67372d432dd48c7b19e91de10ab7311cffd0601ec114",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=21",
+      "sha256": "2968ebd8135940001876e93dbadd2742f178b692c18996525467325e5301aa65",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=22",
-      "sha256": "4a38267cd4b37b7c5720c094712e26d8fc7de638c3a4114582752a2df36ddb23",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=22",
+      "sha256": "45fd54ee58efc17d83652bb3eb696594f18268a50ec2e079f52527017deefe0c",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=23",
-      "sha256": "c61e8ff08a84e59240dfcc42925f8280a9af6b38f6b7f3fbb41cb6752dc97dcd",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=23",
+      "sha256": "39c48d0ac23b73f46e8a458e0fddf79d322dc016f5369c1735b89794e0d50053",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=24",
-      "sha256": "f6720f2a73f8a7347a992deacb5ea0b59a86ce13c9c370178b0813f467d90b83",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=24",
+      "sha256": "f9073c435d75f37b6d221b79ae5a6308c288e20cb60470b15ba7c75f83582bf5",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=25",
-      "sha256": "8ac3bf58c3cc2021b9fc607946362b00d7e9e99590a8b0040edaa9d4b9b68433",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=25",
+      "sha256": "54851c9a6d27186cabf1db456fbb9a8247028c078c5235e46d496d6ba569ad2d",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=26",
-      "sha256": "2f59f884fcfb5a4d3f06c40660cf22a0deb1c869ca144a0a59671910d71c9efd",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=26",
+      "sha256": "5240876489f4907b0f7339d94efb07235e106d27cfd1dc5967ceaba23b6e57a8",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=27",
-      "sha256": "e225b7e02483097e6a77ddbdb719ac17d4231350a7d320d4faeab1856135c2cd",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=27",
+      "sha256": "af9152fe159566aba44b4df7dbc2eba56041a2ad024e5958dc35463cb0bc1586",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=28",
-      "sha256": "7e1fc31404aebe57ea658a3eef13bbb7bbd0bb596eb60e836603815c59b86488",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=28",
+      "sha256": "d3a5ec477172bdb4da5517413d9ee172cdeb7acd53bae5f0376a6d41b8afcc12",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=29",
-      "sha256": "a5afc0048fabba6ec70daf3fc94dd48c038e9148093c63f3b4fc073de8fce550",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=29",
+      "sha256": "534c97b12ec35ab663765a588e71dcb866d6e6bfb48c965ab98413194d4830c8",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=30",
-      "sha256": "4b4791506dd0e41f109b40da6f147ac5d9d0189fea0072e63eb76570e3616db0",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=30",
+      "sha256": "42f7f5f18beeef0209682ecd0a2bb5c023de76bae2cf1376925da7fa23830c5d",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=31",
-      "sha256": "e70edb08bd4d74e41e530e2287e4d435ff5bff33f0762b2520d289b1c96847e1",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=31",
+      "sha256": "c786d650fc9337b475760c4cb71270911f11d1ec1be222b4249e57a5455400a2",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=32",
-      "sha256": "e27fb7487c5b3f573b193af6f84a73e009f6bae8e1648891b0ef7a2a73d06657",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=32",
+      "sha256": "922270d0beae17638d192ee8ef32dd582c7356f3b586b58aef47bb2c0843645d",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=33",
-      "sha256": "c4ac6467be53d06b701c99a8d90c84e2206a5305664564404f6185fc4ef21b31",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=33",
+      "sha256": "c16072105a26b394afe32fb53b21e6c99123f1d313af61f6e1abfc5b3a8e4ac6",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=34",
-      "sha256": "42cd8e74bc3a7e4933274d7a959eb53c82a1f024146a3ba2eb5595284bf973fb",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=34",
+      "sha256": "2d4bcead1c77e192606309547e18a2608cc5e1bdf060d68916ebaa2ce80c868b",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=35",
-      "sha256": "67e054cf2450a2d1e2717f9be2e7a96949d9db0c9b3a65caf2e8f24b6acb4f5f",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=35",
+      "sha256": "592138f9bbb208a01e106c78559f86785734dc44c8559088b8d778c9911c3c48",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=36",
-      "sha256": "0e7c1f15125e5d3e061900f05219b75e093ed7ad46f271bac30f50dd977170f8",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=36",
+      "sha256": "97a35464092589e8112c0d244e7939a81f0076ae503f27ba0a5f149a72fa9371",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     },
     {
-      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-12&to=2027-12-31&page=37",
-      "sha256": "9d137dc5960dc263666a1789a0833533a1116ff5315b034dd5c018b32cb43182",
-      "checked_at": "2026-12-12T11:26:33.800147+02:00"
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=37",
+      "sha256": "d5eb354c70ea1b2b42a6a4f45320684735bf3cb23398cd1d8ea02e014fa2e6ad",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
+    },
+    {
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=38",
+      "sha256": "ad1032b606b7fcb2f4c46af4e41eaca10236a676deedfa46e78aa5ff588ec548",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
+    },
+    {
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?filter=1&period=custom&from=2026-12-14&to=2027-12-31&page=39",
+      "sha256": "255e5adaafbcb053ae6426ad96d29e107492597ee44d7ff6e5d70b91b3f36e3d",
+      "checked_at": "2026-12-14T23:18:51.350282+02:00"
     }
   ],
   "recent_dividends": [
-    {
-      "asset": "US_AAPL",
-      "date": "2026-11-12",
-      "end_date": "2026-11-12",
-      "date_precision": "day",
-      "type": "Ex-dividend",
-      "title": "Ex-dividend for common-share cash dividend",
-      "amount": 0.27,
-      "currency": "USD",
-      "url": "https://finance.yahoo.com/quote/AAPL/history/?filter=div",
-      "known_at": "2026-12-09T07:19:22.512281+00:00",
-      "source": "Retained provider dividend history",
-      "status": "Recorded cash dividend",
-      "date_basis": "Event date",
-      "windows": {},
-      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
-      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
-      "id": "6648fca2fe7b46d1",
-      "merged_sources": [
-        {
-          "url": "https://finance.yahoo.com/quote/AAPL/history/?filter=div",
-          "source": "Retained provider dividend history",
-          "title": "Ex-dividend for common-share cash dividend",
-          "type": "Ex-dividend",
-          "date_basis": "Event date",
-          "known_at": "2026-12-09T07:19:22.512281+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "US_AAPL",
-      "date": "2026-11-12",
-      "end_date": "2026-11-12",
-      "date_precision": "day",
-      "type": "Record date",
-      "title": "Record date for common-share cash dividend",
-      "amount": 0.27,
-      "currency": "USD",
-      "url": "https://investor.apple.com/dividend-history/default.aspx",
-      "known_at": "2026-11-02",
-      "source": "Issuer publication",
-      "status": "Recorded cash dividend",
-      "date_basis": "Event date",
-      "windows": {},
-      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
-      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
-      "authority": "issuer_confirmation",
-      "id": "54f253d68031ee88",
-      "merged_sources": [
-        {
-          "url": "https://investor.apple.com/dividend-history/default.aspx",
-          "source": "Issuer publication",
-          "title": "Record date for common-share cash dividend",
-          "type": "Record date",
-          "date_basis": "Event date",
-          "known_at": "2026-11-02"
-        }
-      ]
-    },
-    {
-      "asset": "US_DUK",
-      "date": "2026-11-13",
-      "end_date": "2026-11-13",
-      "date_precision": "day",
-      "type": "Ex-dividend",
-      "title": "Ex-dividend for common-share cash dividend",
-      "amount": 1.085,
-      "currency": "USD",
-      "url": "https://finance.yahoo.com/quote/DUK/history/?filter=div",
-      "known_at": "2026-12-09T07:19:22.512281+00:00",
-      "source": "Retained provider dividend history",
-      "status": "Recorded cash dividend",
-      "date_basis": "Event date",
-      "windows": {},
-      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
-      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
-      "id": "6cf01fd10a42901a",
-      "merged_sources": [
-        {
-          "url": "https://finance.yahoo.com/quote/DUK/history/?filter=div",
-          "source": "Retained provider dividend history",
-          "title": "Ex-dividend for common-share cash dividend",
-          "type": "Ex-dividend",
-          "date_basis": "Event date",
-          "known_at": "2026-12-09T07:19:22.512281+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "US_LLY",
-      "date": "2026-11-13",
-      "end_date": "2026-11-13",
-      "date_precision": "day",
-      "type": "Ex-dividend",
-      "title": "Ex-dividend for common-share cash dividend",
-      "amount": 1.73,
-      "currency": "USD",
-      "url": "https://finance.yahoo.com/quote/LLY/history/?filter=div",
-      "known_at": "2026-12-09T07:19:22.512281+00:00",
-      "source": "Retained provider dividend history",
-      "status": "Recorded cash dividend",
-      "date_basis": "Event date",
-      "windows": {},
-      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
-      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
-      "id": "b22b11524d79f309",
-      "merged_sources": [
-        {
-          "url": "https://finance.yahoo.com/quote/LLY/history/?filter=div",
-          "source": "Retained provider dividend history",
-          "title": "Ex-dividend for common-share cash dividend",
-          "type": "Ex-dividend",
-          "date_basis": "Event date",
-          "known_at": "2026-12-09T07:19:22.512281+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "US_SCHW",
-      "date": "2026-11-13",
-      "end_date": "2026-11-13",
-      "date_precision": "day",
-      "type": "Ex-dividend",
-      "title": "Ex-dividend for common-share cash dividend",
-      "amount": 0.32,
-      "currency": "USD",
-      "url": "https://finance.yahoo.com/quote/SCHW/history/?filter=div",
-      "known_at": "2026-12-09T07:19:22.512281+00:00",
-      "source": "Retained provider dividend history",
-      "status": "Recorded cash dividend",
-      "date_basis": "Event date",
-      "windows": {},
-      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
-      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
-      "id": "8a6a7e4c5ee46ec9",
-      "merged_sources": [
-        {
-          "url": "https://finance.yahoo.com/quote/SCHW/history/?filter=div",
-          "source": "Retained provider dividend history",
-          "title": "Ex-dividend for common-share cash dividend",
-          "type": "Ex-dividend",
-          "date_basis": "Event date",
-          "known_at": "2026-12-09T07:19:22.512281+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "US_SHEL",
-      "date": "2026-11-13",
-      "end_date": "2026-11-13",
-      "date_precision": "day",
-      "type": "Ex-dividend",
-      "title": "Ex-dividend for common-share cash dividend",
-      "amount": 0.7812,
-      "currency": "USD",
-      "url": "https://finance.yahoo.com/quote/SHEL/history/?filter=div",
-      "known_at": "2026-12-09T07:19:22.512281+00:00",
-      "source": "Retained provider dividend history",
-      "status": "Recorded cash dividend",
-      "date_basis": "Event date",
-      "windows": {},
-      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
-      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
-      "id": "2b637cac83f04157",
-      "merged_sources": [
-        {
-          "url": "https://finance.yahoo.com/quote/SHEL/history/?filter=div",
-          "source": "Retained provider dividend history",
-          "title": "Ex-dividend for common-share cash dividend",
-          "type": "Ex-dividend",
-          "date_basis": "Event date",
-          "known_at": "2026-12-09T07:19:22.512281+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "US_SHW",
-      "date": "2026-11-13",
-      "end_date": "2026-11-13",
-      "date_precision": "day",
-      "type": "Ex-dividend",
-      "title": "Ex-dividend for common-share cash dividend",
-      "amount": 0.8,
-      "currency": "USD",
-      "url": "https://finance.yahoo.com/quote/SHW/history/?filter=div",
-      "known_at": "2026-12-09T07:19:22.512281+00:00",
-      "source": "Retained provider dividend history",
-      "status": "Recorded cash dividend",
-      "date_basis": "Event date",
-      "windows": {},
-      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
-      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
-      "id": "fdb7e4773fc96c7c",
-      "merged_sources": [
-        {
-          "url": "https://finance.yahoo.com/quote/SHW/history/?filter=div",
-          "source": "Retained provider dividend history",
-          "title": "Ex-dividend for common-share cash dividend",
-          "type": "Ex-dividend",
-          "date_basis": "Event date",
-          "known_at": "2026-12-09T07:19:22.512281+00:00"
-        }
-      ]
-    },
     {
       "asset": "US_AAPL",
       "date": "2026-11-16",
@@ -6370,6 +6723,89 @@
           "known_at": "2026-02-19"
         }
       ]
+    },
+    {
+      "asset": "US_GOOGL",
+      "date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "date_precision": "day",
+      "type": "Dividend payment",
+      "title": "Dividend payment for common-share cash dividend",
+      "amount": 0.22,
+      "currency": "USD",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+      "known_at": "2026-10-28",
+      "source": "Issuer publication",
+      "status": "Recorded cash dividend",
+      "date_basis": "Event date",
+      "windows": {},
+      "note": "Separate dividend stage. Amount remains in its source currency; no payment date inferred from an ex-date.",
+      "verification": "Retained dated source evidence; future dates only from an explicit declaration.",
+      "authority": "issuer_confirmation",
+      "id": "c9c59001fa7e9b8b",
+      "merged_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+          "source": "Issuer publication",
+          "title": "Dividend payment for common-share cash dividend",
+          "type": "Dividend payment",
+          "date_basis": "Event date",
+          "known_at": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+          "source": "Issuer publication",
+          "title": "Dividend payment ? declared common-share cash dividend",
+          "type": "Dividend payment",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+          "source": "Issuer publication",
+          "title": "Dividend payment ? declared common-share cash dividend",
+          "type": "Dividend payment",
+          "date_basis": null,
+          "known_at": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "asset": "US_META",
+      "date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "date_precision": "day",
+      "type": "Record date",
+      "title": "Record date for declared common-share dividend",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
+      "known_at": "2026-12-03",
+      "status": "Declared (issuer)",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Issuer publication",
+      "verification": "Exact event date and common-share security checked in issuer/SEC source on2026-12-07. Unknown announcement dates use retrieval date, never an inferred earlier date.",
+      "date_basis": "Scheduled event",
+      "windows": {},
+      "note": "",
+      "id": "f2f8a0202c305eff",
+      "merged_sources": [
+        {
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
+          "source": "Issuer publication",
+          "title": "Record date for declared common-share dividend",
+          "type": "Record date",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-03"
+        },
+        {
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Quarterly-Cash-Dividend-f5cb64357/default.aspx",
+          "source": "Issuer publication",
+          "title": "Record date for declared common-share dividend",
+          "type": "Record date",
+          "date_basis": null,
+          "known_at": "2026-12-03"
+        }
+      ]
     }
   ],
   "dividend_evidence": {
@@ -6388,19 +6824,7 @@
     "scope": "Available retained Baltic ex/record/payment records and US provider ex-date history, plus explicit issuer declarations. Missing future declarations are not generated from past quarterly patterns."
   },
   "asset_membership": {
-    "NTU1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_GOOGL": {
-      "in_current": true,
-      "in_future_buy": false
-    },
-    "NCN1T": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "INC1L": {
+    "US_LIN": {
       "in_current": false,
       "in_future_buy": false
     },
@@ -6408,403 +6832,7 @@
       "in_current": false,
       "in_future_buy": true
     },
-    "US_COP": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "EFT1T": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "TKM1T": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "TSM1T": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_FCX": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_AMD": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_APP": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_DE": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_DUK": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "BERCM": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "TVE1T": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_BRK_B": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_WCN": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "DGR1R": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "CPA1T": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_SO": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_ABBV": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "IDX1R": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "EWA1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "APG1L": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "KNR1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_MSFT": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_CNI": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SE0015192349": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_JCI": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_JPM": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "IGN1L": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "SE0017072416": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_JNJ": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "TEL1L": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "SE0014263281": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_AMZN": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_SCHW": {
-      "in_current": false,
-      "in_future_buy": false
-    },
     "PZV1L": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_ECL": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SE0014261756": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_SHW": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_RTX": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_AMAT": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "LHV1T": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_GE": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SE0014263273": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_MCD": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_CVS": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_HD": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "VIRSI": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SE0014261889": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "UTR1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_AXP": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SAF1R": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_FDX": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_SHEL": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "AUG1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_LRCX": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "TPD1T": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "HAE1T": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_CAT": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_PG": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "SE0014261764": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "GRG1L": {
-      "in_current": true,
-      "in_future_buy": false
-    },
-    "SCM1R": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "PKG1T": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "VBL1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_MCO": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "CTS1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SE0015192315": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "AKO1L": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "VLP1L": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_WM": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SFG1T": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "AMG1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_KHC": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "LGD1L": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_NVDA": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_WELL": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_NEM": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_BAC": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_EQIX": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "MDARA": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_HUM": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SKN1T": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "MODE": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_XOM": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_CEG": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_MPC": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_MRK": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "SE0013876968": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_DIS": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_KO": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "SE0013876927": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_LLY": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_CVX": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "MRK1T": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_AMT": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_MA": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "TAL1T": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "BAL1R": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "SAUNA": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_AAPL": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "PRF1T": {
       "in_current": false,
       "in_future_buy": false
     },
@@ -6812,43 +6840,103 @@
       "in_current": false,
       "in_future_buy": false
     },
-    "SE0015192323": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_CB": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "IVL1L": {
+    "US_JNJ": {
       "in_current": false,
       "in_future_buy": false
     },
-    "LINDA": {
+    "US_SO": {
       "in_current": false,
       "in_future_buy": false
+    },
+    "PRF1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "GRG1L": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "TAL1T": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "US_AMZN": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SE0015948617": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "IDX1R": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "UTR1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "RSU1L": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "US_FCX": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "US_MPC": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "SAF1R": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "SE0015948609": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "HPR1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_CVS": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "BAL1R": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "KNR1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_AMAT": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "US_CVX": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "US_MRK": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_PG": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "NCN1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_MSFT": {
+      "in_current": false,
+      "in_future_buy": true
     },
     "US_OXY": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "NEOFI": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_WMT": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_LIN": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "US_PFE": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_V": {
       "in_current": false,
       "in_future_buy": false
     },
@@ -6856,75 +6944,107 @@
       "in_current": false,
       "in_future_buy": false
     },
-    "SE0014261897": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "US_PLD": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "KNE1L": {
-      "in_current": true,
-      "in_future_buy": true
-    },
-    "US_META": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "SE0015948609": {
+    "US_NEE": {
       "in_current": false,
       "in_future_buy": false
     },
-    "HPR1T": {
+    "US_ABBV": {
       "in_current": false,
-      "in_future_buy": true
+      "in_future_buy": false
     },
-    "US_KOF": {
-      "in_current": false,
-      "in_future_buy": true
-    },
-    "RSU1L": {
+    "US_NVDA": {
       "in_current": true,
       "in_future_buy": false
     },
-    "US_COST": {
+    "US_WELL": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "CPA1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_SCHW": {
       "in_current": false,
       "in_future_buy": false
     },
     "US_AVGO": {
       "in_current": false,
+      "in_future_buy": true
+    },
+    "US_KHC": {
+      "in_current": false,
       "in_future_buy": false
     },
-    "ZMP1L": {
+    "EWA1L": {
       "in_current": false,
+      "in_future_buy": false
+    },
+    "LHV1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "AUG1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_GOOGL": {
+      "in_current": true,
       "in_future_buy": false
     },
     "INL1L": {
       "in_current": false,
       "in_future_buy": false
     },
-    "US_MU": {
+    "INC1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SKN1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_KO": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "BERCM": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "MDARA": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_AAPL": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_GE": {
       "in_current": false,
       "in_future_buy": true
     },
-    "SE0015948617": {
+    "NTU1L": {
       "in_current": false,
       "in_future_buy": false
     },
-    "SE0014263299": {
-      "in_current": false,
-      "in_future_buy": false
-    },
-    "ROE1L": {
+    "US_BRK_B": {
       "in_current": true,
       "in_future_buy": true
     },
-    "ARC1T": {
+    "US_MA": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SE0013876968": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_LLY": {
       "in_current": false,
       "in_future_buy": true
     },
-    "INR1L": {
+    "TVE1T": {
       "in_current": false,
       "in_future_buy": false
     },
@@ -6932,23 +7052,339 @@
       "in_current": false,
       "in_future_buy": false
     },
+    "SE0015192349": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "IGN1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_CEG": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "SE0015192323": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "US_ECL": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SE0014263273": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SE0014261897": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_FDX": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "SE0014261756": {
+      "in_current": true,
+      "in_future_buy": true
+    },
+    "APG1L": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "AMG1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_APP": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "CTS1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_HD": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_PFE": {
+      "in_current": true,
+      "in_future_buy": true
+    },
+    "US_DE": {
+      "in_current": false,
+      "in_future_buy": true
+    },
     "US_NFLX": {
       "in_current": false,
       "in_future_buy": true
     },
-    "US_NEE": {
+    "US_MCO": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "US_WMT": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "SE0014263299": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "ROE1L": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "PKG1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_WM": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "ZMP1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "MODE": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "AKO1L": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "US_WCN": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "HAE1T": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "US_RTX": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "US_JPM": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_DIS": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "EFT1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_EQIX": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "TEL1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SFG1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_COP": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_DUK": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "SCM1R": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "LGD1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_LRCX": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "SE0014263281": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "SE0015192315": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "MRK1T": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "INR1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SE0017072416": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "US_HUM": {
       "in_current": false,
       "in_future_buy": false
     },
     "SE0015192331": {
       "in_current": false,
+      "in_future_buy": false
+    },
+    "US_CB": {
+      "in_current": false,
       "in_future_buy": true
+    },
+    "US_COST": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "NEOFI": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_CNI": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "DGR1R": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "KNE1L": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "SE0014261764": {
+      "in_current": true,
+      "in_future_buy": true
+    },
+    "US_XOM": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "VIRSI": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_V": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_SHW": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SE0014261889": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_JCI": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SAUNA": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_AMD": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "ARC1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_SHEL": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "TKM1T": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "US_KOF": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_MU": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "US_META": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "TSM1T": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "IVL1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_BAC": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_PLD": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_NEM": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "VBL1L": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_CAT": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_MCD": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_AXP": {
+      "in_current": false,
+      "in_future_buy": true
+    },
+    "TPD1T": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "SE0013876927": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "VLP1L": {
+      "in_current": true,
+      "in_future_buy": false
+    },
+    "LINDA": {
+      "in_current": false,
+      "in_future_buy": false
+    },
+    "US_AMT": {
+      "in_current": false,
+      "in_future_buy": false
     }
   },
   "membership_provenance": {
-    "model_input_hash": "b8c92c43105e08ec433670a25bb01d779d218b6c6c635a12b5b496eac4281ae5",
+    "model_input_hash": "b634f06dafe89312dbaef5c79fe2625e621262a88c750a11218b618c4375e8a5",
     "current_positions": 19,
-    "purchase_assets": 64,
+    "purchase_assets": 40,
     "native_policies": [
       "STOCHASTIC/NO_INITIAL_SALES",
       "STOCHASTIC/NO_SALE",
@@ -7092,6 +7528,66 @@
           "known_at": "2026-12-04T22:11:00+00:00"
         }
       ]
+    },
+    {
+      "asset": "US_GOOGL",
+      "date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "date_precision": "day",
+      "type": "Court hearing",
+      "title": "BIRA/AGC carriage dispute and joint management of advertising competition claims.",
+      "url": "https://www.catribunal.org.uk/cases/17957726-bira-trading-limited",
+      "known_at": "2026-12-07",
+      "status": "Scheduled",
+      "source": "Official legal/government calendar",
+      "verification": "Primary tribunal, court order or legislature source checked on 2026-12-07; a scheduled event is not confirmation it occurred.",
+      "date_basis": "Scheduled event",
+      "amount": null,
+      "currency": null,
+      "windows": {},
+      "note": "",
+      "case_number": "1795/7/7/26; 1773/7/7/26",
+      "id": "4281937be731b4e5",
+      "merged_sources": [
+        {
+          "url": "https://www.catribunal.org.uk/cases/17957726-bira-trading-limited",
+          "source": "Official legal/government calendar",
+          "title": "BIRA/AGC carriage dispute and joint management of advertising competition claims.",
+          "type": "Court hearing",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "asset": "US_GOOGL",
+      "date": "2026-12-15",
+      "end_date": "2026-12-15",
+      "date_precision": "day",
+      "type": "Court hearing",
+      "title": "AGC collective-proceedings certification and joint case management.",
+      "url": "https://www.catribunal.org.uk/cases/17957726-bira-trading-limited",
+      "known_at": "2026-12-07",
+      "status": "Scheduled",
+      "source": "Official legal/government calendar",
+      "verification": "Primary tribunal, court order or legislature source checked on 2026-12-07; a scheduled event is not confirmation it occurred.",
+      "date_basis": "Scheduled event",
+      "amount": null,
+      "currency": null,
+      "windows": {},
+      "note": "",
+      "case_number": "1773/7/7/26; 1795/7/7/26",
+      "id": "3395a903cf19ebfd",
+      "merged_sources": [
+        {
+          "url": "https://www.catribunal.org.uk/cases/17957726-bira-trading-limited",
+          "source": "Official legal/government calendar",
+          "title": "AGC collective-proceedings certification and joint case management.",
+          "type": "Court hearing",
+          "date_basis": "Scheduled event",
+          "known_at": "2026-12-07"
+        }
+      ]
     }
   ],
   "pending_legal_matters": [
@@ -7175,7 +7671,7 @@
     },
     {
       "asset": "BERCM",
-      "upcoming_events": 1,
+      "upcoming_events": 0,
       "estimated_events": 0,
       "sources": [
         "Nasdaq Baltic investor calendar"
@@ -7208,7 +7704,7 @@
     },
     {
       "asset": "DGR1R",
-      "upcoming_events": 1,
+      "upcoming_events": 4,
       "estimated_events": 0,
       "sources": [
         "Historical calendar record",
@@ -7288,9 +7784,11 @@
     },
     {
       "asset": "IDX1R",
-      "upcoming_events": 0,
+      "upcoming_events": 5,
       "estimated_events": 0,
-      "sources": [],
+      "sources": [
+        "Nasdaq Baltic investor calendar"
+      ],
       "individual_issuer_calendar": null,
       "legal_developments": 0,
       "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
@@ -7341,7 +7839,7 @@
     },
     {
       "asset": "IVL1L",
-      "upcoming_events": 3,
+      "upcoming_events": 2,
       "estimated_events": 0,
       "sources": [
         "Nasdaq Baltic dividend history",
@@ -7353,11 +7851,12 @@
     },
     {
       "asset": "KNE1L",
-      "upcoming_events": 0,
+      "upcoming_events": 7,
       "estimated_events": 0,
       "sources": [
         "Historical calendar record",
-        "Nasdaq Baltic dividend history"
+        "Nasdaq Baltic dividend history",
+        "Nasdaq Baltic investor calendar"
       ],
       "individual_issuer_calendar": null,
       "legal_developments": 0,
@@ -7442,7 +7941,7 @@
     },
     {
       "asset": "NCN1T",
-      "upcoming_events": 1,
+      "upcoming_events": 6,
       "estimated_events": 0,
       "sources": [
         "Nasdaq Baltic investor calendar"
@@ -7540,7 +8039,7 @@
     },
     {
       "asset": "SAF1R",
-      "upcoming_events": 3,
+      "upcoming_events": 6,
       "estimated_events": 0,
       "sources": [
         "Historical calendar record",
@@ -8119,7 +8618,7 @@
     },
     {
       "asset": "US_GOOGL",
-      "upcoming_events": 14,
+      "upcoming_events": 12,
       "estimated_events": 0,
       "sources": [
         "Issuer publication",
@@ -8127,7 +8626,7 @@
         "Retained provider dividend history"
       ],
       "individual_issuer_calendar": null,
-      "legal_developments": 0,
+      "legal_developments": 2,
       "legal_review_scope": "Recorded sources only; absence is not evidence that no proceedings exist"
     },
     {
@@ -8293,7 +8792,7 @@
     },
     {
       "asset": "US_META",
-      "upcoming_events": 3,
+      "upcoming_events": 2,
       "estimated_events": 0,
       "sources": [
         "Issuer publication",
