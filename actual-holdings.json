@@ -1,6 +1,6 @@
 {
   "units": {
-    "TKM1T": 300,
+    "TKM1T": 300.0,
     "SAF1R": 100,
     "APG1L": 200,
     "KNE1L": 1100,
@@ -14,13 +14,13 @@
     "TSM1T": 330,
     "SE0014261764": 15.4759,
     "US:PFE": 5.883,
-    "US:NVDA": 4.096168,
-    "AKO1L": 150,
+    "US:NVDA": 4.349718,
+    "AKO1L": 300.0,
     "SE0014261756": 2.6129,
-    "US:GOOGL": 0.285385,
+    "US:GOOGL": 0.383309,
     "US:BRK_B": 0.018993
   },
-  "confirmed_at": "2026-12-13T16:25:18.772064+00:00",
+  "confirmed_at": "2026-12-15T06:58:57.379751+00:00",
   "quantity_precision_overrides": {
     "US:PFE": 6,
     "US:NVDA": 6,
@@ -32,7 +32,7 @@
     "US_BRK_B": 6,
     "US:BRK.B": 6
   },
-  "scope": "User-confirmed 19-position actual inventory; December13 KNE, TKM, NVIDIA and Alphabet Class A totals. Frozen historical models retain their original inventory.",
+  "scope": "User-confirmed 19-position actual Current inventory; December15 Akola/TKM and NVIDIA/Alphabet absolute quantities and EUR cost basis.",
   "source_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
   "public_disclosure_authorized": true,
   "change_history": [
@@ -99,6 +99,72 @@
       "US_incremental_acquisition_cost_EUR": "75.00",
       "execution_dates_and_fees": "Not supplied; do not fabricate trades or timestamps",
       "historical_studies_unchanged": true
+    },
+    {
+      "confirmation_key": "USER_ABSOLUTE_HOLDINGS_20261215_AKO300_TKM300_NVDA4.349718_GOOGL0.383309",
+      "reported_at_UTC": "2026-12-15T06:58:57.379751+00:00",
+      "positions": {
+        "AKO1L": {
+          "units": "300",
+          "average": "1.66583"
+        },
+        "TKM1T": {
+          "units": "300",
+          "average": "9.35833"
+        },
+        "US_NVDA": {
+          "units": "4.349718",
+          "total": "600"
+        },
+        "US_GOOGL": {
+          "units": "0.383309",
+          "total": "100"
+        }
+      },
+      "previous": {
+        "AKO1L": {
+          "units": 150,
+          "basis": {
+            "units": 150,
+            "average_acquisition_price": "1.66667",
+            "currency": "EUR",
+            "source": "user_confirmed_average_acquisition_price"
+          }
+        },
+        "TKM1T": {
+          "units": 300,
+          "basis": {
+            "units": 300.0,
+            "average_acquisition_price": "9.35833",
+            "currency": "EUR",
+            "source": "user_confirmed_absolute_open_position_basis_20261213",
+            "confirmed_at_UTC": "2026-12-13T16:25:18.772064+00:00",
+            "confirmed_total_acquisition_cost_EUR": "2807.49900"
+          }
+        },
+        "US_NVDA": {
+          "units": 4.096168,
+          "basis": {
+            "units": 4.096168,
+            "average_acquisition_price": "139.154448743313262541966052173641315492919",
+            "currency": "EUR",
+            "source": "user_confirmed_absolute_open_position_basis_20261213",
+            "confirmed_at_UTC": "2026-12-13T16:25:18.772064+00:00",
+            "confirmed_total_acquisition_cost_EUR": "570"
+          }
+        },
+        "US_GOOGL": {
+          "units": 0.285385,
+          "basis": {
+            "units": 0.285385,
+            "average_acquisition_price": "262.802880319568302468595055801811587855003",
+            "currency": "EUR",
+            "source": "user_confirmed_absolute_open_position_basis_20261213",
+            "confirmed_at_UTC": "2026-12-13T16:25:18.772064+00:00",
+            "confirmed_total_acquisition_cost_EUR": "75"
+          }
+        }
+      }
     }
   ],
   "pending_model_updates": [
@@ -115,84 +181,84 @@
       "historical_studies_unchanged": true
     }
   ],
-  "analytics_recalculation_pending": false,
+  "analytics_recalculation_pending": true,
   "valuation_quotes": {
     "APG1L": {
-      "date": "2026-12-11",
-      "price_EUR": 3.99
+      "date": "2026-12-14",
+      "price_EUR": 4.03
     },
     "RSU1L": {
-      "date": "2026-12-10",
-      "price_EUR": 4.32
+      "date": "2026-12-14",
+      "price_EUR": 4.38
     },
     "VLP1L": {
-      "date": "2026-12-11",
-      "price_EUR": 15.3
+      "date": "2026-12-14",
+      "price_EUR": 15.25
     },
     "AKO1L": {
-      "date": "2026-12-11",
-      "price_EUR": 1.675
+      "date": "2026-12-14",
+      "price_EUR": 1.67
     },
     "ROE1L": {
-      "date": "2026-12-11",
-      "price_EUR": 0.848
+      "date": "2026-12-14",
+      "price_EUR": 0.839
     },
     "GRG1L": {
-      "date": "2026-12-11",
-      "price_EUR": 0.92
+      "date": "2026-12-14",
+      "price_EUR": 0.9
     },
     "HAE1T": {
-      "date": "2026-12-11",
-      "price_EUR": 5.08
+      "date": "2026-12-14",
+      "price_EUR": 5.12
     },
     "KNE1L": {
-      "date": "2026-12-11",
-      "price_EUR": 0.452
+      "date": "2026-12-14",
+      "price_EUR": 0.453
     },
     "MRK1T": {
-      "date": "2026-12-11",
-      "price_EUR": 26.05
+      "date": "2026-12-14",
+      "price_EUR": 26.4
     },
     "SAF1R": {
-      "date": "2026-12-11",
-      "price_EUR": 16.1
+      "date": "2026-12-14",
+      "price_EUR": 16.0
     },
     "TAL1T": {
-      "date": "2026-12-11",
-      "price_EUR": 0.602
+      "date": "2026-12-14",
+      "price_EUR": 0.601
     },
     "TSM1T": {
-      "date": "2026-12-11",
-      "price_EUR": 1.232
+      "date": "2026-12-14",
+      "price_EUR": 1.238
     },
     "TKM1T": {
-      "date": "2026-12-11",
-      "price_EUR": 8.91
+      "date": "2026-12-14",
+      "price_EUR": 8.9
     },
     "SE0014261756": {
-      "date": "2026-12-10",
-      "price_EUR": 19.4007
+      "date": "2026-12-11",
+      "price_EUR": 19.3044
     },
     "SE0014261764": {
-      "date": "2026-12-10",
-      "price_EUR": 23.2243
+      "date": "2026-12-11",
+      "price_EUR": 23.4994
     },
     "US_NVDA": {
-      "date": "2026-12-11",
-      "price_EUR": 118.56626617375231
+      "date": "2026-12-14",
+      "price_EUR": 115.11214431839316
     },
     "US_PFE": {
-      "date": "2026-12-11",
-      "price_EUR": 25.785120147874306
+      "date": "2026-12-14",
+      "price_EUR": 26.018225776455274
     },
     "US_GOOGL": {
-      "date": "2026-12-11",
-      "price_EUR": 249.74121996303143
+      "date": "2026-12-14",
+      "price_EUR": 248.97712479077555
     },
     "US_BRK_B": {
-      "date": "2026-12-11",
-      "price_EUR": 518.8068391866914
+      "date": "2026-12-14",
+      "price_EUR": 522.5962432583225
     }
   },
-  "valuation_checked_at_UTC": "2026-12-13T16:41:52.973220+00:00"
+  "valuation_checked_at_UTC": "2026-12-15T07:14:26.023309+00:00"
 }
