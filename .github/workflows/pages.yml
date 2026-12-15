@@ -28,8 +28,10 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Build bounded versioned report artifact
         run: |
+          python3 scripts/check-report-heading.py --site .
           python3 scripts/materialize-report-versions.py --source . --out _version_source --commit "$GITHUB_SHA" --target 2026-12-09
           python3 scripts/build-versioned-pages.py --source _version_source --out _site --commit "$GITHUB_SHA"
+          python3 scripts/check-report-heading.py --site _site
       - name: Verify both versions and SMI
         run: python3 scripts/cloud-ui-check.py
       - uses: actions/upload-pages-artifact@v3

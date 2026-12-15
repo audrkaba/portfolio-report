@@ -8,5 +8,6 @@ else
   PYTHON_BIN=python3
 fi
 "$PYTHON_BIN" scripts/refresh-watch-quotes.py --site . --check || exit $?
+"$PYTHON_BIN" scripts/check-report-heading.py --site . || exit $?
 "$PYTHON_BIN" scripts/check-execution-contract.py --site . || exit $?
 exec "$PYTHON_BIN" scripts/check-benchmark-coverage.py --site .
