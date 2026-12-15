@@ -21,32 +21,32 @@ STOCHASTIC / NO_SALE [observed-prefix],STOCHASTIC / NO_SALE,observed_history_con
 STOCHASTIC / SALE,STOCHASTIC / SALE,initial_allocation,native,original
 STOCHASTIC / SALE [observed-prefix],STOCHASTIC / SALE,observed_history_conditional_policy,native,original
 STOCHASTIC2 / NO_SALE,STOCHASTIC2 / NO_SALE,initial_allocation,native,original
-STOCHASTIC2 / NO_SALE / archive / EPS,STOCHASTIC2 / NO_SALE,selected_research_configuration,archive,EPS
-STOCHASTIC2 / NO_SALE / archive / WS,STOCHASTIC2 / NO_SALE,selected_research_configuration,archive,WS
-STOCHASTIC2 / NO_SALE / stochastic / EPS,STOCHASTIC2 / NO_SALE,selected_research_configuration,stochastic,EPS
-STOCHASTIC2 / NO_SALE / stochastic / WS,STOCHASTIC2 / NO_SALE,selected_research_configuration,stochastic,WS
+STOCHASTIC2 / NO_SALE / archive / EPS,STOCHASTIC2 / NO_SALE,selected_research_configuration,archive,epsilon_constraint
+STOCHASTIC2 / NO_SALE / archive / WS,STOCHASTIC2 / NO_SALE,selected_research_configuration,archive,normalised_weighted_sum
+STOCHASTIC2 / NO_SALE / stochastic / EPS,STOCHASTIC2 / NO_SALE,selected_research_configuration,stochastic,epsilon_constraint
+STOCHASTIC2 / NO_SALE / stochastic / WS,STOCHASTIC2 / NO_SALE,selected_research_configuration,stochastic,normalised_weighted_sum
 STOCHASTIC2 / NO_SALE [observed-prefix],STOCHASTIC2 / NO_SALE,observed_history_conditional_policy,native,original
 STOCHASTIC2 / SALE,STOCHASTIC2 / SALE,initial_allocation,native,original
-STOCHASTIC2 / SALE / archive / EPS,STOCHASTIC2 / SALE,selected_research_configuration,archive,EPS
-STOCHASTIC2 / SALE / archive / WS,STOCHASTIC2 / SALE,selected_research_configuration,archive,WS
-STOCHASTIC2 / SALE / stochastic / EPS,STOCHASTIC2 / SALE,selected_research_configuration,stochastic,EPS
-STOCHASTIC2 / SALE / stochastic / WS,STOCHASTIC2 / SALE,selected_research_configuration,stochastic,WS
+STOCHASTIC2 / SALE / archive / EPS,STOCHASTIC2 / SALE,selected_research_configuration,archive,epsilon_constraint
+STOCHASTIC2 / SALE / archive / WS,STOCHASTIC2 / SALE,selected_research_configuration,archive,normalised_weighted_sum
+STOCHASTIC2 / SALE / stochastic / EPS,STOCHASTIC2 / SALE,selected_research_configuration,stochastic,epsilon_constraint
+STOCHASTIC2 / SALE / stochastic / WS,STOCHASTIC2 / SALE,selected_research_configuration,stochastic,normalised_weighted_sum
 STOCHASTIC2 / SALE [observed-prefix],STOCHASTIC2 / SALE,observed_history_conditional_policy,native,original
 UPDATE2 / NO_SALE,UPDATE2 / NO_SALE,initial_allocation,native,original
 UPDATE2 / SALE,UPDATE2 / SALE,initial_allocation,native,original
 UPDATE3 / NO_SALE,UPDATE3 / NO_SALE,initial_allocation,native,original
 UPDATE3 / SALE,UPDATE3 / SALE,initial_allocation,native,original
 stoch2A / NO_SALE,stoch2A / NO_SALE,initial_allocation,native,original
-stoch2A / NO_SALE / archive / EPS,stoch2A / NO_SALE,selected_research_configuration,archive,EPS
-stoch2A / NO_SALE / archive / WS,stoch2A / NO_SALE,selected_research_configuration,archive,WS
-stoch2A / NO_SALE / stochastic / EPS,stoch2A / NO_SALE,selected_research_configuration,stochastic,EPS
-stoch2A / NO_SALE / stochastic / WS,stoch2A / NO_SALE,selected_research_configuration,stochastic,WS
+stoch2A / NO_SALE / archive / EPS,stoch2A / NO_SALE,selected_research_configuration,archive,epsilon_constraint
+stoch2A / NO_SALE / archive / WS,stoch2A / NO_SALE,selected_research_configuration,archive,normalised_weighted_sum
+stoch2A / NO_SALE / stochastic / EPS,stoch2A / NO_SALE,selected_research_configuration,stochastic,epsilon_constraint
+stoch2A / NO_SALE / stochastic / WS,stoch2A / NO_SALE,selected_research_configuration,stochastic,normalised_weighted_sum
 stoch2A / NO_SALE [observed-prefix],stoch2A / NO_SALE,observed_history_conditional_policy,native,original
 stoch2A / SALE,stoch2A / SALE,initial_allocation,native,original
-stoch2A / SALE / archive / EPS,stoch2A / SALE,selected_research_configuration,archive,EPS
-stoch2A / SALE / archive / WS,stoch2A / SALE,selected_research_configuration,archive,WS
-stoch2A / SALE / stochastic / EPS,stoch2A / SALE,selected_research_configuration,stochastic,EPS
-stoch2A / SALE / stochastic / WS,stoch2A / SALE,selected_research_configuration,stochastic,WS
+stoch2A / SALE / archive / EPS,stoch2A / SALE,selected_research_configuration,archive,epsilon_constraint
+stoch2A / SALE / archive / WS,stoch2A / SALE,selected_research_configuration,archive,normalised_weighted_sum
+stoch2A / SALE / stochastic / EPS,stoch2A / SALE,selected_research_configuration,stochastic,epsilon_constraint
+stoch2A / SALE / stochastic / WS,stoch2A / SALE,selected_research_configuration,stochastic,normalised_weighted_sum
 stoch2A / SALE [observed-prefix],stoch2A / SALE,observed_history_conditional_policy,native,original
 stochA / NO_SALE,stochA / NO_SALE,initial_allocation,native,original
 stochA / NO_SALE [observed-prefix],stochA / NO_SALE,observed_history_conditional_policy,native,original
