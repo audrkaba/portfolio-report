@@ -1,3 +1,5 @@
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 import json,threading,functools,os,mimetypes
 from urllib.parse import urlparse,unquote
@@ -54,7 +56,9 @@ with sync_playwright() as p:
  assert calendar.locator('input[data-event-filter][value="current"]').is_checked()
  assert calendar.locator(':scope > table > tbody > tr:not([hidden])').count()>0
  calendar.locator('input[data-event-filter][value="all"]').check()
- events=page.evaluate("async()=>{const r=await fetch('upcoming-events.json');return (await r.json()).events.length}")
+ today=datetime.now(ZoneInfo("Europe/Vilnius")).date().isoformat()
+ assert calendar.get_attribute("data-calendar-date")==today
+ events=page.evaluate("async today=>{const r=await fetch('upcoming-events.json');return (await r.json()).events.filter(e=>(e.end_date||e.date)>=today).length}",today)
  assert calendar.locator(':scope > table > tbody > tr:not([hidden])').count()==events
  calendar.evaluate('e=>e.open=false');watch.evaluate('e=>e.open=false')
  print('Main technical watch and event filters stay available without model completion',flush=True)
