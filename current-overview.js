@@ -68,6 +68,14 @@ function renderComposition(rows=compositionRows){
  $('co-holdings').querySelectorAll('tbody tr').forEach((tr,i)=>{tr.className=classes[i];});
 }
 
+function refreshCompositionCells(){
+  const compRows=data.composition.map(r=>{
+    const name=r.asset==='CURRENT'?'<strong>Current portfolio</strong>':r.cash?'Cash — EUR':r.fixed_income?'<a class="co-fixed-income-link" href="#co-fi-'+esc(r.asset)+'">'+esc(r.asset+' — '+r.name)+'</a>':'<a class="co-asset-link" href="'+esc(data.profile_links[r.asset])+'">'+esc(r.asset+' — '+r.name)+'</a>';
+    return [name,r.units==null?'—':String(r.units),r.price_EUR==null?'—':Number(r.price_EUR).toFixed(4),r.average_acquisition_price_EUR==null?'—':Number(r.average_acquisition_price_EUR).toFixed(5).replace(/0+$/,'').replace(/\.$/,''),...['day','month','YTD','since_last_buy'].map(k=>k==='since_last_buy'?acquisitionCell(r):'<span title="'+esc(r.price_change_notes?.[k]||'')+'">'+changeCell(r.changes[k])+'</span>'),eur(r.value_EUR),initialValueCell(r.cost_basis_EUR),pct(r.weight),r.date?'<time datetime="'+esc(r.date)+'" title="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'-'+r.date.slice(5,7))+'</time>':'—'];
+  });
+  renderComposition(compRows);
+}
+
 function table(headers,rows){return '<table><thead><tr>'+headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((v,i)=>'<'+(i?'td':'th scope="row"')+' data-label="'+esc(headers[i])+'">'+v+'</'+(i?'td':'th')+'>').join('')+'</tr>').join('')+'</tbody></table>';}
 function changeCell(x){return x==null?'—':'<span class="'+(x<0?'co-negative':'co-positive')+'">'+pct(x)+'</span>';}
 function fitVisibleValueAxis(plot){
@@ -319,20 +327,44 @@ async function render(){
   await Plotly.react('current-overview-rolling-correlation',[line('Pairwise10th percentile',selectedDates,take(data.rolling_correlation.p10),'#b2c9d0',{showlegend:false,line:{width:0}}),line('10th–90th percentile',selectedDates,take(data.rolling_correlation.p90),'#b2c9d0',{fill:'tonexty',fillcolor:'rgba(30,110,130,.15)',line:{width:0}}),line('Median pairwise correlation',selectedDates,take(data.rolling_correlation.median),'#176d82')],{...layout('Rolling63-session holdings-only correlations',235),uirevision:'co-rolling-'+key,yaxis:{tickformat:'.2f',automargin:true}},cfg);
   const rollingPlot=$('current-overview-rolling-correlation');rollingPlot._coYBounds=[-1,1];bindValueAutoscale(rollingPlot);await fitVisibleValueAxis(rollingPlot);
   }
-  const compRows=data.composition.map(r=>{
-    const name=r.asset==='CURRENT'?'<strong>Current portfolio</strong>':r.cash?'Cash — EUR':r.fixed_income?'<a class="co-fixed-income-link" href="#co-fi-'+esc(r.asset)+'">'+esc(r.asset+' — '+r.name)+'</a>':'<a class="co-asset-link" href="'+esc(data.profile_links[r.asset])+'">'+esc(r.asset+' — '+r.name)+'</a>';
-    return [name,r.units==null?'—':String(r.units),r.price_EUR==null?'—':Number(r.price_EUR).toFixed(4),r.average_acquisition_price_EUR==null?'—':Number(r.average_acquisition_price_EUR).toFixed(5).replace(/0+$/,'').replace(/\.$/,''),...['day','month','YTD','since_last_buy'].map(k=>k==='since_last_buy'?acquisitionCell(r):'<span title="'+esc(r.price_change_notes?.[k]||'')+'">'+changeCell(r.changes[k])+'</span>'),eur(r.value_EUR),initialValueCell(r.cost_basis_EUR),pct(r.weight),r.date?'<time datetime="'+esc(r.date)+'" title="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'-'+r.date.slice(5,7))+'</time>':'—'];
-  });
-  renderComposition(compRows);
+  refreshCompositionCells();
   if($('co-maturity')?.open&&data.fixed_income_maturity){const m=data.fixed_income_maturity;await Plotly.react('current-overview-maturity',[line('Fixed-income principal',m.dates,m.principal_outstanding,'#b48328',{stackgroup:'principal',line:{color:'#b48328',shape:'hv'}}),line('Cash',m.dates,m.cash,'#34836c',{stackgroup:'principal',line:{color:'#34836c',shape:'hv'}})],{...layout('Scheduled principal conversion — no reinvestment assumed',310),yaxis:{title:{text:'Nominal principal and cash, EUR'},rangemode:'tozero'}},cfg);}
   if($('co-fixed-income-rows'))$('co-fixed-income-rows').innerHTML=(data.fixed_income_details||[]).map(r=>'<details id="co-fi-'+esc(r.asset)+'"><summary>'+esc(r.asset+' — '+r.name)+'</summary><p>'+esc(r.instrument_code)+' · '+esc(r.units)+' units · annual coupon '+pct(r.annual_interest_rate)+' on nominal · maturity '+esc(r.maturity_date)+'. Valuation: '+esc(r.valuation.basis)+'; unit value '+eur(r.price_EUR)+', position '+eur(r.value_EUR)+'. '+esc(r.valuation.note)+(r.valuation.source?' <a href="'+esc(r.valuation.source)+'" target="_blank" rel="noopener">Quote source</a>':'')+'</p></details>').join('');
   root.dataset.ready='true';root.dataset.period=key;
  }finally{rendering=false;root.dataset.rendering='false';if(pending){pending=false;queueMicrotask(()=>render().catch(console.error));}}
 }
-async function loadAcquisitionBasis(){
+
+let lastCompositionQuoteLoad=0,compositionQuoteRefresh;
+async function refreshDisplayedComposition(){
+ if(!data||!root.open||document.hidden||Date.now()-lastCompositionQuoteLoad<300000)return;
+ if(compositionQuoteRefresh)return compositionQuoteRefresh;
+ compositionQuoteRefresh=(async()=>{
+  try{
+   const response=await fetch('watch-latest-quotes.json',{cache:'no-store'});
+   if(!response.ok)throw Error('Latest quotes HTTP '+response.status);
+   const watch=await response.json();
+   await loadAcquisitionBasis(watch);
+   refreshCompositionCells();
+   root.dataset.compositionQuoteCheck=watch.checked_at_UTC||'';
+   root.dataset.compositionQuoteRefresh='ready';
+  }catch(error){
+   root.dataset.compositionQuoteRefresh='failed';
+   console.warn('Latest composition refresh failed; retaining last dated values',error);
+  }finally{compositionQuoteRefresh=null;}
+ })();
+ return compositionQuoteRefresh;
+}
+// Refresh only visible holdings, not historical charts, metrics or frozen plans.
+setInterval(refreshDisplayedComposition,300000);
+window.addEventListener('focus',refreshDisplayedComposition);
+document.addEventListener('visibilitychange',refreshDisplayedComposition);
+root.addEventListener('toggle',()=>{if(root.open)refreshDisplayedComposition()});
+$('co-composition').addEventListener('toggle',()=>{if($('co-composition').open)refreshDisplayedComposition()});
+
+async function loadAcquisitionBasis(watchSnapshot){
  const response=await fetch('current-cost-basis.json',{cache:'no-store'});if(!response.ok)throw Error('Acquisition basis HTTP '+response.status);const basis=await response.json();
- const quoteResponse=await fetch('watch-latest-quotes.json',{cache:'no-store'});if(quoteResponse.ok){
-  const watch=await quoteResponse.json();
+ const quoteResponse=watchSnapshot?null:await fetch('watch-latest-quotes.json',{cache:'no-store'});if(watchSnapshot||quoteResponse.ok){
+  const watch=watchSnapshot||await quoteResponse.json();
   for(const row of basis.composition){
    if(!basis.positions[row.asset])continue;const quote=watch.prices?.[row.asset];if(!(quote?.price_EUR>0)||quote.date<row.date)continue;
    const oldPrice=row.price_EUR;
@@ -369,7 +401,7 @@ async function loadAcquisitionBasis(){
    account.change_notes[key]='Shares/funds price movement only; fixed-income marks and cash held constant. Fixed current units, not realised account performance.';
   }
  }
- data.composition=basis.composition;data.acquisition_basis=basis;
+ data.composition=basis.composition;data.acquisition_basis=basis;lastCompositionQuoteLoad=Date.now();
 }
 function initialValueCell(cost){return Number.isFinite(cost)?eur(cost):'\u2014';}
 function acquisitionCell(row){
