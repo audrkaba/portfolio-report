@@ -20,7 +20,7 @@ def build(source,dest,commit,repo='audrkaba/portfolio-report',project='/portfoli
  files=[]
  for root,dirs,names in os.walk(source):
   dirs[:]=[d for d in dirs if d not in ['.git','.github','.githooks','scripts','_site'] and not (Path(root)/d).resolve()==dest]
-  files.extend(Path(root)/n for n in names if n not in ['AGENTS.md','.gitignore','_config.yml'] and not n.endswith('.pyc'))
+  files.extend(Path(root)/n for n in names if n not in ['AGENTS.md','.gitignore','_config.yml','refresh-status.json','trading-strategy-status.html','trading-strategy-status.json'] and not n.endswith('.pyc'))
  snapshot=json.loads((source/'version-1d/snapshot.json').read_bytes()) if (source/'version-1d/snapshot.json').exists() else None
  prefixes=[*BULK];moved=[]
  for f in files:
