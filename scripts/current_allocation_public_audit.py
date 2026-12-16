@@ -37,6 +37,9 @@ def node(policy,q,before,price,cash):
     assert (wealth>0).all()
     assert np.all((y<=1e-7)|(y>=.001*wealth[:,None]-1e-7)), 'Position below0.1% combined wealth'
     fund=policy['fund'];issuers=policy['issuers'];E=policy['E']
+    if policy['contract'].get('maximum_single_asset_weight') is not None:
+        assert policy['contract']['maximum_single_asset_weight']==.30
+        assert np.all(y<=.30*total[:,None]+1e-7), 'Single share or fund exceeds 30%'
     assert np.all(y[:,~fund]<=.3*total[:,None]+1e-7), 'Single equity exceeds30%'
     for issuer in set(issuers[~fund]):
         mask=(issuers==issuer)&~fund
