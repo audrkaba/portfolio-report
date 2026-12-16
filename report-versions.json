@@ -1,8 +1,8 @@
 {
   "version": 1,
   "mode": "progressive",
-  "target_date": "2026-12-15",
-  "target_collection_sha256": "01c822cf5ef0e8761320c9f675a3a693ad841b685f004ade45e539d8b778f66a",
+  "target_date": "2026-12-16",
+  "target_collection_sha256": "c2110689431b7d1058cb4cc64d8f990cdf369cd95332a0385cde8656f10fb8b7",
   "previous_complete": {
     "date": "2026-12-08",
     "model_input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
@@ -12,7 +12,7 @@
   },
   "sections": {
     "current-portfolio-overview": "current-known",
-    "analytics-1-1": "saved-complete",
+    "analytics-1-1": "known-profiles",
     "long-history-summary-2": "saved-complete",
     "long-history-summary-3": "saved-complete",
     "stochastic-update3": "saved-complete",
@@ -21,8 +21,7 @@
     "analytics-2": "saved-complete",
     "portfolio-results": "saved-complete",
     "extended-us-reference": "saved-complete",
-    "daily-market-watch": "known-watch",
-    "upcoming-events": "saved-complete"
+    "daily-market-watch": "known-watch"
   },
   "base_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
   "reviewed_files": {
@@ -31,7 +30,7 @@
       "base_sha256": "77bdcb1efae16ccb6e1d4ef6702305d8a9f3ecd37b7d11cbb54673adc3553ff0"
     },
     "index.html": {
-      "published_sha256": "13ab38e7669effc7f19240d0eecaf67ac47d0a7817d44ffc0475627ec8271203",
+      "published_sha256": "0bb404a6a64e2d341c290fb1196fed36c12367e86fc8634f15d757ccc918b980",
       "base_sha256": "e0bca4a182dfdc3f1a41fd4a18b6ec66e4e9a67fa8490f5569c7d9b4cedceee9"
     },
     "profile-selection-summary.css": {
@@ -43,7 +42,7 @@
       "base_sha256": "adc9e544fa3596573c043f17a3de37e651377375efe327af2d4cde51820cf425"
     },
     "watch-latest-quotes.json": {
-      "published_sha256": "ff042ae517a2f99b7c46a028dd38799814f0dba320ae526fd88919efb4091063",
+      "published_sha256": "c53b8e23c6b1f24123b45dcda239104f2d34c0622be9b0debd26b3e40af77122",
       "base_sha256": "f262a22c87421c5445f5b5850d6f4d8d2a27181ee6ace0e41a646dde01c3f175"
     },
     "report-numeric-signs.css": {
@@ -19675,24 +19674,5 @@
       "base_sha256": null
     }
   },
-  "section_model_input_hashes": {
-    "current-portfolio-overview": "b634f06dafe89312dbaef5c79fe2625e621262a88c750a11218b618c4375e8a5",
-    "analytics-1-1": "b634f06dafe89312dbaef5c79fe2625e621262a88c750a11218b618c4375e8a5",
-    "upcoming-events": "b634f06dafe89312dbaef5c79fe2625e621262a88c750a11218b618c4375e8a5"
-  },
-  "section_payload_sha256": {
-    "current-portfolio-overview": "40f8ad38f462f70255c49e1ffda70d070397131cfb2eca28e0d07a8ff622be1d",
-    "analytics-1-1": "36ad8289aaddf16e90497dd142204c880f9567b7b039c69b2f7fba21fa7a805c",
-    "upcoming-events": "434b88b15aacbdbeb470307c991b2523edf470f8a95671d6756d55ac6b759d50"
-  },
-  "model_input_hash": "b634f06dafe89312dbaef5c79fe2625e621262a88c750a11218b618c4375e8a5",
-  "published_model_collection_sha256": "d2cf003c66cbab5b97c17f7a18eb54ea1c80ec44ac68513ec4b26ef2f5be67ea",
-  "published_model_share_date": "2026-12-14",
-  "availability": "Complete dated content remains visible; newer sections replace it only after validation",
-  "partial_portfolio_release": {
-    "share_date": "2026-12-15",
-    "model_input_hash": "d45675687950c9e3a7d5d7cbb3bf790e01aca3dbbd67255e5ea0703537546768",
-    "cases": 32,
-    "url": "latest-portfolios.html"
-  }
+  "availability": "Complete dated content remains visible; newer sections replace it only after validation"
 }
