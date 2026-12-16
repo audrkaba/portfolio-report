@@ -1,7 +1,7 @@
 {
   "passed": true,
   "model_input_hash": "d45675687950c9e3a7d5d7cbb3bf790e01aca3dbbd67255e5ea0703537546768",
-  "cases": 12,
+  "cases": 15,
   "models": [
     {
       "id": "MARKOWITZ_SALE_FULL",
@@ -735,7 +735,7 @@
         "model": "STOCHASTIC",
         "policy": "SALE",
         "input_hash": "d45675687950c9e3a7d5d7cbb3bf790e01aca3dbbd67255e5ea0703537546768",
-        "validated_UTC": "2026-12-16T10:27:51.782868+00:00",
+        "validated_UTC": "2026-12-16T10:50:01.812542+00:00",
         "policy_sha256": "e6925371df0c8b2985ff136b263b864261e3efafca156076d1681d552e30c680",
         "independent_checker_sha256": "8cfcca26317f326cf9db51dd160516493a3ce25ee1b212580409ec9e9f483543"
       },
@@ -884,7 +884,7 @@
         "model": "STOCHASTIC",
         "policy": "NO_SALE",
         "input_hash": "d45675687950c9e3a7d5d7cbb3bf790e01aca3dbbd67255e5ea0703537546768",
-        "validated_UTC": "2026-12-16T10:27:43.278473+00:00",
+        "validated_UTC": "2026-12-16T10:50:01.751758+00:00",
         "policy_sha256": "e6925371df0c8b2985ff136b263b864261e3efafca156076d1681d552e30c680",
         "independent_checker_sha256": "8cfcca26317f326cf9db51dd160516493a3ce25ee1b212580409ec9e9f483543"
       },
@@ -1032,7 +1032,7 @@
         "model": "STOCHASTIC",
         "policy": "NO_INITIAL_SALES",
         "input_hash": "d45675687950c9e3a7d5d7cbb3bf790e01aca3dbbd67255e5ea0703537546768",
-        "validated_UTC": "2026-12-16T10:27:58.320681+00:00",
+        "validated_UTC": "2026-12-16T10:50:01.862369+00:00",
         "policy_sha256": "e6925371df0c8b2985ff136b263b864261e3efafca156076d1681d552e30c680",
         "independent_checker_sha256": "8cfcca26317f326cf9db51dd160516493a3ce25ee1b212580409ec9e9f483543"
       },
@@ -1179,7 +1179,7 @@
         "model": "stochA",
         "policy": "SALE",
         "input_hash": "d45675687950c9e3a7d5d7cbb3bf790e01aca3dbbd67255e5ea0703537546768",
-        "validated_UTC": "2026-12-16T10:28:13.220447+00:00",
+        "validated_UTC": "2026-12-16T10:50:01.957381+00:00",
         "policy_sha256": "e6925371df0c8b2985ff136b263b864261e3efafca156076d1681d552e30c680",
         "independent_checker_sha256": "8cfcca26317f326cf9db51dd160516493a3ce25ee1b212580409ec9e9f483543"
       },
@@ -1328,7 +1328,7 @@
         "model": "stochA",
         "policy": "NO_SALE",
         "input_hash": "d45675687950c9e3a7d5d7cbb3bf790e01aca3dbbd67255e5ea0703537546768",
-        "validated_UTC": "2026-12-16T10:28:05.427213+00:00",
+        "validated_UTC": "2026-12-16T10:50:01.910072+00:00",
         "policy_sha256": "e6925371df0c8b2985ff136b263b864261e3efafca156076d1681d552e30c680",
         "independent_checker_sha256": "8cfcca26317f326cf9db51dd160516493a3ce25ee1b212580409ec9e9f483543"
       },
@@ -1476,7 +1476,7 @@
         "model": "stochA",
         "policy": "NO_INITIAL_SALES",
         "input_hash": "d45675687950c9e3a7d5d7cbb3bf790e01aca3dbbd67255e5ea0703537546768",
-        "validated_UTC": "2026-12-16T10:28:19.710455+00:00",
+        "validated_UTC": "2026-12-16T10:50:02.004676+00:00",
         "policy_sha256": "e6925371df0c8b2985ff136b263b864261e3efafca156076d1681d552e30c680",
         "independent_checker_sha256": "8cfcca26317f326cf9db51dd160516493a3ce25ee1b212580409ec9e9f483543"
       },
@@ -1576,6 +1576,336 @@
         }
       },
       "policy_sha256": "e6925371df0c8b2985ff136b263b864261e3efafca156076d1681d552e30c680"
+    },
+    {
+      "id": "UPDATE2_SALE_FULL",
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.8278874125939766,
+        "netSD": 0.8377192982456141,
+        "penalty": 0.009831885651637562,
+        "OUT": 191,
+        "IN": 0,
+        "D": 228,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "pool_and_execution_replay": {
+        "passed": true,
+        "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
+        "sales_reinvestment_required": true,
+        "sales_reinvestment_passed": true,
+        "maximum_US_cash_increase_EUR": -15.022035429170728,
+        "maximum_NONUS_cash_increase_EUR": -360.16992911000034,
+        "US_cash_EUR": [
+          119.95796457082926
+        ],
+        "NONUS_cash_EUR": [
+          1755.9440000000004
+        ],
+        "minimum_US_cash_EUR": 119.95796457082926,
+        "minimum_NONUS_cash_EUR": 1755.9440000000004,
+        "total_cash_EUR": [
+          1875.9019645708297
+        ],
+        "opening_total_wealth_EUR": 15867.467693444396,
+        "cross_pool_transfers_allowed": false,
+        "allocation_policy_validation": {
+          "single_asset_violations": [],
+          "passed": true,
+          "issuer_counts": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          "applicable_sector_caps": [
+            [
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.4,
+              0.3,
+              0.3,
+              0.3
+            ]
+          ],
+          "sector_values_EUR": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              3444.736,
+              747.5097288735675,
+              4106.24,
+              1964.8,
+              3728.28,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "invested_value_EUR": [
+            13991.565728873567
+          ],
+          "violations": [],
+          "single_equity_violations": [],
+          "single_issuer_violations": [],
+          "policy_version": "SECTOR40_EQUITY30_FUNDS_EXEMPT_NO_PURCHASE_CAPS_V2",
+          "direct_US_geographical_cap_passed": true,
+          "funds_sector_exempt": true,
+          "purchase_caps_removed": true
+        },
+        "investment_execution_validation": {
+          "passed": true,
+          "checks": {
+            "minimum_position": true,
+            "no_reference_only_buys": true,
+            "finite_wealth": true
+          },
+          "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+          "policy_sha256": "7782b302a5f3f2f5c2e4fac70626020cbbb35325b597197f862b10bf3a48d116",
+          "minimum_position_fraction": 0.001,
+          "denominator": "Total market value of both pools including permitted cash, at each node",
+          "decision_nodes": 1,
+          "minimum_position_violations": 0,
+          "reference_only_purchase_violations": 0
+        }
+      },
+      "policy_sha256": "fc137539e0803006a4171078c5dbc1f3ad040ffed9be2e8cd7cf98f15e5c374d"
+    },
+    {
+      "id": "UPDATE2_NO_SALE_FULL",
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.7872943013284507,
+        "netSD": 0.8070175438596491,
+        "penalty": 0.019723242531198434,
+        "OUT": 184,
+        "IN": 0,
+        "D": 228,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "pool_and_execution_replay": {
+        "passed": true,
+        "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
+        "sales_reinvestment_required": true,
+        "sales_reinvestment_passed": true,
+        "maximum_US_cash_increase_EUR": -62.304700108198176,
+        "maximum_NONUS_cash_increase_EUR": -207.07999999999993,
+        "US_cash_EUR": [
+          72.67529989180181
+        ],
+        "NONUS_cash_EUR": [
+          1909.0339291100008
+        ],
+        "minimum_US_cash_EUR": 72.67529989180181,
+        "minimum_NONUS_cash_EUR": 1909.0339291100008,
+        "total_cash_EUR": [
+          1981.7092290018027
+        ],
+        "opening_total_wealth_EUR": 15867.467693444396,
+        "cross_pool_transfers_allowed": false,
+        "allocation_policy_validation": {
+          "single_asset_violations": [],
+          "passed": true,
+          "issuer_counts": [
+            [
+              1,
+              1,
+              0,
+              1,
+              0,
+              3,
+              3,
+              4,
+              1,
+              0,
+              0
+            ]
+          ],
+          "applicable_sector_caps": [
+            [
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.4,
+              0.4,
+              0.4,
+              0.3,
+              0.3,
+              0.3
+            ]
+          ],
+          "sector_values_EUR": [
+            [
+              794.792393552595,
+              1639.9999999999998,
+              0.0,
+              588.6999999999999,
+              0.0,
+              4079.0,
+              3514.08,
+              2366.3799999999997,
+              491.958,
+              0.0,
+              0.0
+            ]
+          ],
+          "invested_value_EUR": [
+            13885.758464442593
+          ],
+          "violations": [],
+          "single_equity_violations": [],
+          "single_issuer_violations": [],
+          "policy_version": "SECTOR40_EQUITY30_FUNDS_EXEMPT_NO_PURCHASE_CAPS_V2",
+          "direct_US_geographical_cap_passed": true,
+          "funds_sector_exempt": true,
+          "purchase_caps_removed": true
+        },
+        "investment_execution_validation": {
+          "passed": true,
+          "checks": {
+            "minimum_position": true,
+            "no_reference_only_buys": true,
+            "finite_wealth": true
+          },
+          "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+          "policy_sha256": "7782b302a5f3f2f5c2e4fac70626020cbbb35325b597197f862b10bf3a48d116",
+          "minimum_position_fraction": 0.001,
+          "denominator": "Total market value of both pools including permitted cash, at each node",
+          "decision_nodes": 1,
+          "minimum_position_violations": 0,
+          "reference_only_purchase_violations": 0
+        }
+      },
+      "policy_sha256": "fe41d32f7ec9138873caf8da9217ac57a735c7e09a15e8c08f3b6f275ad749ea"
+    },
+    {
+      "id": "UPDATE3_SALE_FULL",
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.8136083550491052,
+        "netSD": 0.8552631578947368,
+        "penalty": 0.04165480284563161,
+        "OUT": 195,
+        "IN": 0,
+        "D": 228,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "pool_and_execution_replay": {
+        "passed": true,
+        "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
+        "sales_reinvestment_required": true,
+        "sales_reinvestment_passed": true,
+        "maximum_US_cash_increase_EUR": -0.31546551032579373,
+        "maximum_NONUS_cash_increase_EUR": -144.26016750999975,
+        "US_cash_EUR": [
+          134.6645344896742
+        ],
+        "NONUS_cash_EUR": [
+          1971.853761600001
+        ],
+        "minimum_US_cash_EUR": 134.6645344896742,
+        "minimum_NONUS_cash_EUR": 1971.853761600001,
+        "total_cash_EUR": [
+          2106.518296089675
+        ],
+        "opening_total_wealth_EUR": 15867.467693444396,
+        "cross_pool_transfers_allowed": false,
+        "allocation_policy_validation": {
+          "single_asset_violations": [],
+          "passed": true,
+          "issuer_counts": [
+            [
+              1,
+              1,
+              1,
+              2,
+              0,
+              2,
+              3,
+              3,
+              0,
+              0,
+              0
+            ]
+          ],
+          "applicable_sector_caps": [
+            [
+              0.3,
+              0.3,
+              0.3,
+              0.4,
+              0.3,
+              0.4,
+              0.4,
+              0.4,
+              0.3,
+              0.3,
+              0.3
+            ]
+          ],
+          "sector_values_EUR": [
+            [
+              630.3755620679943,
+              524.8,
+              86.23470129361549,
+              3460.0878955931125,
+              0.0,
+              1332.7359999999999,
+              1346.61,
+              3062.526,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "invested_value_EUR": [
+            13760.949397354723
+          ],
+          "violations": [],
+          "single_equity_violations": [],
+          "single_issuer_violations": [],
+          "policy_version": "SECTOR40_EQUITY30_FUNDS_EXEMPT_NO_PURCHASE_CAPS_V2",
+          "direct_US_geographical_cap_passed": true,
+          "funds_sector_exempt": true,
+          "purchase_caps_removed": true
+        },
+        "investment_execution_validation": {
+          "passed": true,
+          "checks": {
+            "minimum_position": true,
+            "no_reference_only_buys": true,
+            "finite_wealth": true
+          },
+          "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+          "policy_sha256": "7782b302a5f3f2f5c2e4fac70626020cbbb35325b597197f862b10bf3a48d116",
+          "minimum_position_fraction": 0.001,
+          "denominator": "Total market value of both pools including permitted cash, at each node",
+          "decision_nodes": 1,
+          "minimum_position_violations": 0,
+          "reference_only_purchase_violations": 0
+        }
+      },
+      "policy_sha256": "cb673a62fd81b80cf106d6667e8bc0f41f0b8fa6c351a0b88e16c09e4bae0e9f"
     }
   ]
 }
