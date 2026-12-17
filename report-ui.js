@@ -710,44 +710,28 @@ initialise();
 
 // Each baseline retains its fitted path. Only the explicit regime models react
 // to a changed initial state; no arbitrary drift adjustment is applied.
-// One transposed table per forecast dataset; never split methods into batches.
-function layoutForecastTables(scope=document,force=false){
- for(const source of scope.querySelectorAll('.weekly-forecast table:not(.forecast-transposed)')){
-  const rows=[...(source.tBodies[0]?.rows||[])],heads=[...(source.tHead?.rows[0]?.cells||[])];
-  if(!heads.length||rows.some(r=>r.cells.length!==heads.length))continue;
-  const signature=JSON.stringify([heads.map(h=>h.textContent),rows.map(r=>[...r.cells].map(c=>c.textContent))]);
-  if(!force&&source.dataset.forecastLayout===signature)continue;
-  source.nextElementSibling?.classList.contains('forecast-transposed-groups')&&source.nextElementSibling.remove();
-  const wrap=document.createElement('div');wrap.className='forecast-transposed-groups';wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Forecast comparison table; scroll horizontally to compare all columns');
-  const table=document.createElement('table');table.className='research-table horizontal-summary-group forecast-transposed';table.style.setProperty('--forecast-table-width',(180+84*rows.length)+'px');
-  const columns=document.createElement('colgroup');for(let i=0;i<=rows.length;i++){const col=document.createElement('col');col.style.width=(i?84:180)+'px';columns.append(col)}table.append(columns);
-  const header=table.createTHead().insertRow(),corner=document.createElement('th');corner.scope='col';corner.textContent='Measure';header.append(corner);
-  for(const original of rows){const th=document.createElement('th');th.scope='col';th.textContent=original.cells[0].textContent;th.dataset.method=original.dataset.method||'';header.append(th)}
-  const body=table.createTBody();
-  if(!rows.length){const caption=table.createCaption();caption.textContent='No methods selected.'}
-  else for(let j=1;j<heads.length;j++){
-   const row=body.insertRow(),label=document.createElement('th');label.scope='row';label.textContent=heads[j].textContent.trim().replaceAll('_',' ');row.append(label);
-   for(const original of rows){const cell=row.insertCell();for(const node of original.cells[j].childNodes)cell.append(node.cloneNode(true))}
-  }
-  wrap.append(table);source.hidden=true;source.classList.add('horizontal-summary-group','forecast-orientation-source');source.classList.remove('fit-stacked');source.after(wrap);source.dataset.forecastLayout=signature;
+// Forecast methods as rows
+function forecastLabel(text){
+ return String(text).replace(/\\?&(?:amp;)*(?:#0*183|#x0*b7|middot);|\u252c\u0118/gi,'\u00b7');
+}
+function layoutForecastTables(scope=document){
+ for(const table of scope.querySelectorAll('table.forecast-method-results')){
+  const heads=table.tHead.rows[0];
+  if(heads.lastElementChild.textContent.trim()==='Fit status')heads.lastElementChild.remove();
+  table.classList.add('horizontal-summary-group');
+  if(!table.tBodies[0].rows.length)table.createCaption().textContent='No methods selected.';
+  else table.caption?.remove();
  }
 }
-if(!document.getElementById('forecast-transposed-style')){
- const style=document.createElement('style');style.id='forecast-transposed-style';style.textContent=`
- .forecast-orientation-source[hidden]{display:none!important}
- .weekly-forecast .forecast-transposed-groups{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;margin:.6rem 0}
- .weekly-forecast .forecast-transposed{display:table!important;width:var(--forecast-table-width)!important;min-width:100%;table-layout:fixed!important;margin:0!important;border-collapse:separate;border-spacing:0}
- .weekly-forecast .forecast-transposed :is(thead,tbody){position:static!important;display:table-row-group!important}
- .weekly-forecast .forecast-transposed tr{display:table-row!important}
- .weekly-forecast .forecast-transposed :is(th,td){display:table-cell!important;max-width:none!important;white-space:normal!important;overflow-wrap:anywhere!important;padding:.35rem!important;font-size:.78rem!important;vertical-align:middle}
- .weekly-forecast .forecast-transposed thead th:not(:first-child){writing-mode:vertical-rl!important;transform:rotate(180deg)!important;height:230px!important;text-align:left!important;width:84px!important}
- .weekly-forecast .forecast-transposed thead th:first-child,.weekly-forecast .forecast-transposed tbody th{writing-mode:horizontal-tb!important;transform:none!important;width:180px!important;position:sticky!important;left:0;background:#fff;z-index:1;text-align:left!important}
- .weekly-forecast .forecast-transposed td{writing-mode:horizontal-tb!important;transform:none!important;text-align:right}
- .weekly-forecast .forecast-transposed :is(th,td)::before{display:none!important}
- `;document.head.append(style);
- document.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open&&e.target.closest('.weekly-forecast'))requestAnimationFrame(()=>layoutForecastTables(e.target.closest('.weekly-forecast')));},true);
+{
+ const css=document.createElement('style');
+ css.textContent=`
+ .weekly-forecast table.forecast-method-results{display:table!important;width:100%!important;table-layout:auto!important}
+ .weekly-forecast .forecast-method-results :is(th,td){display:table-cell!important;writing-mode:horizontal-tb!important;transform:none!important;text-align:right;font-variant-numeric:tabular-nums;padding:5px 7px!important}
+ .weekly-forecast .forecast-method-results th,.weekly-forecast .forecast-method-results :is(td,th):first-child{white-space:normal!important;height:auto!important}
+ .weekly-forecast .forecast-method-results :is(th,td):nth-child(-n+2){text-align:left}
+ `;document.head.append(css);
 }
-
 // Each baseline retains its fitted path. Only the explicit regime models react
 // to a changed initial state; no arbitrary drift adjustment is applied.
 function initialiseForecastComparison(box) {
@@ -768,7 +752,7 @@ function initialiseForecastComparison(box) {
  context.value=global?.value||'CURRENT';
  data.models.forEach((model,i)=>{
   const label=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.checked=true;
-  label.style.color=colours[i];label.style.fontSize='.8rem';label.append(check,document.createTextNode(model.label));options.append(label);
+  label.style.color=colours[i];label.style.fontSize='.8rem';label.append(check,document.createTextNode(forecastLabel(model.label)));options.append(label);
   check.addEventListener('change',()=>{if(check.checked)chosen.add(model.label);else chosen.delete(model.label);render();});
  });
  function values(model){return model.group==='Regime'?data.scenarios[context.value][model.label]:model.values;}
@@ -820,9 +804,9 @@ function initialiseForecastComparison(box) {
    if(!visible(model))return;
    const path=values(model),row=table.insertRow();row.dataset.method=model.label;row.dataset.context=context.value;
    const number=v=>v==null?'—':Number(v).toFixed(4);
-   const cells=[model.label+(model.selected?' [production selected]':''),model.group==='Regime'?(context.value==='FULL'?'Pooled':context.value):'Full history',
+   const cells=[forecastLabel(model.label)+(model.selected?' [production selected]':''),model.group==='Regime'?(context.value==='FULL'?'Pooled':context.value):'Full history',
     ...[4,9,14,19].map(j=>path?number(path[j]):'Unavailable'),path?number(100*(path.at(-1)/data.last_price-1)):'—',
-    number(model.validation_MAE_pp),number(model.test_MAE_pp),model.status];
+    number(model.validation_MAE_pp),number(model.test_MAE_pp)];
    cells.forEach((value,j)=>{const cell=row.insertCell();cell.textContent=value;if(j===0){cell.style.borderLeft=`4px solid ${colours[i]}`;cell.style.whiteSpace='normal';}});
   });canvas.dataset.methodCount=data.models.filter(m=>visible(m)&&values(m)).length;draw();layoutForecastTables(box.closest('.weekly-forecast')||box);
  }
