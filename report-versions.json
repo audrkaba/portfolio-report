@@ -2,7 +2,7 @@
   "version": 1,
   "mode": "progressive",
   "target_date": "2026-12-16",
-  "target_collection_sha256": "c2110689431b7d1058cb4cc64d8f990cdf369cd95332a0385cde8656f10fb8b7",
+  "target_collection_sha256": "643a4a72ab48dedf8afb874e979cc3d7013541e456c99f882527af9af01512d0",
   "previous_complete": {
     "date": "2026-12-08",
     "model_input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
@@ -13,14 +13,14 @@
   "sections": {
     "current-portfolio-overview": "current-known",
     "analytics-1-1": "known-profiles",
-    "long-history-summary-2": "saved-complete",
-    "long-history-summary-3": "saved-complete",
-    "stochastic-update3": "saved-complete",
-    "analytics-1-3": "saved-complete",
-    "asset-trades-dividends": "saved-complete",
-    "analytics-2": "saved-complete",
-    "portfolio-results": "saved-complete",
-    "extended-us-reference": "saved-complete",
+    "long-history-summary-2": "under-update",
+    "long-history-summary-3": "under-update",
+    "stochastic-update3": "under-update",
+    "analytics-1-3": "under-update",
+    "asset-trades-dividends": "under-update",
+    "analytics-2": "under-update",
+    "portfolio-results": "under-update",
+    "extended-us-reference": "under-update",
     "daily-market-watch": "known-watch"
   },
   "base_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
@@ -42,7 +42,7 @@
       "base_sha256": "adc9e544fa3596573c043f17a3de37e651377375efe327af2d4cde51820cf425"
     },
     "watch-latest-quotes.json": {
-      "published_sha256": "4e41830fc9de46b911807c73d060b9b00165c6e040eea10271ae46b76b85304a",
+      "published_sha256": "da6f5c7e68a895bbe42953f848fa30253bee0655e8446a4a12ab73e56906eb30",
       "base_sha256": "f262a22c87421c5445f5b5850d6f4d8d2a27181ee6ace0e41a646dde01c3f175"
     },
     "report-numeric-signs.css": {
@@ -19673,6 +19673,5 @@
       "published_sha256": "7cd627f681cf71cf541c13927f4bad1f7ee2d6c83734430fe45a54171689529a",
       "base_sha256": null
     }
-  },
-  "availability": "Complete dated content remains visible; newer sections replace it only after validation"
+  }
 }
