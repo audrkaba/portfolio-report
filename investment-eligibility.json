@@ -2,10 +2,10 @@
   "version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
   "active": true,
   "activation_reason": "User confirmed combined total wealth and no extra purchases of already held reference-only assets on2026-12-11",
-  "knowledge_checked_UTC": "2026-12-17T07:16:08.145080+00:00",
-  "volume_asof": "2026-12-16",
+  "knowledge_checked_UTC": "2026-12-18T15:46:16.019143+00:00",
+  "volume_asof": "2026-12-18",
   "lookback_calendar_months": 3,
-  "lookback_interval": "(2026-09-16,2026-12-16]",
+  "lookback_interval": "(2026-09-18,2026-12-18]",
   "minimum_position_fraction": 0.001,
   "minimum_position_basis": "total_portfolio_wealth",
   "excluded_existing_position_mode": "no_new_buys",
@@ -31,7 +31,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AIR/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AIR/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -163,7 +163,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AUG1L/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/AUG1L/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -192,7 +192,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BAL1R/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BAL1R/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -222,7 +222,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BERCM/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/BERCM/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -276,8 +276,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
-        "2026-09-18",
         "2026-09-21",
         "2026-09-22",
         "2026-09-23",
@@ -337,7 +335,9 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -362,7 +362,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/DGR1R/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/DGR1R/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -400,16 +400,20 @@
       "name": "Agrova Baltics",
       "type": "Share",
       "market": "RIG",
-      "additional_purchase_eligible": true,
-      "reference_only": false,
-      "reasons": [],
+      "additional_purchase_eligible": false,
+      "reference_only": true,
+      "reasons": [
+        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+      ],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
         "notes": [],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
-      "zero_volume_session_dates": [],
+      "zero_volume_session_dates": [
+        "2026-12-18"
+      ],
       "missing_session_dates": [],
       "expected_sessions": 64,
       "excluded_market_holidays": [
@@ -434,8 +438,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
-        "2026-09-18",
         "2026-09-21",
         "2026-09-22",
         "2026-09-23",
@@ -498,7 +500,9 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 65,
@@ -544,7 +548,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-18",
         "2026-09-30",
         "2026-10-21",
         "2026-10-26",
@@ -552,7 +555,8 @@
         "2026-11-17",
         "2026-11-19",
         "2026-12-01",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -578,8 +582,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
-        "2026-09-18",
         "2026-09-21",
         "2026-09-22",
         "2026-09-23",
@@ -641,7 +643,9 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -667,7 +671,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/GRB2G/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/GRB2G/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -845,7 +849,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-18",
         "2026-10-27",
         "2026-11-05",
         "2026-11-24",
@@ -855,7 +858,8 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -901,8 +905,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
-        "2026-09-18",
         "2026-09-21",
         "2026-09-23",
         "2026-09-24",
@@ -931,7 +933,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -958,7 +961,8 @@
       },
       "zero_volume_session_dates": [
         "2026-10-19",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -1060,7 +1064,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-18",
         "2026-09-22",
         "2026-09-24",
         "2026-10-01",
@@ -1077,7 +1080,9 @@
         "2026-11-16",
         "2026-11-18",
         "2026-11-25",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -1103,7 +1108,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-18",
         "2026-10-20"
       ],
       "missing_session_dates": [],
@@ -1150,8 +1154,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
-        "2026-09-18",
         "2026-09-21",
         "2026-09-22",
         "2026-09-23",
@@ -1196,7 +1198,9 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 65,
@@ -1319,7 +1323,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
         "2026-09-22",
         "2026-09-24",
         "2026-10-05",
@@ -1345,7 +1348,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 65,
@@ -1512,7 +1516,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRF1T/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRF1T/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -1540,14 +1544,12 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRIMO/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRIMO/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
-        "2026-09-18",
         "2026-09-21",
         "2026-09-22",
         "2026-09-25",
@@ -1628,7 +1630,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/RKB1R/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/RKB1R/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -1690,7 +1692,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-18",
         "2026-09-28",
         "2026-10-15",
         "2026-11-25",
@@ -1745,7 +1746,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SAUNA/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SAUNA/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -1778,8 +1779,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
-        "2026-09-18",
         "2026-09-22",
         "2026-09-24",
         "2026-10-06",
@@ -1806,7 +1805,9 @@
         "2026-12-08",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -1831,7 +1832,7 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SFG1T/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/SFG1T/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
@@ -1859,8 +1860,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-17",
-        "2026-09-18",
         "2026-10-07",
         "2026-10-08",
         "2026-10-09",
@@ -1956,7 +1955,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-18",
         "2026-09-25",
         "2026-10-01",
         "2026-10-06",
@@ -2031,13 +2029,12 @@
         "notes": [
           {
             "title": "Observation status is applied to the security. Click here for more information.",
-            "url": "https://nasdaqbaltic.com/statistics/en/notecode/UTR1L/2026-12-17/SL"
+            "url": "https://nasdaqbaltic.com/statistics/en/notecode/UTR1L/2026-12-18/SL"
           }
         ],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-18",
         "2026-09-23",
         "2026-09-24",
         "2026-09-25",
@@ -2059,7 +2056,8 @@
         "2026-11-25",
         "2026-12-02",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -2173,7 +2171,8 @@
         "2026-09-23",
         "2026-09-28",
         "2026-11-13",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "expected_sessions": 64,
@@ -2605,7 +2604,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2625,7 +2624,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2644,7 +2643,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2663,7 +2662,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2683,7 +2682,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2702,7 +2701,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2721,7 +2720,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2740,7 +2739,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2760,7 +2759,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2780,7 +2779,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2800,7 +2799,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.018993
     },
@@ -2820,7 +2819,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2840,7 +2839,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2859,7 +2858,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2879,7 +2878,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2899,7 +2898,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2918,7 +2917,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2938,7 +2937,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2958,7 +2957,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2978,7 +2977,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2998,7 +2997,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3018,7 +3017,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3038,7 +3037,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3057,7 +3056,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3077,7 +3076,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3097,7 +3096,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3117,7 +3116,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3137,7 +3136,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3156,7 +3155,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.383309
     },
@@ -3176,7 +3175,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3196,7 +3195,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3216,7 +3215,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3236,7 +3235,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3256,7 +3255,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3276,7 +3275,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3296,7 +3295,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3316,7 +3315,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3335,7 +3334,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3355,7 +3354,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3374,7 +3373,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3394,7 +3393,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3414,7 +3413,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3434,7 +3433,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3453,7 +3452,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3473,7 +3472,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3493,7 +3492,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3512,7 +3511,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3531,7 +3530,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3551,7 +3550,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3571,7 +3570,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3590,7 +3589,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3609,7 +3608,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 4.349718
     },
@@ -3629,7 +3628,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3649,7 +3648,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 5.883
     },
@@ -3669,7 +3668,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3689,7 +3688,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3709,7 +3708,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3729,7 +3728,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3749,7 +3748,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3769,7 +3768,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3789,7 +3788,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3809,7 +3808,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3828,7 +3827,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3848,7 +3847,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3868,7 +3867,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3888,7 +3887,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3908,7 +3907,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3927,7 +3926,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3947,20 +3946,20 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     }
   ],
   "source_sha256": {
-    "official-shares.html": "13f087e2e908215eaf67ac50033e2b3bbae95cafe21acadde28ccdca8e8e62a2",
-    "calendar.html": "83744428d60530cdde54d6d4f81cadbcecd8452fcf590df4c0b85e1283a7ee21",
-    "nasdaqlisted.txt": "d322e7d4786e5d6ea57b5a91dea7a1430645c0ea539a3d4c42f7b7af43156650",
-    "otherlisted.txt": "47bda4238f88a392ebe31ccd9a83dcb26db359d55f6a1beaef0a664a72879766",
-    "nyse-noncompliant.json": "0e7997f8d9ab7be5ee0d917a129326a0ec4c4e7ce9826b0bbefb18312db6cec1",
-    "liquidity_daily.csv": "d5af37993840a30e2bd580b0d4cc00ff857ac81bcf86716343fe36e6347acc4d",
-    "official_share_history.csv": "59039d0e7d9b2b4e2ea78fd3802116ce145e37c73771772f57d1751fcc565498"
+    "official-shares.html": "93416d974bf889e96aaebb83b577499751b5e06a796f290fb9f7d154015d2032",
+    "calendar.html": "2b02661a0a3591f64c0be050f5e51f3e4e0f265a317adda4ae8d260c67f713a8",
+    "nasdaqlisted.txt": "b937ecc4acaf518bc965bbf00c56b19bdb62df71cef43ea7391e92b83520166e",
+    "otherlisted.txt": "5ffdf1750fb06b3ef20ae7a8dcc55b2630d490be76fe70b18301df5d0557b830",
+    "nyse-noncompliant.json": "5eae065e2f78f4e8f05a6456bf62426abd90d506c1a4224c97654f3559b8bd0b",
+    "liquidity_daily.csv": "0608c39e4991f836f96ffd969350889c4531d898f3beb622581995e837ad36fc",
+    "official_share_history.csv": "237a8df35b3de3af055733548fd5443ee8db655d9c5908cdfc02a0ef2983cd1f"
   },
-  "semantic_hash": "260ad257fdb74743184881ffe56a251166bf9c3ea5a6e349e1d5ae7647c1832a",
-  "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-16\\20261217T071603843242"
+  "semantic_hash": "f72d9447f214c1a5a9c39be5b60f0b22238b195671d460c05b1824491940a3a2",
+  "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-18\\20261218T154611326807"
 }
