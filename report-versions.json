@@ -2,7 +2,7 @@
   "version": 1,
   "mode": "progressive",
   "target_date": "2026-12-18",
-  "target_collection_sha256": "6765ddc0da643f661933ddfca04cf86f69501701f43c444be4dfadf96b58f8e3",
+  "target_collection_sha256": "d88ef09b12f58eb56368c5cbfa65569fd95aa0d21e0cc9cb5e46d4b754bba6dc",
   "previous_complete": {
     "date": "2026-12-08",
     "model_input_hash": "ca7b2801117fb258d4bb496142de032764a6ea27e834dd642803cc69f0477173",
@@ -12,17 +12,16 @@
   },
   "sections": {
     "current-portfolio-overview": "current-known",
-    "analytics-1-1": "ready",
-    "long-history-summary-2": "ready",
-    "long-history-summary-3": "ready",
-    "stochastic-update3": "ready",
-    "analytics-1-3": "ready",
-    "asset-trades-dividends": "ready",
-    "analytics-2": "ready",
-    "portfolio-results": "ready",
-    "extended-us-reference": "ready",
-    "daily-market-watch": "known-watch",
-    "upcoming-events": "ready"
+    "analytics-1-1": "known-profiles",
+    "long-history-summary-2": "saved-complete",
+    "long-history-summary-3": "saved-complete",
+    "stochastic-update3": "saved-complete",
+    "analytics-1-3": "saved-complete",
+    "asset-trades-dividends": "saved-complete",
+    "analytics-2": "saved-complete",
+    "portfolio-results": "saved-complete",
+    "extended-us-reference": "saved-complete",
+    "daily-market-watch": "known-watch"
   },
   "base_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
   "reviewed_files": {
@@ -31,7 +30,7 @@
       "base_sha256": "77bdcb1efae16ccb6e1d4ef6702305d8a9f3ecd37b7d11cbb54673adc3553ff0"
     },
     "index.html": {
-      "published_sha256": "edbab30efafdc6ebb000d9028225c43b9f9ca95d730c29eaa7635f7d7dd15891",
+      "published_sha256": "f582d26994eddf79c3ea0977c56386a9d05ffb3f728ddde790629d4a99905491",
       "base_sha256": "e0bca4a182dfdc3f1a41fd4a18b6ec66e4e9a67fa8490f5569c7d9b4cedceee9"
     },
     "profile-selection-summary.css": {
@@ -43,7 +42,7 @@
       "base_sha256": "adc9e544fa3596573c043f17a3de37e651377375efe327af2d4cde51820cf425"
     },
     "watch-latest-quotes.json": {
-      "published_sha256": "e0e68bcabdae0fc843ae615199b3253ad7d6c520175be11603fdd7173a61bb06",
+      "published_sha256": "32af5ea657c6892f8e941c650447c45b51ddd81c64114ffa63579f156a2ada27",
       "base_sha256": "f262a22c87421c5445f5b5850d6f4d8d2a27181ee6ace0e41a646dde01c3f175"
     },
     "report-numeric-signs.css": {
@@ -19675,40 +19674,5 @@
       "base_sha256": null
     }
   },
-  "availability": "Complete dated content remains visible; newer sections replace it only after validation",
-  "partial_portfolio_release": {
-    "share_date": "2026-12-18",
-    "model_input_hash": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "cases": 32,
-    "url": "latest-portfolios.html"
-  },
-  "section_model_input_hashes": {
-    "current-portfolio-overview": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "analytics-1-1": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "upcoming-events": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "analytics-2": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "portfolio-results": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "extended-us-reference": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "long-history-summary-2": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "long-history-summary-3": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "stochastic-update3": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "analytics-1-3": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-    "asset-trades-dividends": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2"
-  },
-  "section_payload_sha256": {
-    "current-portfolio-overview": "e2ecf95d7f516bb464851f2ee2ae34bccc5ed2c4930672c1865888f6966c58a7",
-    "analytics-1-1": "7497e4140254e6e23a6ff81c47657fe4d652afc468028aabbe5d797346643bdb",
-    "upcoming-events": "9a7cb2d8ca6dfbc44d7d481ef635187644aff91ed0e7839fd7e2ee6b2c0442d7",
-    "analytics-2": "e808ae46e8bf57edf0a622cd0d1e76873615df65961a31d8de9d21108abdb771",
-    "portfolio-results": "34cf9fd873edf5d71a673bd5dc3eed4df7008071400eb286585e20e3497a7322",
-    "extended-us-reference": "a007f3217d897c4ddbcf45dee19c5f2fd4d57fa1b9197e5daf1ce876e5667c3b",
-    "long-history-summary-2": "1b03c9e684284789f850e2caf4b4a11cb7875c2e8836dffe08b134b3f9eb8128",
-    "long-history-summary-3": "b30f7bed2295bd3eea787b0ef7fc8d34c7cd5cdea73edc5834ff6e4ef2d0b414",
-    "stochastic-update3": "ac40ed5d74258a1293674d31af6fcf93890ec633ae872b342b07f74c642e8770",
-    "analytics-1-3": "7a890bbb3d2babfbf4295b2073197d8baa2dd5587f1700c708ec580080b023df",
-    "asset-trades-dividends": "1f375c249e0fe010987cb958e14ec4b384e206a635bb3f48e1dcf1158c69b4dd"
-  },
-  "model_input_hash": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-  "published_model_collection_sha256": "6765ddc0da643f661933ddfca04cf86f69501701f43c444be4dfadf96b58f8e3",
-  "published_model_share_date": "2026-12-18"
+  "availability": "Complete dated content remains visible; newer sections replace it only after validation"
 }
