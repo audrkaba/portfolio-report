@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "mode": "progressive",
+  "mode": "complete",
   "target_date": "2026-12-18",
   "target_collection_sha256": "d88ef09b12f58eb56368c5cbfa65569fd95aa0d21e0cc9cb5e46d4b754bba6dc",
   "previous_complete": {
@@ -11,7 +11,7 @@
     "scope": "Last complete published report; dependencies and dated scientific payloads frozen together"
   },
   "sections": {
-    "current-portfolio-overview": "current-known",
+    "current-portfolio-overview": "ready",
     "analytics-1-1": "ready",
     "long-history-summary-2": "ready",
     "long-history-summary-3": "ready",
@@ -20,9 +20,7 @@
     "asset-trades-dividends": "ready",
     "analytics-2": "ready",
     "portfolio-results": "ready",
-    "extended-us-reference": "ready",
-    "daily-market-watch": "known-watch",
-    "upcoming-events": "ready"
+    "extended-us-reference": "ready"
   },
   "base_public_commit": "75b0f09f447aecd1b68b50ed553722272d40b5fa",
   "reviewed_files": {
@@ -43,7 +41,7 @@
       "base_sha256": "adc9e544fa3596573c043f17a3de37e651377375efe327af2d4cde51820cf425"
     },
     "watch-latest-quotes.json": {
-      "published_sha256": "619f3b6b3089307fdf41aae946237497f1fb529d7e4b1e4420a96101ae169f1a",
+      "published_sha256": "2fa6ed8fe959dbfaeefcb94f4f5b2be8e2cf8401b58749d9f2ae13dfe2fcd2cb",
       "base_sha256": "f262a22c87421c5445f5b5850d6f4d8d2a27181ee6ace0e41a646dde01c3f175"
     },
     "report-numeric-signs.css": {
