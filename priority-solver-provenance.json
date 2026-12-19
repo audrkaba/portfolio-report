@@ -1,202 +1,202 @@
 {
-  "model_input_hash": "184c4d7800918ca7a3b0bbbaf14c97001c0f8fe0a1dbc83a73b962d8046f4df2",
-  "solver_revision_UTC": "2026-12-18T16:42:18.944587+00:00",
+  "model_input_hash": "54bd7f501263dc95efd128e1d33c115ba4d49aafda87d3fc4cc57b3ff4b7b2f6",
+  "solver_revision_UTC": "2026-12-18T23:26:53.805631+00:00",
   "cases": [
     {
       "model": "STOCHASTIC",
       "policy": "SALE",
       "context": "original",
       "direction": "maximise",
-      "objective": 0.4667958047119892
+      "objective": 0.48548603643821936
     },
     {
       "model": "STOCHASTIC",
       "policy": "NO_SALE",
       "context": "original",
       "direction": "maximise",
-      "objective": 0.4667958047119892
+      "objective": 0.48548603643821936
     },
     {
       "model": "STOCHASTIC",
       "policy": "NO_INITIAL_SALES",
       "context": "original",
       "direction": "maximise",
-      "objective": 0.49578702320907053
+      "objective": 0.48548603643821936
     },
     {
       "model": "stochA",
       "policy": "SALE",
       "context": "original",
       "direction": "maximise",
-      "objective": 0.4667958047119892
+      "objective": 0.48548603643821936
     },
     {
       "model": "stochA",
       "policy": "NO_SALE",
       "context": "original",
       "direction": "maximise",
-      "objective": 0.4667958047119892
+      "objective": 0.48548603643821936
     },
     {
       "model": "stochA",
       "policy": "NO_INITIAL_SALES",
       "context": "original",
       "direction": "maximise",
-      "objective": 0.49578702320907053
+      "objective": 0.48548603643821936
     },
     {
       "model": "STOCHASTIC2",
       "policy": "SALE",
       "context": "weekly",
       "direction": "maximise",
-      "objective": 0.40285895652251613
+      "objective": 0.2754754974031348
     },
     {
       "model": "STOCHASTIC2",
       "policy": "NO_SALE",
       "context": "weekly",
       "direction": "maximise",
-      "objective": 0.40285895652251613
+      "objective": 0.2754754974031348
     },
     {
       "model": "STOCHASTIC2",
       "policy": "NO_INITIAL_SALES",
       "context": "weekly",
       "direction": "maximise",
-      "objective": 0.40285895652251613
+      "objective": 0.2754754974031348
     },
     {
       "model": "stoch2A",
       "policy": "SALE",
       "context": "weekly",
       "direction": "maximise",
-      "objective": 0.40285895652251613
+      "objective": 0.2754754974031348
     },
     {
       "model": "stoch2A",
       "policy": "NO_SALE",
       "context": "weekly",
       "direction": "maximise",
-      "objective": 0.40285895652251613
+      "objective": 0.2754754974031348
     },
     {
       "model": "stoch2A",
       "policy": "NO_INITIAL_SALES",
       "context": "weekly",
       "direction": "maximise",
-      "objective": 0.40285895652251613
+      "objective": 0.2754754974031348
     },
     {
       "model": "MARKOWITZ",
       "policy": "SALE",
       "context": "Historical deterministic risk objective",
       "direction": "minimise",
-      "objective": 4.301299510720825e-06
+      "objective": 4.341003365328582e-06
     },
     {
       "model": "MARKOWITZ",
       "policy": "NO_SALE",
       "context": "Historical deterministic risk objective",
       "direction": "minimise",
-      "objective": 1.4203101654834311e-05
+      "objective": 1.4242233420246688e-05
     },
     {
       "model": "MINIMAX",
       "policy": "SALE",
       "context": "Historical deterministic risk objective",
       "direction": "minimise",
-      "objective": 0.0075385792698312954
+      "objective": 0.007586198388512901
     },
     {
       "model": "MINIMAX",
       "policy": "NO_SALE",
       "context": "Historical deterministic risk objective",
       "direction": "minimise",
-      "objective": 0.017286096562056763
+      "objective": 0.017294330328535987
     },
     {
       "model": "ROBUST",
       "policy": "SALE",
       "context": "Historical deterministic risk objective",
       "direction": "minimise",
-      "objective": 0.005744021741811409
+      "objective": 0.005778502171755197
     },
     {
       "model": "ROBUST",
       "policy": "NO_SALE",
       "context": "Historical deterministic risk objective",
       "direction": "minimise",
-      "objective": 0.010398731632184277
+      "objective": 0.010413231526103194
     },
     {
       "model": "UPDATE2",
       "policy": "SALE",
       "context": "FULL",
       "direction": "maximise",
-      "objective": 0.9057565399500503
+      "objective": 0.9036799149421946
     },
     {
       "model": "UPDATE2",
       "policy": "NO_SALE",
       "context": "FULL",
       "direction": "maximise",
-      "objective": 0.8270036011666283
+      "objective": 0.8339118225962071
     },
     {
       "model": "UPDATE3",
       "policy": "SALE",
       "context": "FULL",
       "direction": "maximise",
-      "objective": 0.8748933704502214
+      "objective": 0.8860431449287941
     },
     {
       "model": "UPDATE3",
       "policy": "NO_SALE",
       "context": "FULL",
       "direction": "maximise",
-      "objective": 0.8544568535435654
+      "objective": 0.8628631530335492
     },
     {
       "model": "NETSD",
       "policy": "SALE",
       "context": "FULL",
       "direction": "maximise",
-      "objective": 0.8986784140969163
+      "objective": 0.8942731277533039
     },
     {
       "model": "NETSD",
       "policy": "NO_SALE",
       "context": "FULL",
       "direction": "maximise",
-      "objective": 0.8281938325991189
+      "objective": 0.8546255506607929
     },
     {
       "model": "NETSD",
       "policy": "SALE",
       "context": "R1",
       "direction": "maximise",
-      "objective": 0.75
+      "objective": 0.6680327868852459
     },
     {
       "model": "NETSD",
       "policy": "NO_SALE",
       "context": "R1",
       "direction": "maximise",
-      "objective": 0.6844262295081968
+      "objective": 0.6721311475409836
     },
     {
       "model": "NETSD",
       "policy": "SALE",
       "context": "R2",
       "direction": "maximise",
-      "objective": 0.6630824372759857
+      "objective": 0.6666666666666666
     },
     {
       "model": "NETSD",
       "policy": "NO_SALE",
       "context": "R2",
       "direction": "maximise",
-      "objective": 0.6415770609318996
+      "objective": 0.6451612903225806
     },
     {
       "model": "NETSD",
@@ -210,21 +210,21 @@
       "policy": "NO_SALE",
       "context": "R3",
       "direction": "maximise",
-      "objective": 0.7873134328358209
+      "objective": 0.7611940298507462
     },
     {
       "model": "NETSD",
       "policy": "SALE",
       "context": "R4",
       "direction": "maximise",
-      "objective": 0.8120300751879699
+      "objective": 0.8383458646616542
     },
     {
       "model": "NETSD",
       "policy": "NO_SALE",
       "context": "R4",
       "direction": "maximise",
-      "objective": 0.7669172932330827
+      "objective": 0.7857142857142857
     }
   ],
   "scope": "All32 independently validated current-input Gurobi allocations; detailed whole-policy execution proof is execution-validation.json"
