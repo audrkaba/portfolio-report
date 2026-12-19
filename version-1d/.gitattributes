@@ -3,3 +3,7 @@
 scripts/check-execution-contract.py text eol=lf
 # Preserve exact scientific artifact bytes and recorded SHA256 values.
 research/solver-benchmark-20261203/** -text
+
+# Preserve frozen policy JSON bytes and their independently checked hashes.
+portfolio-allocation-policy.json -text
+investment-eligibility.json -text

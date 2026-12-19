@@ -2,6 +2,23 @@
 'use strict';
 const root=document.getElementById('current-portfolio-overview');if(!root||root.dataset.reportState==='under-update')return;
 const $=id=>document.getElementById(id);
+// Keep chart controls beside the full-height indicator stack, never below an
+// overflowing plot. Older progressive templates receive the same arrangement.
+const sidebar=root.querySelector('.co-portfolio-picker');
+const chartControls=root.querySelector(':scope > .co-controls');
+if(sidebar&&chartControls)sidebar.prepend(chartControls);
+root.querySelector('#co-comparison-method')?.remove();
+root.querySelector('#co-selected-lines')?.remove();
+root.querySelector('#co-baltic')?.closest('label')?.remove();
+if(sidebar){
+ let footer=sidebar.querySelector('.co-sidebar-footer');
+ if(!footer){footer=document.createElement('div');footer.className='co-sidebar-footer';sidebar.append(footer)}
+ const bands=root.querySelector('#co-bands')?.closest('label');
+ const download=root.querySelector('a[download][href="current-overview.json"]');
+ if(bands)footer.append(bands);if(download)footer.append(download);
+}
+
+
 let data,loaded,rendering=false,pending=false,performanceWindow="FULL",performanceWindows,modelManifest;
 const regimeColors=['#e5eaef','#86b8d3','#e6bd77','#b8a0d3','#dd8f8d'];
 const regimeNames=['Unclassified','R1: Baltic calm; world calm','R2: Baltic stress; world calm','R3: Baltic calm; world stress','R4: Baltic stress; world stress'];
@@ -49,6 +66,14 @@ function renderComposition(rows=compositionRows){
  const headings=['Asset','Units','Unit value, EUR','Initial unit value','Day','Month','Year to date','Since last buy','Current value','Initial value','Shares/funds weight','Quote date'];
  $('co-holdings').innerHTML=table(headings,output).replace('<table>','<table class="horizontal-summary-group co-composition-table">');
  $('co-holdings').querySelectorAll('tbody tr').forEach((tr,i)=>{tr.className=classes[i];});
+}
+
+function refreshCompositionCells(){
+  const compRows=data.composition.map(r=>{
+    const name=r.asset==='CURRENT'?'<strong>Current portfolio</strong>':r.cash?'Cash — EUR':r.fixed_income?'<a class="co-fixed-income-link" href="#co-fi-'+esc(r.asset)+'">'+esc(r.asset+' — '+r.name)+'</a>':'<a class="co-asset-link" href="'+esc(data.profile_links[r.asset])+'">'+esc(r.asset+' — '+r.name)+'</a>';
+    return [name,r.units==null?'—':String(r.units),r.price_EUR==null?'—':Number(r.price_EUR).toFixed(4),r.average_acquisition_price_EUR==null?'—':Number(r.average_acquisition_price_EUR).toFixed(5).replace(/0+$/,'').replace(/\.$/,''),...['day','month','YTD','since_last_buy'].map(k=>k==='since_last_buy'?acquisitionCell(r):'<span title="'+esc(r.price_change_notes?.[k]||'')+'">'+changeCell(r.changes[k])+'</span>'),eur(r.value_EUR),initialValueCell(r.cost_basis_EUR),pct(r.weight),r.date?'<time datetime="'+esc(r.date)+'" title="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'-'+r.date.slice(5,7))+'</time>':'—'];
+  });
+  renderComposition(compRows);
 }
 
 function table(headers,rows){return '<table><thead><tr>'+headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((v,i)=>'<'+(i?'td':'th scope="row"')+' data-label="'+esc(headers[i])+'">'+v+'</'+(i?'td':'th')+'>').join('')+'</tr>').join('')+'</tbody></table>';}
@@ -151,6 +176,11 @@ function showHistoricalSavedComposition(id){
  panel.dataset.portfolioId=id;panel.dataset.l1=comparison.L1??'';panel.dataset.l2=comparison.L2??'';panel.dataset.basisEur=comparison.basis;
  const metrics=comparison.missing.length?'<p class="co-composition-distance">L1 / L2 unavailable: missing dated EUR prices for '+esc(comparison.missing.join(', '))+'.</p>':'<p class="co-composition-distance"><strong>L1: '+comparison.L1.toFixed(6)+'</strong> ('+(100*comparison.L1).toFixed(4)+' pp) &nbsp; <strong>L2: '+comparison.L2.toFixed(6)+'</strong> ('+(100*comparison.L2).toFixed(4)+' pp).</p>';
  panel.innerHTML='<button type="button" data-close-composition>Close composition</button><h4 tabindex="-1">'+esc(portfolio.label)+' \u2014 initial composition versus Current</h4><p>Confirmed Current quantities versus the saved initial model targets. Positive change means an addition; negative means a reduction. Positions held only in Current have target zero. These differences are a comparison with an earlier model snapshot, not a newly optimised order list.</p><div class="co-saved-composition-scroll" tabindex="0" role="region" aria-label="Current and target composition">'+table(['Asset','Name','Current units','Target units','Change, units','Current weight %','Target weight %','Change, pp'],rows).replace('<table>','<table class="horizontal-summary-group co-saved-composition-table">').replace('</table>',footer+'</table>')+'</div>'+metrics+'<p class="co-note">Common model-capital basis: '+eur(comparison.basis)+'. For each share/fund, both quantities use the same dated EUR mark from the report snapshot through '+esc(data.asof)+', not live watch quotes. Weights = units \u00d7 sealed model mark / '+eur(comparison.basis)+'. L1 = sum of absolute weight differences; L2 = square root of the sum of squared weight differences. Cash rows show the model-budget balances in each separate pool, not the reported broker cash balance. They complete the allocation to 100% and are excluded from L1/L2. Direct fixed income and later conditional trades are excluded; weights are not renormalised. L1/2 is not automatically one-way turnover. <a href="#portfolio-allocation-distance-method">Methodology</a>.</p>';
+ const sample=performanceWindow==='FULL'?portfolio.performance:performanceWindows?.windows[performanceWindow]?.portfolio_metrics?.[id];
+ const sampleNote=document.createElement('p');sampleNote.className='co-composition-sample';sampleNote.dataset.performanceWindow=performanceWindow;
+ sampleNote.textContent='Performance window: '+performanceWindow+' | '+(sample?.first||'Unavailable')+' to '+(sample?.last||'Unavailable')+' | '+(sample?.observations??0)+' return observations. Model snapshot: '+data.asof+'. Section1.1 has its own historical/regime window; changing that window must preserve this allocation.';
+ panel.querySelector('h4').after(sampleNote);
+ const openProfile=document.createElement('button');openProfile.type='button';openProfile.dataset.openProfileAllocation=id;openProfile.textContent='Show this exact allocation in section1.1';sampleNote.after(openProfile);
  panel.hidden=false;panel.querySelector('h4').focus();panel.scrollIntoView({block:'nearest'});
 }
 async function showSavedComposition(id){
@@ -225,7 +255,7 @@ function portfolioSMI(values){
 async function render(){
  if(!data||!root.open)return;if(rendering){pending=true;return;}rendering=true;root.dataset.rendering='true';
  try{
-  const key=$('co-period').value,period=data.periods[key],begin=data.dates.findIndex(d=>d>=period.first),dates=data.dates,baltic=$('co-baltic').value,bands=$('co-bands').checked,small=innerWidth<500;
+  const key=$('co-period').value,period=data.periods[key],begin=data.dates.findIndex(d=>d>=period.first),dates=data.dates,baltic='OMXBBGI',bands=$('co-bands').checked,small=innerWidth<500;
   const account=false;
   const graphValue=data.value,graphBands=data.bollinger;
   const normalize=a=>{const base=a.slice(begin).find(v=>v!=null);return a.map(v=>v==null||base==null?null:v/base*graphValue[begin]);};
@@ -248,7 +278,7 @@ async function render(){
    traces.push(line(p.label.replace('; later sales allowed',''),dates,values,style.color,{showlegend:true,meta:{portfolio_id:p.id},line:{color:style.color,width:1.7,dash:style.dash}}));
    selectedLegend.push({label:p.label,...style});
   }
-  $('co-selected-lines-list').innerHTML=selectedLegend.map(p=>'<div class="co-selected-line"><span style="border-color:'+p.color+';border-top-style:'+(p.dash==='solid'?'solid':p.dash==='dash'?'dashed':'dotted')+'"></span><span>'+esc(p.label)+'</span></div>').join('');
+  if($('co-selected-lines-list'))$('co-selected-lines-list').innerHTML=selectedLegend.map(p=>'<div class="co-selected-line"><span style="border-color:'+p.color+';border-top-style:'+(p.dash==='solid'?'solid':p.dash==='dash'?'dashed':'dotted')+'"></span><span>'+esc(p.label)+'</span></div>').join('');
   traces.push(line('Stoch RSI %K',dates,data.stoch_rsi.K,'#096e94',{yaxis:'y2',showlegend:false}),line('Stoch RSI %D',dates,data.stoch_rsi.D,'#c47b29',{yaxis:'y2',showlegend:false}));
   const smi=portfolioSMI(graphValue);
   traces.push(line('SMI (close-range)',dates,smi.value,'#087c92',{yaxis:'y4',showlegend:false}),line('SMI EMA(10)',dates,smi.signal,'#c56e00',{yaxis:'y4',showlegend:false,line:{color:'#c56e00',width:1.6,dash:'dash'}}));
@@ -266,6 +296,7 @@ async function render(){
   main.annotations.push({xref:'paper',yref:'paper',x:0,y:.31,text:'SMI (10,3,3,10) - close-range approximation',showarrow:false,xanchor:'left',font:{size:11}});
   main.shapes=[20,80].map(y=>({type:'line',xref:'paper',yref:'y2',x0:0,x1:1,y0:y,y1:y,line:{color:'#b1bfca',dash:'dot',width:1}}));
   main.shapes.push(...[-40,40].map(y=>({type:'line',xref:'paper',yref:'y4',x0:0,x1:1,y0:y,y1:y,line:{color:'#b1bfca',dash:'dot',width:1}})));
+  $('current-overview-price').style.height=main.height+'px';
   await Plotly.react('current-overview-price',traces,main,cfg);
   const valuePlot=$('current-overview-price');if(!valuePlot._coCurrentPinned){valuePlot._coCurrentPinned=true;valuePlot.on('plotly_legendclick',e=>e.data[e.curveNumber].name==='Current'?false:undefined);}bindValueAutoscale(valuePlot);await fitVisibleValueAxis(valuePlot);
   $('co-context').textContent=(data.total_holdings_value_EUR!=null?`Total holdings ${eur(data.total_holdings_value_EUR)} · ${data.total_holdings_count} positions (bonds at indicative bid; savings notes at nominal; cash ${eur(data.reported_cash_EUR)}). `:'')+(account?'Chart: total-value illustration with constant latest fixed-income marks and reported cash; not historical bond quotes. ':'Chart: shares/fund price history only. ')+`Archived performance covers ${Object.keys(data.holdings).length} shares/fund positions (${eur(data.current_value_EUR)}). The correlation matrix separately uses ${Object.keys(data.current_correlation_snapshot?.holdings||data.holdings).length} confirmed current shares/funds and its displayed observation dates. Drag or zoom the common time axis to move all four panels together. Chart rebasing follows History: ${period.first}–${period.last}. Performance sample uses the separate Full / In-sample / Out-of-sample buttons below. S&P500 last close ${data.benchmark_last.SP500_EUR}; Baltic index last close ${data.benchmark_last[baltic]}. Berkshire Hathaway B (individual share, EUR) last close ${data.benchmark_last.BERKSHIRE_EUR||'unavailable'}.`;
@@ -296,30 +327,81 @@ async function render(){
   await Plotly.react('current-overview-rolling-correlation',[line('Pairwise10th percentile',selectedDates,take(data.rolling_correlation.p10),'#b2c9d0',{showlegend:false,line:{width:0}}),line('10th–90th percentile',selectedDates,take(data.rolling_correlation.p90),'#b2c9d0',{fill:'tonexty',fillcolor:'rgba(30,110,130,.15)',line:{width:0}}),line('Median pairwise correlation',selectedDates,take(data.rolling_correlation.median),'#176d82')],{...layout('Rolling63-session holdings-only correlations',235),uirevision:'co-rolling-'+key,yaxis:{tickformat:'.2f',automargin:true}},cfg);
   const rollingPlot=$('current-overview-rolling-correlation');rollingPlot._coYBounds=[-1,1];bindValueAutoscale(rollingPlot);await fitVisibleValueAxis(rollingPlot);
   }
-  const compRows=data.composition.map(r=>{
-    const name=r.asset==='CURRENT'?'<strong>Current portfolio</strong>':r.cash?'Cash — EUR':r.fixed_income?'<a class="co-fixed-income-link" href="#co-fi-'+esc(r.asset)+'">'+esc(r.asset+' — '+r.name)+'</a>':'<a class="co-asset-link" href="'+esc(data.profile_links[r.asset])+'">'+esc(r.asset+' — '+r.name)+'</a>';
-    return [name,r.units==null?'—':String(r.units),r.price_EUR==null?'—':Number(r.price_EUR).toFixed(4),r.average_acquisition_price_EUR==null?'—':Number(r.average_acquisition_price_EUR).toFixed(5).replace(/0+$/,'').replace(/\.$/,''),...['day','month','YTD','since_last_buy'].map(k=>k==='since_last_buy'?acquisitionCell(r):changeCell(r.changes[k])),eur(r.value_EUR),initialValueCell(r.cost_basis_EUR),pct(r.weight),r.date?'<time datetime="'+esc(r.date)+'" title="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'-'+r.date.slice(5,7))+'</time>':'—'];
-  });
-  renderComposition(compRows);
+  refreshCompositionCells();
   if($('co-maturity')?.open&&data.fixed_income_maturity){const m=data.fixed_income_maturity;await Plotly.react('current-overview-maturity',[line('Fixed-income principal',m.dates,m.principal_outstanding,'#b48328',{stackgroup:'principal',line:{color:'#b48328',shape:'hv'}}),line('Cash',m.dates,m.cash,'#34836c',{stackgroup:'principal',line:{color:'#34836c',shape:'hv'}})],{...layout('Scheduled principal conversion — no reinvestment assumed',310),yaxis:{title:{text:'Nominal principal and cash, EUR'},rangemode:'tozero'}},cfg);}
   if($('co-fixed-income-rows'))$('co-fixed-income-rows').innerHTML=(data.fixed_income_details||[]).map(r=>'<details id="co-fi-'+esc(r.asset)+'"><summary>'+esc(r.asset+' — '+r.name)+'</summary><p>'+esc(r.instrument_code)+' · '+esc(r.units)+' units · annual coupon '+pct(r.annual_interest_rate)+' on nominal · maturity '+esc(r.maturity_date)+'. Valuation: '+esc(r.valuation.basis)+'; unit value '+eur(r.price_EUR)+', position '+eur(r.value_EUR)+'. '+esc(r.valuation.note)+(r.valuation.source?' <a href="'+esc(r.valuation.source)+'" target="_blank" rel="noopener">Quote source</a>':'')+'</p></details>').join('');
   root.dataset.ready='true';root.dataset.period=key;
  }finally{rendering=false;root.dataset.rendering='false';if(pending){pending=false;queueMicrotask(()=>render().catch(console.error));}}
 }
-async function loadAcquisitionBasis(){
+
+let lastCompositionQuoteLoad=0,compositionQuoteRefresh;
+async function refreshDisplayedComposition(){
+ if(!data||!root.open||document.hidden||Date.now()-lastCompositionQuoteLoad<300000)return;
+ if(compositionQuoteRefresh)return compositionQuoteRefresh;
+ compositionQuoteRefresh=(async()=>{
+  try{
+   const response=await fetch('watch-latest-quotes.json',{cache:'no-store'});
+   if(!response.ok)throw Error('Latest quotes HTTP '+response.status);
+   const watch=await response.json();
+   await loadAcquisitionBasis(watch);
+   refreshCompositionCells();
+   root.dataset.compositionQuoteCheck=watch.checked_at_UTC||'';
+   root.dataset.compositionQuoteRefresh='ready';
+  }catch(error){
+   root.dataset.compositionQuoteRefresh='failed';
+   console.warn('Latest composition refresh failed; retaining last dated values',error);
+  }finally{compositionQuoteRefresh=null;}
+ })();
+ return compositionQuoteRefresh;
+}
+// Refresh only visible holdings, not historical charts, metrics or frozen plans.
+setInterval(refreshDisplayedComposition,300000);
+window.addEventListener('focus',refreshDisplayedComposition);
+document.addEventListener('visibilitychange',refreshDisplayedComposition);
+root.addEventListener('toggle',()=>{if(root.open)refreshDisplayedComposition()});
+$('co-composition').addEventListener('toggle',()=>{if($('co-composition').open)refreshDisplayedComposition()});
+
+async function loadAcquisitionBasis(watchSnapshot){
  const response=await fetch('current-cost-basis.json',{cache:'no-store'});if(!response.ok)throw Error('Acquisition basis HTTP '+response.status);const basis=await response.json();
- const quoteResponse=await fetch('watch-latest-quotes.json',{cache:'no-store'});if(quoteResponse.ok){
-  const watch=await quoteResponse.json();
+ const quoteResponse=watchSnapshot?null:await fetch('watch-latest-quotes.json',{cache:'no-store'});if(watchSnapshot||quoteResponse.ok){
+  const watch=watchSnapshot||await quoteResponse.json();
   for(const row of basis.composition){
    if(!basis.positions[row.asset])continue;const quote=watch.prices?.[row.asset];if(!(quote?.price_EUR>0)||quote.date<row.date)continue;
    const oldPrice=row.price_EUR;
-   for(const key of ['day','month','YTD'])row.changes[key]=quote.date===row.date&&Number.isFinite(row.changes[key])?quote.price_EUR/(oldPrice/(1+row.changes[key]))-1:null;
+   // Period changes are recomputed below from dated history, even when the quote advances to a new session.
    row.price_EUR=quote.price_EUR;row.date=quote.date;row.value_EUR=row.units*row.price_EUR;row.unrealised_gain_EUR=row.value_EUR-row.cost_basis_EUR;row.changes.since_last_buy=row.value_EUR/row.cost_basis_EUR-1;
   }
   const invested=basis.composition.filter(r=>basis.positions[r.asset]);const total=invested.reduce((sum,r)=>sum+r.value_EUR,0);for(const row of invested)row.weight=row.value_EUR/total;
   const account=basis.composition.find(r=>r.asset==='CURRENT');if(account)account.value_EUR=basis.composition.filter(r=>r.asset!=='CURRENT').reduce((sum,r)=>sum+r.value_EUR,0);
  }
- data.composition=basis.composition;data.acquisition_basis=basis;
+ for(const row of basis.composition){
+  if(!basis.positions[row.asset])continue;
+  const history=basis.price_change_history?.[row.asset]||[];
+  row.baseline_dates={};row.price_change_notes={};
+  const end=row.date?.slice(0,10),date=end?new Date(end+'T00:00:00Z'):null;
+  if(!date||!Number.isFinite(date.getTime()))continue;
+  const y=date.getUTCFullYear(),m=date.getUTCMonth(),d=date.getUTCDate();
+  const monthDate=new Date(Date.UTC(y,m-1,Math.min(d,new Date(Date.UTC(y,m,0)).getUTCDate())));
+  const cutoffs={day:end,month:monthDate.toISOString().slice(0,10),YTD:y+'-01-01'};
+  for(const key of ['day','month','YTD']){
+   const base=history.filter(([day,price])=>(key==='day'?day<cutoffs[key]:day<=cutoffs[key])&&price>0).at(-1);
+   row.changes[key]=base?row.price_EUR/base[1]-1:null;
+   row.baseline_dates[key]=base?.[0]||null;
+   row.price_change_notes[key]=base?'EUR price '+row.price_EUR+' on '+end+' versus close '+base[1]+' on '+base[0]:'Historical baseline unavailable';
+  }
+ }
+ const securities=basis.composition.filter(r=>basis.positions[r.asset]);
+ const account=basis.composition.find(r=>r.asset==='CURRENT');
+ if(account){
+  account.partial_changes=true;account.change_notes={};account.change_amounts_EUR={};
+  for(const key of ['day','month','YTD']){
+   const complete=securities.every(r=>Number.isFinite(r.changes[key])&&r.changes[key]>-1);
+   const delta=complete?securities.reduce((sum,r)=>sum+r.value_EUR-r.value_EUR/(1+r.changes[key]),0):null;
+   account.changes[key]=delta==null?null:delta/(account.value_EUR-delta);account.change_amounts_EUR[key]=delta;
+   account.change_notes[key]='Shares/funds price movement only; fixed-income marks and cash held constant. Fixed current units, not realised account performance.';
+  }
+ }
+ data.composition=basis.composition;data.acquisition_basis=basis;lastCompositionQuoteLoad=Date.now();
 }
 function initialValueCell(cost){return Number.isFinite(cost)?eur(cost):'\u2014';}
 function acquisitionCell(row){
@@ -328,27 +410,38 @@ function acquisitionCell(row){
  return '<span class="co-acquisition-percent" title="Average acquisition '+eur(average)+'; open-position cost '+eur(row.cost_basis_EUR)+'; excludes realised sales and dividends">'+changeCell(ret)+'</span>';
 }
 async function load(){if(loaded)return loaded;loaded=(async()=>{const response=await fetch('current-overview.json',{cache:'no-store'});if(!response.ok)throw Error('Portfolio data HTTP'+response.status);const raw=await response.text();data=JSON.parse(raw);const modelResponse=await fetch('interactive/corrected-tree/manifest.json',{cache:'no-store'});if(!modelResponse.ok)throw Error('Model capital metadata unavailable');modelManifest=await modelResponse.json();if(modelManifest.input_hash!==data.model_input_hash)throw Error('Model metadata and Current data have different revisions');try{const windows=await fetch('current-performance-windows.json',{cache:'no-store'});if(windows.ok){const candidate=await windows.json();const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw)))).map(x=>x.toString(16).padStart(2,'0')).join('');if(candidate.source_current_sha256===digest)performanceWindows=candidate;else console.warn('Performance windows belong to another overview')}}catch(error){console.warn('Performance windows unavailable',error)}const correlations=await fetch('current-correlations.json',{cache:'no-store'});if(correlations.ok)data.current_correlation_snapshot=await correlations.json();await loadAcquisitionBasis();setupPortfolioPicker();$('co-period').value=data.default_period||'1Y';await plotly();$('current-overview-price').replaceChildren();await render();})();return loaded;}
+function selectProfileAllocation(id){
+ const plan=data.portfolio_comparison.portfolios.find(p=>p.id===id);if(!plan)return;
+ const model=document.querySelector('input[name="portfolio-scope"][value="'+plan.model+'"]'),policy=document.querySelector('input[name="sale-policy"][value="'+plan.policy+'"]');
+ if(!model||!policy)return;
+ model.checked=true;policy.checked=true;
+ const history=document.querySelector('select[name="profile-history-regime"]');if(history){history.value=plan.regime||'FULL';history.dispatchEvent(new Event('change',{bubbles:true}))}
+ for(const input of [model,policy])input.dispatchEvent(new Event('change',{bubbles:true}));
+ const section=document.getElementById('analytics-1-1');for(let p=section;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;section?.scrollIntoView({block:'start'});
+}
 function selectPerformanceWindow(key,focus=false){
  performanceWindow=key;
  root.querySelectorAll('[data-performance-window]').forEach(button=>{const selected=button.dataset.performanceWindow===key;button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;if(selected){$('co-performance-panel').setAttribute('aria-labelledby',button.id);if(focus)button.focus()}});
- if(data)renderPerformance(new Set([...$('co-portfolios').selectedOptions].map(o=>o.value)),$('co-baltic').value);
+ if(data)renderPerformance(new Set([...$('co-portfolios').selectedOptions].map(o=>o.value)),'OMXBBGI');
+ const panel=$('co-saved-composition');if(data&&panel&&!panel.hidden&&panel.dataset.portfolioId)showSavedComposition(panel.dataset.portfolioId).catch(console.error);
 }
 root.querySelectorAll('[data-performance-window]').forEach(button=>{
  button.addEventListener('click',()=>selectPerformanceWindow(button.dataset.performanceWindow));
  button.addEventListener('keydown',event=>{const keys=['FULL','IS','OOS'];let i=keys.indexOf(performanceWindow);if(event.key==='ArrowRight')i=(i+1)%3;else if(event.key==='ArrowLeft')i=(i+2)%3;else if(event.key==='Home')i=0;else if(event.key==='End')i=2;else return;event.preventDefault();selectPerformanceWindow(keys[i],true)});
 });
 root.addEventListener('toggle',()=>{if(root.open)load().then(render).catch(e=>{$('current-overview-price').textContent='Unable to load Current analytics: '+e.message;loaded=null;});});
-['co-period','co-baltic','co-bands','co-correlation-method','co-portfolios','co-include-fixed'].forEach(id=>$(id)?.addEventListener('change',()=>render().catch(console.error)));
+['co-period','co-bands','co-correlation-method','co-portfolios','co-include-fixed'].forEach(id=>$(id)?.addEventListener('change',()=>render().catch(console.error)));
 $('co-correlations').addEventListener('toggle',()=>{if($('co-correlations').open)render().catch(console.error)});
 $('co-maturity')?.addEventListener('toggle',()=>{if($('co-maturity').open)render().catch(console.error)});
 $('co-composition').addEventListener('toggle',()=>{if($('co-composition').open)renderComposition()});
 $('co-portfolios-reset').addEventListener('click',()=>{for(const option of $('co-portfolios').options)option.selected=false;render().catch(console.error)});
 root.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&window.Plotly)requestAnimationFrame(()=>d.querySelectorAll('.js-plotly-plot').forEach(p=>Plotly.Plots.resize(p)));}));
 root.addEventListener('click',event=>{
+ const profile=event.target.closest('[data-open-profile-allocation]');if(profile){selectProfileAllocation(profile.dataset.openProfileAllocation);return;}
  const best=event.target.closest('[data-composition-id]');if(best){showSavedComposition(best.dataset.compositionId);return;}
  if(event.target.closest('[data-close-composition]')){$('co-saved-composition').hidden=true;root.querySelector('[data-composition-id]')?.focus();return;}
  const fixed=event.target.closest('a.co-fixed-income-link');if(fixed){const target=document.getElementById(fixed.hash.slice(1));if(target){event.preventDefault();for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;target.scrollIntoView({block:'start'});}return;}
- const link=event.target.closest('a.co-asset-link');if(!link)return;const target=document.getElementById(link.hash.slice(1));if(!target)return;event.preventDefault();
+ const link=event.target.closest('a.co-asset-link');if(!link)return;const target=document.getElementById(link.hash.slice(1));if(!target){if(document.getElementById('analytics-1-1')?.dataset.reportState==='under-update'){event.preventDefault();location.href='version-1d/index.html'+link.hash;}return;}event.preventDefault();
  for(const [name,value] of [['portfolio-scope','CURRENT'],['profile-update-mode','ALL'],['profile-instrument-type','ALL']]){const r=document.querySelector('input[name="'+name+'"][value="'+value+'"]');if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}));}}
  document.querySelectorAll('#analytics-1-1 .profile-filters input[type=checkbox]').forEach(c=>c.checked=true);
  const selected=document.querySelector('input[name="portfolio-scope"][value="CURRENT"]');if(selected)selected.dispatchEvent(new Event('change',{bubbles:true}));
