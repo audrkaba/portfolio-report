@@ -547,6 +547,17 @@ function initialise(group){
  }
  if(select)select.addEventListener('change',update);
  group.querySelectorAll('.portfolio-tv-period').forEach(period=>{
+  const outer=period.closest('details.asset-tradingview');
+  if(outer && period.dataset.period==='year' && outer.querySelectorAll('.portfolio-tv-period').length===1 && outer.querySelector('[data-symbol]')){
+   if(period.tagName==='DETAILS'){
+    const inline=document.createElement('div');
+    for(const a of period.attributes)if(a.name!=='open')inline.setAttribute(a.name,a.value);
+    period.querySelector(':scope > summary')?.remove();
+    inline.append(...period.childNodes);period.replaceWith(inline);
+   }
+   outer.addEventListener('toggle',()=>cards.forEach(refresh));return;
+  }
+  if(period.tagName!=='DETAILS')return;
   period.querySelector(':scope > summary').addEventListener('click',event=>{
    event.preventDefault();const open=!period.open;
    if(!open)period.querySelectorAll('iframe').forEach(frame=>frame.remove());
@@ -557,7 +568,7 @@ function initialise(group){
  cards.filter(card=>card.dataset.symbol||card.dataset.yahoo).forEach(card=>observer.observe(card));update();
 }
 document.querySelectorAll('.portfolio-tv').forEach(initialise);
-new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes){if(node.nodeType!==1)continue;if(node.matches('.portfolio-tv'))initialise(node);node.querySelectorAll('.portfolio-tv').forEach(initialise);}document.querySelectorAll('.portfolio-tv-period:not([open]) iframe').forEach(frame=>{const card=frame.closest('.portfolio-tv-card');if(card&&(frame.src.includes('advanced-chart')||frame.src.includes('fund-chart.html'))){card._tvFrame=frame;card._tvParent=frame.parentElement;card._tvNext=frame.nextSibling;}frame.remove();});}).observe(document.body,{childList:true,subtree:true});
+new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes){if(node.nodeType!==1)continue;if(node.matches('.portfolio-tv'))initialise(node);node.querySelectorAll('.portfolio-tv').forEach(initialise);}document.querySelectorAll('details.portfolio-tv-period:not([open]) iframe').forEach(frame=>{const card=frame.closest('.portfolio-tv-card');if(card&&(frame.src.includes('advanced-chart')||frame.src.includes('fund-chart.html'))){card._tvFrame=frame;card._tvParent=frame.parentElement;card._tvNext=frame.nextSibling;}frame.remove();});}).observe(document.body,{childList:true,subtree:true});
 })();
 
 // TradingView range presets select their own resolution (5D -> 5m, 1D -> 1m).
