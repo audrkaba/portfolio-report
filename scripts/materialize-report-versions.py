@@ -55,7 +55,18 @@ def ensure_current(text,complete,asof):
   a,b=spans[ident];return clean_profile_intro(text[:a]+current+text[b:])
  raise AssertionError('Current section position is missing')
 
+def add_extra_insights(text):
+ marker='<hr id="profile-analysis-separator">'
+ block=Path(__file__).with_name('extra-insights.html').read_text(encoding='utf8')
+ start='<details id="extra-stock-insights">'
+ end='<!-- end extra-stock-insights -->'
+ if start in text and end in text:
+  i=text.index(start)
+  return text[:i]+block+text[text.index(end,i)+len(end):]
+ return text.replace(marker,block+marker,1)
+
 def with_insights(text):
+ text=add_extra_insights(text)
  marker='<details id="portfolio-execution-methodology">'
  if 'id="insights-methodology"' in text or marker not in text:
   return text

@@ -19,7 +19,7 @@ def get(a):
             if len(rows)==3:break
     except Exception as exc:print(a,type(exc).__name__)
     return a,dict(url=url,rows=rows)
-assets=json.loads(Path('asset-event-timeline.json').read_text('utf8'))['assets']
+assets=json.loads(Path('asset-event-timeline.json').read_text('utf8'))['assets'].keys() | {'US_GEV','US_SUNB'}
 with ThreadPoolExecutor(2) as pool:
     out=dict(pool.map(get,sorted(a for a in assets if a.startswith('US_'))))
 print(len(out),sum(bool(v['rows']) for v in out.values()))

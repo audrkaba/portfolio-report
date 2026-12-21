@@ -86,3 +86,15 @@ for(const t of document.querySelectorAll('.asset-event-timeline[data-asset]')){
  catch(e){data=null;p.textContent='Insights unavailable. Reopen to retry.';console.error(e)}}
 }
 })();
+;(()=>{
+ function openInsight(){
+  if(!/^#insight-[A-Z0-9_]+$/.test(location.hash))return;
+  const item=document.getElementById(location.hash.slice(1));
+  if(!item)return;
+  for(let n=item;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;
+  requestAnimationFrame(()=>item.scrollIntoView({block:'start'}));
+ }
+ window.addEventListener('hashchange',openInsight);
+ window.addEventListener('load',openInsight);
+ openInsight();
+})();
