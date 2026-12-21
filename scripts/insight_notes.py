@@ -1,5 +1,6 @@
 """Shared, dated interpretation for existing and additional instruments."""
 from html import escape
+from issuer_reading import explain
 from pathlib import Path
 import statistics as st, csv, json
 scores={x['asset']:x for x in csv.DictReader(open('stock_attractiveness.csv',encoding='utf-8-sig'))}
@@ -19,18 +20,19 @@ def note(k,d,v,season=None,events=None):
  def h(s):text.append('<h4>'+s+'</h4>')
  def p(s):text.append('<p>'+s+'</p>')
  if k in CASE and d[-1]=='2026-12-18':text.append(CASE[k])
+ text.append(explain(k,d,v,table,pct,odds,season))
  h('Price trend and levels to watch')
  desc=('The latest decline interrupts a longer advance. A recovery would need to reverse the recent selling.' if l>0 and m<0 else 'The rebound has yet to offset the longer decline.' if m>0 and l<0 else 'Both horizons are positive. Buying after the advance leaves less room before the recent high.' if min(m,l)>0 else 'Both horizons are negative. A low price alone gives little evidence of a reversal.' if max(m,l)<0 else 'Little net movement can mask large swings within the period.')
  p(f'At EUR {a:.4f} on {d[-1]}, the change was {pct(m)} over 20 observations and {pct(l)} over 60. {desc}')
  p(f'The close is {pct(a/mid-1)} relative to the 20-observation mean of EUR {mid:.4f}. A move above EUR {hi:.4f} would exceed the highest of the last 60 closes. A fall below EUR {lo:.4f} would break the recent low. The distance to those levels is {pct(hi/a-1)} and {pct(lo/a-1)}, respectively.')
- if x.get('liquidity_status')!='Minimum met' and x:
+ if x.get('liquidity_status')!='Minimum met' and x and not k.startswith('US_'):
   p('Liquidity needs attention. The weekly turnover test is below its threshold or unverified. Sparse trades may make the displayed levels hard to execute.')
  if x:
   h('What supports or weakens the case')
   pairs=[(float(x[z]),z) for z in ('valuation','quality','technical') if x[z]]
   if len(pairs)>=2:
    high,low=max(pairs),min(pairs)
-   p(f'Among the available screening components, {high[1]} ranks highest ({high[0]:.1f}/100) and {low[1]} lowest ({low[0]:.1f}/100). '+{'technical':'Check whether recent price weakness persists before relying on the fundamental score.','valuation':'The price already discounts more favourable assumptions than the other scores suggest. Watch for earnings growth to support it.','quality':'Check whether reported profits translate into cash flow before treating a low valuation as an opportunity.'}[low[1]])
+   p(f'Among the available screening components, {high[1]} ranks highest ({high[0]:.1f}/100) and {low[1]} lowest ({low[0]:.1f}/100). '+{'technical':'Check whether recent price weakness persists before relying on the fundamental score.','valuation':'Compare the earnings growth required by the price with the next reported figures.','quality':'Check whether reported profits translate into cash flow before treating a low valuation as an opportunity.'}[low[1]])
   if x['ROE_3y_pct'] and x['revenue_growth_3y_pct']:
    p(f'The three-year screening figures through FY {escape(x["fiscal_year"])} show ROE of {float(x["ROE_3y_pct"]):.1f}% and revenue growth of {float(x["revenue_growth_3y_pct"]):+.1f}%. '+('A loss on equity weakens the case for sustainable payouts.' if float(x['ROE_3y_pct'])<0 else 'Declining sales put greater weight on margin recovery.' if float(x['revenue_growth_3y_pct'])<0 else 'Compare the next margin and cash-flow figures with sales growth.'))
   if x['netSD_1y'] and x['netSD_5y']:

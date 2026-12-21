@@ -86,7 +86,9 @@ function render(p,a,[all,targets]){
  }else add(p,'p','Insufficient dated observations.');
  add(p,'small','EUR price changes only, excluding cash distributions. Calendar dates use the last available close. Event windows start at the prior close and include the first observation on or after the event. Overlapping windows, currency and market movements may affect returns.');
 }
+const eligibleInsights=new Set(["AKO1L", "APG1L", "ARC1T", "CPA1T", "EFT1T", "HAE1T", "HPR1T", "IGN1L", "KNE1L", "LHV1T", "MRK1T", "NCN1T", "PKG1T", "PZV1L", "ROE1L", "SAF1R", "TAL1T", "TEL1L", "TKM1T", "TSM1T", "TVE1T", "US_AAPL", "US_AMAT", "US_AMD", "US_AMT", "US_AMZN", "US_APP", "US_AVGO", "US_AXP", "US_BAC", "US_BRK_B", "US_CAT", "US_CB", "US_CNI", "US_COP", "US_COST", "US_CVS", "US_CVX", "US_DE", "US_DIS", "US_DUK", "US_ECL", "US_EQIX", "US_FCX", "US_FDX", "US_GE", "US_GOOGL", "US_HD", "US_HUM", "US_JCI", "US_JNJ", "US_JPM", "US_KHC", "US_KO", "US_KOF", "US_LIN", "US_LLY", "US_LRCX", "US_MA", "US_MCO", "US_META", "US_MPC", "US_MRK", "US_MSFT", "US_MU", "US_NEE", "US_NEM", "US_NFLX", "US_NVDA", "US_OXY", "US_PFE", "US_PG", "US_PLD", "US_RTX", "US_SCHW", "US_SHEL", "US_SHW", "US_SO", "US_TSLA", "US_V", "US_WCN", "US_WELL", "US_WM", "US_WMT", "US_XOM", "VLP1L"]);
 for(const t of document.querySelectorAll('.asset-event-timeline[data-asset]')){
+ if(!eligibleInsights.has(t.dataset.asset))continue;
  const root=t.closest('details')?.parentElement.closest('details');
  if(!root||root.querySelector('.strategy-insights'))continue;
  const d=document.createElement('details');d.className='strategy-insights';d.id='insight-'+t.dataset.asset;root.querySelector('summary').after(d);
