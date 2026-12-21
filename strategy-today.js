@@ -41,6 +41,16 @@ function render(p,a,[all,targets]){
  const label=n=>new Date(Date.parse(all.asof)+86400000*n).toISOString().slice(0,10);
  p.replaceChildren();p.style.cssText='padding:14px;border-left:3px solid #197a80;background:#f6fafb;color:#183445';
  add(p,'strong',a+'  ·  EUR '+x.price.toFixed(4)+' at '+x.date+'  ·  Seasonal reference '+all.asof);
+ if(x.reading){
+ const body=new DOMParser().parseFromString(x.reading,'text/html').body;
+ for(const el of [...body.querySelectorAll('*')]){
+ if(!/^(SECTION|H3|H4|P|B|A|DIV|TABLE|THEAD|TBODY|TR|TH|TD)$/.test(el.tagName)){el.remove();continue}
+ for(const attr of [...el.attributes])if(!(el.tagName==='A'&&attr.name==='href'&&attr.value.startsWith('https://')))el.removeAttribute(attr.name);
+ if(el.tagName==='TABLE')el.style.cssText='width:100%;table-layout:auto';
+ if(['TH','TD'].includes(el.tagName))el.style.cssText='writing-mode:horizontal-tb;white-space:normal;text-align:left;padding:6px 9px';
+ }
+ p.append(...body.children);
+ }
  const method=document.getElementById('insights-methodology');
  if(method){
  const jump=add(add(p,'p',''),'a','4.2 Methodology - seasonal and event probabilities');
@@ -79,7 +89,7 @@ function render(p,a,[all,targets]){
 for(const t of document.querySelectorAll('.asset-event-timeline[data-asset]')){
  const root=t.closest('details')?.parentElement.closest('details');
  if(!root||root.querySelector('.strategy-insights'))continue;
- const d=document.createElement('details');d.className='strategy-insights';root.querySelector('summary').after(d);
+ const d=document.createElement('details');d.className='strategy-insights';d.id='insight-'+t.dataset.asset;root.querySelector('summary').after(d);
  add(d,'summary','Insights');const p=add(d,'div','');
  d.ontoggle=async()=>{if(!d.open)return;
  try{data??=Promise.all(['seasonal-insights','insight-targets'].map(async name=>{const res=await fetch(name+'.json',{cache:'no-cache'});if(!res.ok)throw Error();return res.json()}));render(p,t.dataset.asset,await data)}
@@ -91,7 +101,7 @@ for(const t of document.querySelectorAll('.asset-event-timeline[data-asset]')){
   if(!/^#insight-[A-Z0-9_]+$/.test(location.hash))return;
   const item=document.getElementById(location.hash.slice(1));
   if(!item)return;
-  for(let n=item;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;
+  for(let n=item;n;n=n.parentElement)if(n.tagName==='DETAILS'){if(n.id?.startsWith('share-')||n.id?.startsWith('fund-'))n.hidden=false;n.open=true;}
   requestAnimationFrame(()=>item.scrollIntoView({block:'start'}));
  }
  window.addEventListener('hashchange',openInsight);

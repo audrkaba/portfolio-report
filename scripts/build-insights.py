@@ -1,3 +1,4 @@
+from insight_notes import note
 """Run from report root after market history and calendar refresh."""
 import csv,json,statistics as st,datetime as dt,bisect
 from pathlib import Path
@@ -34,11 +35,13 @@ for a,v in read('asset-event-timeline.json')['assets'].items():
     if a=='TAL1T':
         ev.update(dict.fromkeys(['2023-01-03','2024-01-03','2025-01-03','2026-01-05'],'December traffic'))
         ev.update(dict.fromkeys(['2023-02-22','2024-02-22','2025-02-20','2026-02-19'],'Full-year results'))
+    if a=='AKO1L':ev.update({'2024-02-21':'Earnings','2026-11-18':'Earnings','2026-11-11':'Ex-dividend'})
+    if a=='TAL1T':ev['2026-11-12']='Ex-dividend'
     reactions={}
     for d,k in sorted(ev.items()):
         i=bisect.bisect_left(dates,d)
         if i and i+9<len(dates) and (dt.date.fromisoformat(dates[i])-dt.date.fromisoformat(d)).days<=5:
             reactions.setdefault(k,[]).append([d,ret(i-1,i+4),ret(i-1,i+9)])
-    out[a]=dict(date=dates[-1],price=round(prices[dates[-1]],4),season=season,events=reactions,next=sorted(future)[:3])
+    out[a]=dict(reading=note(a,dates,[prices[t] for t in dates],season,reactions),date=dates[-1],price=round(prices[dates[-1]],4),season=season,events=reactions,next=sorted(future)[:3])
 print(len(out),out['TAL1T']['season'])
 Path('seasonal-insights.json').write_text(json.dumps(dict(asof=str(today),assets=out),allow_nan=False),'utf8')
