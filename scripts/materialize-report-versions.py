@@ -55,6 +55,13 @@ def ensure_current(text,complete,asof):
   a,b=spans[ident];return clean_profile_intro(text[:a]+current+text[b:])
  raise AssertionError('Current section position is missing')
 
+def with_insights(text):
+ marker='<details id="portfolio-execution-methodology">'
+ if 'id="insights-methodology"' in text or marker not in text:
+  return text
+ fragment=Path(__file__).with_name('insights-method.html').read_text(encoding='utf8')
+ return text.replace(marker,fragment+marker,1)
+
 def main(source,out,commit,target):
  source=Path(source).resolve();out=Path(out).resolve();assert out.parent==source and out.name=='_version_source' and not out.exists()
  ignore=shutil.ignore_patterns('.git','.github','.githooks','scripts','_site','_version_source','version-1d','__pycache__')
@@ -64,7 +71,7 @@ def main(source,out,commit,target):
   assert (source/'version-1d/snapshot.json').is_file(),'Progressive source must retain its complete snapshot'
   shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
   original=(source/'index.html').read_text(encoding='utf8');complete=(source/'version-1d/index.html').read_text(encoding='utf8');asof=json.loads((source/'current-overview.json').read_text())['asof']
-  restored=ensure_watch(ensure_current(original,complete,asof),complete,json.loads((source/'daily-market-watch.json').read_text()));(out/'index.html').unlink();(out/'index.html').write_text(restored,encoding='utf8')
+  restored=ensure_watch(ensure_current(original,complete,asof),complete,json.loads((source/'daily-market-watch.json').read_text()));(out/'index.html').unlink();(out/'index.html').write_text(with_insights(restored),encoding='utf8')
   state.setdefault('sections',{})['current-portfolio-overview']='current-known';state['sections']['daily-market-watch']='known-watch';(out/'report-versions.json').unlink();(out/'report-versions.json').write_text(json.dumps(state),encoding='utf8')
   keep_complete_sections(out)
   print('Preserved complete dated sections and immutable previous version',flush=True);return
@@ -74,7 +81,7 @@ def main(source,out,commit,target):
  if not date:
   date=re.search(r'Baltic closes (\d{4}-\d{2}-\d{2})',original)[1]
  if target<=date:
-  current=ensure_watch(ensure_current(original,original,json.loads((source/'current-overview.json').read_text())['asof']),original,json.loads((source/'daily-market-watch.json').read_text()));(out/'index.html').unlink();(out/'index.html').write_text(current,encoding='utf8')
+  current=ensure_watch(ensure_current(original,original,json.loads((source/'current-overview.json').read_text())['asof']),original,json.loads((source/'daily-market-watch.json').read_text()));(out/'index.html').unlink();(out/'index.html').write_text(with_insights(current),encoding='utf8')
   if (source/'version-1d').exists():shutil.copytree(source/'version-1d',out/'version-1d',copy_function=os.link)
   keep_complete_sections(out)
   return
@@ -97,7 +104,7 @@ def main(source,out,commit,target):
  for a,b,new in sorted(edits,reverse=True):original=original[:a]+new+original[b:]
  original=ensure_watch(ensure_current(original,ptext,json.loads((source/'current-overview.json').read_text())['asof']),ptext,json.loads((source/'daily-market-watch.json').read_text()))
  scientific(original)
- (out/'index.html').unlink();(out/'index.html').write_text(original,encoding='utf8')
+ (out/'index.html').unlink();(out/'index.html').write_text(with_insights(original),encoding='utf8')
  state=dict(version=1,mode='progressive',target_date=target,previous_complete=snapshot,sections={k:('current-known' if k=='current-portfolio-overview' else 'known-watch' if k=='daily-market-watch' else 'known-profiles' if k=='analytics-1-1' else 'under-update') for k in PARTS})
  statefile=out/'report-versions.json'
  if statefile.exists():statefile.unlink()

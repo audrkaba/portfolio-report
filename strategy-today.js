@@ -41,6 +41,12 @@ function render(p,a,[all,targets]){
  const label=n=>new Date(Date.parse(all.asof)+86400000*n).toISOString().slice(0,10);
  p.replaceChildren();p.style.cssText='padding:14px;border-left:3px solid #197a80;background:#f6fafb;color:#183445';
  add(p,'strong',a+'  ·  EUR '+x.price.toFixed(4)+' at '+x.date+'  ·  Seasonal reference '+all.asof);
+ const method=document.getElementById('insights-methodology');
+ if(method){
+ const jump=add(add(p,'p',''),'a','4.2 Methodology - seasonal and event probabilities');
+ jump.href='#insights-methodology';
+ jump.onclick=()=>{for(let n=method;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true};
+ }
  const r=s.map(v=>v[2]);
  if(r.length){
  const m=avg(r);
