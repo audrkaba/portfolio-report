@@ -4,20 +4,21 @@
   "source_snapshot_generated_at": "2026-12-18T23:44:43.421601+00:00",
   "market_data_refreshed": null,
   "weights": {
-    "valuation": 0.4,
-    "quality": 0.25,
-    "technical": 0.2,
-    "disclosure_tone": 0.1,
-    "liquidity": 0.05
+    "valuation": 0.34,
+    "quality": 0.2125,
+    "technical": 0.17,
+    "disclosure_tone": 0.085,
+    "liquidity": 0.0425,
+    "dividend": 0.15
   },
-  "method": "Experimental share attractiveness; funds have no assigned composite",
+  "method": "Dividend-adjusted equity attractiveness. The base is coverage weighted. The dividend component receives 15% where available.",
   "rows": [
     {
       "asset": "AIR",
       "name": "Airobot Technologies",
       "type": "Share",
       "status": "rated",
-      "score": 37.889409016833,
+      "score": 32.20599766430805,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 64.82682049784202,
       "technical_component": 60.288720895586835,
@@ -33,14 +34,16 @@
           "valid_peers": 9,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 37.889409016833,
+      "dividend_score": 0.0
     },
     {
       "asset": "AKO1L",
       "name": "Akola Group",
       "type": "Share",
       "status": "rated",
-      "score": 68.43615500459347,
+      "score": 66.99426116566916,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 69.79445573349348,
@@ -56,14 +59,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 68.43615500459347,
+      "dividend_score": 58.8235294117647
     },
     {
       "asset": "AMG1L",
       "name": "Amber Grid",
       "type": "Share",
       "status": "rated",
-      "score": 48.609516426382186,
+      "score": 56.31808896242486,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 59.265435293366444,
@@ -79,14 +84,16 @@
           "valid_peers": 37,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 48.609516426382186,
+      "dividend_score": 100.0
     },
     {
       "asset": "APG1L",
       "name": "Apranga",
       "type": "Share",
       "status": "rated",
-      "score": 52.91725886704411,
+      "score": 58.90824146555892,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 33.8725658340994,
@@ -102,14 +109,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 52.91725886704411,
+      "dividend_score": 92.85714285714286
     },
     {
       "asset": "ARC1T",
       "name": "Arco Vara",
       "type": "Share",
       "status": "rated",
-      "score": 45.55044160424972,
+      "score": 53.71787536361226,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.35347352413726,
       "technical_component": 71.11506801096276,
@@ -125,14 +134,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 45.55044160424972,
+      "dividend_score": 100.0
     },
     {
       "asset": "AUG1L",
       "name": "AUGA group",
       "type": "Share",
       "status": "rated",
-      "score": 33.68359975378589,
+      "score": 28.631059790718005,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 83.75,
       "technical_component": 63.81511134201681,
@@ -148,14 +159,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 33.68359975378589,
+      "dividend_score": 0.0
     },
     {
       "asset": "BAL1R",
       "name": "Amber Latvijas balzams",
       "type": "Share",
       "status": "rated",
-      "score": 62.00828071422897,
+      "score": 67.70703860709462,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 95.21968411625191,
       "technical_component": 51.22679746095199,
@@ -171,14 +184,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 62.00828071422897,
+      "dividend_score": 100.0
     },
     {
       "asset": "BERCM",
       "name": "Bercman Technologies",
       "type": "Share",
       "status": "rated",
-      "score": 43.83685717735725,
+      "score": 37.261328600753664,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 63.75000000000001,
       "technical_component": 66.61185188868897,
@@ -194,14 +209,16 @@
           "valid_peers": 9,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 43.83685717735725,
+      "dividend_score": 0.0
     },
     {
       "asset": "CPA1T",
       "name": "Coop Pank",
       "type": "Share",
       "status": "rated",
-      "score": 49.845156294148005,
+      "score": 49.8683828500258,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 95.6094191528643,
       "technical_component": 18.23622627903997,
@@ -217,14 +234,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 49.845156294148005,
+      "dividend_score": 50.0
     },
     {
       "asset": "CTS1L",
       "name": "City Service",
       "type": "Share",
       "status": "rated",
-      "score": 57.94761163516443,
+      "score": 49.25546988988976,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 89.5,
       "technical_component": 43.987052318623384,
@@ -240,14 +259,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 57.94761163516443,
+      "dividend_score": 0.0
     },
     {
       "asset": "DGR1R",
       "name": "DelfinGroup",
       "type": "Share",
       "status": "rated",
-      "score": 57.74595892316897,
+      "score": 63.01263651326506,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 92.96881848487948,
       "technical_component": 41.37071329466304,
@@ -263,14 +284,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 57.74595892316897,
+      "dividend_score": 92.85714285714286
     },
     {
       "asset": "EFT1T",
       "name": "EfTEN Real Estate Fund",
       "type": "Share",
       "status": "rated",
-      "score": 62.319838013677575,
+      "score": 67.97186231162594,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 47.32989229312028,
@@ -286,14 +309,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 62.319838013677575,
+      "dividend_score": 100.0
     },
     {
       "asset": "EGG",
       "name": "Agrova Baltics",
       "type": "Share",
       "status": "rated",
-      "score": 48.248281724444844,
+      "score": 46.305157112836945,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.07004143779449,
       "technical_component": 46.20712793470754,
@@ -309,7 +334,9 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 48.248281724444844,
+      "dividend_score": 35.294117647058826
     },
     {
       "asset": "EJTC",
@@ -332,14 +359,16 @@
           "valid_peers": 7,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": null,
+      "dividend_score": null
     },
     {
       "asset": "ELEVR",
       "name": "Eleving Group",
       "type": "Share",
       "status": "rated",
-      "score": 57.800520104159034,
+      "score": 61.98758494567803,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.47313422602126,
       "technical_component": 33.47152525374919,
@@ -355,14 +384,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 57.800520104159034,
+      "dividend_score": 85.71428571428571
     },
     {
       "asset": "EWA1L",
       "name": "East West Agro",
       "type": "Share",
       "status": "rated",
-      "score": 59.251313694507715,
+      "score": 65.36361664033156,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
       "technical_component": 58.09528602243158,
@@ -378,7 +409,9 @@
           "valid_peers": 9,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 59.251313694507715,
+      "dividend_score": 100.0
     },
     {
       "asset": "FRGTE",
@@ -401,14 +434,16 @@
           "valid_peers": 7,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": null,
+      "dividend_score": null
     },
     {
       "asset": "GRB2G",
       "name": "Grab2Go",
       "type": "Share",
       "status": "rated",
-      "score": 44.222895479201235,
+      "score": 37.58946115732105,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 83.75,
       "technical_component": 44.47235881184682,
@@ -424,14 +459,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 44.222895479201235,
+      "dividend_score": 0.0
     },
     {
       "asset": "GRG1L",
       "name": "Grigeo Group",
       "type": "Share",
       "status": "rated",
-      "score": 73.58912320298955,
+      "score": 77.55075472254111,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 70.39262404281973,
@@ -447,14 +484,16 @@
           "valid_peers": 37,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 73.58912320298955,
+      "dividend_score": 100.0
     },
     {
       "asset": "HAE1T",
       "name": "Harju Elekter Group",
       "type": "Share",
       "status": "rated",
-      "score": 54.69589340088174,
+      "score": 58.76423666347675,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.28125315357308,
       "technical_component": 48.28065761861536,
@@ -470,14 +509,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 54.69589340088174,
+      "dividend_score": 81.81818181818181
     },
     {
       "asset": "HPR1T",
       "name": "Hepsor",
       "type": "Share",
       "status": "rated",
-      "score": 59.4808630217513,
+      "score": 59.5587335684886,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 71.34267590680045,
       "technical_component": 51.909915055141745,
@@ -493,14 +534,16 @@
           "valid_peers": 3,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 59.4808630217513,
+      "dividend_score": 60.0
     },
     {
       "asset": "IDX1R",
       "name": "INDEXO",
       "type": "Share",
       "status": "rated",
-      "score": 40.86004310445412,
+      "score": 34.731036638786,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 41.35440856370549,
@@ -516,14 +559,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 40.86004310445412,
+      "dividend_score": 0.0
     },
     {
       "asset": "IGN1L",
       "name": "Ignitis grup\u0117",
       "type": "Share",
       "status": "rated",
-      "score": 56.95087233833316,
+      "score": 61.265384344726044,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 24.064573812756464,
@@ -539,14 +584,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 56.95087233833316,
+      "dividend_score": 85.71428571428571
     },
     {
       "asset": "IGR1R",
       "name": "LAU Infra Grupa",
       "type": "Share",
       "status": "rated",
-      "score": 55.68992207232257,
+      "score": 47.33643376147418,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 83.5951218856255,
       "technical_component": 57.20154279275056,
@@ -562,14 +609,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 55.68992207232257,
+      "dividend_score": 0.0
     },
     {
       "asset": "INC1L",
       "name": "INVL Technology",
       "type": "Share",
       "status": "rated",
-      "score": 68.51297136295302,
+      "score": 58.236025658510066,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.27514973549185,
       "technical_component": 48.236101646631454,
@@ -585,14 +634,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 68.51297136295302,
+      "dividend_score": 0.0
     },
     {
       "asset": "INF1T",
       "name": "Infortar",
       "type": "Share",
       "status": "rated",
-      "score": 66.65727123604492,
+      "score": 68.44439483635247,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.39581826081506,
       "technical_component": 42.62344746342242,
@@ -608,14 +659,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 66.65727123604492,
+      "dividend_score": 78.57142857142857
     },
     {
       "asset": "INL1L",
       "name": "INVL Baltic Farmland",
       "type": "Share",
       "status": "rated",
-      "score": 57.12735449691547,
+      "score": 54.55825132237815,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
       "technical_component": 56.47042940603366,
@@ -631,14 +684,16 @@
           "valid_peers": 3,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 57.12735449691547,
+      "dividend_score": 40.0
     },
     {
       "asset": "INR1L",
       "name": "INVL Baltic Real Estate",
       "type": "Share",
       "status": "rated",
-      "score": 57.55024666477333,
+      "score": 59.41770966505733,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 45.558132044331686,
@@ -654,14 +709,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 57.55024666477333,
+      "dividend_score": 70.0
     },
     {
       "asset": "IVL1L",
       "name": "Invalda INVL",
       "type": "Share",
       "status": "rated",
-      "score": 72.76875481226995,
+      "score": 72.56772730471516,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 54.75388393819595,
@@ -677,14 +734,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 72.76875481226995,
+      "dividend_score": 71.42857142857143
     },
     {
       "asset": "KALVE",
       "name": "Kalve Coffee",
       "type": "Share",
       "status": "rated",
-      "score": 58.22747162734933,
+      "score": 49.49335088324693,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 71.3255173513425,
       "technical_component": 54.13019936228707,
@@ -700,14 +759,16 @@
           "valid_peers": 9,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 58.22747162734933,
+      "dividend_score": 0.0
     },
     {
       "asset": "KNE1L",
       "name": "KN Energies",
       "type": "Share",
       "status": "rated",
-      "score": 55.044129391139414,
+      "score": 59.74205543701395,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 45.94746771855854,
@@ -723,14 +784,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 55.044129391139414,
+      "dividend_score": 86.36363636363636
     },
     {
       "asset": "KNR1L",
       "name": "Kauno energija",
       "type": "Share",
       "status": "rated",
-      "score": 59.91136832213739,
+      "score": 53.06752021667393,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 64.10644945956591,
@@ -746,14 +809,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 59.91136832213739,
+      "dividend_score": 14.285714285714286
     },
     {
       "asset": "LGD1L",
       "name": "LITGRID",
       "type": "Share",
       "status": "rated",
-      "score": 48.76790156277123,
+      "score": 47.88128775692697,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 33.353599678108836,
@@ -769,14 +834,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 48.76790156277123,
+      "dividend_score": 42.857142857142854
     },
     {
       "asset": "LHV1T",
       "name": "LHV Group",
       "type": "Share",
       "status": "rated",
-      "score": 63.65558078308494,
+      "score": 65.3572436656222,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 95.82964060729395,
       "technical_component": 60.40611298248313,
@@ -792,14 +859,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 63.65558078308494,
+      "dividend_score": 75.0
     },
     {
       "asset": "LINDA",
       "name": "Linda Nektar",
       "type": "Share",
       "status": "rated",
-      "score": 38.78688427525138,
+      "score": 39.14532222219897,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 63.75000000000001,
       "technical_component": 65.02421926838943,
@@ -815,7 +884,9 @@
           "valid_peers": 9,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 38.78688427525138,
+      "dividend_score": 41.1764705882353
     },
     {
       "asset": "LVN1T",
@@ -838,14 +909,16 @@
           "valid_peers": 3,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": null,
+      "dividend_score": 0.0
     },
     {
       "asset": "MAGIC",
       "name": "TextMagic",
       "type": "Share",
       "status": "rated",
-      "score": 54.67603790481488,
+      "score": 59.3317750762355,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.13305839990727,
       "technical_component": 47.67581237990702,
@@ -861,14 +934,16 @@
           "valid_peers": 37,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 54.67603790481488,
+      "dividend_score": 85.71428571428571
     },
     {
       "asset": "MDARA",
       "name": "MADARA Cosmetics",
       "type": "Share",
       "status": "rated",
-      "score": 53.49862670607518,
+      "score": 57.25954698587819,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
       "technical_component": 44.46277155165597,
@@ -884,14 +959,16 @@
           "valid_peers": 8,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 53.49862670607518,
+      "dividend_score": 78.57142857142857
     },
     {
       "asset": "MODE",
       "name": "Modera",
       "type": "Share",
       "status": "rated",
-      "score": 53.02905034349042,
+      "score": 45.074692791966854,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
       "technical_component": 46.684323598494885,
@@ -907,14 +984,16 @@
           "valid_peers": 37,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 53.02905034349042,
+      "dividend_score": 0.0
     },
     {
       "asset": "MOLNR",
       "name": "J. Molner",
       "type": "Share",
       "status": "rated",
-      "score": 46.122639808033526,
+      "score": 39.204243836828496,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 71.0841433703171,
       "technical_component": 63.346606808242406,
@@ -930,14 +1009,16 @@
           "valid_peers": 37,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 46.122639808033526,
+      "dividend_score": 0.0
     },
     {
       "asset": "MRK1T",
       "name": "Merko Ehitus",
       "type": "Share",
       "status": "rated",
-      "score": 58.50434801154678,
+      "score": 63.3650594461784,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.42800397968507,
       "technical_component": 60.473915819115405,
@@ -953,14 +1034,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 58.50434801154678,
+      "dividend_score": 90.9090909090909
     },
     {
       "asset": "NCN1T",
       "name": "Nordecon",
       "type": "Share",
       "status": "rated",
-      "score": 47.848229801482525,
+      "score": 40.670995331260144,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.42800397968507,
       "technical_component": 44.26184799380246,
@@ -976,14 +1059,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 47.848229801482525,
+      "dividend_score": 0.0
     },
     {
       "asset": "NEOFI",
       "name": "NEO Finance",
       "type": "Share",
       "status": "rated",
-      "score": 58.643406507427514,
+      "score": 54.13260981702767,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
       "technical_component": 62.83258420636725,
@@ -999,14 +1084,16 @@
           "valid_peers": 7,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 58.643406507427514,
+      "dividend_score": 28.571428571428573
     },
     {
       "asset": "NTU1L",
       "name": "Novaturas",
       "type": "Share",
       "status": "rated",
-      "score": 48.57863045567771,
+      "score": 41.29183588732605,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 70.51074887458536,
@@ -1022,14 +1109,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 48.57863045567771,
+      "dividend_score": 0.0
     },
     {
       "asset": "PKG1T",
       "name": "Pro Kapital Grupp",
       "type": "Share",
       "status": "rated",
-      "score": 41.91270567355233,
+      "score": 35.62579982251948,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.60634054547477,
       "technical_component": 47.62187472682567,
@@ -1045,14 +1134,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 41.91270567355233,
+      "dividend_score": 0.0
     },
     {
       "asset": "PRF1T",
       "name": "PRFoods",
       "type": "Share",
       "status": "rated",
-      "score": 41.74777384003997,
+      "score": 35.48560776403397,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 93.47898550163639,
       "technical_component": 66.0892305181743,
@@ -1068,7 +1159,9 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 41.74777384003997,
+      "dividend_score": 0.0
     },
     {
       "asset": "PRIMO",
@@ -1091,14 +1184,16 @@
           "valid_peers": 37,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 44.451179743431226,
+      "dividend_score": null
     },
     {
       "asset": "PZV1L",
       "name": "Pieno \u017evaig\u017ed\u0117s",
       "type": "Share",
       "status": "rated",
-      "score": 52.92891079890458,
+      "score": 58.224868296715954,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 93.36747367291537,
       "technical_component": 28.34727290871046,
@@ -1114,14 +1209,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 52.92891079890458,
+      "dividend_score": 88.23529411764706
     },
     {
       "asset": "RKB1R",
       "name": "R\u012bgas ku\u0123u b\u016bv\u0113tava",
       "type": "Share",
       "status": "rated",
-      "score": 32.530536949374344,
+      "score": 27.65095640696819,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 56.732548522077934,
@@ -1137,14 +1234,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 32.530536949374344,
+      "dividend_score": 0.0
     },
     {
       "asset": "ROE1L",
       "name": "Artea Bankas",
       "type": "Share",
       "status": "rated",
-      "score": 62.45126431430212,
+      "score": 68.0835746671568,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.3466111665805,
       "technical_component": 48.633873076117254,
@@ -1160,14 +1259,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 62.45126431430212,
+      "dividend_score": 100.0
     },
     {
       "asset": "RSU1L",
       "name": "Roki\u0161kio s\u016bris",
       "type": "Share",
       "status": "rated",
-      "score": 60.99064998633803,
+      "score": 64.19499366485792,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 54.170717520070404,
@@ -1183,14 +1284,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 60.99064998633803,
+      "dividend_score": 82.3529411764706
     },
     {
       "asset": "SAF1R",
       "name": "SAF Tehnika",
       "type": "Share",
       "status": "rated",
-      "score": 58.87852695891705,
+      "score": 50.04674791507949,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 73.00007797857164,
       "technical_component": 67.739234811347,
@@ -1206,14 +1309,16 @@
           "valid_peers": 37,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 58.87852695891705,
+      "dividend_score": 0.0
     },
     {
       "asset": "SAUNA",
       "name": "Saunum Group",
       "type": "Share",
       "status": "rated",
-      "score": 47.14393386459706,
+      "score": 40.0723437849075,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 63.75000000000001,
       "technical_component": 66.6073800525507,
@@ -1229,14 +1334,16 @@
           "valid_peers": 8,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 47.14393386459706,
+      "dividend_score": 0.0
     },
     {
       "asset": "SCM1R",
       "name": "Siguldas ciltslietu un m\u0101ksl\u012bg\u0101s aps\u0113klo\u0161anas stacija",
       "type": "Share",
       "status": "rated",
-      "score": 42.00360259972688,
+      "score": 38.35012103329726,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
       "technical_component": 42.57149355294348,
@@ -1252,14 +1359,16 @@
           "valid_peers": 9,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 42.00360259972688,
+      "dividend_score": 17.647058823529413
     },
     {
       "asset": "SFG1T",
       "name": "Silvano Fashion Group",
       "type": "Share",
       "status": "rated",
-      "score": 70.09583046864839,
+      "score": 59.58145589835113,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.36698745194181,
       "technical_component": 36.905968280422286,
@@ -1275,14 +1384,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 70.09583046864839,
+      "dividend_score": 0.0
     },
     {
       "asset": "SKN1T",
       "name": "Nordic Fibreboard",
       "type": "Share",
       "status": "rated",
-      "score": 36.24044580619303,
+      "score": 30.804378935264076,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.36738895735053,
       "technical_component": 33.97402841977378,
@@ -1298,14 +1409,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 36.24044580619303,
+      "dividend_score": 0.0
     },
     {
       "asset": "TAL1T",
       "name": "Tallink Grupp",
       "type": "Share",
       "status": "rated",
-      "score": 70.75566427356185,
+      "score": 72.99945748967043,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.28204281638122,
       "technical_component": 78.0928312784587,
@@ -1321,14 +1434,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 70.75566427356185,
+      "dividend_score": 85.71428571428571
     },
     {
       "asset": "TEL1L",
       "name": "Telia Lietuva",
       "type": "Share",
       "status": "rated",
-      "score": 53.86354683935978,
+      "score": 60.78401481345581,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.2816479241602,
       "technical_component": 54.5081578129082,
@@ -1344,14 +1459,16 @@
           "valid_peers": 37,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 53.86354683935978,
+      "dividend_score": 100.0
     },
     {
       "asset": "TKM1T",
       "name": "TKM Grupp",
       "type": "Share",
       "status": "rated",
-      "score": 58.58205059285773,
+      "score": 64.79474300392907,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 71.38773416136627,
@@ -1367,14 +1484,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 58.58205059285773,
+      "dividend_score": 100.0
     },
     {
       "asset": "TPD1T",
       "name": "Trigon Property Development",
       "type": "Share",
       "status": "rated",
-      "score": 45.47423863318454,
+      "score": 38.653102838206856,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 57.50000000000001,
       "technical_component": 48.742090956566805,
@@ -1390,14 +1509,16 @@
           "valid_peers": 3,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 45.47423863318454,
+      "dividend_score": 0.0
     },
     {
       "asset": "TSM1T",
       "name": "Tallinna Sadam",
       "type": "Share",
       "status": "rated",
-      "score": 51.09269359484188,
+      "score": 57.74697137379742,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.47642811041334,
       "technical_component": 40.07166658627969,
@@ -1413,14 +1534,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 51.09269359484188,
+      "dividend_score": 95.45454545454545
     },
     {
       "asset": "TVE1T",
       "name": "Tallinna Vesi",
       "type": "Share",
       "status": "rated",
-      "score": 53.95969136884938,
+      "score": 60.86573766352197,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 91.36393772767799,
       "technical_component": 69.15447522075418,
@@ -1436,14 +1559,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 53.95969136884938,
+      "dividend_score": 100.0
     },
     {
       "asset": "UTR1L",
       "name": "Utenos trikota\u017eas",
       "type": "Share",
       "status": "rated",
-      "score": 21.707800760656482,
+      "score": 18.45163064655801,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 83.75,
       "technical_component": 52.3630076069779,
@@ -1459,14 +1584,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 21.707800760656482,
+      "dividend_score": 0.0
     },
     {
       "asset": "VBL1L",
       "name": "Vilniaus baldai",
       "type": "Share",
       "status": "rated",
-      "score": 72.6512300755752,
+      "score": 72.46783127852463,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
       "technical_component": 78.21542741440496,
@@ -1482,14 +1609,16 @@
           "valid_peers": 8,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 72.6512300755752,
+      "dividend_score": 71.42857142857143
     },
     {
       "asset": "VIRSI",
       "name": "VIR\u0160I-A",
       "type": "Share",
       "status": "rated",
-      "score": 62.3691084560607,
+      "score": 60.513742187651594,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 52.59872490259241,
@@ -1505,14 +1634,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 62.3691084560607,
+      "dividend_score": 50.0
     },
     {
       "asset": "VLP1L",
       "name": "Vilky\u0161ki\u0173 pienin\u0117",
       "type": "Share",
       "status": "rated",
-      "score": 57.60651026217739,
+      "score": 56.90671019343901,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 95.61287635386155,
       "technical_component": 45.06552340862076,
@@ -1528,14 +1659,16 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 57.60651026217739,
+      "dividend_score": 52.94117647058823
     },
     {
       "asset": "ZMP1L",
       "name": "\u017demaitijos pienas",
       "type": "Share",
       "status": "rated",
-      "score": 69.94296088860804,
+      "score": 63.863281461199186,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
       "technical_component": 53.669006791524154,
@@ -1551,7 +1684,9 @@
           "valid_peers": 9,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 69.94296088860804,
+      "dividend_score": 29.41176470588235
     },
     {
       "asset": "SE0013876927",
@@ -1846,7 +1981,7 @@
       "name": "Apple Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 54.35564313310474,
+      "score": 53.70229666313903,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 48.61364224397623,
@@ -1862,14 +1997,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 54.35564313310474,
+      "dividend_score": 50.0
     },
     {
       "asset": "US_ABBV",
       "name": "AbbVie Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 26.469686158883537,
+      "score": 31.070661806479578,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 45.474389250603934,
@@ -1885,14 +2022,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 26.469686158883537,
+      "dividend_score": 57.142857142857146
     },
     {
       "asset": "US_AMAT",
       "name": "Applied Materials, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 66.85934160888013,
+      "score": 68.0804403675481,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 40.481589662448556,
@@ -1908,14 +2047,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 66.85934160888013,
+      "dividend_score": 75.0
     },
     {
       "asset": "US_AMD",
       "name": "ADVANCED MICRO DEVICES INC",
       "type": "Share",
       "status": "rated",
-      "score": 47.180577059753276,
+      "score": 40.103490500790286,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 37.57596506200814,
@@ -1931,14 +2072,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 47.180577059753276,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_AMT",
       "name": "AMERICAN TOWER CORP /MA/",
       "type": "Share",
       "status": "rated",
-      "score": 47.046374536336174,
+      "score": 53.489418355885746,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 22.822848591646213,
@@ -1954,14 +2097,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 47.046374536336174,
+      "dividend_score": 90.0
     },
     {
       "asset": "US_AMZN",
       "name": "AMAZON COM INC",
       "type": "Share",
       "status": "rated",
-      "score": 58.67238381540758,
+      "score": 49.87152624309644,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 29.338079041611802,
@@ -1977,14 +2122,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 58.67238381540758,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_APP",
       "name": "AppLovin Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 38.97451406317694,
+      "score": 33.1283369537004,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 16.35544669012837,
@@ -2000,14 +2147,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 38.97451406317694,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_AVGO",
       "name": "Broadcom Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 52.121930818018676,
+      "score": 57.428641195315876,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 22.648510885870728,
@@ -2023,14 +2172,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 52.121930818018676,
+      "dividend_score": 87.5
     },
     {
       "asset": "US_AXP",
       "name": "American Express Company",
       "type": "Share",
       "status": "rated",
-      "score": 62.7286182185065,
+      "score": 60.81932548573052,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 50.38552534075775,
@@ -2046,14 +2197,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 62.7286182185065,
+      "dividend_score": 50.0
     },
     {
       "asset": "US_BAC",
       "name": "Bank of America Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 45.88548365828026,
+      "score": 42.75266110953822,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 52.95916400093317,
@@ -2069,14 +2222,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 45.88548365828026,
+      "dividend_score": 25.0
     },
     {
       "asset": "US_BRK_B",
       "name": "BERKSHIRE HATHAWAY INC",
       "type": "Share",
       "status": "rated",
-      "score": 65.48922837790222,
+      "score": 55.665844121216885,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 29.981297291410385,
@@ -2092,14 +2247,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 65.48922837790222,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_CAT",
       "name": "CATERPILLAR INC",
       "type": "Share",
       "status": "rated",
-      "score": 52.4843006441122,
+      "score": 53.475291911131734,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 43.968258670606275,
@@ -2115,14 +2272,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 52.4843006441122,
+      "dividend_score": 59.09090909090909
     },
     {
       "asset": "US_CB",
       "name": "Chubb Limited",
       "type": "Share",
       "status": "rated",
-      "score": 67.71402594407672,
+      "score": 66.12835062389378,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 51.534009978993424,
@@ -2138,14 +2297,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 67.71402594407672,
+      "dividend_score": 57.142857142857146
     },
     {
       "asset": "US_CEG",
       "name": "Constellation Energy Corp",
       "type": "Share",
       "status": "rated",
-      "score": 34.017244354751924,
+      "score": 28.914657701539134,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 29.42185668170807,
@@ -2161,14 +2322,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 34.017244354751924,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_CNI",
       "name": "Canadian National Railway Company",
       "type": "Share",
       "status": "rated",
-      "score": 67.04695222449368,
+      "score": 68.58081848172871,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 56.44944503905392,
@@ -2184,14 +2347,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 67.04695222449368,
+      "dividend_score": 77.27272727272727
     },
     {
       "asset": "US_COP",
       "name": "CONOCOPHILLIPS",
       "type": "Share",
       "status": "rated",
-      "score": 54.80525294919471,
+      "score": 56.5844650068155,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 55.29529005931402,
@@ -2207,14 +2372,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 54.80525294919471,
+      "dividend_score": 66.66666666666667
     },
     {
       "asset": "US_COST",
       "name": "COSTCO WHOLESALE CORP /NEW",
       "type": "Share",
       "status": "rated",
-      "score": 47.638509639037515,
+      "score": 47.55155672259365,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 47.45242652607305,
@@ -2230,14 +2397,16 @@
           "valid_peers": 6,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 47.638509639037515,
+      "dividend_score": 47.05882352941177
     },
     {
       "asset": "US_CVS",
       "name": "CVS Health Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 64.89340701511966,
+      "score": 68.01653881999457,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 58.316190000498594,
@@ -2253,14 +2422,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 64.89340701511966,
+      "dividend_score": 85.71428571428571
     },
     {
       "asset": "US_CVX",
       "name": "CHEVRON CORP",
       "type": "Share",
       "status": "rated",
-      "score": 47.45252727473764,
+      "score": 52.834648183526994,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 55.92876625102406,
@@ -2276,14 +2447,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 47.45252727473764,
+      "dividend_score": 83.33333333333333
     },
     {
       "asset": "US_DE",
       "name": "Deere & Company",
       "type": "Share",
       "status": "rated",
-      "score": 53.92737139660863,
+      "score": 53.338265687117335,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 53.21586259516317,
@@ -2299,14 +2472,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 53.92737139660863,
+      "dividend_score": 50.0
     },
     {
       "asset": "US_DIS",
       "name": "Walt Disney Co",
       "type": "Share",
       "status": "rated",
-      "score": 64.43960892166,
+      "score": 65.4879532976967,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 39.98553882564042,
@@ -2322,14 +2497,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 64.43960892166,
+      "dividend_score": 71.42857142857143
     },
     {
       "asset": "US_DUK",
       "name": "Duke Energy CORP",
       "type": "Share",
       "status": "rated",
-      "score": 60.44078350449735,
+      "score": 62.088951693108456,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 50.567632947137106,
@@ -2345,14 +2522,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 60.44078350449735,
+      "dividend_score": 71.42857142857143
     },
     {
       "asset": "US_ECL",
       "name": "Ecolab Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 45.47254401860261,
+      "score": 38.65166241581222,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 42.434712820740025,
@@ -2368,14 +2547,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 45.47254401860261,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_EQIX",
       "name": "EQUINIX INC",
       "type": "Share",
       "status": "rated",
-      "score": 44.03903991634454,
+      "score": 44.93318392889286,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 27.318762457321277,
@@ -2391,14 +2572,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 44.03903991634454,
+      "dividend_score": 50.0
     },
     {
       "asset": "US_FCX",
       "name": "FREEPORT-MCMORAN INC",
       "type": "Share",
       "status": "rated",
-      "score": 55.26472852919086,
+      "score": 55.975019249812235,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 52.219188828228916,
@@ -2414,14 +2597,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 55.26472852919086,
+      "dividend_score": 60.0
     },
     {
       "asset": "US_FDX",
       "name": "FedEx Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 71.43685066315481,
+      "score": 71.6304139727725,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 50.505059731857855,
@@ -2437,14 +2622,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 71.43685066315481,
+      "dividend_score": 72.72727272727273
     },
     {
       "asset": "US_GE",
       "name": "GENERAL ELECTRIC CO",
       "type": "Share",
       "status": "rated",
-      "score": 43.19534765121445,
+      "score": 42.85240913989591,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 34.00104776019432,
@@ -2460,14 +2647,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 43.19534765121445,
+      "dividend_score": 40.90909090909091
     },
     {
       "asset": "US_GEV",
       "name": "GE Vernova Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 34.34660211305919,
+      "score": 33.967339068827584,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 33.08504969033746,
@@ -2483,14 +2672,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 34.34660211305919,
+      "dividend_score": 31.818181818181817
     },
     {
       "asset": "US_GOOGL",
       "name": "Alphabet Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 61.278706434942556,
+      "score": 58.5154718982726,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 44.98932306601171,
@@ -2506,14 +2697,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 61.278706434942556,
+      "dividend_score": 42.857142857142854
     },
     {
       "asset": "US_HD",
       "name": "HOME DEPOT, INC.",
       "type": "Share",
       "status": "rated",
-      "score": 55.412911715553626,
+      "score": 56.74383210107773,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 56.24923022134871,
@@ -2529,14 +2722,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 55.412911715553626,
+      "dividend_score": 64.28571428571429
     },
     {
       "asset": "US_HUM",
       "name": "Humana Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 50.27434043727844,
+      "score": 47.018903657400955,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 35.27239688681609,
@@ -2552,14 +2747,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 50.27434043727844,
+      "dividend_score": 28.571428571428573
     },
     {
       "asset": "US_JCI",
       "name": "Johnson Controls International plc",
       "type": "Share",
       "status": "rated",
-      "score": 53.7563292682031,
+      "score": 53.874698059790816,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 38.382920331435685,
@@ -2575,14 +2772,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 53.7563292682031,
+      "dividend_score": 54.54545454545455
     },
     {
       "asset": "US_JNJ",
       "name": "JOHNSON & JOHNSON",
       "type": "Share",
       "status": "rated",
-      "score": 58.87862125831871,
+      "score": 56.47539949814233,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 60.47386296607462,
@@ -2598,14 +2797,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 58.87862125831871,
+      "dividend_score": 42.857142857142854
     },
     {
       "asset": "US_JPM",
       "name": "JPMORGAN CHASE & CO",
       "type": "Share",
       "status": "rated",
-      "score": 44.58130522529557,
+      "score": 37.894109441501236,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 55.98957141532459,
@@ -2621,14 +2822,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 44.58130522529557,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_KHC",
       "name": "The Kraft Heinz Company",
       "type": "Share",
       "status": "rated",
-      "score": 67.25546780140961,
+      "score": 71.2847946900217,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 62.717120328167134,
@@ -2644,14 +2847,16 @@
           "valid_peers": 6,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 67.25546780140961,
+      "dividend_score": 94.11764705882354
     },
     {
       "asset": "US_KO",
       "name": "COCA COLA CO",
       "type": "Share",
       "status": "rated",
-      "score": 49.17416833134227,
+      "score": 51.50392543458211,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 50.476722127027045,
@@ -2667,14 +2872,16 @@
           "valid_peers": 6,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 49.17416833134227,
+      "dividend_score": 64.70588235294117
     },
     {
       "asset": "US_KOF",
       "name": "Coca-Cola FEMSA, S.A.B. de C.V.",
       "type": "Share",
       "status": "rated",
-      "score": 65.37932439282699,
+      "score": 67.04301396919706,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 48.47645535506879,
@@ -2690,14 +2897,16 @@
           "valid_peers": 6,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 65.37932439282699,
+      "dividend_score": 76.47058823529412
     },
     {
       "asset": "US_LIN",
       "name": "LINDE PLC",
       "type": "Share",
       "status": "rated",
-      "score": 59.677060953669574,
+      "score": 56.725501810619136,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 54.925187416086445,
@@ -2713,14 +2922,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 59.677060953669574,
+      "dividend_score": 40.0
     },
     {
       "asset": "US_LLY",
       "name": "ELI LILLY & Co",
       "type": "Share",
       "status": "rated",
-      "score": 49.47176829463314,
+      "score": 44.19386019329531,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 59.24687421197879,
@@ -2736,14 +2947,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 49.47176829463314,
+      "dividend_score": 14.285714285714286
     },
     {
       "asset": "US_LRCX",
       "name": "Lam Research Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 56.24747677768066,
+      "score": 57.18535526102856,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 41.89700193724862,
@@ -2759,14 +2972,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 56.24747677768066,
+      "dividend_score": 62.5
     },
     {
       "asset": "US_MA",
       "name": "Mastercard Inc",
       "type": "Share",
       "status": "rated",
-      "score": 46.700599049173846,
+      "score": 42.909794906083484,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 42.06279084341227,
@@ -2782,14 +2997,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 46.700599049173846,
+      "dividend_score": 21.428571428571427
     },
     {
       "asset": "US_MCD",
       "name": "MCDONALDS CORP",
       "type": "Share",
       "status": "rated",
-      "score": 36.28104256692674,
+      "score": 39.4103147533163,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 58.75,
       "technical_component": 30.682705397490142,
@@ -2805,14 +3022,16 @@
           "valid_peers": 3,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 36.28104256692674,
+      "dividend_score": 57.142857142857146
     },
     {
       "asset": "US_MCO",
       "name": "Moody's Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 57.53897165258341,
+      "score": 55.33669733326733,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 50.41419854068337,
@@ -2828,14 +3047,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 57.53897165258341,
+      "dividend_score": 42.857142857142854
     },
     {
       "asset": "US_META",
       "name": "Meta Platforms, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 60.97435534923956,
+      "score": 60.399630618282195,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 25.981878421317063,
@@ -2851,14 +3072,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 60.97435534923956,
+      "dividend_score": 57.142857142857146
     },
     {
       "asset": "US_MPC",
       "name": "Marathon Petroleum Corp",
       "type": "Share",
       "status": "rated",
-      "score": 39.63180116246269,
+      "score": 33.68703098809329,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 47.94694880019317,
@@ -2874,14 +3097,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 39.63180116246269,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_MRK",
       "name": "Merck & Co., Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 63.25049521950569,
+      "score": 64.47720665086554,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 55.28204077484385,
@@ -2897,14 +3122,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 63.25049521950569,
+      "dividend_score": 71.42857142857143
     },
     {
       "asset": "US_MSFT",
       "name": "MICROSOFT CORP",
       "type": "Share",
       "status": "rated",
-      "score": 77.9925819070726,
+      "score": 81.29369462101171,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 57.06194364610633,
@@ -2920,14 +3147,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 77.9925819070726,
+      "dividend_score": 100.0
     },
     {
       "asset": "US_MU",
       "name": "MICRON TECHNOLOGY INC",
       "type": "Share",
       "status": "rated",
-      "score": 61.76470815778992,
+      "score": 56.25000193412143,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 38.47550831329948,
@@ -2943,14 +3172,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 61.76470815778992,
+      "dividend_score": 25.0
     },
     {
       "asset": "US_NEE",
       "name": "NEXTERA ENERGY INC",
       "type": "Share",
       "status": "rated",
-      "score": 48.07229170551873,
+      "score": 45.147162235405204,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 49.437994101993894,
@@ -2966,14 +3197,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 48.07229170551873,
+      "dividend_score": 28.571428571428573
     },
     {
       "asset": "US_NEM",
       "name": "NEWMONT Corp /DE/",
       "type": "Share",
       "status": "rated",
-      "score": 65.901072005681,
+      "score": 68.01591120482885,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 49.49216157733618,
@@ -2989,14 +3222,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 65.901072005681,
+      "dividend_score": 80.0
     },
     {
       "asset": "US_NFLX",
       "name": "NETFLIX INC",
       "type": "Share",
       "status": "rated",
-      "score": 54.24387155305881,
+      "score": 46.10729082009999,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 37.82654978555916,
@@ -3012,14 +3247,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 54.24387155305881,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_NVDA",
       "name": "NVIDIA CORP",
       "type": "Share",
       "status": "rated",
-      "score": 55.93913794909113,
+      "score": 53.17326725672746,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 48.7528239061164,
@@ -3035,14 +3272,16 @@
           "valid_peers": 8,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 55.93913794909113,
+      "dividend_score": 37.5
     },
     {
       "asset": "US_OXY",
       "name": "Occidental Petroleum Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 60.78427144650278,
+      "score": 54.16663072952736,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 65.37999146501538,
@@ -3058,14 +3297,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 60.78427144650278,
+      "dividend_score": 16.666666666666668
     },
     {
       "asset": "US_PFE",
       "name": "Pfizer Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 66.84588782164441,
+      "score": 71.81900464839774,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 71.61085797648421,
@@ -3081,14 +3322,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 66.84588782164441,
+      "dividend_score": 100.0
     },
     {
       "asset": "US_PG",
       "name": "PROCTER & GAMBLE Co",
       "type": "Share",
       "status": "rated",
-      "score": 57.52066786111524,
+      "score": 59.4808029760656,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 33.671059253024474,
@@ -3104,14 +3347,16 @@
           "valid_peers": 6,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 57.52066786111524,
+      "dividend_score": 70.58823529411765
     },
     {
       "asset": "US_PLD",
       "name": "Prologis, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 61.26359791584243,
+      "score": 64.07405822846607,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 32.82608213731406,
@@ -3127,14 +3372,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 61.26359791584243,
+      "dividend_score": 80.0
     },
     {
       "asset": "US_RTX",
       "name": "RTX Corp",
       "type": "Share",
       "status": "rated",
-      "score": 52.08851472405318,
+      "score": 53.820692060899745,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 36.213544356317286,
@@ -3150,14 +3397,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 52.08851472405318,
+      "dividend_score": 63.63636363636363
     },
     {
       "asset": "US_SCHW",
       "name": "The Charles Schwab Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 52.1847594317737,
+      "score": 53.99990265986479,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 35.02918919277147,
@@ -3173,14 +3422,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 52.1847594317737,
+      "dividend_score": 64.28571428571429
     },
     {
       "asset": "US_SHEL",
       "name": "Shell plc",
       "type": "Share",
       "status": "rated",
-      "score": 59.67245816520583,
+      "score": 58.22158944042496,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 50.78930922697445,
@@ -3196,14 +3447,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 59.67245816520583,
+      "dividend_score": 50.0
     },
     {
       "asset": "US_SHW",
       "name": "SHERWIN WILLIAMS CO",
       "type": "Share",
       "status": "rated",
-      "score": 53.5635298599198,
+      "score": 48.529000380931826,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 52.54057085440994,
@@ -3219,14 +3472,16 @@
           "valid_peers": 5,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 53.5635298599198,
+      "dividend_score": 20.0
     },
     {
       "asset": "US_SO",
       "name": "SOUTHERN CO",
       "type": "Share",
       "status": "rated",
-      "score": 56.93923286787556,
+      "score": 56.969776509122795,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 48.30491701995407,
@@ -3242,14 +3497,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 56.93923286787556,
+      "dividend_score": 57.142857142857146
     },
     {
       "asset": "US_SUNB",
       "name": "Sunbelt Rentals Holdings, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 64.21899253044418,
+      "score": 60.040689105423006,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 38.38206334848514,
@@ -3265,14 +3522,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 64.21899253044418,
+      "dividend_score": 36.36363636363637
     },
     {
       "asset": "US_TSLA",
       "name": "Tesla, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 49.63286765273412,
+      "score": 42.187937504824,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 42.14416248374941,
@@ -3288,14 +3547,16 @@
           "valid_peers": 3,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 49.63286765273412,
+      "dividend_score": 0.0
     },
     {
       "asset": "US_V",
       "name": "VISA INC.",
       "type": "Share",
       "status": "rated",
-      "score": 50.02708846140031,
+      "score": 47.880168049333115,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 38.69875351589758,
@@ -3311,14 +3572,16 @@
           "valid_peers": 7,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 50.02708846140031,
+      "dividend_score": 35.714285714285715
     },
     {
       "asset": "US_WCN",
       "name": "Waste Connections, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 52.7772622195743,
+      "score": 51.67885470481997,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 64.80217800185622,
@@ -3334,14 +3597,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 52.7772622195743,
+      "dividend_score": 45.45454545454545
     },
     {
       "asset": "US_WELL",
       "name": "WELLTOWER INC.",
       "type": "Share",
       "status": "rated",
-      "score": 48.82496836832144,
+      "score": 46.00122311307322,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 32.00037514128472,
@@ -3357,14 +3622,16 @@
           "valid_peers": 4,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 48.82496836832144,
+      "dividend_score": 30.0
     },
     {
       "asset": "US_WM",
       "name": "Waste Management, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 52.86488939560606,
+      "score": 55.16242871353788,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
       "technical_component": 47.74957563480192,
@@ -3380,14 +3647,16 @@
           "valid_peers": 11,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 52.86488939560606,
+      "dividend_score": 68.18181818181819
     },
     {
       "asset": "US_WMT",
       "name": "Walmart Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 54.151366600814065,
+      "score": 49.55807337539784,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
       "technical_component": 51.62604952641681,
@@ -3403,14 +3672,16 @@
           "valid_peers": 6,
           "scored": true
         }
-      }
+      },
+      "score_before_dividends": 54.151366600814065,
+      "dividend_score": 23.529411764705884
     },
     {
       "asset": "US_XOM",
       "name": "ExxonMobil Holdings Corp",
       "type": "Share",
       "status": "rated",
-      "score": 51.871936967101654,
+      "score": 49.0911464220364,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 58.75,
       "technical_component": 55.63013661496316,
@@ -3426,7 +3697,16 @@
           "valid_peers": 5,
           "scored": false
         }
-      }
+      },
+      "score_before_dividends": 51.871936967101654,
+      "dividend_score": 33.333333333333336
     }
-  ]
+  ],
+  "base_weights": {
+    "valuation": 0.4,
+    "quality": 0.25,
+    "technical": 0.2,
+    "disclosure_tone": 0.1,
+    "liquidity": 0.05
+  }
 }
