@@ -1,0 +1,44 @@
+"""Run from report root after market history and calendar refresh."""
+import csv,json,statistics as st,datetime as dt,bisect
+from pathlib import Path
+read=lambda p:json.loads(Path(p).read_text('utf8'))
+rows=list(csv.DictReader(open('../daily/today/runtime/data/full_universe/share_prices.csv',encoding='utf-8-sig')))
+today=dt.date.today()
+out={}
+for a,v in read('asset-event-timeline.json')['assets'].items():
+    prices={r['date']:float(r[a]) for r in rows if r.get(a) and float(r[a])>0}
+    if not prices:
+        raw=read('interactive/profile-smi/'+a+'-close.json')
+        prices=dict(zip(raw['dates'],raw['close']))
+    dates=sorted(d for d in prices if prices[d] and d<=str(today))
+    if not dates:continue
+    ix=lambda date:bisect.bisect_right(dates,str(date))-1
+    ret=lambda i,j:round(100*(prices[dates[j]]/prices[dates[i]]-1),2)
+    season=[]
+    for y in range(today.year-5,today.year):
+        anchor=today.replace(year=y,day=28 if today.month==2 and today.day==29 else today.day)
+        i=ix(anchor)
+        if i<0 or (anchor-dt.date.fromisoformat(dates[i])).days>5:continue
+        js=[ix(anchor+dt.timedelta(days=n)) for n in (10,20,41,69)]
+        if any(j<=i for j in js):continue
+        season.append([dates[i],*[ret(i,j) for j in js],min(dates[i:js[2]+1],key=prices.get)])
+    ev={}
+    future=[]
+    for e in v['events']:
+        d=e['date']
+        if e.get('date_precision','day')!='day':continue
+        if d>=str(today):
+            future.append([d,e['type'],e.get('url','')]);continue
+        if e['type'] in ['Earnings','Operating results','Ex-dividend','Dividend declaration']:
+            ev[d]=e['type']
+    if a=='TAL1T':
+        ev.update(dict.fromkeys(['2023-01-03','2024-01-03','2025-01-03','2026-01-05'],'December traffic'))
+        ev.update(dict.fromkeys(['2023-02-22','2024-02-22','2025-02-20','2026-02-19'],'Full-year results'))
+    reactions={}
+    for d,k in sorted(ev.items()):
+        i=bisect.bisect_left(dates,d)
+        if i and i+9<len(dates) and (dt.date.fromisoformat(dates[i])-dt.date.fromisoformat(d)).days<=5:
+            reactions.setdefault(k,[]).append([d,ret(i-1,i+4),ret(i-1,i+9)])
+    out[a]=dict(date=dates[-1],price=round(prices[dates[-1]],4),season=season,events=reactions,next=sorted(future)[:3])
+print(len(out),out['TAL1T']['season'])
+Path('seasonal-insights.json').write_text(json.dumps(dict(asof=str(today),assets=out),allow_nan=False),'utf8')

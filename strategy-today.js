@@ -14,3 +14,69 @@ function render(box,d,date){const data=JSON.parse(box.dataset.axes),svg=box.quer
 async function update(date=today(),force=false){await Promise.all([...document.querySelectorAll('.strategy-today-chart')].filter(b=>force||b.getClientRects().length).map(async box=>{const meta=JSON.parse(box.dataset.axes),source=meta.marker_source;if(!source)return;try{if(!cache.has(source))cache.set(source,fetch(source,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Marker data HTTP '+r.status);return r.json()}));render(box,await cache.get(source),date)}catch(e){box.querySelector('.strategy-today-note').textContent='Calendar markers unavailable: '+e.message;box.dataset.markersReady='unavailable'}}));return date}
 window.strategyToday={update,today,compare};update();document.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open&&e.target.querySelector('.strategy-today-chart'))update()},true);setInterval(()=>{const date=today();if([...document.querySelectorAll('.strategy-today-chart')].some(b=>b.getClientRects().length&&b.dataset.markerDate!==date))update(date)},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});
 })();
+
+// Strategy insights
+;(()=>{
+const sources={'IGN1L':{url:'https://ignitisgrupe.lt/en/analyst-coverage',rows:[
+['Jakub Bronicki','WOOD & Company','Buy','EUR 26.80','2026-12-07'],
+['Petr Bartek','Erste Group','Buy','EUR 27.40','2026-12-01'],
+['Andrej Rodionov','Swedbank','Buy','EUR 36.00','2026-11-15'],
+['Juan Rodriguez','Kepler Cheuvreux','Buy','EUR 27.50','2026-11-11']]}};
+let data;
+const avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+const pct=n=>(n>0?'+':'')+n.toFixed(2)+'%';
+const add=(p,t,v)=>{const n=document.createElement(t);n.textContent=v;p.append(n);return n};
+const link=(p,url,v)=>{if(/^https:\/\//.test(url)){const l=add(p,'a',v);l.href=url;l.target='_blank';l.rel='noopener'}};
+function table(p,h,rows){
+ const wrap=add(p,'div','');wrap.style.overflowX='auto';
+ const t=add(wrap,'table','');t.style.cssText='width:100%;margin:8px 0 16px;table-layout:auto';
+ for(const [i,row] of [h,...rows].entries()){
+ const tr=t.insertRow();for(const v of row){
+ const c=add(tr,i?'td':'th',v);c.style.cssText='writing-mode:horizontal-tb;transform:none;white-space:nowrap;padding:6px 10px;text-align:left';
+ if(i&&String(v).endsWith('%'))c.style.color=parseFloat(v)<0?'#ab2636':parseFloat(v)>0?'#087450':'inherit'
+ }}
+}
+function render(p,a,[all,targets]){
+ const x=all.assets[a],s=x.season,day=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Vilnius'});
+ const label=n=>new Date(Date.parse(all.asof)+86400000*n).toISOString().slice(0,10);
+ p.replaceChildren();p.style.cssText='padding:14px;border-left:3px solid #197a80;background:#f6fafb;color:#183445';
+ add(p,'strong',a+'  ·  EUR '+x.price.toFixed(4)+' at '+x.date+'  ·  Seasonal reference '+all.asof);
+ const r=s.map(v=>v[2]);
+ if(r.length){
+ const m=avg(r);
+ add(p,'p','Over the next 20 calendar days in comparable years, the price rose in '+r.filter(v=>v>0).length+' of '+r.length+' periods. Mean change '+pct(m)+'. Applied to this close, that would imply EUR '+(x.price*(1+m/100)).toFixed(3)+' by '+label(20)+'. Small historical sample, not a forecast.');
+ const vals=[1,2,3,4].map(i=>s.map(v=>v[i]).sort((l,h)=>l-h));
+ table(p,['Prior close',...[10,20,41,69].map(n=>label(n)+' (+'+n+'d)'),'Low through day 41'],[
+ ...s.map(v=>[v[0],...v.slice(1,5).map(pct),v[5]]),
+ ['Mean',...vals.map(v=>pct(avg(v))),''],
+ ['Median',...vals.map(v=>pct((v[Math.floor(v.length/2)]+v[Math.floor((v.length-1)/2)])/2)),'']])
+ }
+ add(p,'h4','Analyst price targets');
+ const src=sources[a]||targets[a],calls=(src?.rows||[]).filter(v=>Date.parse(day)-Date.parse(v[4])<=120*86400000);
+ if(calls.length){
+ table(p,['Analyst','Firm','Rating','Target'+(a.startsWith('US_')?' (USD)':' (EUR)'),'Published'],calls);
+ link(p,src.url,'View source and revisions');add(p,'p','Arrows show previous and revised targets. Ratings are third-party opinions with separate horizons. Targets are not annual average prices.');
+ }else add(p,'p','No verified analyst target in the last 120 days in this dataset.');
+ add(p,'h4','Upcoming events');
+ const next=x.next.filter(v=>v[0]>=day);
+ for(const [date,type,url] of next)link(add(p,'p',date+'  ·  '+type+'  '),url,'Source');
+ if(!next.length)add(p,'p','No upcoming date in this snapshot.');
+ add(p,'h4','Price reaction around events');
+ const events=Object.entries(x.events);
+ if(events.length){
+ table(p,['Event','Observations','Mean 5 sessions','Mean 10 sessions','Positive at 10'],events.map(([k,v])=>[k,v.length,pct(avg(v.map(t=>t[1]))),pct(avg(v.map(t=>t[2]))),v.filter(t=>t[2]>0).length+'/'+v.length]));
+ const d=add(p,'details','');add(d,'summary','Individual observations');
+ table(d,['Event','Date','5 sessions','10 sessions'],events.flatMap(([k,v])=>v.map(t=>[k,t[0],pct(t[1]),pct(t[2])])));
+ }else add(p,'p','Insufficient dated observations.');
+ add(p,'small','EUR price changes only, excluding cash distributions. Calendar dates use the last available close. Event windows start at the prior close and include the first observation on or after the event. Overlapping windows, currency and market movements may affect returns.');
+}
+for(const t of document.querySelectorAll('.asset-event-timeline[data-asset]')){
+ const root=t.closest('details')?.parentElement.closest('details');
+ if(!root||root.querySelector('.strategy-insights'))continue;
+ const d=document.createElement('details');d.className='strategy-insights';root.querySelector('summary').after(d);
+ add(d,'summary','Insights');const p=add(d,'div','');
+ d.ontoggle=async()=>{if(!d.open)return;
+ try{data??=Promise.all(['seasonal-insights','insight-targets'].map(async name=>{const res=await fetch(name+'.json',{cache:'no-cache'});if(!res.ok)throw Error();return res.json()}));render(p,t.dataset.asset,await data)}
+ catch(e){data=null;p.textContent='Insights unavailable. Reopen to retry.';console.error(e)}}
+}
+})();
