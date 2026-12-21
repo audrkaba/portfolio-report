@@ -36,11 +36,62 @@ function table(p,h,rows){
  if(i&&String(v).endsWith('%'))c.style.color=parseFloat(v)<0?'#ab2636':parseFloat(v)>0?'#087450':'inherit'
  }}
 }
+function explainOutlook(p,a,x,day,targets){
+ const h=t=>add(p,'h4',t),say=t=>add(p,'p',t),o=x.outlook,f=x.evidence,v=x.external||{};
+ const eur=n=>'EUR '+n.toFixed(x.price<2?4:2),delta=n=>100*(n/x.price-1),price=n=>eur(n)+' ('+pct(delta(n))+')';
+ if(o){
+ const c=o.regimes.CURRENT,ms=o.chosen,sign=n=>Math.abs(delta(n))<.005?0:Math.sign(delta(n)),both=ms.map(t=>sign(t[1])),errors=ms.filter(t=>Number.isFinite(t[2])),weak=errors.filter(t=>Math.abs(delta(t[1]))<t[2]);
+ h('Four weeks to '+o.end+' | '+(both[0]*both[1]<0?'Daily and weekly forecasts disagree':weak.length===2?'Small moves relative to past errors':both.includes(0)?'One or more models see a flat price':both[0]>0?'Both forecasts point up':'Both forecasts point down'));
+ say('From '+eur(x.price)+', the daily model points to '+price(ms[0][1])+' and the weekly model to '+price(ms[1][1])+'. The regime-weighted estimate is '+price(c)+'. '+(sign(c)*both[0]<0||sign(c)*both[1]<0?'The regime estimate challenges at least one of the two signals.':Math.abs(delta(c))<.25?'The central estimate is within 0.25% of the close. A move of this size could be absorbed by trading costs.':'Compare the expected move with the test errors below before interpreting its direction.'));
+ say(o.up+' of '+o.total+' daily and weekly forecasts excluding the flat benchmarks finish above the close. Their median is '+price(o.median)+'. These models share price histories, so the count measures agreement, not the probability of a gain.');
+ say(ms.map(([name,n,e])=>name+': '+pct(delta(n))+' versus '+(Number.isFinite(e)?e.toFixed(2)+' pp mean absolute test error':'an unavailable test error')).join('. ')+'. '+(weak.length===2?'Both projected moves are smaller than their typical historical errors. The evidence for timing a reversal is weak.':weak.length===1?'The '+weak[0][0].split(' ')[0].toLowerCase()+' projection is smaller than its past average error.':'Past errors are averages, not bounds on the next outcome.'));
+ const states=Object.entries(o.regimes).filter(([k])=>/^R[1-4]$/.test(k)).sort((a,b)=>a[1]-b[1]);
+ if(states.length>1){const [lo,hi]=[states[0],states.at(-1)];
+ say('Changing the starting regime moves the central forecast from '+eur(lo[1])+' in '+lo[0]+' to '+eur(hi[1])+' in '+hi[0]+' ('+(delta(hi[1])-delta(lo[1])).toFixed(2)+' percentage points). '+(lo[1]<x.price&&hi[1]>x.price?'The direction depends on the assumed regime.':'The regime scenarios stay on the same side of the close. This range excludes unexpected company news.'))}
+ }
+ if(f){
+ h('What would support or undermine this outlook?');
+ const [b,t]=f.rows.slice(-2),diff=t.roe-b.roe;
+ say('From FY '+b.year+' to FY '+t.year+', net income moved from '+f.unit+' '+b.income.toLocaleString('en-US')+'m to '+f.unit+' '+t.income.toLocaleString('en-US')+'m. Return on closing equity moved from '+b.roe.toFixed(1)+'% to '+t.roe.toFixed(1)+'%. '+(t.income>b.income&&diff>0?'Earnings growth was accompanied by better use of equity. A fall below the earlier return would weaken that case.':t.income<b.income&&diff<0?'Both measures deteriorated. A higher share price would need support from an earnings recovery or a higher valuation multiple.':t.income>b.income?'Higher earnings did not improve the return on closing equity. Check how much new capital the growth required.':'The profit and equity-return figures give different signals. Check changes in equity before extrapolating profitability.'));
+ link(p,f.url,'Financial statements and annual data');
+ if(a==='ROE1L'){
+ say('Artea earned EUR 27.9m in the first nine months of 2026. Net interest income grew 9%, yet provisions and costs held back profit. The cost-to-income ratio rose from 56.3% to 61.6%. Faster lending alone would not resolve that gap.');
+ say('The stronger case requires credit charges to ease and costs to grow more slowly than income. Persistently high provisions would weaken dividend capacity even with loan growth. The planned renovation fund could support future lending, but its launch does not by itself establish the amount or timing of bank profit.');
+ link(p,'https://view.news.eu.nasdaq.com/view?id=1473255&lang=en','Artea | nine-month results, 2026');
+ }
+ const q3={AKO1L:[6.7,-43.5],APG1L:[8.8,33.8],ROE1L:[11.9,-71.3],CPA1T:[21.7,30.2],EFT1T:[9.1,16.3],IGN1L:[25.2,131],LHV1T:[20.9,44.3],MRK1T:[59.9,-16.2],TAL1T:[5.8,7.5],TSM1T:[6.7,10.9],TVE1T:[.8,-20.2],TKM1T:[8.2,-11.8]}[a];
+ if(q3){say('Swedbank Research, Q3 2026 versus Q3 2025: revenue '+pct(q3[0])+', net profit '+pct(q3[1])+'. '+(q3[1]<0?'More revenue converted into less profit. Watch whether margins recover at the next release.':'Profit grew faster than revenue. Check whether operating performance or one-off items drove the difference.'));link(p,'https://blog.swedbank.lt/investavimas/2026-m-treciojo-ketvircio-baltijos-saliu-akciju-apzvalga-keletas-tikru-perliuku-rinkoje-kurioje','Swedbank | quarterly comparison')}
+ say('At the next report, check: '+f.watch+'.');
+ }
+ h('Analyst valuations | separate from the four-week forecast');
+ const own={ROE1L:{url:'https://view.news.eu.nasdaq.com/view?id=b21059437a44cb3edbe06f76b49259f12&lang=en&src=listed',rows:[['Research team','Erste Group (issuer-sponsored)','Buy','1.15','2026-07-01']]},AKO1L:{url:'https://www.akolagroup.lt/en/why-invest/',rows:[['Mattias Wallander','Enlight Research','Base case','1.98','2026-11-27'],['Andrej Rodionov','Swedbank','Buy','2.00','2026-11-20']]},EFT1T:{url:'https://view.news.eu.nasdaq.com/view?id=bf9a9e7c031612d0addc3168afaf3d065&lang=en&src=listed',rows:[['Research team','Swedbank','Buy','23.40','2026-11-19']]},LHV1T:{url:'https://attachment.news.eu.nasdaq.com/a4136727364254d368b4ea83ec0ad0499',rows:[['Research team','Erste Group','Buy','4.40','2026-05']]}}[a];
+ const src=own||sources[a]||targets[a],calls=(src?.rows||[]).filter(r=>r[4]<=day);
+ if(v.target&&!a.startsWith('US_')){say('Stock Analysis consensus checked '+v.checked+': '+price(v.target)+'. The percentage compares the target with the dated close.');link(p,v.url,'Consensus source')}
+ if(calls.length){
+ table(p,['Analyst','Firm','View','Target / value '+(a.startsWith('US_')?'(USD)':'(EUR)'),'Published'],calls);
+ link(p,src.url,'Research source and revisions');
+ say('Older reports remain visible for context. An arrow records a revision. '+(a.startsWith('US_')?'USD targets cannot be compared directly with the EUR forecast.':'A published target can have a much longer horizon than four weeks.'));
+ if(a==='ROE1L')say('Erste raised its target from EUR 0.96 to EUR 1.15 in July. That view predates the nine-month figures. The distance to the target is not evidence that the gap will close within four weeks.');
+ }else{
+ const ref={TAL1T:['0.70','','https://simplywall.st/stocks/ee/transportation/tlse-tal1t/as-tallink-grupp-shares'],TVE1T:['11.00','','https://simplywall.st/stocks/ee/utilities/tlse-tve1t/as-tallinna-vesi-shares/future'],TKM1T:['9.90','tkm-grupp-as-TAL%3ATKM1T'],APG1L:['1.80','apranga-apb-VSE%3AAPG1L'],NCN1T:['1.15','nordecon-as-TAL%3ANCN1T']}[a];
+ if(ref){say((ref[2]?'Simply Wall St':'Stockopedia')+' displays EUR '+ref[0]+'. The underlying research date is unclear. Treat this as an undated reference and exclude it from the forecast.');link(p,ref[2]||'https://www.stockopedia.com/share-prices/'+ref[1]+'/','Published reference')}
+ else{const levels=x.season.map(row=>row[2]).sort((a,b)=>a-b);
+ if(levels.length){const value=q=>eur(x.price*(1+levels[Math.floor((levels.length-1)*q)]/100));say('For '+a+', the lower and upper quartiles of the same 20-calendar-day move in '+levels.length+' prior years imply '+value(.25)+' and '+value(.75)+' from this close. These internal scenarios exclude dividends. No independently dated broker price was verified.');}
+ if(v.checked)link(p,v.url,'Check current analyst coverage');if(f)link(p,f.url,'Issuer data')}
+ }
+ h('Upcoming events');
+ const next=(x.calendar||x.next).filter(v=>v[0]>=day);
+ for(const [date,type,url,status] of next.slice(0,5))link(say(date+' | '+type+' | '+(status||'Calendar')+'  '),url,'Source');
+ if(a==='ROE1L'&&day<='2027-02-26'&&next.some(e=>e[0]==='2027-02-26'&&e[3]==='Estimate only')){say('Earnings timing remains provisional. Investing.com indicates 3 March 2027, while Stock Analysis estimates 26 February. These refer to one release.');link(p,'https://www.investing.com/equities/siauliu-bankas-earnings','Alternative calendar')}
+ if(!next.length&&v.checked)link(p,v.url,'Check the next estimated reporting date');
+ if(next.length&&o&&day<=o.end)say(next[0][0]<=o.end?'The first listed event falls within this forecast window. A surprise can move the price beyond the model range.':'The first listed event falls after the forecast window. The four-week figures do not measure the market reaction to that release.');
+}
 function render(p,a,[all,targets]){
  const x=all.assets[a],s=x.season,day=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Vilnius'});
  const label=n=>new Date(Date.parse(all.asof)+86400000*n).toISOString().slice(0,10);
  p.replaceChildren();p.style.cssText='padding:14px;border-left:3px solid #197a80;background:#f6fafb;color:#183445';
  add(p,'strong',a+'  ·  EUR '+x.price.toFixed(4)+' at '+x.date+'  ·  Seasonal reference '+all.asof);
+ explainOutlook(p,a,x,day,targets);
  if(x.reading){
  const body=new DOMParser().parseFromString(x.reading,'text/html').body;
  for(const el of [...body.querySelectorAll('*')]){
@@ -67,16 +118,6 @@ function render(p,a,[all,targets]){
  ['Mean',...vals.map(v=>pct(avg(v))),''],
  ['Median',...vals.map(v=>pct((v[Math.floor(v.length/2)]+v[Math.floor((v.length-1)/2)])/2)),'']])
  }
- add(p,'h4','Analyst price targets');
- const src=sources[a]||targets[a],calls=(src?.rows||[]).filter(v=>Date.parse(day)-Date.parse(v[4])<=120*86400000);
- if(calls.length){
- table(p,['Analyst','Firm','Rating','Target'+(a.startsWith('US_')?' (USD)':' (EUR)'),'Published'],calls);
- link(p,src.url,'View source and revisions');add(p,'p','Arrows show previous and revised targets. Ratings are third-party opinions with separate horizons. Targets are not annual average prices.');
- }else add(p,'p','No verified analyst target in the last 120 days in this dataset.');
- add(p,'h4','Upcoming events');
- const next=x.next.filter(v=>v[0]>=day);
- for(const [date,type,url] of next)link(add(p,'p',date+'  ·  '+type+'  '),url,'Source');
- if(!next.length)add(p,'p','No upcoming date in this snapshot.');
  add(p,'h4','Price reaction around events');
  const events=Object.entries(x.events);
  if(events.length){

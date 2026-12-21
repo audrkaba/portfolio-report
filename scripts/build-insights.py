@@ -60,3 +60,8 @@ build_financials(out)
 
 from portfolio_problems import install as install_objectives
 install_objectives()
+
+runpy.run_path('scripts/insight-targets.py',run_name='__main__')
+runpy.run_path('scripts/insight-coverage.py',run_name='__main__')
+from insight_outlook import build as build_outlook
+build_outlook()
