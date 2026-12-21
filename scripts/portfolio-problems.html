@@ -1,30 +1,13 @@
 <details id="portfolio-problems"><summary>Portfolio optimisation and IS/OOS selection - model definitions and constraints</summary>
 <p><strong>What determines next month's portfolio?</strong> At each of 223 weekly decision dates, use the preceding six months to choose how much emphasis to place on netSD and expected return. Test whether the resulting portfolio achieves higher next-month netSD and cumulative return than Current, 1/N and fixed preferences on the same dates. Report both differences separately. If one improves and the other falls, report the trade-off.</p>
-<p><a href="#selection-estimator">Selection rule</a> | <a href="#policy-set">Trading constraints</a> | <a href="#objective-map">Portfolio objectives</a> | <a href="#oos-limits">Evaluation and limitations</a></p>
-<h4 id="selection-estimator">1. Which of 100 settings is used next month?</h4>
+<p><a href="#selection-estimator">Portfolio fit</a> | <a href="#inner-choice">Selection rule</a> | <a href="#policy-set">Trading constraints</a> | <a href="#objective-map">Portfolio objectives</a> | <a href="#oos-limits">Evaluation and limitations</a></p>
+<h4 id="selection-estimator">1. Optimise the portfolio for each of 100 settings</h4>
 <p><strong>Decision variable.</strong> Choose one integer \(j\in\{0,\ldots,99\}\) separately for each stochastic model, sale policy and optimisation method. Let \(a_j=j/99\). For example, for stoch2A / SALE with the weighted sum, index 33 assigns two thirds to normalised netSD and one third to normalised expected return. Under the alternative method, index 33 sets the return floor one third of the way between the two fitted return endpoints.</p>
 \[ \max_{\pi\in\mathcal F_m}(1-a_j)\widetilde N(\pi)+a_j\widetilde M(\pi)
 \qquad\text{or}\qquad
 \max_{\pi\in\mathcal F_m}N(\pi)\quad\text{s.t.}\quad M(\pi)\ge M_N+a_j(M_M-M_N). \]
 <p>For each setting, the optimiser determines asset quantities at every decision node. Section 3 below defines the netSD score \(N\), expected return \(M\) and scaling. Only the fitting data in each row determine the scenarios, scales and portfolios. Repeat the two searches independently.</p>
-<p><strong>Example for 20 July 2022.</strong> Each interval includes its start and excludes its end. At each cutoff use only prices and disclosures available by the decision time.</p>
-<table><thead><tr><th>Decision date</th><th>Fit portfolios on</th><th>Measure returns over</th><th>Use of measured returns</th></tr></thead><tbody>
-<tr><td>20 Apr</td><td>20 Jan to 20 Apr</td><td>20 Apr to 20 May</td><td>First pair of ranks</td></tr>
-<tr><td>20 May</td><td>20 Jan to 20 May</td><td>20 May to 20 Jun</td><td>Second pair of ranks</td></tr>
-<tr><td>20 Jun</td><td>20 Jan to 20 Jun</td><td>20 Jun to 20 Jul</td><td>Third pair of ranks</td></tr>
-<tr><td>20 Jul</td><td>20 Jan to 20 Jul</td><td>20 Jul to 20 Aug</td><td>Outer test only</td></tr></tbody></table>
-<p>Regime estimation uses all available index history before each cutoff. The one-state baseline admits a second state only after quality checks and a BIC improvement.</p>
-<p><strong>Selection criterion.</strong> Keep indices \(J_t\) executable in all three validation months. In each month \(k\), calculate the netSD of the realised daily portfolio returns \(N_{kj}\) and their cumulative return \(C_{kj}=\prod_{d\in V_k}(1+r_{dj})-1\). Rank each metric separately. For a given observation count the lower values, add half the number of equal values including itself and divide by the number of eligible indices.</p>
-\[ R_{kj}(x)=\frac{\sum_{\ell\in J_t}\left[\mathbf1\{x_{k\ell}\lt x_{kj}\}+\tfrac12\mathbf1\{x_{k\ell}=x_{kj}\}\right]}{|J_t|}. \]
-\[ \widehat j_t\in\arg\max_{j\in J_t}\frac{1}{6}\sum_{k=1}^{3}\big[R_{kj}(N)+R_{kj}(C)\big]. \]
-<p><strong>Illustrative arithmetic.</strong> Suppose index 33 earns netSD ranks 0.75, 0.80 and 0.70 and return ranks 0.60, 0.75 and 0.90. Its score is 4.50 / 6 = 0.75. An index scoring 0.76 wins over 33. These numbers illustrate the arithmetic only.</p>
-<p>Break ties by higher mean inner netSD, then higher mean inner cumulative return, then smaller index. If no index qualifies, record the choice as unavailable. The six ranks have equal weight regardless of the index being tested.</p>
-<p><strong>Outer test.</strong> Freeze the winning index. Take the portfolio fitted at that index on all six months. For example, if 33 wins, apply the July fit at 33. The June holdings do not carry over. Follow its trading decisions using only prices observed so far. From the resulting daily returns \(r_d\) in the following month \(O_t\), report</p>
-\[ N_t^{\rm OOS}=\mathrm{netSD}((r_d)_{d\in O_t}),\quad
-\bar r_t^{\rm OOS}=\frac{1}{|O_t|}\sum_{d\in O_t}r_d,\quad
-C_t^{\rm OOS}=\prod_{d\in O_t}(1+r_d)-1. \]
-<p>The July choice cannot use July-to-August test returns. The mean daily return, Rachev ratio and subsequent TOPSIS comparison are evaluation outputs. Only the three earlier pairs of ranks determine the winning score.</p>
-<h4 id="policy-set">2. Feasible set for the sector-40 research revision (V4)</h4>
+<h4 id="policy-set">Subject to the following constraints at every V4 decision node</h4>
 <p>At decision node \(n\), \(a(n)\) denotes the parent. Let \(q_{in}\) be units in permitted lot increments, \(p_{in}\) the EUR mark and \(b_{in},s_{in}\) purchase and sale amounts in EUR. The root inherits the hypothetical starting inventory. Non-anticipativity requires identical decisions on paths with the same observed history.</p>
 \[ p_{in}(q_{in}-q_{i,a(n)})=b_{in}-s_{in},\qquad q_{in},b_{in},s_{in}\ge0,\quad b_{in}s_{in}=0. \]
 <p>Within each pool \(g\), sum purchases and sales as \(B_{gn},S_{gn}\). Cash \(c\) is carried forward. Use the applicable fee rate \(f\) for the calculation concerned. The execution replay charges 10 basis points on traded value. A gross fit can use zero fees.</p>
@@ -36,7 +19,35 @@ C_t^{\rm OOS}=\prod_{d\in O_t}(1+r_d)-1. \]
 <li>At most four funds. A newly held fund requires EUR 300. Nonzero US buys and sells must each exceed EUR 1. No aggregate stage cap or EUR 750 single-purchase cap applies.</li>
 <li>Apply the Baltic EUR 1,000 weekly turnover screen. Official observation, suspension or delisting flags, any zero-volume venue session in the preceding three calendar months or missing required coverage prohibit buying. NAV funds are exempt from the share-volume test. A prohibited asset remains a comparison and may be retained or reduced subject to the other constraints.</li>
 <li>SALE permits sales. NO_SALE prohibits non-US sales at every node. NO_INITIAL_SALES prohibits non-US sales at the root only. US trades remain subject to the separate US ledger. The two restrictions coincide for a single decision.</li></ul>
-<p>Write \(\mathcal F_m\) for these restrictions plus the model-specific eligibility and mean floors. For stochastic nodes the fitted mean vector satisfies \(\mu^\top v_n\ge \mu^{ref}_n W_n^{before}\) up to numerical tolerance. The reference and prices are determined from the dated input. Reusing an earlier solution as a start conveys no feasibility certificate.</p>
+<p><strong>Lot sizes and eligibility.</strong> Let \(\ell_i\) be the permitted lot size, \(y_{in}\) indicate a positive holding and \(e_i\) indicate purchase eligibility at the fit cutoff. A banned asset can never increase relative to the preceding node.</p>
+\[ q_{in}=\ell_i z_{in},\quad z_{in}\in\mathbb Z_{\ge0},\quad y_{in}=\mathbf1\{z_{in}>0\},\quad e_i=0\Rightarrow b_{in}=0. \]
+\[ \sum_{i\in F}y_{in}\le4,\qquad v_{in}\ge300y_{in}\ (i\in F,\ q_i^0=0),\qquad b_{in}+s_{in}\in\{0\}\cup(1,\infty)\ (i\in US). \]
+<p>Here \(F\) contains funds. For direct shares in sector \(h\), let \(K_{hn}\) count distinct issuers held. In this universe there is one direct share per issuer, so the individual cap also enforces the single-issuer sector limit.</p>
+\[ \sum_{i\in h,\ i\notin F}v_{in}\le I_n\left(0.30+0.10\,\mathbf1\{K_{hn}\ge2\}\right). \]
+<p><strong>Minimum fitted mean return.</strong> Mark the starting inventory \(q^0\) at node prices, retaining its original cash \(c_g^0\). Let \(\mu_i\) be the mean daily return in the fitting sample. The proposed holdings must generate at least the reference mean times pre-trade wealth, within numerical tolerance.</p>
+\[ \mu_n^{ref}=\frac{\sum_i\mu_i p_{in}q_i^0}{\sum_i p_{in}q_i^0+\sum_g c_g^0},\qquad W_n^-=\sum_i p_{in}q_{i,a(n)}+\sum_g c_{g,a(n)}. \]
+\[ \sum_i \mu_i v_{in}\ge \mu_n^{ref} W_n^- . \]
+<p>These conditions define \(\mathcal F_m\) together with the model's specific screens. The node mean floor uses historical daily returns. The additional epsilon constraint above uses expected terminal scenario return. Neither requires positive realised returns during the future test month.</p>
+<h4 id="inner-choice">2. Select one setting using three completed validation months</h4>
+<p><strong>Example for 20 July 2022.</strong> Each interval includes its start and excludes its end. At each cutoff use only prices and disclosures available by the decision time.</p>
+<table><thead><tr><th>Decision date</th><th>Fit portfolios on</th><th>Measure returns over</th><th>Use of measured returns</th></tr></thead><tbody>
+<tr><td>20 Apr</td><td>20 Jan to 20 Apr</td><td>20 Apr to 20 May</td><td>First pair of ranks</td></tr>
+<tr><td>20 May</td><td>20 Jan to 20 May</td><td>20 May to 20 Jun</td><td>Second pair of ranks</td></tr>
+<tr><td>20 Jun</td><td>20 Jan to 20 Jun</td><td>20 Jun to 20 Jul</td><td>Third pair of ranks</td></tr>
+<tr><td>20 Jul</td><td>20 Jan to 20 Jul</td><td>20 Jul to 20 Aug</td><td>Outer test only</td></tr></tbody></table>
+<p>Regime estimation uses all available index history before each cutoff. The one-state baseline admits a second state only after quality checks and a BIC improvement.</p>
+<p><strong>Admissible settings.</strong> Define \(A_{kj}=1\) only if the constrained fit for setting \(j\) in fold \(k\) has an available executable policy and its validation replay supplies both metrics. Otherwise set \(A_{kj}=0\). Apply this restriction before computing any ranks.</p>
+\[ J_t=\{j\in\{0,\ldots,99\}: A_{1j}=A_{2j}=A_{3j}=1\}. \]
+<p><strong>Selection criterion.</strong> Keep indices \(J_t\) executable in all three validation months. In each month \(k\), calculate the netSD of the realised daily portfolio returns \(N_{kj}\) and their cumulative return \(C_{kj}=\prod_{d\in V_k}(1+r_{dj})-1\). Rank each metric separately. For a given observation count the lower values, add half the number of equal values including itself and divide by the number of eligible indices.</p>
+\[ R_{kj}(x)=\frac{\sum_{\ell\in J_t}\left[\mathbf1\{x_{k\ell}\lt x_{kj}\}+\tfrac12\mathbf1\{x_{k\ell}=x_{kj}\}\right]}{|J_t|}. \]
+\[ \widehat j_t\in\arg\max_{j\in J_t}\frac{1}{6}\sum_{k=1}^{3}\big[R_{kj}(N)+R_{kj}(C)\big]. \]
+<p><strong>Illustrative arithmetic.</strong> Suppose index 33 earns netSD ranks 0.75, 0.80 and 0.70 and return ranks 0.60, 0.75 and 0.90. Its score is 4.50 / 6 = 0.75. An index scoring 0.76 wins over 33. If index 76 has a valid replay in only two months, it is excluded even if it led both months. These numbers illustrate the arithmetic only.</p>
+<p>Break ties by higher mean inner netSD, then higher mean inner cumulative return, then smaller index. If no index qualifies, record the choice as unavailable. The six ranks have equal weight regardless of the index being tested.</p>
+<p><strong>Outer test.</strong> Freeze the winning index. Take the portfolio fitted at that index on all six months. For example, if 33 wins, apply the July fit at 33. The June holdings do not carry over. Follow its trading decisions using only prices observed so far. From the resulting daily returns \(r_d\) in the following month \(O_t\), report</p>
+\[ N_t^{\rm OOS}=\mathrm{netSD}((r_d)_{d\in O_t}),\quad
+\bar r_t^{\rm OOS}=\frac{1}{|O_t|}\sum_{d\in O_t}r_d,\quad
+C_t^{\rm OOS}=\prod_{d\in O_t}(1+r_d)-1. \]
+<p>The July choice cannot use July-to-August test returns. The mean daily return, Rachev ratio and subsequent TOPSIS comparison are evaluation outputs. Only the three earlier pairs of ranks determine the winning score.</p>
 <h4 id="objective-map">3. Objective map for the matched portfolios</h4>
 <p>In the following programmes optimise over \(\mathcal F_m\). Write \(w_i=v_i/W_0\) for risky exposure per unit of initial wealth, \(x_i=v_i/I\) for invested weights, \(h_d\) for the vector of historical daily returns and \(L_d=-h_d^\top w\). Cash has zero model return. The controls Current (fixed actual quantities), 1/N (uniform reference weights), Berkshire, S&amp;P 500 and market indices are benchmarks. They undergo no preference search.</p>
 <p><strong>MARKOWITZ.</strong> Minimise sample variance, with a small numerical regulariser for the matched mixed-integer fit. Here \(w^0\) denotes opening exposures.</p>
