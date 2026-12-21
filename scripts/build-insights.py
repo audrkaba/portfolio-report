@@ -57,3 +57,6 @@ runpy.run_path('scripts/extra-insights.py',run_name='__main__')
 
 from profile_fundamentals import build as build_financials
 build_financials(out)
+
+from portfolio_problems import install as install_objectives
+install_objectives()
