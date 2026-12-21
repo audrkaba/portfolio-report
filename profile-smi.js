@@ -161,3 +161,78 @@ for(const detail of document.querySelectorAll('.smi-indicator')){
  });
 }
 })();
+
+// Issuer statements follow the same eligibility screen as Insights.
+(()=>{
+ const style=document.createElement('style');
+ style.textContent='.issuer-fund{margin:8px 0}.issuer-fund .fund-body{padding:10px 16px 14px;border-left:3px solid #197a80;background:#f7fafc;color:#163448}.issuer-fund .fund-table{width:100%;table-layout:auto;border-collapse:collapse}.issuer-fund .fund-table :is(th,td){writing-mode:horizontal-tb!important;transform:none!important;padding:7px 12px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.issuer-fund .fund-table :is(th,td):first-child{text-align:left}.issuer-fund .fund-table tbody tr:nth-child(even){background:white}.issuer-fund .fund-table th{color:#193d53;background:#deebf2}.issuer-fund .fund-table td:last-child{font-weight:600}.issuer-fund .fund-table .fund-loss{color:#a12739}.issuer-fund .fund-table .fund-gain{color:#096853}';
+ document.head.append(style);
+ function make(parent,tag,text){
+  const n=document.createElement(tag);if(text!=null)n.textContent=text;parent.append(n);return n;
+ }
+ const fmt=x=>Number.isFinite(x)?x.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2}):'—';
+ function display(body,f){
+  const rows=f.rows,[,prev,now]=rows;
+  const change=k=>prev[k]>0&&Number.isFinite(now[k])?100*(now[k]/prev[k]-1):null;
+  const sign=n=>(n>0?'+':'')+fmt(n);
+  const delta=k=>sign(now[k]-prev[k])+' pp';
+  make(body,'strong','Annual statements · '+f.unit+' million · snapshot '+f.asof);
+  const profit=change('income'),sales=change('revenue');
+  const facts=[];
+  if(sales!=null)facts.push('Revenue changed by '+sign(sales)+'% year on year.');
+  facts.push(profit==null?'Net income moved from '+fmt(prev.income)+' to '+fmt(now.income)+' million.':'Net income changed by '+sign(profit)+'%.');
+  if(f.financial)facts.push('Equity as a share of assets changed by '+delta('capital')+'. This accounting ratio is distinct from regulatory capital.');
+  else if(Number.isFinite(now.margin)&&Number.isFinite(prev.margin)){
+   facts.push('Net margin moved from '+fmt(prev.margin)+'% to '+fmt(now.margin)+'% ('+delta('margin')+').');
+   if(sales>0&&profit<0)facts.push('Higher sales did not translate into higher earnings.');
+  }
+  make(body,'p',facts.join(' '));
+  const table=make(body,'table');table.className='fund-table';
+  const head=make(make(table,'thead'),'tr');
+  for(const t of ['Measure',...rows.map(r=>r.year),'Latest change'])make(head,'th',t);
+  const tbody=make(table,'tbody');
+  for(const [k,label,ratio] of [['revenue','Revenue'],['income','Net income'],['margin','Net margin',true],['assets','Total assets'],['equity','Equity'],['capital','Equity / assets',true],['roe','Net income / closing equity',true],['roa','Net income / closing assets',true],['ocf','Operating cash flow'],['fcf','Free cash flow']]){
+   if(!rows.some(r=>Number.isFinite(r[k])))continue;
+   const tr=make(tbody,'tr');make(tr,'td',label);
+   for(const r of rows)make(tr,'td',fmt(r[k])+(ratio&&Number.isFinite(r[k])?'%':''));
+   const valid=Number.isFinite(now[k])&&Number.isFinite(prev[k]);
+   const td=make(tr,'td',!valid?'—':ratio?delta(k):change(k)!=null?sign(change(k))+'%':sign(now[k]-prev[k])+' m');
+   if(valid&&['income','margin','ocf','fcf'].includes(k)&&now[k]!==prev[k])td.className=now[k]>prev[k]?'fund-gain':'fund-loss';
+  }
+  if(!f.financial&&Number.isFinite(now.fcf)&&now.income>0){
+   make(body,'p','Free cash flow amounted to '+fmt(now.fcf/now.income)+' times net income. '+(now.fcf<0?'Investment exceeded operating cash flow. Check how the gap was funded.':now.fcf<now.income?'Cash remaining after investment was lower than reported earnings. Check working capital and the investment cycle.':'Operating cash after investment covered reported profit. Debt repayments and other commitments can still constrain distributions.'));
+  }
+  make(body,'strong','Next report · '+f.watch+'.');
+  const foot=make(body,'p','Changes compare the last two years. Ratios use percentage points (pp). Non-positive bases use the change in millions. A dash means unavailable. '+(f.financial?'Cash-flow comparisons are omitted for these financial businesses. ':'Free cash flow uses the reported figure or operating cash flow less capital expenditure. '));
+  if(f.url.startsWith('https://')){const a=make(foot,'a',f.source);a.href=f.url;a.target='_blank';a.rel='noopener'}
+ }
+ let pending;
+ function install(){
+ const permitted=new Set([...document.querySelectorAll('.strategy-insights')].map(t=>t.id.slice('insight-'.length)));
+ for(const block of document.querySelectorAll('details.technical-indicators')){
+  const title=block.querySelector(':scope > summary');
+  if(title)title.textContent='Technical analysis';
+  const k=block.dataset.technicalAsset;
+  if(!permitted.has(k)||block.nextElementSibling?.classList.contains('issuer-fund'))continue;
+  const section=document.createElement('details');section.className='issuer-fund';section.id='fundamental-'+k;
+  make(section,'summary','Fundamental analysis');block.after(section);
+  const box=make(section,'div');box.className='fund-body';
+  section.ontoggle=async()=>{
+   if(!section.open||box.dataset.ready)return;
+   box.textContent='Loading annual statements…';
+   try{
+    pending??=fetch('profile-fundamentals.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()});
+    const f=(await pending)[k];box.replaceChildren();display(box,f);box.dataset.ready='true';
+   }catch{pending=null;box.textContent='Annual statements unavailable. Reopen to retry.'}
+  };
+ }
+ function reveal(){
+  if(!location.hash.startsWith('#fundamental-'))return;
+  const el=document.getElementById(location.hash.slice(1));if(!el)return;
+  for(let n=el;n;n=n.parentElement)if(n.tagName==='DETAILS'){if(n.id.startsWith('share-'))n.hidden=false;n.open=true}
+  requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));
+ }
+ addEventListener('hashchange',reveal);addEventListener('load',reveal);reveal();
+ }
+ if(document.readyState==='complete')install();else document.addEventListener('DOMContentLoaded',install,{once:true});
+})();

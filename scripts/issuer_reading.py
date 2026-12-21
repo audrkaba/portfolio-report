@@ -7,6 +7,22 @@ criteria=read('investment-eligibility.json')
 flags={x['asset']:x for x in criteria['assets']}
 screen={x['asset']:x for x in csv.DictReader(open('stock_attractiveness.csv',encoding='utf-8-sig'))}
 us={x['asset']:x for x in read('us-fundamentals.json')['rows']}
+def consolidated_revenues():
+    # Match the issuer, accession and both period boundaries before replacing a component.
+    for k,item in us.items():
+        prov=item['provenance']
+        day=prov['retrieved_at'][:10].replace('-','')
+        file=D/'us_fundamentals'/day/'raw'/(k+'.json')
+        if not file.exists():continue
+        facts=read(file)['facts'].get('us-gaap',{}).get('Revenues',{}).get('units',{})
+        for period in prov['annual_periods']:
+            orig=period['facts'].get('revenue') or {}
+            if not orig.get('accn') or orig.get('tag')=='Revenues':continue
+            same=[t for t in facts.get(orig['unit'],[]) if all(t.get(a)==orig.get(a) for a in ('accn','start','end'))]
+            if len(same)==1 and same[0]['val']!=orig['val']:
+                period['facts']['revenue']={**orig,**same[0],'tag':'Revenues'}
+                item['consolidated_revenue_corrected']=True
+consolidated_revenues()
 financial={x['asset']:x['financials'] for x in read(D/'stock_attractiveness/scores.json')['rows']}
 links={x['asset']:x['sources'].get('nasdaq') for x in read(D/'stock_attractiveness/scores.json')['rows']}
 targets=read('insight-targets.json')

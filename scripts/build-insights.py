@@ -54,3 +54,6 @@ print(len(out),sorted(eligible-out.keys()))
 Path('seasonal-insights.json').write_text(json.dumps(dict(asof=str(today),assets=out),allow_nan=False),'utf8')
 import runpy
 runpy.run_path('scripts/extra-insights.py',run_name='__main__')
+
+from profile_fundamentals import build as build_financials
+build_financials(out)

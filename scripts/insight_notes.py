@@ -1,6 +1,6 @@
 """Shared, dated interpretation for existing and additional instruments."""
 from html import escape
-from issuer_reading import explain
+from issuer_reading import explain,us
 from pathlib import Path
 import statistics as st, csv, json
 scores={x['asset']:x for x in csv.DictReader(open('stock_attractiveness.csv',encoding='utf-8-sig'))}
@@ -33,7 +33,7 @@ def note(k,d,v,season=None,events=None):
   if len(pairs)>=2:
    high,low=max(pairs),min(pairs)
    p(f'Among the available screening components, {high[1]} ranks highest ({high[0]:.1f}/100) and {low[1]} lowest ({low[0]:.1f}/100). '+{'technical':'Check whether recent price weakness persists before relying on the fundamental score.','valuation':'Compare the earnings growth required by the price with the next reported figures.','quality':'Check whether reported profits translate into cash flow before treating a low valuation as an opportunity.'}[low[1]])
-  if x['ROE_3y_pct'] and x['revenue_growth_3y_pct']:
+  if x['ROE_3y_pct'] and x['revenue_growth_3y_pct'] and not us.get(k,{}).get('consolidated_revenue_corrected'):
    p(f'The three-year screening figures through FY {escape(x["fiscal_year"])} show ROE of {float(x["ROE_3y_pct"]):.1f}% and revenue growth of {float(x["revenue_growth_3y_pct"]):+.1f}%. '+('A loss on equity weakens the case for sustainable payouts.' if float(x['ROE_3y_pct'])<0 else 'Declining sales put greater weight on margin recovery.' if float(x['revenue_growth_3y_pct'])<0 else 'Compare the next margin and cash-flow figures with sales growth.'))
   if x['netSD_1y'] and x['netSD_5y']:
    one,five=map(float,(x['netSD_1y'],x['netSD_5y']))
