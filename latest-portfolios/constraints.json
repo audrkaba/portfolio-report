@@ -39,7 +39,7 @@
     ]
   },
   "constraint_policy": {
-    "version": "US_TRADE_STRICT_GT_EUR1_V2__STRICT_SECTOR_INVESTED_30_V2__NOSALE_INITIAL_2000_V3",
+    "version": "SECTOR40_EQUITY30_FUNDS_EXEMPT_NO_PURCHASE_CAPS_V2",
     "minimum_US_trade_EUR": 1,
     "US_trade_comparison": "strictly_greater",
     "US_trade_directions": [
@@ -47,20 +47,9 @@
       "SELL"
     ],
     "minimum_applies_at_every_node": true,
-    "sector_cap": 0.3,
     "sector_denominator": "invested shares/funds only",
     "passive_exceptions": false,
     "US_invested_cap": 0.3,
-    "standard_stage_purchase_cap": 1000,
-    "standard_asset_purchase_cap": 750,
-    "A_variants_remove_only_purchase_caps": true,
-    "no_sale_initial_purchase_cap_EUR": 2000,
-    "no_sale_initial_scope": [
-      "NO_SALE",
-      "NO_INITIAL_SALES"
-    ],
-    "later_standard_purchase_cap_EUR": 1000,
-    "per_asset_purchase_cap_unchanged_EUR": 750,
     "minimum_new_Baltic_share_units": 1,
     "Baltic_entry_rule": "Whole-share physical unit only; no ten-share entry threshold",
     "funding_pools": {
@@ -102,7 +91,15 @@
         }
       ]
     },
-    "Robur_NAV_policy": "Latest genuinely published known NAV per asset; no same-day-date wait or invented date"
+    "Robur_NAV_policy": "Latest genuinely published known NAV per asset; no same-day-date wait or invented date",
+    "maximum_single_asset_weight": 0.3,
+    "minimum_distinct_issuers": 2,
+    "minimum_position_fraction": 0.001,
+    "base_sector_cap": 0.3,
+    "diversified_sector_cap": 0.4,
+    "funds_sector_exempt": true,
+    "aggregate_purchase_cap_per_stage_EUR": null,
+    "purchase_cap_per_asset_per_stage_EUR": null
   },
   "Robur_NAV_policy": "Use last genuinely published NAV, with its actual date; never wait for equal dates"
 }
