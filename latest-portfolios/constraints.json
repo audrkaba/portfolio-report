@@ -3,9 +3,9 @@
     "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
     "currency": "EUR",
     "US": {
-      "capital_contributed_EUR": "1000.00",
-      "acquisition_spend_to_date_EUR": "865.02",
-      "opening_cash_EUR": "134.98",
+      "capital_contributed_EUR": "1500.00",
+      "acquisition_spend_to_date_EUR": "915.02",
+      "opening_cash_EUR": "584.98",
       "sales_reinvestable": true
     },
     "BALTIC_ROBUR": {
@@ -13,7 +13,7 @@
     },
     "cross_pool_transfers_allowed": false,
     "applies_to": "All models, all policies, all decision nodes, including A variants",
-    "confirmed_on": "2026-12-15",
+    "confirmed_on": "2026-12-21",
     "sales_reinvestment_required": true,
     "reinvestment_scope": "Each decision node and each separate pool; purchases at that node must cover all sale proceeds. Existing opening cash may remain unspent.",
     "change_history": [
@@ -23,6 +23,18 @@
         "additional_US_acquisition_cost_EUR": "75.00",
         "US_capital_EUR_unchanged": "1000.00",
         "basis": "NVDA reported total increased520→570 and GOOGL50→75; same-pool reinvestment and no cross-pool transfers unchanged"
+      },
+      {
+        "confirmation_key": "USER_ABSOLUTE_HOLDINGS_20261221_TKM325_NVDA4.65689_BRK0.038121",
+        "reported_at_UTC": "2026-12-21T10:24:51.995303+00:00",
+        "additional_US_acquisition_cost_EUR": "50.00",
+        "US_capital_EUR_unchanged": "1000.00",
+        "basis": "NVDA 600 to 640 EUR, BRK.B 10 to 20 EUR"
+      },
+      {
+        "confirmation_key": "US_MODEL_CAPITAL_1500_20261221",
+        "reported_at_UTC": "2026-12-21T10:43:05.288224+00:00",
+        "basis": "US model budget increased by EUR 500 for future allocations. No change to actual quantities or recorded acquisition spend. No deposit inferred."
       }
     ]
   },
@@ -55,9 +67,9 @@
       "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
       "currency": "EUR",
       "US": {
-        "capital_contributed_EUR": "1000.00",
-        "acquisition_spend_to_date_EUR": "865.02",
-        "opening_cash_EUR": "134.98",
+        "capital_contributed_EUR": "1500.00",
+        "acquisition_spend_to_date_EUR": "915.02",
+        "opening_cash_EUR": "584.98",
         "sales_reinvestable": true
       },
       "BALTIC_ROBUR": {
@@ -65,7 +77,7 @@
       },
       "cross_pool_transfers_allowed": false,
       "applies_to": "All models, all policies, all decision nodes, including A variants",
-      "confirmed_on": "2026-12-15",
+      "confirmed_on": "2026-12-21",
       "sales_reinvestment_required": true,
       "reinvestment_scope": "Each decision node and each separate pool; purchases at that node must cover all sale proceeds. Existing opening cash may remain unspent.",
       "change_history": [
@@ -75,6 +87,18 @@
           "additional_US_acquisition_cost_EUR": "75.00",
           "US_capital_EUR_unchanged": "1000.00",
           "basis": "NVDA reported total increased520→570 and GOOGL50→75; same-pool reinvestment and no cross-pool transfers unchanged"
+        },
+        {
+          "confirmation_key": "USER_ABSOLUTE_HOLDINGS_20261221_TKM325_NVDA4.65689_BRK0.038121",
+          "reported_at_UTC": "2026-12-21T10:24:51.995303+00:00",
+          "additional_US_acquisition_cost_EUR": "50.00",
+          "US_capital_EUR_unchanged": "1000.00",
+          "basis": "NVDA 600 to 640 EUR, BRK.B 10 to 20 EUR"
+        },
+        {
+          "confirmation_key": "US_MODEL_CAPITAL_1500_20261221",
+          "reported_at_UTC": "2026-12-21T10:43:05.288224+00:00",
+          "basis": "US model budget increased by EUR 500 for future allocations. No change to actual quantities or recorded acquisition spend. No deposit inferred."
         }
       ]
     },
