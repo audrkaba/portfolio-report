@@ -2948,7 +2948,7 @@
         "model": "STOCHASTIC",
         "policy": "NO_SALE",
         "input_hash": "8b894aa5ae40d3471edfec36abab2f5a9c6de2b8fb66c5f85cdb65ae31c111d7",
-        "validated_UTC": "2026-12-24T09:47:58.053386+00:00",
+        "validated_UTC": "2026-12-24T10:32:40.912574+00:00",
         "policy_sha256": "116821d17bcdda19cd37d829f2ff1537234ead2df781d6566a1d2e1ca5a3d149",
         "independent_checker_sha256": "0491cb23b300af6cc7ef86e4a4151365523e5f4c4bf72ac830fbae2bd0cf3023"
       },
@@ -3292,7 +3292,7 @@
         "model": "STOCHASTIC",
         "policy": "NO_INITIAL_SALES",
         "input_hash": "8b894aa5ae40d3471edfec36abab2f5a9c6de2b8fb66c5f85cdb65ae31c111d7",
-        "validated_UTC": "2026-12-24T09:48:03.689389+00:00",
+        "validated_UTC": "2026-12-24T10:32:40.959288+00:00",
         "policy_sha256": "116821d17bcdda19cd37d829f2ff1537234ead2df781d6566a1d2e1ca5a3d149",
         "independent_checker_sha256": "0491cb23b300af6cc7ef86e4a4151365523e5f4c4bf72ac830fbae2bd0cf3023"
       },
@@ -3627,7 +3627,7 @@
         "model": "stochA",
         "policy": "SALE",
         "input_hash": "8b894aa5ae40d3471edfec36abab2f5a9c6de2b8fb66c5f85cdb65ae31c111d7",
-        "validated_UTC": "2026-12-24T09:48:09.507725+00:00",
+        "validated_UTC": "2026-12-24T10:32:41.006131+00:00",
         "policy_sha256": "e5e07236e4df9e728fff5adbe4f190a3b963b96f79e456761e9c0d5bbf8ef5cc",
         "independent_checker_sha256": "0491cb23b300af6cc7ef86e4a4151365523e5f4c4bf72ac830fbae2bd0cf3023"
       },
@@ -7719,6 +7719,908 @@
       "solver": "Gurobi",
       "global_optimality_proved": false,
       "observation_date": "2026-12-23"
+    },
+    {
+      "model": "NETSD_R3",
+      "policy": "SALE",
+      "context": "R3",
+      "id": "NETSD_R3_SALE_R3",
+      "allocations": [
+        {
+          "asset": "AKO1L",
+          "current_units": 300.0,
+          "target_units": 0.0,
+          "change_units": -300.0,
+          "price_EUR": 1.67,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "APG1L",
+          "current_units": 200.0,
+          "target_units": 1024.0,
+          "change_units": 824.0,
+          "price_EUR": 4.01,
+          "target_value_EUR": 4106.24
+        },
+        {
+          "asset": "CPA1T",
+          "current_units": 0.0,
+          "target_units": 128.0,
+          "change_units": 128.0,
+          "price_EUR": 2.5,
+          "target_value_EUR": 320.0
+        },
+        {
+          "asset": "GRG1L",
+          "current_units": 543.0,
+          "target_units": 0.0,
+          "change_units": -543.0,
+          "price_EUR": 0.918,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "HAE1T",
+          "current_units": 100.0,
+          "target_units": 0.0,
+          "change_units": -100.0,
+          "price_EUR": 5.1,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "KNE1L",
+          "current_units": 1100.0,
+          "target_units": 0.0,
+          "change_units": -1100.0,
+          "price_EUR": 0.466,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "LHV1T",
+          "current_units": 0.0,
+          "target_units": 128.0,
+          "change_units": 128.0,
+          "price_EUR": 3.185,
+          "target_value_EUR": 407.68
+        },
+        {
+          "asset": "MRK1T",
+          "current_units": 36.0,
+          "target_units": 0.0,
+          "change_units": -36.0,
+          "price_EUR": 25.95,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "ROE1L",
+          "current_units": 700.0,
+          "target_units": 0.0,
+          "change_units": -700.0,
+          "price_EUR": 0.841,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "RSU1L",
+          "current_units": 150.0,
+          "target_units": 0.0,
+          "change_units": -150.0,
+          "price_EUR": 4.34,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "SAF1R",
+          "current_units": 100.0,
+          "target_units": 64.0,
+          "change_units": -36.0,
+          "price_EUR": 15.15,
+          "target_value_EUR": 969.6
+        },
+        {
+          "asset": "TAL1T",
+          "current_units": 1000.0,
+          "target_units": 0.0,
+          "change_units": -1000.0,
+          "price_EUR": 0.597,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "TKM1T",
+          "current_units": 325.0,
+          "target_units": 0.0,
+          "change_units": -325.0,
+          "price_EUR": 8.89,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "TSM1T",
+          "current_units": 330.0,
+          "target_units": 0.0,
+          "change_units": -330.0,
+          "price_EUR": 1.248,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "VLP1L",
+          "current_units": 140.0,
+          "target_units": 288.0,
+          "change_units": 148.0,
+          "price_EUR": 15.3,
+          "target_value_EUR": 4406.400000000001
+        },
+        {
+          "asset": "SE0014261756",
+          "current_units": 2.6129,
+          "target_units": 0.0,
+          "change_units": -2.6129,
+          "price_EUR": 19.7706,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "SE0014261764",
+          "current_units": 15.4759,
+          "target_units": 0.0,
+          "change_units": -15.4759,
+          "price_EUR": 25.1565,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "SE0017072416",
+          "current_units": 0.0,
+          "target_units": 261.12,
+          "change_units": 261.12,
+          "price_EUR": 12.047,
+          "target_value_EUR": 3145.71264
+        },
+        {
+          "asset": "US_BRK_B",
+          "current_units": 0.038121,
+          "target_units": 0.0,
+          "change_units": -0.038121,
+          "price_EUR": 548.2487197135757,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "US_GOOGL",
+          "current_units": 0.383309,
+          "target_units": 0.0,
+          "change_units": -0.383309,
+          "price_EUR": 271.0432791044525,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "US_MRK",
+          "current_units": 0.0,
+          "target_units": 10.48576,
+          "change_units": 10.48576,
+          "price_EUR": 129.12530893689126,
+          "target_value_EUR": 1353.976999438097
+        },
+        {
+          "asset": "US_NVDA",
+          "current_units": 4.65689,
+          "target_units": 0.0,
+          "change_units": -4.65689,
+          "price_EUR": 131.86926162070964,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "US_PFE",
+          "current_units": 5.883,
+          "target_units": 0.0,
+          "change_units": -5.883,
+          "price_EUR": 24.77055699844489,
+          "target_value_EUR": 0.0
+        }
+      ],
+      "cash": {
+        "US_EUR": 115.6219508470707,
+        "Baltic_Robur_EUR": 1644.3673599999997
+      },
+      "initial_pool_and_execution_replay": {
+        "passed": true,
+        "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
+        "sales_reinvestment_required": true,
+        "sales_reinvestment_passed": true,
+        "maximum_US_cash_increase_EUR": -469.3580491529293,
+        "maximum_NONUS_cash_increase_EUR": -361.59056090999957,
+        "US_cash_EUR": [
+          115.6219508470707
+        ],
+        "NONUS_cash_EUR": [
+          1644.3673599999997
+        ],
+        "minimum_US_cash_EUR": 115.6219508470707,
+        "minimum_NONUS_cash_EUR": 1644.3673599999997,
+        "total_cash_EUR": [
+          1759.9893108470706
+        ],
+        "opening_total_wealth_EUR": 16469.598950285166,
+        "cross_pool_transfers_allowed": false,
+        "allocation_policy_validation": {
+          "single_asset_violations": [],
+          "passed": true,
+          "issuer_counts": [
+            [
+              0,
+              1,
+              1,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "applicable_sector_caps": [
+            [
+              0.3,
+              0.3,
+              0.3,
+              0.4,
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.3,
+              0.3
+            ]
+          ],
+          "sector_values_EUR": [
+            [
+              0.0,
+              969.6,
+              1353.976999438097,
+              727.6800000000001,
+              0.0,
+              4106.24,
+              4406.400000000001,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "invested_value_EUR": [
+            14709.609639438098
+          ],
+          "violations": [],
+          "single_equity_violations": [],
+          "single_issuer_violations": [],
+          "policy_version": "SECTOR40_EQUITY30_FUNDS_EXEMPT_NO_PURCHASE_CAPS_V2",
+          "direct_US_geographical_cap_passed": true,
+          "funds_sector_exempt": true,
+          "purchase_caps_removed": true
+        },
+        "investment_execution_validation": {
+          "passed": true,
+          "checks": {
+            "minimum_position": true,
+            "no_reference_only_buys": true,
+            "finite_wealth": true
+          },
+          "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+          "policy_sha256": "ac46a51a9e4e2e131ae62d7c9fcfb0231cd2e9fd5edf6ac96a1c1fe5e5d48e06",
+          "minimum_position_fraction": 0.001,
+          "denominator": "Total market value of both pools including permitted cash, at each node",
+          "decision_nodes": 1,
+          "minimum_position_violations": 0,
+          "reference_only_purchase_violations": 0
+        }
+      },
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.8195488721804511,
+        "netSD": 0.8195488721804511,
+        "penalty": 0.0,
+        "OUT": 218,
+        "IN": 0,
+        "D": 266,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "source_sha256": "2a34e413d39ed12f35d1d09aac0de7fda0846ddc2c492d7eba2b9ddb53305c75",
+      "solver": "Gurobi",
+      "global_optimality_proved": false,
+      "observation_date": "2026-12-23"
+    },
+    {
+      "model": "NETSD_R3",
+      "policy": "NO_SALE",
+      "context": "R3",
+      "id": "NETSD_R3_NO_SALE_R3",
+      "allocations": [
+        {
+          "asset": "AKO1L",
+          "current_units": 300.0,
+          "target_units": 300.0,
+          "change_units": 0.0,
+          "price_EUR": 1.67,
+          "target_value_EUR": 501.0
+        },
+        {
+          "asset": "APG1L",
+          "current_units": 200.0,
+          "target_units": 200.0,
+          "change_units": 0.0,
+          "price_EUR": 4.01,
+          "target_value_EUR": 802.0
+        },
+        {
+          "asset": "GRG1L",
+          "current_units": 543.0,
+          "target_units": 543.0,
+          "change_units": 0.0,
+          "price_EUR": 0.918,
+          "target_value_EUR": 498.47400000000005
+        },
+        {
+          "asset": "HAE1T",
+          "current_units": 100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
+          "price_EUR": 5.1,
+          "target_value_EUR": 509.99999999999994
+        },
+        {
+          "asset": "KNE1L",
+          "current_units": 1100.0,
+          "target_units": 1100.0,
+          "change_units": 0.0,
+          "price_EUR": 0.466,
+          "target_value_EUR": 512.6
+        },
+        {
+          "asset": "MRK1T",
+          "current_units": 36.0,
+          "target_units": 36.0,
+          "change_units": 0.0,
+          "price_EUR": 25.95,
+          "target_value_EUR": 934.1999999999999
+        },
+        {
+          "asset": "ROE1L",
+          "current_units": 700.0,
+          "target_units": 700.0,
+          "change_units": 0.0,
+          "price_EUR": 0.841,
+          "target_value_EUR": 588.6999999999999
+        },
+        {
+          "asset": "RSU1L",
+          "current_units": 150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
+          "price_EUR": 4.34,
+          "target_value_EUR": 651.0
+        },
+        {
+          "asset": "SAF1R",
+          "current_units": 100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
+          "price_EUR": 15.15,
+          "target_value_EUR": 1515.0
+        },
+        {
+          "asset": "TAL1T",
+          "current_units": 1000.0,
+          "target_units": 1000.0,
+          "change_units": 0.0,
+          "price_EUR": 0.597,
+          "target_value_EUR": 597.0
+        },
+        {
+          "asset": "TKM1T",
+          "current_units": 325.0,
+          "target_units": 325.0,
+          "change_units": 0.0,
+          "price_EUR": 8.89,
+          "target_value_EUR": 2889.25
+        },
+        {
+          "asset": "TSM1T",
+          "current_units": 330.0,
+          "target_units": 330.0,
+          "change_units": 0.0,
+          "price_EUR": 1.248,
+          "target_value_EUR": 411.84
+        },
+        {
+          "asset": "VLP1L",
+          "current_units": 140.0,
+          "target_units": 189.0,
+          "change_units": 49.0,
+          "price_EUR": 15.3,
+          "target_value_EUR": 2891.7000000000003
+        },
+        {
+          "asset": "SE0014261756",
+          "current_units": 2.6129,
+          "target_units": 2.6129,
+          "change_units": 0.0,
+          "price_EUR": 19.7706,
+          "target_value_EUR": 51.65860074
+        },
+        {
+          "asset": "SE0014261764",
+          "current_units": 15.4759,
+          "target_units": 15.4759,
+          "change_units": 0.0,
+          "price_EUR": 25.1565,
+          "target_value_EUR": 389.31947835
+        },
+        {
+          "asset": "US_BRK_B",
+          "current_units": 0.038121,
+          "target_units": -0.0,
+          "change_units": -0.038121,
+          "price_EUR": 548.2487197135757,
+          "target_value_EUR": -0.0
+        },
+        {
+          "asset": "US_COST",
+          "current_units": 0.0,
+          "target_units": 0.2816,
+          "change_units": 0.2816,
+          "price_EUR": 980.1179493248384,
+          "target_value_EUR": 276.0012145298745
+        },
+        {
+          "asset": "US_GOOGL",
+          "current_units": 0.383309,
+          "target_units": 0.074033,
+          "change_units": -0.309276,
+          "price_EUR": 271.0432791044525,
+          "target_value_EUR": 20.06614708193993
+        },
+        {
+          "asset": "US_NFLX",
+          "current_units": 0.0,
+          "target_units": 8.404992,
+          "change_units": 8.404992,
+          "price_EUR": 60.63869638509084,
+          "target_value_EUR": 509.6677580071174
+        },
+        {
+          "asset": "US_NVDA",
+          "current_units": 4.65689,
+          "target_units": -0.0,
+          "change_units": -4.65689,
+          "price_EUR": 131.86926162070964,
+          "target_value_EUR": -0.0
+        },
+        {
+          "asset": "US_PFE",
+          "current_units": 5.883,
+          "target_units": 3.184583,
+          "change_units": -2.698417,
+          "price_EUR": 24.77055699844489,
+          "target_value_EUR": 78.88389471777862
+        }
+      ],
+      "cash": {
+        "US_EUR": 584.979935948457,
+        "Baltic_Robur_EUR": 1256.2579209099993
+      },
+      "initial_pool_and_execution_replay": {
+        "passed": true,
+        "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
+        "sales_reinvestment_required": true,
+        "sales_reinvestment_passed": true,
+        "maximum_US_cash_increase_EUR": -6.405154306321492e-05,
+        "maximum_NONUS_cash_increase_EUR": -749.7,
+        "US_cash_EUR": [
+          584.979935948457
+        ],
+        "NONUS_cash_EUR": [
+          1256.2579209099993
+        ],
+        "minimum_US_cash_EUR": 584.979935948457,
+        "minimum_NONUS_cash_EUR": 1256.2579209099993,
+        "total_cash_EUR": [
+          1841.2378568584563
+        ],
+        "opening_total_wealth_EUR": 16469.598950285166,
+        "cross_pool_transfers_allowed": false,
+        "allocation_policy_validation": {
+          "single_asset_violations": [],
+          "passed": true,
+          "issuer_counts": [
+            [
+              0,
+              3,
+              1,
+              1,
+              0,
+              3,
+              4,
+              4,
+              1,
+              0,
+              0
+            ]
+          ],
+          "applicable_sector_caps": [
+            [
+              0.3,
+              0.4,
+              0.3,
+              0.3,
+              0.3,
+              0.4,
+              0.4,
+              0.4,
+              0.3,
+              0.3,
+              0.3
+            ]
+          ],
+          "sector_values_EUR": [
+            [
+              0.0,
+              2044.7339050890573,
+              78.88389471777862,
+              588.6999999999999,
+              0.0,
+              4288.25,
+              4319.701214529875,
+              2368.64,
+              498.47400000000005,
+              0.0,
+              0.0
+            ]
+          ],
+          "invested_value_EUR": [
+            14628.361093426713
+          ],
+          "violations": [],
+          "single_equity_violations": [],
+          "single_issuer_violations": [],
+          "policy_version": "SECTOR40_EQUITY30_FUNDS_EXEMPT_NO_PURCHASE_CAPS_V2",
+          "direct_US_geographical_cap_passed": true,
+          "funds_sector_exempt": true,
+          "purchase_caps_removed": true
+        },
+        "investment_execution_validation": {
+          "passed": true,
+          "checks": {
+            "minimum_position": true,
+            "no_reference_only_buys": true,
+            "finite_wealth": true
+          },
+          "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+          "policy_sha256": "ac46a51a9e4e2e131ae62d7c9fcfb0231cd2e9fd5edf6ac96a1c1fe5e5d48e06",
+          "minimum_position_fraction": 0.001,
+          "denominator": "Total market value of both pools including permitted cash, at each node",
+          "decision_nodes": 1,
+          "minimum_position_violations": 0,
+          "reference_only_purchase_violations": 0
+        }
+      },
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.7368421052631579,
+        "netSD": 0.7368421052631579,
+        "penalty": 0.0,
+        "OUT": 196,
+        "IN": 0,
+        "D": 266,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "source_sha256": "056d8b1c255958bd4ecd580b30dc2e0e6b4455e9ec21a44a8f580d5c89e13250",
+      "solver": "Gurobi",
+      "global_optimality_proved": false,
+      "observation_date": "2026-12-23"
+    },
+    {
+      "model": "NETSD_R2",
+      "policy": "NO_SALE",
+      "context": "R2",
+      "id": "NETSD_R2_NO_SALE_R2",
+      "allocations": [
+        {
+          "asset": "AKO1L",
+          "current_units": 300.0,
+          "target_units": 300.0,
+          "change_units": 0.0,
+          "price_EUR": 1.67,
+          "target_value_EUR": 501.0
+        },
+        {
+          "asset": "APG1L",
+          "current_units": 200.0,
+          "target_units": 200.0,
+          "change_units": 0.0,
+          "price_EUR": 4.01,
+          "target_value_EUR": 802.0
+        },
+        {
+          "asset": "EFT1T",
+          "current_units": 0.0,
+          "target_units": 1.0,
+          "change_units": 1.0,
+          "price_EUR": 19.55,
+          "target_value_EUR": 19.55
+        },
+        {
+          "asset": "GRG1L",
+          "current_units": 543.0,
+          "target_units": 543.0,
+          "change_units": 0.0,
+          "price_EUR": 0.918,
+          "target_value_EUR": 498.47400000000005
+        },
+        {
+          "asset": "HAE1T",
+          "current_units": 100.0,
+          "target_units": 107.0,
+          "change_units": 7.0,
+          "price_EUR": 5.1,
+          "target_value_EUR": 545.6999999999999
+        },
+        {
+          "asset": "KNE1L",
+          "current_units": 1100.0,
+          "target_units": 1100.0,
+          "change_units": 0.0,
+          "price_EUR": 0.466,
+          "target_value_EUR": 512.6
+        },
+        {
+          "asset": "MRK1T",
+          "current_units": 36.0,
+          "target_units": 36.0,
+          "change_units": 0.0,
+          "price_EUR": 25.95,
+          "target_value_EUR": 934.1999999999999
+        },
+        {
+          "asset": "PZV1L",
+          "current_units": 0.0,
+          "target_units": 8.0,
+          "change_units": 8.0,
+          "price_EUR": 2.08,
+          "target_value_EUR": 16.64
+        },
+        {
+          "asset": "ROE1L",
+          "current_units": 700.0,
+          "target_units": 703.0,
+          "change_units": 3.0,
+          "price_EUR": 0.841,
+          "target_value_EUR": 591.223
+        },
+        {
+          "asset": "RSU1L",
+          "current_units": 150.0,
+          "target_units": 150.0,
+          "change_units": 0.0,
+          "price_EUR": 4.34,
+          "target_value_EUR": 651.0
+        },
+        {
+          "asset": "SAF1R",
+          "current_units": 100.0,
+          "target_units": 100.0,
+          "change_units": 0.0,
+          "price_EUR": 15.15,
+          "target_value_EUR": 1515.0
+        },
+        {
+          "asset": "TAL1T",
+          "current_units": 1000.0,
+          "target_units": 1000.0,
+          "change_units": 0.0,
+          "price_EUR": 0.597,
+          "target_value_EUR": 597.0
+        },
+        {
+          "asset": "TKM1T",
+          "current_units": 325.0,
+          "target_units": 325.0,
+          "change_units": 0.0,
+          "price_EUR": 8.89,
+          "target_value_EUR": 2889.25
+        },
+        {
+          "asset": "TSM1T",
+          "current_units": 330.0,
+          "target_units": 930.0,
+          "change_units": 600.0,
+          "price_EUR": 1.248,
+          "target_value_EUR": 1160.64
+        },
+        {
+          "asset": "VLP1L",
+          "current_units": 140.0,
+          "target_units": 140.0,
+          "change_units": 0.0,
+          "price_EUR": 15.3,
+          "target_value_EUR": 2142.0
+        },
+        {
+          "asset": "SE0014261756",
+          "current_units": 2.6129,
+          "target_units": 2.6135,
+          "change_units": 0.000600000000000378,
+          "price_EUR": 19.7706,
+          "target_value_EUR": 51.670463100000006
+        },
+        {
+          "asset": "SE0014261764",
+          "current_units": 15.4759,
+          "target_units": 15.4759,
+          "change_units": 0.0,
+          "price_EUR": 25.1565,
+          "target_value_EUR": 389.31947835
+        },
+        {
+          "asset": "US_BRK_B",
+          "current_units": 0.038121,
+          "target_units": 0.0,
+          "change_units": -0.038121,
+          "price_EUR": 548.2487197135757,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "US_CEG",
+          "current_units": 0.0,
+          "target_units": 2.843321,
+          "change_units": 2.843321,
+          "price_EUR": 263.77599144232005,
+          "target_value_EUR": 749.9998157637689
+        },
+        {
+          "asset": "US_CVX",
+          "current_units": 0.0,
+          "target_units": 0.170477,
+          "change_units": 0.170477,
+          "price_EUR": 195.26128488480987,
+          "target_value_EUR": 33.28755806330773
+        },
+        {
+          "asset": "US_GOOGL",
+          "current_units": 0.383309,
+          "target_units": 0.0,
+          "change_units": -0.383309,
+          "price_EUR": 271.0432791044525,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "US_NVDA",
+          "current_units": 4.65689,
+          "target_units": 0.0,
+          "change_units": -4.65689,
+          "price_EUR": 131.86926162070964,
+          "target_value_EUR": 0.0
+        },
+        {
+          "asset": "US_PFE",
+          "current_units": 5.883,
+          "target_units": 5.778688,
+          "change_units": -0.10431200000000018,
+          "price_EUR": 24.77055699844489,
+          "target_value_EUR": 143.1413204802295
+        }
+      ],
+      "cash": {
+        "US_EUR": 543.1702559778615,
+        "Baltic_Robur_EUR": 1182.7330585499994
+      },
+      "initial_pool_and_execution_replay": {
+        "passed": true,
+        "version": "SEPARATE_US_NONUS_CASH_POOLS_REINVEST_SALES_V2",
+        "sales_reinvestment_required": true,
+        "sales_reinvestment_passed": true,
+        "maximum_US_cash_increase_EUR": -41.80974402213849,
+        "maximum_NONUS_cash_increase_EUR": -823.2248623599999,
+        "US_cash_EUR": [
+          543.1702559778615
+        ],
+        "NONUS_cash_EUR": [
+          1182.7330585499994
+        ],
+        "minimum_US_cash_EUR": 543.1702559778615,
+        "minimum_NONUS_cash_EUR": 1182.7330585499994,
+        "total_cash_EUR": [
+          1725.9033145278609
+        ],
+        "opening_total_wealth_EUR": 16469.598950285166,
+        "cross_pool_transfers_allowed": false,
+        "allocation_policy_validation": {
+          "single_asset_violations": [],
+          "passed": true,
+          "issuer_counts": [
+            [
+              0,
+              1,
+              1,
+              2,
+              0,
+              3,
+              4,
+              4,
+              1,
+              1,
+              1
+            ]
+          ],
+          "applicable_sector_caps": [
+            [
+              0.3,
+              0.3,
+              0.3,
+              0.4,
+              0.3,
+              0.4,
+              0.4,
+              0.4,
+              0.3,
+              0.3,
+              0.3
+            ]
+          ],
+          "sector_values_EUR": [
+            [
+              0.0,
+              1515.0,
+              143.1413204802295,
+              610.7729999999999,
+              0.0,
+              4288.25,
+              3310.64,
+              3153.14,
+              498.47400000000005,
+              33.28755806330773,
+              749.9998157637689
+            ]
+          ],
+          "invested_value_EUR": [
+            14743.695635757305
+          ],
+          "violations": [],
+          "single_equity_violations": [],
+          "single_issuer_violations": [],
+          "policy_version": "SECTOR40_EQUITY30_FUNDS_EXEMPT_NO_PURCHASE_CAPS_V2",
+          "direct_US_geographical_cap_passed": true,
+          "funds_sector_exempt": true,
+          "purchase_caps_removed": true
+        },
+        "investment_execution_validation": {
+          "passed": true,
+          "checks": {
+            "minimum_position": true,
+            "no_reference_only_buys": true,
+            "finite_wealth": true
+          },
+          "policy_version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
+          "policy_sha256": "ac46a51a9e4e2e131ae62d7c9fcfb0231cd2e9fd5edf6ac96a1c1fe5e5d48e06",
+          "minimum_position_fraction": 0.001,
+          "denominator": "Total market value of both pools including permitted cash, at each node",
+          "decision_nodes": 1,
+          "minimum_position_violations": 0,
+          "reference_only_purchase_violations": 0
+        }
+      },
+      "independent_validation": {
+        "passed": true,
+        "objective": 0.6415770609318996,
+        "netSD": 0.6415770609318996,
+        "penalty": 0.0,
+        "OUT": 180,
+        "IN": 1,
+        "D": 279,
+        "original_objective_error": 0.0,
+        "constraints": "Same physical bounds, eligibility, sales, strict US trade floor, invested-value sectors, funds, stage caps and mean floor as saved baseline"
+      },
+      "source_sha256": "e79b25fbcdd22a917b85baa6e2dddb7951d931c6b07b8e364c18dc846d2a5303",
+      "solver": "Gurobi",
+      "global_optimality_proved": false,
+      "observation_date": "2026-12-23"
     }
   ],
   "total_variants": 32,
@@ -7896,5 +8798,5 @@
     "fund_NAV_policy": "Latest genuinely published NAV per fund, regardless of same-day availability",
     "frozen_revision_policy": "Never rewrite inputs under a running solver; new completed information creates a separate revision"
   },
-  "revision_UTC": "2026-12-24T10:23:28.740541+00:00"
+  "revision_UTC": "2026-12-24T10:33:38.445490+00:00"
 }
