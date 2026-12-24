@@ -1,7 +1,7 @@
 {
-  "checked_UTC": "2026-12-19T00:47:22.906010+00:00",
-  "score_snapshot": "2026-12-18T23:44:43.421601+00:00",
-  "source_snapshot_generated_at": "2026-12-18T23:44:43.421601+00:00",
+  "checked_UTC": "2026-12-24T15:12:21.411347+00:00",
+  "score_snapshot": "2026-12-24T12:05:42.366409+00:00",
+  "source_snapshot_generated_at": "2026-12-24T12:05:42.366409+00:00",
   "market_data_refreshed": null,
   "weights": {
     "valuation": 0.34,
@@ -11,18 +11,18 @@
     "liquidity": 0.0425,
     "dividend": 0.15
   },
-  "method": "Dividend-adjusted equity attractiveness. The base is coverage weighted. The dividend component receives 15% where available.",
+  "method": "Experimental share attractiveness; funds have no assigned composite",
   "rows": [
     {
       "asset": "AIR",
       "name": "Airobot Technologies",
       "type": "Share",
       "status": "rated",
-      "score": 32.20599766430805,
+      "score": 32.667208851488255,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 64.82682049784202,
-      "technical_component": 60.288720895586835,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 64.78208053818592,
+      "technical_component": 61.74792391191049,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -34,20 +34,18 @@
           "valid_peers": 9,
           "scored": false
         }
-      },
-      "score_before_dividends": 37.889409016833,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "AKO1L",
       "name": "Akola Group",
       "type": "Share",
       "status": "rated",
-      "score": 66.99426116566916,
+      "score": 63.543495456598656,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 69.79445573349348,
-      "price_date": "2026-12-18",
+      "technical_component": 64.20264798182106,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -59,70 +57,64 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 68.43615500459347,
-      "dividend_score": 58.8235294117647
+      }
     },
     {
       "asset": "AMG1L",
       "name": "Amber Grid",
       "type": "Share",
       "status": "rated",
-      "score": 56.31808896242486,
+      "score": 53.57994581350241,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 59.265435293366444,
-      "price_date": "2026-12-18",
+      "technical_component": 43.40609956598718,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 53,
+          "valid_peers": 52,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 37,
+          "valid_peers": 36,
           "scored": true
         }
-      },
-      "score_before_dividends": 48.609516426382186,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "APG1L",
       "name": "Apranga",
       "type": "Share",
       "status": "rated",
-      "score": 58.90824146555892,
+      "score": 58.050099168519104,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 33.8725658340994,
-      "price_date": "2026-12-18",
+      "technical_component": 23.38103298222674,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 52.91725886704411,
-      "dividend_score": 92.85714285714286
+      }
     },
     {
       "asset": "ARC1T",
       "name": "Arco Vara",
       "type": "Share",
       "status": "rated",
-      "score": 53.71787536361226,
+      "score": 51.58169077467685,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.35347352413726,
-      "technical_component": 71.11506801096276,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.2972391276089,
+      "technical_component": 59.221916101086485,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -134,20 +126,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 45.55044160424972,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "AUG1L",
       "name": "AUGA group",
       "type": "Share",
       "status": "rated",
-      "score": 28.631059790718005,
+      "score": 27.062820765192154,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 83.75,
-      "technical_component": 63.81511134201681,
-      "price_date": "2026-12-18",
+      "technical_component": 55.75433131563605,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -159,20 +149,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 33.68359975378589,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "BAL1R",
       "name": "Amber Latvijas balzams",
       "type": "Share",
       "status": "rated",
-      "score": 67.70703860709462,
+      "score": 67.47183442988975,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 95.21968411625191,
-      "technical_component": 51.22679746095199,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 93.33521040424581,
+      "technical_component": 47.0448153980388,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -184,20 +172,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 62.00828071422897,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "BERCM",
       "name": "Bercman Technologies",
       "type": "Share",
       "status": "rated",
-      "score": 37.261328600753664,
+      "score": 39.19137725576076,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 63.75000000000001,
-      "technical_component": 66.61185188868897,
-      "price_date": "2026-12-18",
+      "technical_component": 70.87249399954048,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -209,20 +195,18 @@
           "valid_peers": 9,
           "scored": false
         }
-      },
-      "score_before_dividends": 43.83685717735725,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "CPA1T",
       "name": "Coop Pank",
       "type": "Share",
       "status": "rated",
-      "score": 49.8683828500258,
+      "score": 49.525552714404775,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 95.6094191528643,
-      "technical_component": 18.23622627903997,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 95.37635785147171,
+      "technical_component": 16.897278659991922,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -234,20 +218,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 49.845156294148005,
-      "dividend_score": 50.0
+      }
     },
     {
       "asset": "CTS1L",
       "name": "City Service",
       "type": "Share",
       "status": "rated",
-      "score": 49.25546988988976,
+      "score": 48.98909334776645,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 89.5,
+      "evidence_coverage_pct": 90.0,
       "technical_component": 43.987052318623384,
-      "price_date": "2026-12-18",
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -259,20 +241,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 57.94761163516443,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "DGR1R",
       "name": "DelfinGroup",
       "type": "Share",
       "status": "rated",
-      "score": 63.01263651326506,
+      "score": 63.37061770454133,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 92.96881848487948,
-      "technical_component": 41.37071329466304,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 92.84546940348109,
+      "technical_component": 43.78189577555348,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -284,20 +264,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 57.74595892316897,
-      "dividend_score": 92.85714285714286
+      }
     },
     {
       "asset": "EFT1T",
       "name": "EfTEN Real Estate Fund",
       "type": "Share",
       "status": "rated",
-      "score": 67.97186231162594,
+      "score": 65.96757277277536,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 47.32989229312028,
-      "price_date": "2026-12-18",
+      "technical_component": 36.71812584658022,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -309,20 +287,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 62.319838013677575,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "EGG",
       "name": "Agrova Baltics",
       "type": "Share",
       "status": "rated",
-      "score": 46.305157112836945,
+      "score": 47.3288290297709,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.07004143779449,
-      "technical_component": 46.20712793470754,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.02550415228873,
+      "technical_component": 50.33784500493303,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -334,9 +310,7 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 48.248281724444844,
-      "dividend_score": 35.294117647058826
+      }
     },
     {
       "asset": "EJTC",
@@ -359,20 +333,18 @@
           "valid_peers": 7,
           "scored": false
         }
-      },
-      "score_before_dividends": null,
-      "dividend_score": null
+      }
     },
     {
       "asset": "ELEVR",
       "name": "Eleving Group",
       "type": "Share",
       "status": "rated",
-      "score": 61.98758494567803,
+      "score": 62.42224300323945,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.47313422602126,
-      "technical_component": 33.47152525374919,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.41192814202464,
+      "technical_component": 35.916040426189454,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -384,20 +356,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 57.800520104159034,
-      "dividend_score": 85.71428571428571
+      }
     },
     {
       "asset": "EWA1L",
       "name": "East West Agro",
       "type": "Share",
       "status": "rated",
-      "score": 65.36361664033156,
+      "score": 62.684939231387865,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
-      "technical_component": 58.09528602243158,
-      "price_date": "2026-12-18",
+      "technical_component": 46.275523678819866,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -409,9 +379,7 @@
           "valid_peers": 9,
           "scored": false
         }
-      },
-      "score_before_dividends": 59.251313694507715,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "FRGTE",
@@ -434,20 +402,18 @@
           "valid_peers": 7,
           "scored": false
         }
-      },
-      "score_before_dividends": null,
-      "dividend_score": null
+      }
     },
     {
       "asset": "GRB2G",
       "name": "Grab2Go",
       "type": "Share",
       "status": "rated",
-      "score": 37.58946115732105,
+      "score": 33.85669761715865,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 83.75,
-      "technical_component": 44.47235881184682,
-      "price_date": "2026-12-18",
+      "technical_component": 25.68268604852909,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -459,45 +425,41 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 44.222895479201235,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "GRG1L",
       "name": "Grigeo Group",
       "type": "Share",
       "status": "rated",
-      "score": 77.55075472254111,
+      "score": 76.15313694142384,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 70.39262404281973,
-      "price_date": "2026-12-18",
+      "technical_component": 63.33835661845171,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 53,
+          "valid_peers": 52,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 37,
+          "valid_peers": 36,
           "scored": true
         }
-      },
-      "score_before_dividends": 73.58912320298955,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "HAE1T",
       "name": "Harju Elekter Group",
       "type": "Share",
       "status": "rated",
-      "score": 58.76423666347675,
+      "score": 58.238543637086224,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.28125315357308,
-      "technical_component": 48.28065761861536,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.22792480993111,
+      "technical_component": 45.34702799318396,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -509,20 +471,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 54.69589340088174,
-      "dividend_score": 81.81818181818181
+      }
     },
     {
       "asset": "HPR1T",
       "name": "Hepsor",
       "type": "Share",
       "status": "rated",
-      "score": 59.5587335684886,
+      "score": 62.300232622593164,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 71.34267590680045,
-      "technical_component": 51.909915055141745,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 71.2868901318994,
+      "technical_component": 64.64353085740558,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -534,20 +494,18 @@
           "valid_peers": 3,
           "scored": false
         }
-      },
-      "score_before_dividends": 59.4808630217513,
-      "dividend_score": 60.0
+      }
     },
     {
       "asset": "IDX1R",
       "name": "INDEXO",
       "type": "Share",
       "status": "rated",
-      "score": 34.731036638786,
+      "score": 35.952574685888756,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 41.35440856370549,
-      "price_date": "2026-12-18",
+      "technical_component": 47.807143914610705,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -559,20 +517,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 40.86004310445412,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "IGN1L",
       "name": "Ignitis grup\u0117",
       "type": "Share",
       "status": "rated",
-      "score": 61.265384344726044,
+      "score": 65.53734672429479,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 24.064573812756464,
-      "price_date": "2026-12-18",
+      "technical_component": 46.68464133287851,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -584,20 +540,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 56.95087233833316,
-      "dividend_score": 85.71428571428571
+      }
     },
     {
       "asset": "IGR1R",
       "name": "LAU Infra Grupa",
       "type": "Share",
       "status": "rated",
-      "score": 47.33643376147418,
+      "score": 47.926943695397384,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 83.5951218856255,
-      "technical_component": 57.20154279275056,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 83.52884743324235,
+      "technical_component": 62.807442558407836,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -609,20 +563,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 55.68992207232257,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "INC1L",
       "name": "INVL Technology",
       "type": "Share",
       "status": "rated",
-      "score": 58.236025658510066,
+      "score": 55.87305532427907,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.27514973549185,
-      "technical_component": 48.236101646631454,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.2220754284358,
+      "technical_component": 36.58284999925432,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -634,20 +586,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 68.51297136295302,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "INF1T",
       "name": "Infortar",
       "type": "Share",
       "status": "rated",
-      "score": 68.44439483635247,
+      "score": 71.79092980325905,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.39581826081506,
-      "technical_component": 42.62344746342242,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.3378245164526,
+      "technical_component": 52.233418559266916,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -659,20 +609,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 66.65727123604492,
-      "dividend_score": 78.57142857142857
+      }
     },
     {
       "asset": "INL1L",
       "name": "INVL Baltic Farmland",
       "type": "Share",
       "status": "rated",
-      "score": 54.55825132237815,
+      "score": 54.43701377091364,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
-      "technical_component": 56.47042940603366,
-      "price_date": "2026-12-18",
+      "technical_component": 55.88679879352104,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -684,20 +632,18 @@
           "valid_peers": 3,
           "scored": false
         }
-      },
-      "score_before_dividends": 57.12735449691547,
-      "dividend_score": 40.0
+      }
     },
     {
       "asset": "INR1L",
       "name": "INVL Baltic Real Estate",
       "type": "Share",
       "status": "rated",
-      "score": 59.41770966505733,
+      "score": 59.2592898489263,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 90.0,
-      "technical_component": 45.558132044331686,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 83.75,
+      "technical_component": 40.68685866221607,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -709,20 +655,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 57.55024666477333,
-      "dividend_score": 70.0
+      }
     },
     {
       "asset": "IVL1L",
       "name": "Invalda INVL",
       "type": "Share",
       "status": "rated",
-      "score": 72.56772730471516,
+      "score": 69.4154763934403,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 54.75388393819595,
-      "price_date": "2026-12-18",
+      "technical_component": 46.21611928811882,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -734,20 +678,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 72.76875481226995,
-      "dividend_score": 71.42857142857143
+      }
     },
     {
       "asset": "KALVE",
       "name": "Kalve Coffee",
       "type": "Share",
       "status": "rated",
-      "score": 49.49335088324693,
+      "score": 50.13286160032443,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 71.3255173513425,
-      "technical_component": 54.13019936228707,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 71.27044448363488,
+      "technical_component": 56.758628427176305,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -759,20 +701,18 @@
           "valid_peers": 9,
           "scored": false
         }
-      },
-      "score_before_dividends": 58.22747162734933,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "KNE1L",
       "name": "KN Energies",
       "type": "Share",
       "status": "rated",
-      "score": 59.74205543701395,
+      "score": 57.75818363609668,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 45.94746771855854,
-      "price_date": "2026-12-18",
+      "technical_component": 35.005830100901115,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -784,20 +724,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 55.044129391139414,
-      "dividend_score": 86.36363636363636
+      }
     },
     {
       "asset": "KNR1L",
       "name": "Kauno energija",
       "type": "Share",
       "status": "rated",
-      "score": 53.06752021667393,
+      "score": 53.1488254448083,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 64.10644945956591,
-      "price_date": "2026-12-18",
+      "technical_component": 62.52377612608166,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -809,20 +747,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 59.91136832213739,
-      "dividend_score": 14.285714285714286
+      }
     },
     {
       "asset": "LGD1L",
       "name": "LITGRID",
       "type": "Share",
       "status": "rated",
-      "score": 47.88128775692697,
+      "score": 47.551617909896926,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 33.353599678108836,
-      "price_date": "2026-12-18",
+      "technical_component": 31.04550122840041,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -834,20 +770,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 48.76790156277123,
-      "dividend_score": 42.857142857142854
+      }
     },
     {
       "asset": "LHV1T",
       "name": "LHV Group",
       "type": "Share",
       "status": "rated",
-      "score": 65.3572436656222,
+      "score": 62.8987052795505,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 95.82964060729395,
-      "technical_component": 60.40611298248313,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 95.58742949959073,
+      "technical_component": 47.13364238450774,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -859,20 +793,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 63.65558078308494,
-      "dividend_score": 75.0
+      }
     },
     {
       "asset": "LINDA",
       "name": "Linda Nektar",
       "type": "Share",
       "status": "rated",
-      "score": 39.14532222219897,
+      "score": 38.66529967531623,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 63.75000000000001,
-      "technical_component": 65.02421926838943,
-      "price_date": "2026-12-18",
+      "technical_component": 63.22413471757916,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -884,9 +816,7 @@
           "valid_peers": 9,
           "scored": false
         }
-      },
-      "score_before_dividends": 38.78688427525138,
-      "dividend_score": 41.1764705882353
+      }
     },
     {
       "asset": "LVN1T",
@@ -895,9 +825,9 @@
       "status": "insufficient_evidence",
       "score": null,
       "reason": "Combined score unavailable: valuation and/or quality evidence missing; requires a quoted price, both valuation and quality, and at least50% weighted evidence coverage.",
-      "evidence_coverage_pct": 43.35295242650005,
-      "technical_component": 64.00614479541078,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 43.29673968064359,
+      "technical_component": 49.02451085796088,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -909,120 +839,110 @@
           "valid_peers": 3,
           "scored": false
         }
-      },
-      "score_before_dividends": null,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "MAGIC",
       "name": "TextMagic",
       "type": "Share",
       "status": "rated",
-      "score": 59.3317750762355,
+      "score": 59.937219514803175,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.13305839990727,
-      "technical_component": 47.67581237990702,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.08589822118056,
+      "technical_component": 50.56743189820705,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 53,
+          "valid_peers": 52,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 37,
+          "valid_peers": 36,
           "scored": true
         }
-      },
-      "score_before_dividends": 54.67603790481488,
-      "dividend_score": 85.71428571428571
+      }
     },
     {
       "asset": "MDARA",
       "name": "MADARA Cosmetics",
       "type": "Share",
       "status": "rated",
-      "score": 57.25954698587819,
+      "score": 57.10933246070987,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
-      "technical_component": 44.46277155165597,
-      "price_date": "2026-12-18",
+      "technical_component": 40.88398407100785,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": false
         }
-      },
-      "score_before_dividends": 53.49862670607518,
-      "dividend_score": 78.57142857142857
+      }
     },
     {
       "asset": "MODE",
       "name": "Modera",
       "type": "Share",
       "status": "rated",
-      "score": 45.074692791966854,
+      "score": 48.96461029360238,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
-      "technical_component": 46.684323598494885,
-      "price_date": "2026-12-18",
+      "technical_component": 61.81563591929023,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 53,
+          "valid_peers": 52,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 37,
+          "valid_peers": 36,
           "scored": false
         }
-      },
-      "score_before_dividends": 53.02905034349042,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "MOLNR",
       "name": "J. Molner",
       "type": "Share",
       "status": "rated",
-      "score": 39.204243836828496,
+      "score": 38.99299152879011,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 71.0841433703171,
-      "technical_component": 63.346606808242406,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 71.03901913390199,
+      "technical_component": 60.01782263871441,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 53,
+          "valid_peers": 52,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 37,
+          "valid_peers": 36,
           "scored": false
         }
-      },
-      "score_before_dividends": 46.122639808033526,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "MRK1T",
       "name": "Merko Ehitus",
       "type": "Share",
       "status": "rated",
-      "score": 63.3650594461784,
+      "score": 63.19376949022476,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.42800397968507,
-      "technical_component": 60.473915819115405,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.36867297645111,
+      "technical_component": 59.843311273839575,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1034,20 +954,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 58.50434801154678,
-      "dividend_score": 90.9090909090909
+      }
     },
     {
       "asset": "NCN1T",
       "name": "Nordecon",
       "type": "Share",
       "status": "rated",
-      "score": 40.670995331260144,
+      "score": 41.97478725132309,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.42800397968507,
-      "technical_component": 44.26184799380246,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.36867297645111,
+      "technical_component": 50.415999509820296,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1059,20 +977,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 47.848229801482525,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "NEOFI",
       "name": "NEO Finance",
       "type": "Share",
       "status": "rated",
-      "score": 54.13260981702767,
+      "score": 54.2178223062932,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
-      "technical_component": 62.83258420636725,
-      "price_date": "2026-12-18",
+      "technical_component": 57.405346647899954,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1084,45 +1000,41 @@
           "valid_peers": 7,
           "scored": false
         }
-      },
-      "score_before_dividends": 58.643406507427514,
-      "dividend_score": 28.571428571428573
+      }
     },
     {
       "asset": "NTU1L",
       "name": "Novaturas",
       "type": "Share",
       "status": "rated",
-      "score": 41.29183588732605,
+      "score": 43.7691891275787,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 70.51074887458536,
-      "price_date": "2026-12-18",
+      "technical_component": 74.72892686695798,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 48.57863045567771,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "PKG1T",
       "name": "Pro Kapital Grupp",
       "type": "Share",
       "status": "rated",
-      "score": 35.62579982251948,
+      "score": 36.60539267289798,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.60634054547477,
-      "technical_component": 47.62187472682567,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.53959997790338,
+      "technical_component": 53.9530955820143,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1134,20 +1046,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 41.91270567355233,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "PRF1T",
       "name": "PRFoods",
       "type": "Share",
       "status": "rated",
-      "score": 35.48560776403397,
+      "score": 33.06310318229914,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 93.47898550163639,
-      "technical_component": 66.0892305181743,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 93.3341830995199,
+      "technical_component": 53.57807348885737,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1159,45 +1069,41 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 41.74777384003997,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "PRIMO",
       "name": "Primostar Group",
       "type": "Share",
       "status": "rated",
-      "score": 44.451179743431226,
+      "score": 42.42300591319827,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 63.75000000000001,
-      "technical_component": 74.79492706141363,
-      "price_date": "2026-12-18",
+      "technical_component": 67.66935582529828,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 53,
+          "valid_peers": 52,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 37,
+          "valid_peers": 36,
           "scored": false
         }
-      },
-      "score_before_dividends": 44.451179743431226,
-      "dividend_score": null
+      }
     },
     {
       "asset": "PZV1L",
       "name": "Pieno \u017evaig\u017ed\u0117s",
       "type": "Share",
       "status": "rated",
-      "score": 58.224868296715954,
+      "score": 57.915133884199065,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 93.36747367291537,
-      "technical_component": 28.34727290871046,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 93.22756118372044,
+      "technical_component": 27.69167298395189,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1209,20 +1115,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 52.92891079890458,
-      "dividend_score": 88.23529411764706
+      }
     },
     {
       "asset": "RKB1R",
       "name": "R\u012bgas ku\u0123u b\u016bv\u0113tava",
       "type": "Share",
       "status": "rated",
-      "score": 27.65095640696819,
+      "score": 25.717644685767056,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 56.732548522077934,
-      "price_date": "2026-12-18",
+      "technical_component": 47.34931397912877,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1234,20 +1138,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 32.530536949374344,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "ROE1L",
       "name": "Artea Bankas",
       "type": "Share",
       "status": "rated",
-      "score": 68.0835746671568,
+      "score": 67.57484606136671,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.3466111665805,
-      "technical_component": 48.633873076117254,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.29056249045179,
+      "technical_component": 45.99829557444599,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1259,20 +1161,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 62.45126431430212,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "RSU1L",
       "name": "Roki\u0161kio s\u016bris",
       "type": "Share",
       "status": "rated",
-      "score": 64.19499366485792,
+      "score": 63.73314976833586,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 54.170717520070404,
-      "price_date": "2026-12-18",
+      "technical_component": 51.67048986972638,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1284,70 +1184,64 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 60.99064998633803,
-      "dividend_score": 82.3529411764706
+      }
     },
     {
       "asset": "SAF1R",
       "name": "SAF Tehnika",
       "type": "Share",
       "status": "rated",
-      "score": 50.04674791507949,
+      "score": 49.65260218753054,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 73.00007797857164,
-      "technical_component": 67.739234811347,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 72.87520867468129,
+      "technical_component": 65.40135740855732,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 53,
+          "valid_peers": 52,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 37,
+          "valid_peers": 36,
           "scored": false
         }
-      },
-      "score_before_dividends": 58.87852695891705,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "SAUNA",
       "name": "Saunum Group",
       "type": "Share",
       "status": "rated",
-      "score": 40.0723437849075,
+      "score": 38.808464741897424,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 63.75000000000001,
-      "technical_component": 66.6073800525507,
-      "price_date": "2026-12-18",
+      "technical_component": 54.10267779774208,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": false
         }
-      },
-      "score_before_dividends": 47.14393386459706,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "SCM1R",
       "name": "Siguldas ciltslietu un m\u0101ksl\u012bg\u0101s aps\u0113klo\u0161anas stacija",
       "type": "Share",
       "status": "rated",
-      "score": 38.35012103329726,
+      "score": 43.70600015665494,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
-      "technical_component": 42.57149355294348,
-      "price_date": "2026-12-18",
+      "technical_component": 62.103498825698146,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1359,145 +1253,133 @@
           "valid_peers": 9,
           "scored": false
         }
-      },
-      "score_before_dividends": 42.00360259972688,
-      "dividend_score": 17.647058823529413
+      }
     },
     {
       "asset": "SFG1T",
       "name": "Silvano Fashion Group",
       "type": "Share",
-      "status": "rated",
-      "score": 59.58145589835113,
-      "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.36698745194181,
-      "technical_component": 36.905968280422286,
-      "price_date": "2026-12-18",
+      "status": "insufficient_evidence",
+      "score": null,
+      "reason": "Combined score unavailable: valuation and/or quality evidence missing; requires a quoted price, both valuation and quality, and at least50% weighted evidence coverage.",
+      "evidence_coverage_pct": 26.310191575959855,
+      "technical_component": 44.14047907060169,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
-          "scored": true
+          "valid_peers": 10,
+          "scored": false
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
-          "scored": true
+          "valid_peers": 7,
+          "scored": false
         }
-      },
-      "score_before_dividends": 70.09583046864839,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "SKN1T",
       "name": "Nordic Fibreboard",
       "type": "Share",
       "status": "rated",
-      "score": 30.804378935264076,
+      "score": 35.11043973463011,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 85.36738895735053,
-      "technical_component": 33.97402841977378,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 85.30006996275544,
+      "technical_component": 56.51927750949884,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 36.24044580619303,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "TAL1T",
       "name": "Tallink Grupp",
       "type": "Share",
       "status": "rated",
-      "score": 72.99945748967043,
+      "score": 73.88604547503815,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.28204281638122,
-      "technical_component": 78.0928312784587,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.2287762375993,
+      "technical_component": 70.07090737613785,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 70.75566427356185,
-      "dividend_score": 85.71428571428571
+      }
     },
     {
       "asset": "TEL1L",
       "name": "Telia Lietuva",
       "type": "Share",
       "status": "rated",
-      "score": 60.78401481345581,
+      "score": 57.96036506269171,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.2816479241602,
-      "technical_component": 54.5081578129082,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.22830314936918,
+      "technical_component": 38.85506918178585,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 53,
+          "valid_peers": 52,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 37,
+          "valid_peers": 36,
           "scored": true
         }
-      },
-      "score_before_dividends": 53.86354683935978,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "TKM1T",
       "name": "TKM Grupp",
       "type": "Share",
       "status": "rated",
-      "score": 64.79474300392907,
+      "score": 64.27475691800016,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 71.38773416136627,
-      "price_date": "2026-12-18",
+      "technical_component": 60.60289861565696,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 58.58205059285773,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "TPD1T",
       "name": "Trigon Property Development",
       "type": "Share",
       "status": "rated",
-      "score": 38.653102838206856,
+      "score": 40.07075495939689,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 57.50000000000001,
-      "technical_component": 48.742090956566805,
-      "price_date": "2026-12-18",
+      "technical_component": 54.55482185674875,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1509,20 +1391,18 @@
           "valid_peers": 3,
           "scored": false
         }
-      },
-      "score_before_dividends": 45.47423863318454,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "TSM1T",
       "name": "Tallinna Sadam",
       "type": "Share",
       "status": "rated",
-      "score": 57.74697137379742,
+      "score": 57.05905583315659,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.47642811041334,
-      "technical_component": 40.07166658627969,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.41508517143009,
+      "technical_component": 36.251020868938625,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1534,20 +1414,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 51.09269359484188,
-      "dividend_score": 95.45454545454545
+      }
     },
     {
       "asset": "TVE1T",
       "name": "Tallinna Vesi",
       "type": "Share",
       "status": "rated",
-      "score": 60.86573766352197,
+      "score": 62.38074503552506,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 91.36393772767799,
-      "technical_component": 69.15447522075418,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 91.30726856226738,
+      "technical_component": 77.43563015437084,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1559,95 +1437,87 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 53.95969136884938,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "UTR1L",
       "name": "Utenos trikota\u017eas",
       "type": "Share",
       "status": "rated",
-      "score": 18.45163064655801,
+      "score": 17.67630677120389,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 83.75,
-      "technical_component": 52.3630076069779,
-      "price_date": "2026-12-18",
+      "technical_component": 47.72538221895605,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 21.707800760656482,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "VBL1L",
       "name": "Vilniaus baldai",
       "type": "Share",
       "status": "rated",
-      "score": 72.46783127852463,
+      "score": 73.42997785766161,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 70.0,
-      "technical_component": 78.21542741440496,
-      "price_date": "2026-12-18",
+      "technical_component": 74.69226519519886,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": false
         }
-      },
-      "score_before_dividends": 72.6512300755752,
-      "dividend_score": 71.42857142857143
+      }
     },
     {
       "asset": "VIRSI",
       "name": "VIR\u0160I-A",
       "type": "Share",
       "status": "rated",
-      "score": 60.513742187651594,
+      "score": 58.13031101023075,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 52.59872490259241,
-      "price_date": "2026-12-18",
+      "technical_component": 28.230389619755037,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 11,
+          "valid_peers": 10,
           "scored": true
         },
         "raw_book_yield": {
           "scope": "sector / declared peer group",
-          "valid_peers": 8,
+          "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 62.3691084560607,
-      "dividend_score": 50.0
+      }
     },
     {
       "asset": "VLP1L",
       "name": "Vilky\u0161ki\u0173 pienin\u0117",
       "type": "Share",
       "status": "rated",
-      "score": 56.90671019343901,
+      "score": 57.89387843707822,
       "reason": "Combined score available under the stated experimental stock method.",
-      "evidence_coverage_pct": 95.61287635386155,
-      "technical_component": 45.06552340862076,
-      "price_date": "2026-12-18",
+      "evidence_coverage_pct": 95.37925710525023,
+      "technical_component": 46.003636478856464,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1659,20 +1529,18 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 57.60651026217739,
-      "dividend_score": 52.94117647058823
+      }
     },
     {
       "asset": "ZMP1L",
       "name": "\u017demaitijos pienas",
       "type": "Share",
       "status": "rated",
-      "score": 63.863281461199186,
+      "score": 65.99176236800292,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 90.0,
-      "technical_component": 53.669006791524154,
-      "price_date": "2026-12-18",
+      "technical_component": 56.472546966450906,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1684,9 +1552,7 @@
           "valid_peers": 9,
           "scored": true
         }
-      },
-      "score_before_dividends": 69.94296088860804,
-      "dividend_score": 29.41176470588235
+      }
     },
     {
       "asset": "SE0013876927",
@@ -1981,11 +1847,11 @@
       "name": "Apple Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 53.70229666313903,
+      "score": 43.141510468922704,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 48.61364224397623,
-      "price_date": "2026-12-18",
+      "technical_component": 42.40062036380367,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -1997,20 +1863,18 @@
           "valid_peers": 8,
           "scored": true
         }
-      },
-      "score_before_dividends": 54.35564313310474,
-      "dividend_score": 50.0
+      }
     },
     {
       "asset": "US_ABBV",
       "name": "AbbVie Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 31.070661806479578,
+      "score": 27.83135078462729,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 45.474389250603934,
-      "price_date": "2026-12-18",
+      "technical_component": 30.468757311141125,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2022,20 +1886,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 26.469686158883537,
-      "dividend_score": 57.142857142857146
+      }
     },
     {
       "asset": "US_AMAT",
       "name": "Applied Materials, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 68.0804403675481,
+      "score": 70.91889660597548,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 40.481589662448556,
-      "price_date": "2026-12-18",
+      "technical_component": 54.6738708545854,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2047,20 +1909,18 @@
           "valid_peers": 8,
           "scored": true
         }
-      },
-      "score_before_dividends": 66.85934160888013,
-      "dividend_score": 75.0
+      }
     },
     {
       "asset": "US_AMD",
       "name": "ADVANCED MICRO DEVICES INC",
       "type": "Share",
       "status": "rated",
-      "score": 40.103490500790286,
+      "score": 41.49643647797009,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 37.57596506200814,
-      "price_date": "2026-12-18",
+      "technical_component": 44.54069494790721,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2072,20 +1932,18 @@
           "valid_peers": 8,
           "scored": true
         }
-      },
-      "score_before_dividends": 47.180577059753276,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_AMT",
       "name": "AMERICAN TOWER CORP /MA/",
       "type": "Share",
       "status": "rated",
-      "score": 53.489418355885746,
+      "score": 53.724056143502494,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 22.822848591646213,
-      "price_date": "2026-12-18",
+      "technical_component": 23.909773637223807,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2097,20 +1955,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 47.046374536336174,
-      "dividend_score": 90.0
+      }
     },
     {
       "asset": "US_AMZN",
       "name": "AMAZON COM INC",
       "type": "Share",
       "status": "rated",
-      "score": 49.87152624309644,
+      "score": 49.09748758692459,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 29.338079041611802,
-      "price_date": "2026-12-18",
+      "technical_component": 25.46788576075258,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2122,20 +1978,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 58.67238381540758,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_APP",
       "name": "AppLovin Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 33.1283369537004,
+      "score": 33.89193832630768,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 16.35544669012837,
-      "price_date": "2026-12-18",
+      "technical_component": 20.173453553164773,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2147,20 +2001,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 38.97451406317694,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_AVGO",
       "name": "Broadcom Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 57.428641195315876,
+      "score": 57.772392715882525,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 22.648510885870728,
-      "price_date": "2026-12-18",
+      "technical_component": 24.367268488704006,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2172,20 +2024,18 @@
           "valid_peers": 8,
           "scored": true
         }
-      },
-      "score_before_dividends": 52.121930818018676,
-      "dividend_score": 87.5
+      }
     },
     {
       "asset": "US_AXP",
       "name": "American Express Company",
       "type": "Share",
       "status": "rated",
-      "score": 60.81932548573052,
+      "score": 53.0847048499953,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 50.38552534075775,
-      "price_date": "2026-12-18",
+      "technical_component": 49.212422162081594,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2197,20 +2047,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 62.7286182185065,
-      "dividend_score": 50.0
+      }
     },
     {
       "asset": "US_BAC",
       "name": "Bank of America Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 42.75266110953822,
+      "score": 41.88300559101714,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 52.95916400093317,
-      "price_date": "2026-12-18",
+      "technical_component": 48.6108864083278,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2222,20 +2070,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 45.88548365828026,
-      "dividend_score": 25.0
+      }
     },
     {
       "asset": "US_BRK_B",
       "name": "BERKSHIRE HATHAWAY INC",
       "type": "Share",
       "status": "rated",
-      "score": 55.665844121216885,
+      "score": 55.28254750186023,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 29.981297291410385,
-      "price_date": "2026-12-18",
+      "technical_component": 28.064814194627115,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2247,20 +2093,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 65.48922837790222,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_CAT",
       "name": "CATERPILLAR INC",
       "type": "Share",
       "status": "rated",
-      "score": 53.475291911131734,
+      "score": 43.57826709371635,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 43.968258670606275,
-      "price_date": "2026-12-18",
+      "technical_component": 38.80131640171121,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2272,20 +2116,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 52.4843006441122,
-      "dividend_score": 59.09090909090909
+      }
     },
     {
       "asset": "US_CB",
       "name": "Chubb Limited",
       "type": "Share",
       "status": "rated",
-      "score": 66.12835062389378,
+      "score": 64.59226281690773,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 51.534009978993424,
-      "price_date": "2026-12-18",
+      "technical_component": 43.853570944063165,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2297,20 +2139,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 67.71402594407672,
-      "dividend_score": 57.142857142857146
+      }
     },
     {
       "asset": "US_CEG",
       "name": "Constellation Energy Corp",
       "type": "Share",
       "status": "rated",
-      "score": 28.914657701539134,
+      "score": 28.778125939987266,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 29.42185668170807,
-      "price_date": "2026-12-18",
+      "technical_component": 28.73919787394874,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2322,20 +2162,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 34.017244354751924,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_CNI",
       "name": "Canadian National Railway Company",
       "type": "Share",
       "status": "rated",
-      "score": 68.58081848172871,
+      "score": 64.07648169779395,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 56.44944503905392,
-      "price_date": "2026-12-18",
+      "technical_component": 41.070618262237254,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2347,20 +2185,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 67.04695222449368,
-      "dividend_score": 77.27272727272727
+      }
     },
     {
       "asset": "US_COP",
       "name": "CONOCOPHILLIPS",
       "type": "Share",
       "status": "rated",
-      "score": 56.5844650068155,
+      "score": 56.05565140749247,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 55.29529005931402,
-      "price_date": "2026-12-18",
+      "technical_component": 41.26475647421471,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2372,20 +2208,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 54.80525294919471,
-      "dividend_score": 66.66666666666667
+      }
     },
     {
       "asset": "US_COST",
       "name": "COSTCO WHOLESALE CORP /NEW",
       "type": "Share",
       "status": "rated",
-      "score": 47.55155672259365,
+      "score": 46.79967462820101,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 47.45242652607305,
-      "price_date": "2026-12-18",
+      "technical_component": 43.69301605410986,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2397,20 +2231,18 @@
           "valid_peers": 6,
           "scored": true
         }
-      },
-      "score_before_dividends": 47.638509639037515,
-      "dividend_score": 47.05882352941177
+      }
     },
     {
       "asset": "US_CVS",
       "name": "CVS Health Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 68.01653881999457,
+      "score": 67.559617211975,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 58.316190000498594,
-      "price_date": "2026-12-18",
+      "technical_component": 56.19956784570202,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2422,20 +2254,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 64.89340701511966,
-      "dividend_score": 85.71428571428571
+      }
     },
     {
       "asset": "US_CVX",
       "name": "CHEVRON CORP",
       "type": "Share",
       "status": "rated",
-      "score": 52.834648183526994,
+      "score": 37.14039282806442,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 55.92876625102406,
-      "price_date": "2026-12-18",
+      "technical_component": 41.131848060278315,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2447,20 +2277,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 47.45252727473764,
-      "dividend_score": 83.33333333333333
+      }
     },
     {
       "asset": "US_DE",
       "name": "Deere & Company",
       "type": "Share",
       "status": "rated",
-      "score": 53.338265687117335,
+      "score": 52.17614554974899,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 53.21586259516317,
-      "price_date": "2026-12-18",
+      "technical_component": 44.67408949893145,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2472,20 +2300,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 53.92737139660863,
-      "dividend_score": 50.0
+      }
     },
     {
       "asset": "US_DIS",
       "name": "Walt Disney Co",
       "type": "Share",
       "status": "rated",
-      "score": 65.4879532976967,
+      "score": 62.95116268437103,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 39.98553882564042,
-      "price_date": "2026-12-18",
+      "technical_component": 27.30158575901202,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2497,20 +2323,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 64.43960892166,
-      "dividend_score": 71.42857142857143
+      }
     },
     {
       "asset": "US_DUK",
       "name": "Duke Energy CORP",
       "type": "Share",
       "status": "rated",
-      "score": 62.088951693108456,
+      "score": 59.35796222072824,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 50.567632947137106,
-      "price_date": "2026-12-18",
+      "technical_component": 36.91268558523603,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2522,20 +2346,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 60.44078350449735,
-      "dividend_score": 71.42857142857143
+      }
     },
     {
       "asset": "US_ECL",
       "name": "Ecolab Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 38.65166241581222,
+      "score": 37.71161175519629,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 42.434712820740025,
-      "price_date": "2026-12-18",
+      "technical_component": 38.080066378180916,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2547,20 +2369,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 45.47254401860261,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_EQIX",
       "name": "EQUINIX INC",
       "type": "Share",
       "status": "rated",
-      "score": 44.93318392889286,
+      "score": 45.135448541042315,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 27.318762457321277,
-      "price_date": "2026-12-18",
+      "technical_component": 28.255723528307726,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2572,20 +2392,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 44.03903991634454,
-      "dividend_score": 50.0
+      }
     },
     {
       "asset": "US_FCX",
       "name": "FREEPORT-MCMORAN INC",
       "type": "Share",
       "status": "rated",
-      "score": 55.975019249812235,
+      "score": 55.27614563913063,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 52.219188828228916,
-      "price_date": "2026-12-18",
+      "technical_component": 48.72482077482093,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2597,20 +2415,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 55.26472852919086,
-      "dividend_score": 60.0
+      }
     },
     {
       "asset": "US_FDX",
       "name": "FedEx Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 71.6304139727725,
+      "score": 68.85227321735248,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 50.505059731857855,
-      "price_date": "2026-12-18",
+      "technical_component": 40.02344686384861,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2622,20 +2438,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 71.43685066315481,
-      "dividend_score": 72.72727272727273
+      }
     },
     {
       "asset": "US_GE",
       "name": "GENERAL ELECTRIC CO",
       "type": "Share",
       "status": "rated",
-      "score": 42.85240913989591,
+      "score": 39.303224810197634,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 34.00104776019432,
-      "price_date": "2026-12-18",
+      "technical_component": 23.397983254560003,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2647,20 +2461,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 43.19534765121445,
-      "dividend_score": 40.90909090909091
+      }
     },
     {
       "asset": "US_GEV",
       "name": "GE Vernova Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 33.967339068827584,
+      "score": 36.69345775079703,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 33.08504969033746,
-      "price_date": "2026-12-18",
+      "technical_component": 35.4121139820046,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2672,20 +2484,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 34.34660211305919,
-      "dividend_score": 31.818181818181817
+      }
     },
     {
       "asset": "US_GOOGL",
       "name": "Alphabet Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 58.5154718982726,
+      "score": 57.33092170591184,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 44.98932306601171,
-      "price_date": "2026-12-18",
+      "technical_component": 39.06657210420789,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2697,20 +2507,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 61.278706434942556,
-      "dividend_score": 42.857142857142854
+      }
     },
     {
       "asset": "US_HD",
       "name": "HOME DEPOT, INC.",
       "type": "Share",
       "status": "rated",
-      "score": 56.74383210107773,
+      "score": 56.46333769337414,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 56.24923022134871,
-      "price_date": "2026-12-18",
+      "technical_component": 54.846758182830776,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2722,20 +2530,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 55.412911715553626,
-      "dividend_score": 64.28571428571429
+      }
     },
     {
       "asset": "US_HUM",
       "name": "Humana Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 47.018903657400955,
+      "score": 46.90989642918896,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 35.27239688681609,
-      "price_date": "2026-12-18",
+      "technical_component": 34.7273607457561,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2747,20 +2553,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 50.27434043727844,
-      "dividend_score": 28.571428571428573
+      }
     },
     {
       "asset": "US_JCI",
       "name": "Johnson Controls International plc",
       "type": "Share",
       "status": "rated",
-      "score": 53.874698059790816,
+      "score": 54.577584368334385,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 38.382920331435685,
-      "price_date": "2026-12-18",
+      "technical_component": 38.48826096506261,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2772,20 +2576,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 53.7563292682031,
-      "dividend_score": 54.54545454545455
+      }
     },
     {
       "asset": "US_JNJ",
       "name": "JOHNSON & JOHNSON",
       "type": "Share",
       "status": "rated",
-      "score": 56.47539949814233,
+      "score": 55.05030799751524,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 60.47386296607462,
-      "price_date": "2026-12-18",
+      "technical_component": 53.34840546293918,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2797,20 +2599,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 58.87862125831871,
-      "dividend_score": 42.857142857142854
+      }
     },
     {
       "asset": "US_JPM",
       "name": "JPMORGAN CHASE & CO",
       "type": "Share",
       "status": "rated",
-      "score": 37.894109441501236,
+      "score": 36.38698135898262,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 55.98957141532459,
-      "price_date": "2026-12-18",
+      "technical_component": 48.45393100273148,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2822,20 +2622,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 44.58130522529557,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_KHC",
       "name": "The Kraft Heinz Company",
       "type": "Share",
       "status": "rated",
-      "score": 71.2847946900217,
+      "score": 69.3870686713679,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 62.717120328167134,
-      "price_date": "2026-12-18",
+      "technical_component": 53.926183624109036,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2847,20 +2645,18 @@
           "valid_peers": 6,
           "scored": true
         }
-      },
-      "score_before_dividends": 67.25546780140961,
-      "dividend_score": 94.11764705882354
+      }
     },
     {
       "asset": "US_KO",
       "name": "COCA COLA CO",
       "type": "Share",
       "status": "rated",
-      "score": 51.50392543458211,
+      "score": 50.49872284059383,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 50.476722127027045,
-      "price_date": "2026-12-18",
+      "technical_component": 45.82026893428721,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2872,20 +2668,18 @@
           "valid_peers": 6,
           "scored": true
         }
-      },
-      "score_before_dividends": 49.17416833134227,
-      "dividend_score": 64.70588235294117
+      }
     },
     {
       "asset": "US_KOF",
       "name": "Coca-Cola FEMSA, S.A.B. de C.V.",
       "type": "Share",
       "status": "rated",
-      "score": 67.04301396919706,
+      "score": 66.67374122157358,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 48.47645535506879,
-      "price_date": "2026-12-18",
+      "technical_component": 46.63009161695135,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2897,20 +2691,18 @@
           "valid_peers": 6,
           "scored": true
         }
-      },
-      "score_before_dividends": 65.37932439282699,
-      "dividend_score": 76.47058823529412
+      }
     },
     {
       "asset": "US_LIN",
       "name": "LINDE PLC",
       "type": "Share",
       "status": "rated",
-      "score": 56.725501810619136,
+      "score": 54.3114940077967,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 54.925187416086445,
-      "price_date": "2026-12-18",
+      "technical_component": 42.855148401974276,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2922,20 +2714,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 59.677060953669574,
-      "dividend_score": 40.0
+      }
     },
     {
       "asset": "US_LLY",
       "name": "ELI LILLY & Co",
       "type": "Share",
       "status": "rated",
-      "score": 44.19386019329531,
+      "score": 42.96202261358228,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 59.24687421197879,
-      "price_date": "2026-12-18",
+      "technical_component": 53.087686313413656,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2947,20 +2737,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 49.47176829463314,
-      "dividend_score": 14.285714285714286
+      }
     },
     {
       "asset": "US_LRCX",
       "name": "Lam Research Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 57.18535526102856,
+      "score": 61.53302237577964,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 41.89700193724862,
-      "price_date": "2026-12-18",
+      "technical_component": 54.5444284200949,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2972,20 +2760,18 @@
           "valid_peers": 8,
           "scored": true
         }
-      },
-      "score_before_dividends": 56.24747677768066,
-      "dividend_score": 62.5
+      }
     },
     {
       "asset": "US_MA",
       "name": "Mastercard Inc",
       "type": "Share",
       "status": "rated",
-      "score": 42.909794906083484,
+      "score": 41.4006563560046,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 42.06279084341227,
-      "price_date": "2026-12-18",
+      "technical_component": 29.159955235875024,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -2997,20 +2783,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 46.700599049173846,
-      "dividend_score": 21.428571428571427
+      }
     },
     {
       "asset": "US_MCD",
       "name": "MCDONALDS CORP",
       "type": "Share",
       "status": "rated",
-      "score": 39.4103147533163,
+      "score": 38.12720151662895,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 58.75,
-      "technical_component": 30.682705397490142,
-      "price_date": "2026-12-18",
+      "technical_component": 26.248417005997094,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3022,20 +2806,18 @@
           "valid_peers": 3,
           "scored": false
         }
-      },
-      "score_before_dividends": 36.28104256692674,
-      "dividend_score": 57.142857142857146
+      }
     },
     {
       "asset": "US_MCO",
       "name": "Moody's Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 55.33669733326733,
+      "score": 54.41134673744876,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 50.41419854068337,
-      "price_date": "2026-12-18",
+      "technical_component": 40.43030270444769,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3047,20 +2829,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 57.53897165258341,
-      "dividend_score": 42.857142857142854
+      }
     },
     {
       "asset": "US_META",
       "name": "Meta Platforms, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 60.399630618282195,
+      "score": 60.032420569595054,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 25.981878421317063,
-      "price_date": "2026-12-18",
+      "technical_component": 24.14582817788135,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3072,20 +2852,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 60.97435534923956,
-      "dividend_score": 57.142857142857146
+      }
     },
     {
       "asset": "US_MPC",
       "name": "Marathon Petroleum Corp",
       "type": "Share",
       "status": "rated",
-      "score": 33.68703098809329,
+      "score": 35.452366517183215,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 47.94694880019317,
-      "price_date": "2026-12-18",
+      "technical_component": 44.54372367759504,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3097,20 +2875,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 39.63180116246269,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_MRK",
       "name": "Merck & Co., Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 64.47720665086554,
+      "score": 63.210719693890105,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 55.28204077484385,
-      "price_date": "2026-12-18",
+      "technical_component": 48.949605989966656,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3122,20 +2898,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 63.25049521950569,
-      "dividend_score": 71.42857142857143
+      }
     },
     {
       "asset": "US_MSFT",
       "name": "MICROSOFT CORP",
       "type": "Share",
       "status": "rated",
-      "score": 81.29369462101171,
+      "score": 79.84997827438863,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 57.06194364610633,
-      "price_date": "2026-12-18",
+      "technical_component": 49.84336191299087,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3147,20 +2921,18 @@
           "valid_peers": 8,
           "scored": true
         }
-      },
-      "score_before_dividends": 77.9925819070726,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "US_MU",
       "name": "MICRON TECHNOLOGY INC",
       "type": "Share",
       "status": "rated",
-      "score": 56.25000193412143,
+      "score": 59.27052689635827,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 38.47550831329948,
-      "price_date": "2026-12-18",
+      "technical_component": 44.2031331244837,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3172,20 +2944,18 @@
           "valid_peers": 8,
           "scored": true
         }
-      },
-      "score_before_dividends": 61.76470815778992,
-      "dividend_score": 25.0
+      }
     },
     {
       "asset": "US_NEE",
       "name": "NEXTERA ENERGY INC",
       "type": "Share",
       "status": "rated",
-      "score": 45.147162235405204,
+      "score": 43.71133164691871,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 49.437994101993894,
-      "price_date": "2026-12-18",
+      "technical_component": 42.2588411595614,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3197,20 +2967,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 48.07229170551873,
-      "dividend_score": 28.571428571428573
+      }
     },
     {
       "asset": "US_NEM",
       "name": "NEWMONT Corp /DE/",
       "type": "Share",
       "status": "rated",
-      "score": 68.01591120482885,
+      "score": 67.33545222621143,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 49.49216157733618,
-      "price_date": "2026-12-18",
+      "technical_component": 46.08986668424916,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3222,20 +2990,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 65.901072005681,
-      "dividend_score": 80.0
+      }
     },
     {
       "asset": "US_NFLX",
       "name": "NETFLIX INC",
       "type": "Share",
       "status": "rated",
-      "score": 46.10729082009999,
+      "score": 44.49673892274331,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 37.82654978555916,
-      "price_date": "2026-12-18",
+      "technical_component": 29.773790298775836,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3247,20 +3013,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 54.24387155305881,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_NVDA",
       "name": "NVIDIA CORP",
       "type": "Share",
       "status": "rated",
-      "score": 53.17326725672746,
+      "score": 54.49981948885284,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 48.7528239061164,
-      "price_date": "2026-12-18",
+      "technical_component": 46.01058506674328,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3272,20 +3036,18 @@
           "valid_peers": 8,
           "scored": true
         }
-      },
-      "score_before_dividends": 55.93913794909113,
-      "dividend_score": 37.5
+      }
     },
     {
       "asset": "US_OXY",
       "name": "Occidental Petroleum Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 54.16663072952736,
+      "score": 54.39787848151562,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 65.37999146501538,
-      "price_date": "2026-12-18",
+      "technical_component": 54.03623022495666,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3297,20 +3059,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 60.78427144650278,
-      "dividend_score": 16.666666666666668
+      }
     },
     {
       "asset": "US_PFE",
       "name": "Pfizer Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 71.81900464839774,
+      "score": 69.44042984277836,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 71.61085797648421,
-      "price_date": "2026-12-18",
+      "technical_component": 59.7179839483872,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3322,20 +3082,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 66.84588782164441,
-      "dividend_score": 100.0
+      }
     },
     {
       "asset": "US_PG",
       "name": "PROCTER & GAMBLE Co",
       "type": "Share",
       "status": "rated",
-      "score": 59.4808029760656,
+      "score": 58.90019990549367,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 33.671059253024474,
-      "price_date": "2026-12-18",
+      "technical_component": 30.768043900164844,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3347,20 +3105,18 @@
           "valid_peers": 6,
           "scored": true
         }
-      },
-      "score_before_dividends": 57.52066786111524,
-      "dividend_score": 70.58823529411765
+      }
     },
     {
       "asset": "US_PLD",
       "name": "Prologis, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 64.07405822846607,
+      "score": 62.71914488074634,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 32.82608213731406,
-      "price_date": "2026-12-18",
+      "technical_component": 26.051515398715452,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3372,20 +3128,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 61.26359791584243,
-      "dividend_score": 80.0
+      }
     },
     {
       "asset": "US_RTX",
       "name": "RTX Corp",
       "type": "Share",
       "status": "rated",
-      "score": 53.820692060899745,
+      "score": 49.25545134624044,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 36.213544356317286,
-      "price_date": "2026-12-18",
+      "technical_component": 22.208595247443828,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3397,20 +3151,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 52.08851472405318,
-      "dividend_score": 63.63636363636363
+      }
     },
     {
       "asset": "US_SCHW",
       "name": "The Charles Schwab Corporation",
       "type": "Share",
       "status": "rated",
-      "score": 53.99990265986479,
+      "score": 52.20157095433512,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 35.02918919277147,
-      "price_date": "2026-12-18",
+      "technical_component": 26.037530665123118,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3422,20 +3174,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 52.1847594317737,
-      "dividend_score": 64.28571428571429
+      }
     },
     {
       "asset": "US_SHEL",
       "name": "Shell plc",
       "type": "Share",
       "status": "rated",
-      "score": 58.22158944042496,
+      "score": 57.47185171454179,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 50.78930922697445,
-      "price_date": "2026-12-18",
+      "technical_component": 35.73537711442745,
+      "price_date": "2026-12-22",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3447,20 +3197,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 59.67245816520583,
-      "dividend_score": 50.0
+      }
     },
     {
       "asset": "US_SHW",
       "name": "SHERWIN WILLIAMS CO",
       "type": "Share",
       "status": "rated",
-      "score": 48.529000380931826,
+      "score": 47.58752790525584,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 52.54057085440994,
-      "price_date": "2026-12-18",
+      "technical_component": 47.83320847603,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3472,20 +3220,18 @@
           "valid_peers": 5,
           "scored": true
         }
-      },
-      "score_before_dividends": 53.5635298599198,
-      "dividend_score": 20.0
+      }
     },
     {
       "asset": "US_SO",
       "name": "SOUTHERN CO",
       "type": "Share",
       "status": "rated",
-      "score": 56.969776509122795,
+      "score": 54.05127752729351,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 48.30491701995407,
-      "price_date": "2026-12-18",
+      "technical_component": 34.78539967765664,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3497,20 +3243,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 56.93923286787556,
-      "dividend_score": 57.142857142857146
+      }
     },
     {
       "asset": "US_SUNB",
       "name": "Sunbelt Rentals Holdings, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 60.040689105423006,
+      "score": 62.913304137970194,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 38.38206334848514,
-      "price_date": "2026-12-18",
+      "technical_component": 38.22932798072959,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3522,20 +3266,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 64.21899253044418,
-      "dividend_score": 36.36363636363637
+      }
     },
     {
       "asset": "US_TSLA",
       "name": "Tesla, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 42.187937504824,
+      "score": 42.30333196142164,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 42.14416248374941,
-      "price_date": "2026-12-18",
+      "technical_component": 42.72113476673756,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3547,20 +3289,18 @@
           "valid_peers": 3,
           "scored": true
         }
-      },
-      "score_before_dividends": 49.63286765273412,
-      "dividend_score": 0.0
+      }
     },
     {
       "asset": "US_V",
       "name": "VISA INC.",
       "type": "Share",
       "status": "rated",
-      "score": 47.880168049333115,
+      "score": 46.896312903910484,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 38.69875351589758,
-      "price_date": "2026-12-18",
+      "technical_component": 28.422334931641544,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3572,20 +3312,18 @@
           "valid_peers": 7,
           "scored": true
         }
-      },
-      "score_before_dividends": 50.02708846140031,
-      "dividend_score": 35.714285714285715
+      }
     },
     {
       "asset": "US_WCN",
       "name": "Waste Connections, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 51.67885470481997,
+      "score": 51.711604815941556,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 64.80217800185622,
-      "price_date": "2026-12-18",
+      "technical_component": 54.65260847268392,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3597,20 +3335,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 52.7772622195743,
-      "dividend_score": 45.45454545454545
+      }
     },
     {
       "asset": "US_WELL",
       "name": "WELLTOWER INC.",
       "type": "Share",
       "status": "rated",
-      "score": 46.00122311307322,
+      "score": 44.468862744140786,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 32.00037514128472,
-      "price_date": "2026-12-18",
+      "technical_component": 24.338573296622545,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3622,20 +3358,18 @@
           "valid_peers": 4,
           "scored": true
         }
-      },
-      "score_before_dividends": 48.82496836832144,
-      "dividend_score": 30.0
+      }
     },
     {
       "asset": "US_WM",
       "name": "Waste Management, Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 55.16242871353788,
+      "score": 53.73901792534227,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 78.75000000000001,
-      "technical_component": 47.74957563480192,
-      "price_date": "2026-12-18",
+      "technical_component": 37.99741202370857,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3647,20 +3381,18 @@
           "valid_peers": 11,
           "scored": true
         }
-      },
-      "score_before_dividends": 52.86488939560606,
-      "dividend_score": 68.18181818181819
+      }
     },
     {
       "asset": "US_WMT",
       "name": "Walmart Inc.",
       "type": "Share",
       "status": "rated",
-      "score": 49.55807337539784,
+      "score": 47.7601320822931,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 85.00000000000001,
-      "technical_component": 51.62604952641681,
-      "price_date": "2026-12-18",
+      "technical_component": 42.63634306089309,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3672,20 +3404,18 @@
           "valid_peers": 6,
           "scored": true
         }
-      },
-      "score_before_dividends": 54.151366600814065,
-      "dividend_score": 23.529411764705884
+      }
     },
     {
       "asset": "US_XOM",
       "name": "ExxonMobil Holdings Corp",
       "type": "Share",
       "status": "rated",
-      "score": 49.0911464220364,
+      "score": 48.064114828994356,
       "reason": "Combined score available under the stated experimental stock method.",
       "evidence_coverage_pct": 58.75,
-      "technical_component": 55.63013661496316,
-      "price_date": "2026-12-18",
+      "technical_component": 43.44113037430317,
+      "price_date": "2026-12-23",
       "peer_scopes": {
         "raw_earnings_yield": {
           "scope": "sector / declared peer group",
@@ -3697,16 +3427,7 @@
           "valid_peers": 5,
           "scored": false
         }
-      },
-      "score_before_dividends": 51.871936967101654,
-      "dividend_score": 33.333333333333336
+      }
     }
-  ],
-  "base_weights": {
-    "valuation": 0.4,
-    "quality": 0.25,
-    "technical": 0.2,
-    "disclosure_tone": 0.1,
-    "liquidity": 0.05
-  }
+  ]
 }

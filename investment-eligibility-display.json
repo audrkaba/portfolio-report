@@ -1,13 +1,13 @@
 {
-  "sealed_sha256": "7dff1af24f048cff40eb6088e16506b1d1285cc00c80484231c994d5aac9b44d",
+  "sealed_sha256": "ac46a51a9e4e2e131ae62d7c9fcfb0231cd2e9fd5edf6ac96a1c1fe5e5d48e06",
   "display": {
     "version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
     "active": true,
     "activation_reason": "User confirmed combined total wealth and no extra purchases of already held reference-only assets on2026-12-11",
-    "knowledge_checked_UTC": "2026-12-18T22:33:11.782303+00:00",
-    "volume_asof": "2026-12-18",
+    "knowledge_checked_UTC": "2026-12-24T09:40:50.019707+00:00",
+    "volume_asof": "2026-12-23",
     "lookback_calendar_months": 3,
-    "lookback_interval": "(2026-09-18,2026-12-18]",
+    "lookback_interval": "(2026-09-23,2026-12-23]",
     "minimum_position_fraction": 0.001,
     "minimum_position_basis": "total_portfolio_wealth",
     "excluded_existing_position_mode": "no_new_buys",
@@ -24,18 +24,12 @@
         "additional_purchase_eligible": false,
         "reference_only": true,
         "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
           "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
         ],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/AIR/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
@@ -45,7 +39,8 @@
           "2026-11-11",
           "2026-11-25",
           "2026-12-04",
-          "2026-12-11"
+          "2026-12-11",
+          "2026-12-22"
         ],
         "missing_session_dates": [],
         "expected_sessions": 65,
@@ -98,7 +93,8 @@
           "2026-11-20",
           "2026-11-23",
           "2026-11-24",
-          "2026-12-15"
+          "2026-12-15",
+          "2026-12-22"
         ],
         "missing_session_dates": [],
         "expected_sessions": 64,
@@ -154,20 +150,13 @@
         "name": "AUGA group",
         "type": "Share",
         "market": "VLN",
-        "additional_purchase_eligible": false,
-        "reference_only": true,
-        "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
-        ],
+        "additional_purchase_eligible": true,
+        "reference_only": false,
+        "reasons": [],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/AUG1L/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [],
@@ -186,20 +175,17 @@
         "additional_purchase_eligible": false,
         "reference_only": true,
         "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
+          "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
         ],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/BAL1R/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
-        "zero_volume_session_dates": [],
+        "zero_volume_session_dates": [
+          "2026-12-21"
+        ],
         "missing_session_dates": [],
         "expected_sessions": 64,
         "excluded_market_holidays": [
@@ -215,18 +201,12 @@
         "additional_purchase_eligible": false,
         "reference_only": true,
         "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
           "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
         ],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/BERCM/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
@@ -278,9 +258,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-21",
-          "2026-09-22",
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-28",
@@ -339,7 +316,9 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22"
         ],
         "missing_session_dates": [],
         "expected_sessions": 64,
@@ -353,20 +332,13 @@
         "name": "DelfinGroup",
         "type": "Share",
         "market": "RIG",
-        "additional_purchase_eligible": false,
-        "reference_only": true,
-        "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
-        ],
+        "additional_purchase_eligible": true,
+        "reference_only": false,
+        "reasons": [],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/DGR1R/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [],
@@ -440,9 +412,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-21",
-          "2026-09-22",
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-28",
@@ -504,7 +473,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
         ],
         "missing_session_dates": [],
         "expected_sessions": 65,
@@ -584,9 +556,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-21",
-          "2026-09-22",
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-28",
@@ -647,7 +616,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
         ],
         "missing_session_dates": [],
         "expected_sessions": 64,
@@ -664,29 +636,23 @@
         "additional_purchase_eligible": false,
         "reference_only": true,
         "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
           "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
         ],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/GRB2G/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-22",
           "2026-09-24",
           "2026-09-29",
           "2026-09-30",
           "2026-10-15",
           "2026-10-19",
           "2026-10-23",
-          "2026-11-03"
+          "2026-11-03",
+          "2026-12-23"
         ],
         "missing_session_dates": [],
         "expected_sessions": 65,
@@ -907,8 +873,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-21",
-          "2026-09-23",
           "2026-09-24",
           "2026-10-02",
           "2026-10-06",
@@ -936,7 +900,8 @@
           "2026-12-08",
           "2026-12-15",
           "2026-12-16",
-          "2026-12-17"
+          "2026-12-17",
+          "2026-12-22"
         ],
         "missing_session_dates": [],
         "expected_sessions": 64,
@@ -990,7 +955,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-22",
           "2026-09-29",
           "2026-10-22"
         ],
@@ -1066,7 +1030,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-22",
           "2026-09-24",
           "2026-10-01",
           "2026-10-08",
@@ -1156,9 +1119,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-21",
-          "2026-09-22",
-          "2026-09-23",
           "2026-09-29",
           "2026-10-01",
           "2026-10-06",
@@ -1202,7 +1162,10 @@
           "2026-12-11",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
         ],
         "missing_session_dates": [],
         "expected_sessions": 65,
@@ -1325,7 +1288,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-22",
           "2026-09-24",
           "2026-10-05",
           "2026-10-07",
@@ -1351,7 +1313,8 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-16",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "missing_session_dates": [],
         "expected_sessions": 65,
@@ -1415,8 +1378,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-22",
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-29",
@@ -1447,7 +1408,8 @@
           "2026-12-03",
           "2026-12-07",
           "2026-12-08",
-          "2026-12-15"
+          "2026-12-15",
+          "2026-12-22"
         ],
         "missing_session_dates": [],
         "expected_sessions": 64,
@@ -1487,6 +1449,30 @@
         "name": "Pro Kapital Grupp",
         "type": "Share",
         "market": "TLN",
+        "additional_purchase_eligible": false,
+        "reference_only": true,
+        "reasons": [
+          "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
+        ],
+        "status_evidence": {
+          "listed": true,
+          "risk_flag": false,
+          "notes": [],
+          "source": "https://nasdaqbaltic.com/statistics/en/shares"
+        },
+        "zero_volume_session_dates": [
+          "2026-12-23"
+        ],
+        "missing_session_dates": [],
+        "expected_sessions": 65,
+        "excluded_market_holidays": [],
+        "current_units": 0.0
+      },
+      {
+        "asset": "PRF1T",
+        "name": "PRFoods",
+        "type": "Share",
+        "market": "TLN",
         "additional_purchase_eligible": true,
         "reference_only": false,
         "reasons": [],
@@ -1503,33 +1489,6 @@
         "current_units": 0.0
       },
       {
-        "asset": "PRF1T",
-        "name": "PRFoods",
-        "type": "Share",
-        "market": "TLN",
-        "additional_purchase_eligible": false,
-        "reference_only": true,
-        "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
-        ],
-        "status_evidence": {
-          "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRF1T/2026-12-19/SL"
-            }
-          ],
-          "source": "https://nasdaqbaltic.com/statistics/en/shares"
-        },
-        "zero_volume_session_dates": [],
-        "missing_session_dates": [],
-        "expected_sessions": 65,
-        "excluded_market_holidays": [],
-        "current_units": 0.0
-      },
-      {
         "asset": "PRIMO",
         "name": "Primostar Group",
         "type": "Share",
@@ -1537,23 +1496,15 @@
         "additional_purchase_eligible": false,
         "reference_only": true,
         "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
           "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
         ],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/PRIMO/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-21",
-          "2026-09-22",
           "2026-09-25",
           "2026-09-29",
           "2026-10-01",
@@ -1623,18 +1574,12 @@
         "additional_purchase_eligible": false,
         "reference_only": true,
         "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
           "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
         ],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/RKB1R/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
@@ -1739,18 +1684,12 @@
         "additional_purchase_eligible": false,
         "reference_only": true,
         "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
           "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
         ],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/SAUNA/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
@@ -1781,7 +1720,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-22",
           "2026-09-24",
           "2026-10-06",
           "2026-10-09",
@@ -1809,7 +1747,9 @@
           "2026-12-14",
           "2026-12-15",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-23"
         ],
         "missing_session_dates": [],
         "expected_sessions": 64,
@@ -1823,20 +1763,13 @@
         "name": "Silvano Fashion Group",
         "type": "Share",
         "market": "TLN",
-        "additional_purchase_eligible": false,
-        "reference_only": true,
-        "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS"
-        ],
+        "additional_purchase_eligible": true,
+        "reference_only": false,
+        "reasons": [],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/SFG1T/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [],
@@ -1871,7 +1804,8 @@
           "2026-11-26",
           "2026-12-01",
           "2026-12-09",
-          "2026-12-14"
+          "2026-12-14",
+          "2026-12-21"
         ],
         "missing_session_dates": [],
         "expected_sessions": 65,
@@ -1938,7 +1872,7 @@
         "missing_session_dates": [],
         "expected_sessions": 65,
         "excluded_market_holidays": [],
-        "current_units": 300.0
+        "current_units": 325.0
       },
       {
         "asset": "TPD1T",
@@ -2022,22 +1956,15 @@
         "additional_purchase_eligible": false,
         "reference_only": true,
         "reasons": [
-          "OBSERVATION_DELISTING_OR_NONCOMPLIANT_STATUS",
           "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
         ],
         "status_evidence": {
           "listed": true,
-          "risk_flag": true,
-          "notes": [
-            {
-              "title": "Observation status is applied to the security. Click here for more information.",
-              "url": "https://nasdaqbaltic.com/statistics/en/notecode/UTR1L/2026-12-19/SL"
-            }
-          ],
+          "risk_flag": false,
+          "notes": [],
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-10-07",
@@ -2059,7 +1986,8 @@
           "2026-12-02",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "missing_session_dates": [],
         "expected_sessions": 64,
@@ -2085,8 +2013,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-21",
-          "2026-09-22",
           "2026-09-25",
           "2026-10-15",
           "2026-10-19",
@@ -2170,7 +2096,6 @@
           "source": "https://nasdaqbaltic.com/statistics/en/shares"
         },
         "zero_volume_session_dates": [
-          "2026-09-23",
           "2026-09-28",
           "2026-11-13",
           "2026-11-25",
@@ -2803,7 +2728,7 @@
         "missing_session_dates": [],
         "expected_sessions": 64,
         "excluded_market_holidays": [],
-        "current_units": 0.018993
+        "current_units": 0.038121
       },
       {
         "asset": "US_CAT",
@@ -3612,7 +3537,7 @@
         "missing_session_dates": [],
         "expected_sessions": 64,
         "excluded_market_holidays": [],
-        "current_units": 4.349718
+        "current_units": 4.65689
       },
       {
         "asset": "US_OXY",
@@ -3739,9 +3664,11 @@
         "name": "Shell plc",
         "type": "Share",
         "market": "NYSE",
-        "additional_purchase_eligible": true,
-        "reference_only": false,
-        "reasons": [],
+        "additional_purchase_eligible": false,
+        "reference_only": true,
+        "reasons": [
+          "INCOMPLETE_3_MONTH_SESSION_VOLUME_COVERAGE"
+        ],
         "status_evidence": {
           "provider": "Official other-listed directory and complete NYSE noncompliant list",
           "symbol": "SHEL",
@@ -3749,7 +3676,9 @@
           "noncompliant": false
         },
         "zero_volume_session_dates": [],
-        "missing_session_dates": [],
+        "missing_session_dates": [
+          "2026-12-23"
+        ],
         "expected_sessions": 64,
         "excluded_market_holidays": [],
         "current_units": 0.0
@@ -3954,15 +3883,15 @@
       }
     ],
     "source_sha256": {
-      "official-shares.html": "09a5cfdeb504ae5a898e59da4ffaf60640fede25fe0bfc9280f3634fadfcc259",
-      "calendar.html": "a34588c30b274144166af1fd7505b53bc4b9c10d94ac90e05414e46c32f65e24",
-      "nasdaqlisted.txt": "88c6be5e3683cf04f209d132a06d4aa61c67d354606bdd6aaf1e54bafda9756b",
-      "otherlisted.txt": "865ff4ea704a672e926202c8797d0303a8618cf6e3f23dab9e1d3e964ddfc4ca",
-      "nyse-noncompliant.json": "5eae065e2f78f4e8f05a6456bf62426abd90d506c1a4224c97654f3559b8bd0b",
-      "liquidity_daily.csv": "0608c39e4991f836f96ffd969350889c4531d898f3beb622581995e837ad36fc",
-      "official_share_history.csv": "f3594b7577ed84c1215ab844a34cc9a69fecb86bd5099b6f7c670e634781bd75"
+      "official-shares.html": "9edaca748e279e0059040a26cb1e0b3cdb7b34b8df3e79f5708eac2aaf674590",
+      "calendar.html": "ec61badf4c88e580469c983dfee8cafdb05a8a9c1654ff323aa15c43bc6fea02",
+      "nasdaqlisted.txt": "80acb560893f65fe4b83bfa4dd537d771c660057181be71218e15b84b9ddd421",
+      "otherlisted.txt": "deaa30d1eee3909b3606f806735cbe2d5129c1a760afc8ec073c11eca7b07aad",
+      "nyse-noncompliant.json": "e3fa66a7cf72bce8443244af336bb5bfbde2441d8c21c252d7656512d20106fa",
+      "liquidity_daily.csv": "8e32ee4eb0d6cff57d0ed38737efad5bbeaf89480f0cfe6481f0e93353078ab1",
+      "official_share_history.csv": "265b3c9401eb9a2f38c67f556e1fceca485f61b32735e6aedb8a8da56223de15"
     },
-    "semantic_hash": "f72d9447f214c1a5a9c39be5b60f0b22238b195671d460c05b1824491940a3a2",
-    "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-18\\20261218T223306994221"
+    "semantic_hash": "ed5136e1e46071b09256e585ecf581557b29de8de312fa7450fa784eb9f108a6",
+    "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-23\\20261224T094045131036"
   }
 }
