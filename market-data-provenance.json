@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "model_run": "20261223_us_robur_full_53def31a_h27435d31",
-  "model_input_hash": "8b894aa5ae40d3471edfec36abab2f5a9c6de2b8fb66c5f85cdb65ae31c111d7",
-  "official_sources_checked_at_UTC": "2026-12-24T08:04:02.803817+00:00",
-  "official_sources_checked_at_Vilnius": "2026-12-24T10:04:02.803817+02:00",
+  "model_run": "20261224_us_robur_full_2adaeafe_h27435d31",
+  "model_input_hash": "f6977b7d8a42af082a1db268578bf3d218d1eaae5ebfda18750c8aa90473b26a",
+  "official_sources_checked_at_UTC": "2026-12-24T21:15:48.551910+00:00",
+  "official_sources_checked_at_Vilnius": "2026-12-24T23:15:48.551910+02:00",
   "share_observations": [
-    "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "fund_NAV_observations": [
     "2026-12-22"
   ],
-  "share_last": "2026-12-23",
+  "share_last": "2026-12-24",
   "fund_last": "2026-12-22",
   "quote_records": 158,
   "decision_assets": 139,
@@ -178,15 +178,15 @@
     "calendar": "Observed Baltic sessions; forward fill only after first genuine price; never before inception",
     "diagnostic_warning": "126-day segment is a descriptive fixed-allocation diagnostic, not an independent strategy backtest: current forecast centres use data through their current origin",
     "sha256": {
-      "data\\full_universe\\extended_history\\prices_inception_screened.csv": "a123a9cc43c381bfe818e6597e680cb69e76a86c36e916e8b0f673310a603440",
-      "data\\full_universe\\share_prices.csv": "ab8b626aca75735347ad2d906286557dc621c614120f9b3d8a103ff7f0494b31",
+      "data\\full_universe\\extended_history\\prices_inception_screened.csv": "813b9f33be427fbcc62194dfb1b8fc4e8a455834bf4739a0437d5e30f69a2d9a",
+      "data\\full_universe\\share_prices.csv": "88dc57964bde31af1d3783761bafe1a265381e245f5ff288048fd8ec4609855a",
       "data\\full_universe\\fund_nav_eur.csv": "561021b40772d4f5e162b78042b60e947536e7f84dadcced97592d733c810abb"
     }
   },
-  "model_manifest_sha256": "e07a25d06a5f74e655c5649bdb3ba2d7cb55536fc8b08ff5302b02abf96483f1",
-  "quote_snapshot_sha256": "b501ffd993ad7d2f0fa2cf7466037469462c3e31aa74835a1d9be963c0ba82c0",
+  "model_manifest_sha256": "d4f0211e7539b2ec6c89d3d029bbebb94e4ab25a35859f006303f5cd5289c148",
+  "quote_snapshot_sha256": "c2cc32b23287de775244b11f57dea9aabefa66c1ffd12dccc5e4a5d8b600b02b",
   "price_file_sha256": {
-    "data\\full_universe\\share_prices.csv": "ab8b626aca75735347ad2d906286557dc621c614120f9b3d8a103ff7f0494b31",
+    "data\\full_universe\\share_prices.csv": "88dc57964bde31af1d3783761bafe1a265381e245f5ff288048fd8ec4609855a",
     "data\\full_universe\\fund_nav_eur.csv": "561021b40772d4f5e162b78042b60e947536e7f84dadcced97592d733c810abb"
   },
   "scope": "Observation dates and actual official-source check time used by the completed model snapshot; not a claim of a new download at website build time."
