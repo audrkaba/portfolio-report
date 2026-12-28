@@ -77,22 +77,22 @@
     {
       "asset": "US_GEV",
       "registered": true,
-      "history_prices": 686,
+      "history_prices": 689,
       "history_eligible": false,
       "reason": "Fewer than1127 genuine prices for1000 training +126 diagnostic returns",
       "sector": "Industrials",
       "identity_CIK": 1996810,
-      "source_last": "2026-12-18"
+      "source_last": "2026-12-23"
     },
     {
       "asset": "US_SUNB",
       "registered": true,
-      "history_prices": 204,
+      "history_prices": 207,
       "history_eligible": false,
       "reason": "Fewer than1127 genuine prices for1000 training +126 diagnostic returns",
       "sector": "Industrials",
       "identity_CIK": null,
-      "source_last": "2026-12-18"
+      "source_last": "2026-12-23"
     }
   ],
   "constraints": {
@@ -102,8 +102,16 @@
     "cumulative_US_purchase_cap": null,
     "minimum_US_nonzero_trade_EUR": "strictly greater than1"
   },
-  "model_input_hash": "54bd7f501263dc95efd128e1d33c115ba4d49aafda87d3fc4cc57b3ff4b7b2f6",
-  "both_native_contexts_allow_all_eligible_US": true,
+  "comparison_only": {
+    "original": [
+      "US_SHEL"
+    ],
+    "weekly": [
+      "US_SHEL"
+    ]
+  },
+  "model_input_hash": "8b894aa5ae40d3471edfec36abab2f5a9c6de2b8fb66c5f85cdb65ae31c111d7",
+  "both_native_contexts_allow_all_eligible_US": false,
   "validated_variant_count": 32,
   "variant_candidate_coverage": [
     {
@@ -113,7 +121,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "23e48535231ce754bbfb715db3c94858daa6df1b0519e47a6f4a687de1a3a551"
+      "source_sha256": "3df68dad4da5d1e4d0482e2da0feab10cbc7eae5e2706853b4a7e85238ab94a0"
     },
     {
       "source": "current_comparison_allocations.csv",
@@ -122,7 +130,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "23e48535231ce754bbfb715db3c94858daa6df1b0519e47a6f4a687de1a3a551"
+      "source_sha256": "3df68dad4da5d1e4d0482e2da0feab10cbc7eae5e2706853b4a7e85238ab94a0"
     },
     {
       "source": "current_comparison_allocations.csv",
@@ -131,7 +139,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "23e48535231ce754bbfb715db3c94858daa6df1b0519e47a6f4a687de1a3a551"
+      "source_sha256": "3df68dad4da5d1e4d0482e2da0feab10cbc7eae5e2706853b4a7e85238ab94a0"
     },
     {
       "source": "current_comparison_allocations.csv",
@@ -140,7 +148,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "23e48535231ce754bbfb715db3c94858daa6df1b0519e47a6f4a687de1a3a551"
+      "source_sha256": "3df68dad4da5d1e4d0482e2da0feab10cbc7eae5e2706853b4a7e85238ab94a0"
     },
     {
       "source": "current_comparison_allocations.csv",
@@ -149,7 +157,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "23e48535231ce754bbfb715db3c94858daa6df1b0519e47a6f4a687de1a3a551"
+      "source_sha256": "3df68dad4da5d1e4d0482e2da0feab10cbc7eae5e2706853b4a7e85238ab94a0"
     },
     {
       "source": "current_comparison_allocations.csv",
@@ -158,7 +166,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "23e48535231ce754bbfb715db3c94858daa6df1b0519e47a6f4a687de1a3a551"
+      "source_sha256": "3df68dad4da5d1e4d0482e2da0feab10cbc7eae5e2706853b4a7e85238ab94a0"
     },
     {
       "source": "current_netsd_allocations.csv",
@@ -167,7 +175,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "df35d53136818b70315e2cc5fc8277b7ba8ae371f18a00661649ca16780bf704"
+      "source_sha256": "b8ebc84bb0e9da2a4f9f99c873014be812e5c3c417d58910ac789d1e81446a0e"
     },
     {
       "source": "current_netsd_allocations.csv",
@@ -176,7 +184,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "df35d53136818b70315e2cc5fc8277b7ba8ae371f18a00661649ca16780bf704"
+      "source_sha256": "b8ebc84bb0e9da2a4f9f99c873014be812e5c3c417d58910ac789d1e81446a0e"
     },
     {
       "source": "current_netsd_allocations.csv",
@@ -185,7 +193,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "df35d53136818b70315e2cc5fc8277b7ba8ae371f18a00661649ca16780bf704"
+      "source_sha256": "b8ebc84bb0e9da2a4f9f99c873014be812e5c3c417d58910ac789d1e81446a0e"
     },
     {
       "source": "current_netsd_allocations.csv",
@@ -194,7 +202,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "df35d53136818b70315e2cc5fc8277b7ba8ae371f18a00661649ca16780bf704"
+      "source_sha256": "b8ebc84bb0e9da2a4f9f99c873014be812e5c3c417d58910ac789d1e81446a0e"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -203,7 +211,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -212,7 +220,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -221,7 +229,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -230,7 +238,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -239,7 +247,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -248,7 +256,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -257,7 +265,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -266,7 +274,7 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -275,7 +283,7 @@
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
       "source": "regime_netsd/allocations.csv",
@@ -284,115 +292,115 @@
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "d7d630a5bcfe19081bbec6646ce41555950b90fac30635943db13a80f149ed61"
+      "source_sha256": "688907dfa0c3c258eb08f8b4311a9c9cb12e9462d5957b79fc0b1bdbec3bfe5f"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\STOCHASTIC\\SALE\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\STOCHASTIC\\SALE\\allocation.csv",
       "case": [
         "STOCHASTIC",
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "3ebc8e5771d74dd356ea998864c0cf8defe3927e6d07b75c3013964e40d34a97"
+      "source_sha256": "8d128fc0e823a9c19583fb434c49c023b7dfbe103475b7e25be3856616acfd88"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\STOCHASTIC\\NO_SALE\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\STOCHASTIC\\NO_SALE\\allocation.csv",
       "case": [
         "STOCHASTIC",
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "3ebc8e5771d74dd356ea998864c0cf8defe3927e6d07b75c3013964e40d34a97"
+      "source_sha256": "77459e5e53f2e660b6e654e7948508f320f17ece4bd8db3a9b603a9f47a719c9"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\STOCHASTIC\\NO_INITIAL_SALES\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\STOCHASTIC\\NO_INITIAL_SALES\\allocation.csv",
       "case": [
         "STOCHASTIC",
         "NO_INITIAL_SALES"
       ],
       "US_candidates": 67,
-      "source_sha256": "3ebc8e5771d74dd356ea998864c0cf8defe3927e6d07b75c3013964e40d34a97"
+      "source_sha256": "77459e5e53f2e660b6e654e7948508f320f17ece4bd8db3a9b603a9f47a719c9"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\STOCHASTIC2\\SALE\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\STOCHASTIC2\\SALE\\allocation.csv",
       "case": [
         "STOCHASTIC2",
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "a9b02f06e5fe24a15dfdd633ba107f0fdaa2b3380a90bfb2c1bae77594a2990b"
+      "source_sha256": "d3978dfce9735d2d8629f927607411c54df9974ce41e2657e5b150b1e73d5ae6"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\STOCHASTIC2\\NO_SALE\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\STOCHASTIC2\\NO_SALE\\allocation.csv",
       "case": [
         "STOCHASTIC2",
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "a9b02f06e5fe24a15dfdd633ba107f0fdaa2b3380a90bfb2c1bae77594a2990b"
+      "source_sha256": "d3978dfce9735d2d8629f927607411c54df9974ce41e2657e5b150b1e73d5ae6"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\STOCHASTIC2\\NO_INITIAL_SALES\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\STOCHASTIC2\\NO_INITIAL_SALES\\allocation.csv",
       "case": [
         "STOCHASTIC2",
         "NO_INITIAL_SALES"
       ],
       "US_candidates": 67,
-      "source_sha256": "a9b02f06e5fe24a15dfdd633ba107f0fdaa2b3380a90bfb2c1bae77594a2990b"
+      "source_sha256": "d3978dfce9735d2d8629f927607411c54df9974ce41e2657e5b150b1e73d5ae6"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\stochA\\SALE\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\stochA\\SALE\\allocation.csv",
       "case": [
         "stochA",
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "3ebc8e5771d74dd356ea998864c0cf8defe3927e6d07b75c3013964e40d34a97"
+      "source_sha256": "8d128fc0e823a9c19583fb434c49c023b7dfbe103475b7e25be3856616acfd88"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\stochA\\NO_SALE\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\stochA\\NO_SALE\\allocation.csv",
       "case": [
         "stochA",
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "3ebc8e5771d74dd356ea998864c0cf8defe3927e6d07b75c3013964e40d34a97"
+      "source_sha256": "77459e5e53f2e660b6e654e7948508f320f17ece4bd8db3a9b603a9f47a719c9"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\stochA\\NO_INITIAL_SALES\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\stochA\\NO_INITIAL_SALES\\allocation.csv",
       "case": [
         "stochA",
         "NO_INITIAL_SALES"
       ],
       "US_candidates": 67,
-      "source_sha256": "3ebc8e5771d74dd356ea998864c0cf8defe3927e6d07b75c3013964e40d34a97"
+      "source_sha256": "77459e5e53f2e660b6e654e7948508f320f17ece4bd8db3a9b603a9f47a719c9"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\stoch2A\\SALE\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\stoch2A\\SALE\\allocation.csv",
       "case": [
         "stoch2A",
         "SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "a9b02f06e5fe24a15dfdd633ba107f0fdaa2b3380a90bfb2c1bae77594a2990b"
+      "source_sha256": "d3978dfce9735d2d8629f927607411c54df9974ce41e2657e5b150b1e73d5ae6"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\stoch2A\\NO_SALE\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\stoch2A\\NO_SALE\\allocation.csv",
       "case": [
         "stoch2A",
         "NO_SALE"
       ],
       "US_candidates": 67,
-      "source_sha256": "a9b02f06e5fe24a15dfdd633ba107f0fdaa2b3380a90bfb2c1bae77594a2990b"
+      "source_sha256": "d3978dfce9735d2d8629f927607411c54df9974ce41e2657e5b150b1e73d5ae6"
     },
     {
-      "source": "corrected_models\\20261218_us_robur_full_d88ef09b_hcdf55ef7\\stoch2A\\NO_INITIAL_SALES\\allocation.csv",
+      "source": "corrected_models\\20261223_us_robur_full_53def31a_h27435d31\\stoch2A\\NO_INITIAL_SALES\\allocation.csv",
       "case": [
         "stoch2A",
         "NO_INITIAL_SALES"
       ],
       "US_candidates": 67,
-      "source_sha256": "a9b02f06e5fe24a15dfdd633ba107f0fdaa2b3380a90bfb2c1bae77594a2990b"
+      "source_sha256": "d3978dfce9735d2d8629f927607411c54df9974ce41e2657e5b150b1e73d5ae6"
     }
   ]
 }
