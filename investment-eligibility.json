@@ -2,10 +2,10 @@
   "version": "POSITION_MIN_001_AND_REFERENCE_ONLY_ELIGIBILITY_V1",
   "active": true,
   "activation_reason": "User confirmed combined total wealth and no extra purchases of already held reference-only assets on2026-12-11",
-  "knowledge_checked_UTC": "2026-12-25T06:47:10.511658+00:00",
-  "volume_asof": "2026-12-24",
+  "knowledge_checked_UTC": "2026-12-31T10:17:07.093260+00:00",
+  "volume_asof": "2026-12-30",
   "lookback_calendar_months": 3,
-  "lookback_interval": "(2026-09-24,2026-12-24]",
+  "lookback_interval": "(2026-09-30,2026-12-30]",
   "minimum_position_fraction": 0.001,
   "minimum_position_basis": "total_portfolio_wealth",
   "excluded_existing_position_mode": "no_new_buys",
@@ -40,9 +40,10 @@
         "2026-12-22"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -62,10 +63,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 300.0
     },
@@ -86,7 +88,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-28",
         "2026-10-20",
         "2026-10-22",
         "2026-11-06",
@@ -94,13 +95,15 @@
         "2026-11-23",
         "2026-11-24",
         "2026-12-15",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -120,10 +123,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 200.0
     },
@@ -143,9 +147,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -165,10 +170,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -192,10 +198,11 @@
         "2026-12-21"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -223,9 +230,10 @@
         "2026-11-05"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -245,9 +253,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -268,10 +277,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-25",
-        "2026-09-28",
-        "2026-09-29",
-        "2026-09-30",
         "2026-10-01",
         "2026-10-02",
         "2026-10-05",
@@ -327,13 +332,17 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -353,10 +362,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -376,9 +386,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -402,10 +413,11 @@
         "2026-12-18"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -426,10 +438,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-25",
-        "2026-09-28",
-        "2026-09-29",
-        "2026-09-30",
         "2026-10-01",
         "2026-10-02",
         "2026-10-05",
@@ -489,12 +497,16 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -514,10 +526,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -538,7 +551,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-30",
         "2026-10-21",
         "2026-10-26",
         "2026-10-27",
@@ -546,13 +558,15 @@
         "2026-11-19",
         "2026-12-01",
         "2026-12-10",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-30"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -573,10 +587,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-25",
-        "2026-09-28",
-        "2026-09-29",
-        "2026-09-30",
         "2026-10-01",
         "2026-10-02",
         "2026-10-05",
@@ -635,13 +645,17 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -662,18 +676,19 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-29",
-        "2026-09-30",
         "2026-10-15",
         "2026-10-19",
         "2026-10-23",
         "2026-11-03",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-28",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -697,10 +712,11 @@
         "2026-11-06"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 543.0
     },
@@ -720,9 +736,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 100.0
     },
@@ -742,9 +759,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -769,10 +787,11 @@
         "2026-10-13"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -792,10 +811,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -819,10 +839,11 @@
         "2026-12-07"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -856,10 +877,11 @@
         "2026-12-18"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -879,9 +901,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -929,13 +952,15 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -961,10 +986,11 @@
         "2026-12-18"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -985,14 +1011,14 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-29",
         "2026-10-22"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1001,25 +1027,22 @@
       "name": "Kalve Coffee",
       "type": "Share",
       "market": "RIG",
-      "additional_purchase_eligible": false,
-      "reference_only": true,
-      "reasons": [
-        "ZERO_VOLUME_IN_LAST_3_CALENDAR_MONTHS"
-      ],
+      "additional_purchase_eligible": true,
+      "reference_only": false,
+      "reasons": [],
       "status_evidence": {
         "listed": true,
         "risk_flag": false,
         "notes": [],
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
-      "zero_volume_session_dates": [
-        "2026-09-25"
-      ],
+      "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1039,10 +1062,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 1100.0
     },
@@ -1079,13 +1103,15 @@
         "2026-11-25",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1109,10 +1135,11 @@
         "2026-10-20"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1132,9 +1159,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1155,7 +1183,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-29",
         "2026-10-01",
         "2026-10-06",
         "2026-10-08",
@@ -1201,12 +1228,15 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-28",
+        "2026-12-30"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1226,9 +1256,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1248,9 +1279,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1274,10 +1306,11 @@
         "2026-11-23"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1310,9 +1343,10 @@
         "2026-12-16"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1358,12 +1392,14 @@
         "2026-12-14",
         "2026-12-16",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1383,9 +1419,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 36.0
     },
@@ -1405,9 +1442,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1428,9 +1466,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-25",
-        "2026-09-29",
-        "2026-09-30",
         "2026-10-06",
         "2026-10-07",
         "2026-10-09",
@@ -1458,13 +1493,15 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-15",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1488,10 +1525,11 @@
         "2026-12-07"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1515,9 +1553,10 @@
         "2026-12-23"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1537,9 +1576,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1560,8 +1600,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-25",
-        "2026-09-29",
         "2026-10-01",
         "2026-10-02",
         "2026-10-05",
@@ -1592,12 +1630,14 @@
         "2026-12-02",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-30"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1617,10 +1657,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1649,13 +1690,15 @@
         "2026-11-26",
         "2026-12-01",
         "2026-12-03",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1675,10 +1718,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 700.0
     },
@@ -1699,7 +1743,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-28",
         "2026-10-15",
         "2026-11-25",
         "2026-12-03",
@@ -1708,10 +1751,11 @@
         "2026-12-15"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 150.0
     },
@@ -1731,10 +1775,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 100.0
     },
@@ -1761,9 +1806,10 @@
         "2026-12-08"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1812,13 +1858,16 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-29",
+        "2026-12-30"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1838,9 +1887,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1874,9 +1924,10 @@
         "2026-12-21"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1896,9 +1947,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 1000.0
     },
@@ -1918,10 +1970,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1941,9 +1994,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 325.0
     },
@@ -1964,7 +2018,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-25",
         "2026-10-01",
         "2026-10-06",
         "2026-10-07",
@@ -1974,12 +2027,14 @@
         "2026-10-20",
         "2026-10-22",
         "2026-11-13",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -1999,9 +2054,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 330.0
     },
@@ -2021,9 +2077,10 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -2044,7 +2101,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-25",
         "2026-10-07",
         "2026-10-08",
         "2026-10-13",
@@ -2065,13 +2121,15 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-29"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -2092,7 +2150,6 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-25",
         "2026-10-15",
         "2026-10-19",
         "2026-10-20",
@@ -2108,10 +2165,11 @@
         "2026-12-04"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -2131,10 +2189,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-18",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -2154,10 +2213,11 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 140.0
     },
@@ -2178,16 +2238,16 @@
         "source": "https://nasdaqbaltic.com/statistics/en/shares"
       },
       "zero_volume_session_dates": [
-        "2026-09-28",
         "2026-11-13",
         "2026-11-25",
         "2026-12-18"
       ],
       "missing_session_dates": [],
-      "expected_sessions": 63,
+      "expected_sessions": 62,
       "excluded_market_holidays": [
         "2026-11-02",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "current_units": 0.0
     },
@@ -2614,7 +2674,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2634,7 +2694,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2653,7 +2713,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2672,7 +2732,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2692,7 +2752,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2711,7 +2771,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2730,7 +2790,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2749,7 +2809,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2769,7 +2829,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2789,7 +2849,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2809,7 +2869,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.038121
     },
@@ -2829,7 +2889,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2849,7 +2909,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2868,7 +2928,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2888,7 +2948,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2908,7 +2968,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2927,7 +2987,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2947,7 +3007,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2967,7 +3027,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -2987,7 +3047,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3007,7 +3067,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3027,7 +3087,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3047,7 +3107,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3066,7 +3126,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3086,7 +3146,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3106,7 +3166,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3126,7 +3186,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3146,7 +3206,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3165,7 +3225,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.383309
     },
@@ -3185,7 +3245,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3205,7 +3265,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3225,7 +3285,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3245,7 +3305,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3265,7 +3325,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3285,7 +3345,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3305,7 +3365,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3325,7 +3385,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3344,7 +3404,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3364,7 +3424,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3383,7 +3443,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3403,7 +3463,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3423,7 +3483,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3443,7 +3503,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3462,7 +3522,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3482,7 +3542,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3502,7 +3562,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3521,7 +3581,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3540,7 +3600,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3560,7 +3620,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3580,7 +3640,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3599,7 +3659,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3618,7 +3678,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 4.65689
     },
@@ -3638,7 +3698,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3658,7 +3718,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 5.883
     },
@@ -3678,7 +3738,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3698,7 +3758,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3718,7 +3778,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3738,7 +3798,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3758,7 +3818,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3778,7 +3838,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3798,7 +3858,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3818,7 +3878,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3837,7 +3897,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3857,7 +3917,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3877,7 +3937,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3897,7 +3957,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3917,7 +3977,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3936,7 +3996,7 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     },
@@ -3956,21 +4016,21 @@
       },
       "zero_volume_session_dates": [],
       "missing_session_dates": [],
-      "expected_sessions": 64,
+      "expected_sessions": 63,
       "excluded_market_holidays": [],
       "current_units": 0.0
     }
   ],
   "source_sha256": {
-    "official-shares.html": "f2404b06b51438c4feaff952666ba57667281a077d02910f5c523f2c08a369c9",
-    "calendar.html": "235324cab3cd7e21aae07d3950d3c1268f7a2d9382fd39cf47503aa91ac6cb91",
-    "nasdaqlisted.txt": "8f44ea58093421218a3e734e6dc01ee1186188303cfdc1fa8355ed17a8751db0",
-    "otherlisted.txt": "3cfbf2ca4f4eec516238d14caa7e8b7713fa5b7deea7df106ba28bc24d82b009",
-    "nyse-noncompliant.json": "ee597040ccd36be3a23114d475e23933798243bcafff7822f8452143560049e7",
-    "liquidity_daily.csv": "8e32ee4eb0d6cff57d0ed38737efad5bbeaf89480f0cfe6481f0e93353078ab1",
-    "official_share_history.csv": "cc830d8aedc8180782ce81de51daf9317c923921f7a7805bed0b960b80cdc2d2",
+    "official-shares.html": "49a5c302ac56acb711674071b0a2b031c3c080b24be413518e14fec9a57e45f7",
+    "calendar.html": "7f496fb65a4d8e4265fa4942d59c72b9221878239e45dcc0ef3aef5984463cac",
+    "nasdaqlisted.txt": "ef026b10a82a8a9672b0939f9b23e7504c4414491223118d30c3a37cbb55d25a",
+    "otherlisted.txt": "16360041ffd5d0c9bd977ab903d5db9786d1bd367d0ab3620c18d0747fd73615",
+    "nyse-noncompliant.json": "20e5b59e02ab38be4a4bbcd215ff37ac1e6e1a5a3e6dce3c22fc0a745e9d764e",
+    "liquidity_daily.csv": "9ee42ec83b1a560d46db57c1b33981135a0b34edd98f218e29c504e8848a3e10",
+    "official_share_history.csv": "fcc894a4d6b0f01bc1d072719fb320dabf40f26a4081c2e712d6a07d75c71bfe",
     "D:\\codex_temp\\portfolio\\primary-data\\official-baltic-daily-tables\\2026-12-24.json": "575f74c32b2dcbe2130c8bc248b21b655ac14502de976a2d5f2441e0754d7e04"
   },
-  "semantic_hash": "fbb7521fbb7c9252e970ef58c48afd70aa2fe366a351892e39ee9c0c2cad38c2",
-  "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-24\\20261225T064705487641"
+  "semantic_hash": "d35977b9178e426ee44076820b2523ddd14d20949feb53a533f77e64b24616de",
+  "source_directory": "D:\\codex_temp\\portfolio\\eligibility-inputs\\2026-12-30\\20261231T101702156080"
 }
