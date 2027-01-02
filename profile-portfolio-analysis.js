@@ -13,6 +13,13 @@ function install(profile){
  if(states.has(profile))return states.get(profile);
  const asset=(profile.dataset.currentAsset||profile.id.replace(/^(share-|fund-)/,'')).toUpperCase().replace('US:','US_');
  let parent=profile.querySelector(':scope > details.portfolio-sensitivity');if(!parent){parent=document.createElement('details');parent.className='portfolio-sensitivity';parent.innerHTML='<summary>Portfolio sensitivity</summary>';profile.append(parent)}
+ for(const old of profile.querySelectorAll(':scope > details')){
+  if(old===parent||old.querySelector(':scope > summary')?.textContent.trim()!=='Portfolio sensitivity')continue;
+  if(old.matches('[data-report-state]')||old.querySelector('iframe.saved-complete-section')){
+   const link=old.querySelector('a[href]');if(link){link.textContent='Earlier scenario analysis (previous report)';parent.append(link)}
+   old.remove();
+  }
+ }
  profile.querySelectorAll('.corrected-tree-sensitivity').forEach(n=>n.remove());
  let sensitivity=parent.querySelector(':scope > .selected-portfolio-sensitivity');if(!sensitivity){sensitivity=document.createElement('div');parent.querySelector('summary').after(sensitivity)}sensitivity.className='pa-sensitivity';sensitivity.hidden=false;sensitivity.style.removeProperty('display');
  parent.querySelectorAll(':scope > details:not(.dominance-components)').forEach(n=>{n.open=false;const s=n.querySelector(':scope > summary');if(s&&!s.textContent.startsWith('Archived'))s.textContent='Archived earlier snapshot — '+s.textContent});
@@ -131,7 +138,87 @@ async function renderFrontiers(s,d){
  const host=s.front;window.FrontierView?.closeWithin(host);host.replaceChildren();s.frontPlots=[];note(s,d,host);controls(s,d,host);const p=document.createElement('p');p.className='pa-chart-scope';p.textContent=d.portfolios.filter(p=>p.id!=='CURRENT'&&s.selected.has(p.series)).length+' selected saved portfolios + Current; '+d.contexts[s.history].label+' ('+d.contexts[s.history].observations+' daily returns). Both charts use this selection. The dropdown beside each chart changes its horizontal comparison measure, not its portfolio. All five measures use the same selected daily observations. For netSD, higher is better; negative values mean IN exceeds OUT against the selected reference set, not necessarily a negative return. Click a point to show its label on both charts; click again to remove it. Expand either chart for an interactive full-window view. Diamonds are asset-sale alternatives; their proceeds remain cash. Lines are the observed nondominated portfolio envelope, not a new optimisation under changed constraints.';host.append(p);const grid=document.createElement('div');grid.className='pa-front-grid';host.append(grid);
  for(const side of ['left','right']){const panel=document.createElement('div');const select=document.createElement('select');for(const name of Object.keys(risks)){const o=document.createElement('option');o.value=name;o.textContent=name==='Markowitz'?'Standard deviation (Markowitz)':name==='MAD'?'Mean absolute deviation (MAD)':name==='Minimax'?'Maximum loss (Minimax)':name==='Robust'?'CVaR 95% (Robust)':'netSD (higher is better)';select.append(o)}select.value=s[side];const axisLabel=document.createElement('label');axisLabel.className='pa-risk-label';axisLabel.append('X-axis measure ',select);panel.append(axisLabel);const plot=document.createElement('div');plot.className='pa-plot';plot.dataset.model=select.value;s.frontPlots.push(plot);panel.append(plot);grid.append(panel);window.FrontierView?.attach(panel,()=>{if(plot.data)Plotly.relayout(plot,{height:window.FrontierView.height(plot,440)}).then(()=>Plotly.Plots.resize(plot))});select.addEventListener('change',()=>{s[side]=select.value;frontierPlot(s,d,plot,select.value)});frontierPlot(s,d,plot,select.value)}methods(host);
 }
+// Strict empirical dominance on the common sample. Index 0 is the profile asset.
+function peerOrders(a,b){
+ const ok=[true,true,true,true,true,true],strict=ok.map(()=>false),eps=1e-10;
+ function check(i,v){if(v>eps){ok[i]=false;strict[i+3]=true}if(v< -eps){ok[i+3]=false;strict[i]=true}}
+ let i=0,j=0,u=0,v=0,q=0,r=0,last=0,f=0,g=0,h=0;
+ while(i<a.length||j<b.length){
+  const x=Math.min(a[i]??Infinity,b[j]??Infinity);
+  if(f){const t=-g/f;if(t>0&&t<x-last)check(2,h+g*t+f*t*t/2)}
+  while(i<a.length&&a[i]<=x){u+=a[i];q+=a[i]*a[i];i++}
+  while(j<b.length&&b[j]<=x){v+=b[j];r+=b[j]*b[j];j++}
+  f=i/a.length-j/b.length;
+  g=(i*x-u)/a.length-(j*x-v)/b.length;
+  h=(i*x*x-2*x*u+q)/(2*a.length)-(j*x*x-2*x*v+r)/(2*b.length);
+  check(0,f);check(1,g);check(2,h);last=x;
+ }
+ if(u/a.length<v/b.length-eps)ok[2]=false;
+ if(v/b.length<u/a.length-eps)ok[5]=false;
+ return ok.map((x,k)=>x&&strict[k]);
+}
+const peerCache=new WeakMap();
+function peerSummary(d,asset,key){
+ const context=d.contexts[key];if(!context||context.observations<2)return null;
+ if(!peerCache.has(context))peerCache.set(context,new Map());
+ const cache=peerCache.get(context);
+ function values(id){
+  if(!cache.has(id)){
+   const raw=d.series[d.assets[id]?.series]?.returns;
+   const a=context.indices.map(i=>raw?.[i]);
+   cache.set(id,a.length===context.observations&&a.every(Number.isFinite)?a.sort((x,y)=>x-y):null);
+  }
+  return cache.get(id);
+ }
+ const a=values(asset),metrics=d.series[d.assets[asset]?.series]?.metrics[key];
+ if(!a||!metrics||!Array.isArray(d.reference_assets))return null;
+ const lists=Array.from({length:6},()=>[]);let count=0;
+ for(const id of d.reference_assets){
+  if(id===asset)continue;
+  const b=values(id);if(!b)return null;
+  peerOrders(a,b).forEach((yes,k)=>{if(yes)lists[k].push(id)});count++;
+ }
+ const totals=[0,3].map(offset=>lists.slice(offset,offset+3).reduce((n,l)=>n+l.length,0));
+ if(totals[0]!==metrics.OUT||totals[1]!==metrics.IN)return null;
+ return {lists,count,metrics,context};
+}
+function syncPeerView(s,d){
+ const key=s.history;
+ if(s.peerKey!==key){
+  s.peerKey=key;s.peer=peerSummary(d,s.asset,key);
+ }
+ let panel=s.profile.querySelector(':scope > .pa-peer');
+ if(!panel){panel=document.createElement('details');panel.className='pa-peer';s.parent.before(panel)}
+ const z=s.peer,heading=document.createElement('summary');panel.replaceChildren(heading);
+ heading.textContent='Asset dominance · '+key;
+ const cells=new Map();
+ for(const t of s.profile.querySelectorAll('table.selected-portfolio-allocation')){
+  [...t.querySelectorAll('thead th')].forEach((h,i)=>{
+   const cell=t.tBodies[0]?.rows[0]?.cells[i];if(cell)cells.set(h.textContent.trim().toLowerCase(),cell);
+  });
+ }
+ for(const [name,value] of [['individual netsd',z?fmt(z.metrics.netSD):'—'],['out',z?.metrics.OUT],['in',z?.metrics.IN]]){
+  const cell=cells.get(name);if(cell){cell.textContent=value??'—';cell.title='All three orders · '+key+' · '+(z?.context.observations??'unavailable')}
+ }
+ const old=s.profile.querySelector(':scope > .extended-reference-profile-note');
+ if(old){old.hidden=true;old.style.display='none'}
+ const note=s.profile.querySelector('.profile-metric-scope-note');
+ if(note)note.textContent=note.textContent.replace(/^Individual netSD, OUT and IN [^.]+\./,'Individual netSD, OUT and IN use the Asset dominance sample.').replace(/Asset dominance sample\./,'Asset dominance sample.');
+ if(!z){panel.append('No verified common return sample.');return}
+ const {context:c,lists,count,metrics:m}=z;
+ heading.textContent+=' · SSD: '+lists[4].length+' of '+count+' dominate '+s.asset+' · '+c.observations+' days';
+ const p=document.createElement('p');p.textContent=c.first+' – '+c.last+' · '+c.observations+' common daily EUR returns · '+count+' other reference instruments. Each order counts separately. OUT '+m.OUT+' · IN '+m.IN+' · netSD = (OUT − IN) / '+m.D+' = '+fmt(m.netSD)+'.';panel.append(p);
+ const rows=['FSD','SSD','TSD'].map((name,k)=>({values:[name,lists[k+3].length,lists[k].length]}));
+ const t=table(panel,['Order','Dominate '+s.asset+' (IN)',s.asset+' dominates (OUT)'],rows,'pa-peer-counts');
+ for(let i=0;i<3;i++)for(let j=1;j<=2;j++){
+  const names=lists[i+(j===1?3:0)].sort();if(!names.length)continue;
+  const detail=document.createElement('details'),label=document.createElement('summary');
+  label.textContent=names.length+' instruments';detail.append(label,names.join(', '));t.tBodies[0].rows[i].cells[j].replaceChildren(detail);
+ }
+ const info=document.createElement('p');info.textContent='SSD requires lower or equal expected shortfall below every return threshold, with strict improvement at least once. Pairs can be incomparable. Change the sample in Portfolio sensitivity.';panel.append(info);
+}
 function renderVisible(s,d){
+ syncPeerView(s,d);
  if(!d.assets[s.asset]){s.sensitivity.textContent='No complete common return sample is available for this instrument; no sensitivity is fabricated.';return}const visible=host=>host&&host.getClientRects().length&&host.closest('details')?.open;
  if(s.parent.open&&s.profile.open)renderSensitivity(s,d);if(visible(s.dominance))renderDominance(s,d).catch(e=>s.dominance.textContent=e.message);if(visible(s.front))renderFrontiers(s,d).catch(e=>s.front.textContent=e.message);
  s.profile.dataset.profileAnalysisReady='true';s.profile.dataset.profileAnalysisPortfolios=String(d.portfolios.filter(p=>p.status==='computed').length);
